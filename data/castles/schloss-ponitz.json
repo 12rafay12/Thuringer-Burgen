@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-ponitz",
+  "osmId": "way/197815127",
+  "wikidataId": "Q112669246",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.856737,
+  "lng": 12.422001,
+  "translations": {
+    "de": {
+      "name": "Schloss Ponitz",
+      "description": "ehemaliges Wasserschloss in Ponitz, Landkreis Altenburger Land, Thüringen",
+      "summary": "Schloss Ponitz bezeichnet ein ehemaliges Wasserschloss in Ponitz im thüringischen Landkreis Altenburger Land, das 1568–1574 als Renaissanceschloss erneuert wurde. Es ist in der Liste der Kulturdenkmale in Ponitz eingetragen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Ponitz",
+        "revision": "255083981",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Ponitz",
+      "description": "building in Ponitz (Germany)",
+      "summary": "Schloss Ponitz is a former moated palace in Ponitz in the Thuringian Altenburger Land district, which was renewed as a Renaissance palace in 1568–1574. It is entered in the list of cultural monuments in Ponitz.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Ponitz",
+        "revision": "255083981",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Schloss_Ponitz_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Schloss_Ponitz_%283%29.jpg/1280px-Schloss_Ponitz_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Ponitz (3).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Ponitz_(3).jpg",
+      "author": "Aagnverglaser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aagnverglaser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Ponitz",
+      "alt": {
+        "de": "Schloss Ponitz",
+        "en": "Schloss Ponitz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Schlo%C3%9F_Ponitz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Schlo%C3%9F_Ponitz.jpg/1280px-Schlo%C3%9F_Ponitz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4448,
+      "height": 3150,
+      "thumbWidth": 1280,
+      "thumbHeight": 906,
+      "commonsTitle": "File:Schloß Ponitz.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlo%C3%9F_Ponitz.jpg",
+      "author": "Jens Strauß",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Je-str&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Renaissanceschloss Ponitz",
+      "alt": {
+        "de": "Renaissanceschloss Ponitz",
+        "en": "Renaissance palace Ponitz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Schloss_Ponitz_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Schloss_Ponitz_%284%29.jpg/1280px-Schloss_Ponitz_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Ponitz (4).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Ponitz_(4).jpg",
+      "author": "Aagnverglaser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aagnverglaser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Ponitz",
+      "alt": {
+        "de": "Schloss Ponitz",
+        "en": "Schloss Ponitz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Schloss_Ponitz%2C_Infotafeln_von_Thumbshirn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Schloss_Ponitz%2C_Infotafeln_von_Thumbshirn.jpg/1280px-Schloss_Ponitz%2C_Infotafeln_von_Thumbshirn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Ponitz, Infotafeln von Thumbshirn.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Ponitz,_Infotafeln_von_Thumbshirn.jpg",
+      "author": "Aagnverglaser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aagnverglaser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Ponitz, Infotafeln von Thumbshirn",
+      "alt": {
+        "de": "Schloss Ponitz, Infotafeln von Thumbshirn",
+        "en": "Schloss Ponitz, information boards by Thumbshirn"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Schloss_Ponitz_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Schloss_Ponitz_2.jpg/1280px-Schloss_Ponitz_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Ponitz 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Ponitz_2.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Ponitz in Thüringen",
+      "alt": {
+        "de": "Schloss Ponitz in Thüringen",
+        "en": "Schloss Ponitz in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Schloss_Ponitz_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Schloss_Ponitz_1.jpg/1280px-Schloss_Ponitz_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Ponitz 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Ponitz_1.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Ponitz in Thüringen",
+      "alt": {
+        "de": "Schloss Ponitz in Thüringen",
+        "en": "Schloss Ponitz in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/PonitzSchlo%C3%9F4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/PonitzSchlo%C3%9F4.JPG/1280px-PonitzSchlo%C3%9F4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:PonitzSchloß4.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PonitzSchlo%C3%9F4.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ponitz Castle (district: Altenburger Land, Thuringia)",
+      "alt": {
+        "de": "Schloß Ponitz",
+        "en": "Ponitz Castle (district: Altenburger Land, Thuringia)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Ponitz",
+      "en": "Ponitz"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Ponitz",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q112669246",
+    "osm": "https://www.openstreetmap.org/way/197815127",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Ponitz"
+  },
+  "meta": {
+    "key": "Q112669246",
+    "osmIds": [
+      "way/197815127"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

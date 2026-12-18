@@ -1,0 +1,129 @@
+{
+  "slug": "schloss-buhla",
+  "osmId": "node/1132731127",
+  "wikidataId": "Q18630534",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.44206,
+  "lng": 10.489394,
+  "translations": {
+    "de": {
+      "name": "Schloss Buhla",
+      "description": "Herrenhaus eines Rittergutes in der Gemeinde Buhla im Landkreis Eichsfeld in Thüringen",
+      "summary": "Das Schloss Buhla ist das Herrenhaus eines alten Rittergutes. Es steht in der Gemeinde Buhla im Landkreis Eichsfeld in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Buhla",
+        "revision": "268809733",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Buhla",
+      "description": "manor house of a knight's estate in the municipality of Buhla in the Eichsfeld district in Thuringia",
+      "summary": "Schloss Buhla is the manor house of an old knight's estate. It stands in the municipality of Buhla in the Eichsfeld district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Buhla",
+        "revision": "268809733",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Buhla_Herrenhaus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Buhla_Herrenhaus.JPG/1280px-Buhla_Herrenhaus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Buhla Herrenhaus.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buhla_Herrenhaus.JPG",
+      "author": "Riaklara",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Riaklara&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Friedensstraße 5, D-37339 Buhla, Ersterwähnung 1238, neu erbaut 1592",
+      "alt": {
+        "de": "Friedensstraße 5, D-37339 Buhla, Ersterwähnung 1238, neu erbaut 1592",
+        "en": "Friedensstraße 5, Buhla: first mentioned in 1238, rebuilt in 1592"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Buhla_Ansichten_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Buhla_Ansichten_%283%29.jpg/1280px-Buhla_Ansichten_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Buhla Ansichten (3).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buhla_Ansichten_(3).jpg",
+      "author": "Manni5",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Manni5&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Herrenhaus des ehemaligen Gutshofes in Buhla",
+      "alt": {
+        "de": "Herrenhaus des ehemaligen Gutshofes in Buhla",
+        "en": "Manor house of the former estate in Buhla"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Buhla_Ansichten_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Buhla_Ansichten_%282%29.jpg/1280px-Buhla_Ansichten_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3240,
+      "height": 4320,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Buhla Ansichten (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buhla_Ansichten_(2).jpg",
+      "author": "Manni5",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Manni5&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Herrenhaus des ehemaligen Gutshofes in Buhla",
+      "alt": {
+        "de": "Herrenhaus des ehemaligen Gutshofes in Buhla",
+        "en": "Manor house of the former estate in Buhla"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Buhla",
+      "en": "Buhla"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Buhla",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18630534",
+    "osm": "https://www.openstreetmap.org/node/1132731127",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Buhla"
+  },
+  "meta": {
+    "key": "Q18630534",
+    "osmIds": [
+      "node/1132731127"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

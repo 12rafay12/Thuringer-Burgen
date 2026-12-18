@@ -1,0 +1,105 @@
+{
+  "slug": "burg-schadewald",
+  "osmId": null,
+  "wikidataId": "Q19276081",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.559125,
+  "lng": 10.880373,
+  "translations": {
+    "de": {
+      "name": "Burg Schadewald",
+      "description": "Reste einer Burg bei Herrmannsacker im Landkreis Nordhausen in Thüringen",
+      "summary": "Die Reste der Burg Schadewald, auch Allzunah oder Großer Alzne genannt, befinden sich in der Gemarkung Herrmannsacker im Landkreis Nordhausen in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Schadewald",
+        "revision": "229248343",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schadewald castle",
+      "description": "castle ruin in Nordhausen district, Germany",
+      "summary": "The remains of Burg Schadewald, also called Allzunah or Großer Alzne, are located in the Herrmannsacker area in the Nordhausen district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Schadewald",
+        "revision": "229248343",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Schadewald_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Schadewald_2.jpg/1280px-Schadewald_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schadewald 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schadewald_2.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schadewald - Blick zum Turmrest",
+      "alt": {
+        "de": "Schadewald - Blick zum Turmrest",
+        "en": "Schadewald: view of the tower remains"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Schadewald_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Schadewald_1.jpg/1280px-Schadewald_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schadewald 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schadewald_1.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick vom Turm zur Vorburg",
+      "alt": {
+        "de": "Blick vom Turm zur Vorburg, Burg Schadewald",
+        "en": "View from the tower to the outer bailey, Schadewald castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Landkreis Nordhausen",
+      "en": "Nordhausen"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Schadewald",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q19276081",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Schadewald"
+  },
+  "meta": {
+    "key": "Q19276081",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

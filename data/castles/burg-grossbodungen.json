@@ -1,0 +1,217 @@
+{
+  "slug": "burg-grossbodungen",
+  "osmId": "way/1107703616",
+  "wikidataId": "Q1012066",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.474849,
+  "lng": 10.479117,
+  "translations": {
+    "de": {
+      "name": "Burg Großbodungen",
+      "description": "Burg in Deutschland",
+      "summary": "Die Burg Großbodungen, auch Schloss Großbodungen genannt, ist eine ehemalige Wasserburg und späteres Schloss am Haynröderbach im Ortskern der Gemeinde Großbodungen im Landkreis Eichsfeld in Thüringen.\nDer 27 Meter hohe Wartturm (Bergfried) der Burg ist das Wahrzeichen von Großbodungen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Gro%C3%9Fbodungen",
+        "revision": "270517534",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Großbodungen",
+      "description": "castle",
+      "summary": "Burg Großbodungen, also called Schloss Großbodungen, is a former moated castle and later palace on the Haynröderbach in the village centre of Großbodungen in the Eichsfeld district in Thuringia. The castle's 27-metre-high watchtower (keep) is the landmark of Großbodungen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Gro%C3%9Fbodungen",
+        "revision": "270517534",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Burg_Gro%C3%9Fbodungen_-_Westseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Burg_Gro%C3%9Fbodungen_-_Westseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1152,
+      "height": 1535,
+      "thumbWidth": 1280,
+      "thumbHeight": 1706,
+      "commonsTitle": "File:Burg Großbodungen - Westseite.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Gro%C3%9Fbodungen_-_Westseite.jpg",
+      "author": "MacElch (Rainer Kunze)",
+      "authorUrl": "https://de.wikipedia.org/wiki/User:MacElch",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Großbodungen",
+      "alt": {
+        "de": "Burg Großbodungen",
+        "en": "Burg Großbodungen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Gro%C3%9Fbodungen_1993-08_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gro%C3%9Fbodungen_1993-08_02.jpg/1280px-Gro%C3%9Fbodungen_1993-08_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4358,
+      "height": 2852,
+      "thumbWidth": 1280,
+      "thumbHeight": 838,
+      "commonsTitle": "File:Großbodungen 1993-08 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fbodungen_1993-08_02.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Großbodungen, 1993",
+      "alt": {
+        "de": "Großbodungen, 1993",
+        "en": "Großbodungen, 1993"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Gro%C3%9Fbodungen_ca_1982_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Gro%C3%9Fbodungen_ca_1982_04.jpg/1280px-Gro%C3%9Fbodungen_ca_1982_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4341,
+      "height": 2859,
+      "thumbWidth": 1280,
+      "thumbHeight": 843,
+      "commonsTitle": "File:Großbodungen ca 1982 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fbodungen_ca_1982_04.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Großbodungen, um 1982 (links unten vermutlich der hochmittelalterliche Turmstumpf an der Nordwestecke der Burg)",
+      "alt": {
+        "de": "Großbodungen, um 1982 (links unten vermutlich der hochmittelalterliche Turmstumpf an der Nordwestecke der Burg)",
+        "en": "Großbodungen, around 1982, with the probable high medieval tower stump at the castle's northwest corner at lower left"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Gro%C3%9Fbodungen_ca_1982_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Gro%C3%9Fbodungen_ca_1982_03.jpg/1280px-Gro%C3%9Fbodungen_ca_1982_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4217,
+      "height": 2742,
+      "thumbWidth": 1280,
+      "thumbHeight": 832,
+      "commonsTitle": "File:Großbodungen ca 1982 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fbodungen_ca_1982_03.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Großbodungen, um 1982",
+      "alt": {
+        "de": "Großbodungen, um 1982",
+        "en": "Großbodungen, around 1982"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Gro%C3%9Fbodungen_1980-05_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Gro%C3%9Fbodungen_1980-05_10.jpg/1280px-Gro%C3%9Fbodungen_1980-05_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4152,
+      "height": 2734,
+      "thumbWidth": 1280,
+      "thumbHeight": 843,
+      "commonsTitle": "File:Großbodungen 1980-05 10.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fbodungen_1980-05_10.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Großbodungen, 1980",
+      "alt": {
+        "de": "Großbodungen, 1980",
+        "en": "Großbodungen, 1980"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Gro%C3%9Fbodungen_St._Petrus_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Gro%C3%9Fbodungen_St._Petrus_11.jpg/1280px-Gro%C3%9Fbodungen_St._Petrus_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2600,
+      "thumbWidth": 1280,
+      "thumbHeight": 912,
+      "commonsTitle": "File:Großbodungen St. Petrus 11.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fbodungen_St._Petrus_11.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick vom Turm der Petrikirche auf Burg Großbodungen",
+      "alt": {
+        "de": "Blick vom Turm der Petrikirche auf Burg Großbodungen",
+        "en": "View from the tower of the Petrikirche to Burg Großbodungen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Gro%C3%9Fbodungen_ca_1982_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Gro%C3%9Fbodungen_ca_1982_10.jpg/1280px-Gro%C3%9Fbodungen_ca_1982_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2872,
+      "height": 4355,
+      "thumbWidth": 1280,
+      "thumbHeight": 1941,
+      "commonsTitle": "File:Großbodungen ca 1982 10.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fbodungen_ca_1982_10.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Großbodungen, um 1982",
+      "alt": {
+        "de": "Großbodungen, um 1982",
+        "en": "Großbodungen, around 1982"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1200,
+    "location": {
+      "de": "Am Ohmberg",
+      "en": "Am Ohmberg"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Gro%C3%9Fbodungen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1012066",
+    "osm": "https://www.openstreetmap.org/way/1107703616",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Gro%C3%9Fbodungen"
+  },
+  "meta": {
+    "key": "Q1012066",
+    "osmIds": [
+      "way/1107703616"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

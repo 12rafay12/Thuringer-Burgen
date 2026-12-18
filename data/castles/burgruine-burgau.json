@@ -1,0 +1,88 @@
+{
+  "slug": "burgruine-burgau",
+  "osmId": null,
+  "wikidataId": "Q15790398",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.8953,
+  "lng": 11.5956,
+  "translations": {
+    "de": {
+      "name": "Burgruine Burgau",
+      "description": "abgegangene Niederungsburg in Jena im Stadtteil Burgau in Thüringen",
+      "summary": "Die Burgruine Burgau ist eine abgegangene Niederungsburg in Jena im Stadtteil Burgau in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Burgau",
+        "revision": "232954169",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgruine Burgau",
+      "description": "lost lowland castle in Jena, in the Burgau district in Thuringia",
+      "summary": "The Burgruine Burgau is a lost lowland castle in Jena, in the Burgau district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Burgau",
+        "revision": "232954169",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Burgau_Burggraben.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Burgau_Burggraben.JPG/1280px-Burgau_Burggraben.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burgau Burggraben.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgau_Burggraben.JPG",
+      "author": "indeedous",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Indeedous",
+      "license": "Attribution",
+      "licenseUrl": null,
+      "licenseStatus": "check",
+      "attributionRequired": false,
+      "caption": "Der Burggraben der früheren Burgauer Burg.",
+      "alt": {
+        "de": "Der Burggraben der früheren Burgauer Burg",
+        "en": "The moat of the former Burgau castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1305,
+    "location": {
+      "de": "Jena",
+      "en": "Jena"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Burgau",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15790398",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q15790398",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

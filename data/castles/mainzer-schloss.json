@@ -1,0 +1,222 @@
+{
+  "slug": "mainzer-schloss",
+  "osmId": "way/133550041",
+  "wikidataId": "Q18628911",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.378061,
+  "lng": 10.131797,
+  "translations": {
+    "de": {
+      "name": "Mainzer Schloss",
+      "description": "Schloss in der Stadt Heilbad Heiligenstadt im Landkreis Eichsfeld in Thüringen",
+      "summary": "Das Mainzer Schloss steht in der Stadt Heilbad Heiligenstadt im Landkreis Eichsfeld in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Mainzer_Schloss",
+        "revision": "264042561",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Mainzer Schloss",
+      "description": "palace in the town of Heilbad Heiligenstadt in the Eichsfeld district in Thuringia",
+      "summary": "The Mainzer Schloss stands in the town of Heilbad Heiligenstadt in the Eichsfeld district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Mainzer_Schloss",
+        "revision": "264042561",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Heilbad_Heiligenstadt_Friedensplatz_8_Kurmainzisches_Schloss_und_ehemaliges_Oberamtshaus_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Heilbad_Heiligenstadt_Friedensplatz_8_Kurmainzisches_Schloss_und_ehemaliges_Oberamtshaus_1.jpg/1280px-Heilbad_Heiligenstadt_Friedensplatz_8_Kurmainzisches_Schloss_und_ehemaliges_Oberamtshaus_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4508,
+      "height": 2536,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Heilbad Heiligenstadt Friedensplatz 8 Kurmainzisches Schloss und ehemaliges Oberamtshaus 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heilbad_Heiligenstadt_Friedensplatz_8_Kurmainzisches_Schloss_und_ehemaliges_Oberamtshaus_1.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Heilbad Heiligenstadt Friedensplatz 8 Kurmainzisches Schloss und ehemaliges Oberamtshaus 1. Von 1736 bis 1738 ließ der Kurfürst und Erzbischof von Mainz und Reichserzkanzler des Heiligen Römischen Reiches Deutscher Nation Philipp Karl von Eltz-Kempenich (1665-1743) das Schloss als Residenz des erzbischöflichen Statthalters vom Dingelstädter Baumeister Christoph Heinemann (1695-1772) erbauen, der auch u.a. 1747 das jetzige Schloss Bischofstein im Auftrag des Kurfürsten von Mainz Johann Friedrich Karl von Oststein errichtete. Der Bauherr Johann Friedrich Karl von Ostein (1689-1763) war seit 1743 Erzbischof und Kurfürst von Mainz sowie Bischof von Worms (seit 1756).",
+      "alt": {
+        "de": "Heilbad Heiligenstadt Friedensplatz 8 Kurmainzisches Schloss und ehemaliges Oberamtshaus 1. Von 1736 bis 1738 ließ der",
+        "en": "Heilbad Heiligenstadt, Friedensplatz 8, Electoral Mainz palace and former district office"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Heilbad_Heiligenstadt_Mainzer_Schloss-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Heilbad_Heiligenstadt_Mainzer_Schloss-01.jpg/1280px-Heilbad_Heiligenstadt_Mainzer_Schloss-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5936,
+      "height": 3957,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Heilbad Heiligenstadt Mainzer Schloss-01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heilbad_Heiligenstadt_Mainzer_Schloss-01.jpg",
+      "author": "Radler59",
+      "authorUrl": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kurmainzisches Schloss und ehemaliges Oberamtshaus, Friedensplatz 8 in Heilbad Heiligenstadt",
+      "alt": {
+        "de": "Kurmainzisches Schloss und ehemaliges Oberamtshaus, Friedensplatz 8 in Heilbad Heiligenstadt",
+        "en": "Electoral Mainz palace and former district office, Friedensplatz 8 in Heilbad Heiligenstadt"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Heilbad_Heiligenstadt%2C_Friedensplatz_1%2C_Mainzer_Schloss-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Heilbad_Heiligenstadt%2C_Friedensplatz_1%2C_Mainzer_Schloss-001.jpg/1280px-Heilbad_Heiligenstadt%2C_Friedensplatz_1%2C_Mainzer_Schloss-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Heilbad Heiligenstadt, Friedensplatz 1, Mainzer Schloss-001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heilbad_Heiligenstadt,_Friedensplatz_1,_Mainzer_Schloss-001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Heilbad Heiligenstadt, Friedensplatz 1, Mainzer Schloss",
+      "alt": {
+        "de": "Heilbad Heiligenstadt, Friedensplatz 1, Mainzer Schloss",
+        "en": "Heilbad Heiligenstadt, Friedensplatz 1, Mainz palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Heilbad_Heiligenstadt%2C_Friedensplatz_1%2C_Mainzer_Schloss-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Heilbad_Heiligenstadt%2C_Friedensplatz_1%2C_Mainzer_Schloss-002.jpg/1280px-Heilbad_Heiligenstadt%2C_Friedensplatz_1%2C_Mainzer_Schloss-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Heilbad Heiligenstadt, Friedensplatz 1, Mainzer Schloss-002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heilbad_Heiligenstadt,_Friedensplatz_1,_Mainzer_Schloss-002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Heilbad Heiligenstadt, Friedensplatz 1, Mainzer Schloss",
+      "alt": {
+        "de": "Heilbad Heiligenstadt, Friedensplatz 1, Mainzer Schloss",
+        "en": "Heilbad Heiligenstadt, Friedensplatz 1, Mainz palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Hig_Friedensplatz_Schloss_2024_%2832%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Hig_Friedensplatz_Schloss_2024_%2832%29.jpg/1280px-Hig_Friedensplatz_Schloss_2024_%2832%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 2752,
+      "thumbWidth": 1280,
+      "thumbHeight": 719,
+      "commonsTitle": "File:Hig Friedensplatz Schloss 2024 (32).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hig_Friedensplatz_Schloss_2024_(32).jpg",
+      "author": "RossKur",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:RossKur&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Heiligenstadt Friedensplatz Schloss 2024 Detail",
+      "alt": {
+        "de": "Heiligenstadt Friedensplatz Schloss 2024 Detail, Mainzer Schloss",
+        "en": "Heiligenstadt, Friedensplatz, palace detail 2024, Mainzer Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Hig_Friedensplatz_Schloss_2024_%2831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Hig_Friedensplatz_Schloss_2024_%2831%29.jpg/1280px-Hig_Friedensplatz_Schloss_2024_%2831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 2752,
+      "thumbWidth": 1280,
+      "thumbHeight": 719,
+      "commonsTitle": "File:Hig Friedensplatz Schloss 2024 (31).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hig_Friedensplatz_Schloss_2024_(31).jpg",
+      "author": "RossKur",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:RossKur&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Heiligenstadt Friedensplatz Schloss 2024 Detail",
+      "alt": {
+        "de": "Heiligenstadt Friedensplatz Schloss 2024 Detail, Mainzer Schloss",
+        "en": "Heiligenstadt, Friedensplatz, palace detail 2024, Mainzer Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Hig_Friedensplatz_Schloss_2024_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Hig_Friedensplatz_Schloss_2024_%2810%29.jpg/1280px-Hig_Friedensplatz_Schloss_2024_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4868,
+      "height": 2702,
+      "thumbWidth": 1280,
+      "thumbHeight": 710,
+      "commonsTitle": "File:Hig Friedensplatz Schloss 2024 (10).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hig_Friedensplatz_Schloss_2024_(10).jpg",
+      "author": "RossKur",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:RossKur&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Heiligenstadt Friedensplatz Schloss Südportal 2024",
+      "alt": {
+        "de": "Heiligenstadt Friedensplatz Schloss Südportal 2024, Mainzer Schloss",
+        "en": "Heiligenstadt, Friedensplatz, palace south portal 2024, Mainzer Schloss"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Heilbad Heiligenstadt",
+      "en": "Heilbad Heiligenstadt"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Mainzer_Schloss",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18628911",
+    "osm": "https://www.openstreetmap.org/way/133550041",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Mainzer_Schloss"
+  },
+  "meta": {
+    "key": "Q18628911",
+    "osmIds": [
+      "way/133550041"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

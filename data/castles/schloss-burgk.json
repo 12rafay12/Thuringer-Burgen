@@ -1,0 +1,228 @@
+{
+  "slug": "schloss-burgk",
+  "osmId": "way/204312840",
+  "wikidataId": "Q1546811",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.55381,
+  "lng": 11.716004,
+  "translations": {
+    "de": {
+      "name": "Schloss Burgk",
+      "description": "Schloss im Saale-Orla-Kreis, Thüringen",
+      "summary": "Schloss Burgk an der Saale ist ein Schloss im Saale-Orla-Kreis im Thüringer Schiefergebirge und Vogtland und beherbergt heute ein Museum fürstlicher Wohnkultur. Es gehörte von seiner Erbauung im Mittelalter an bis 1945 dem Fürstenhaus Reuß.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Burgk",
+        "revision": "271979488",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgk Castle",
+      "description": "castle in Thuringia, Germany",
+      "summary": "Burgk Castle is a schloss and former castle in the county of Saale-Orla-Kreis in the Thuringian Highlands of Germany, which today houses a museum that portrays the princely lifestyle of years gone by. From the time of its construction in the Middle Ages to 1945 it belonged to the House of Reuß.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Burgk_Castle",
+        "revision": "1320222243",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Schloss_Burgk_vom_Saaleturm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Schloss_Burgk_vom_Saaleturm.jpg/1280px-Schloss_Burgk_vom_Saaleturm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2000,
+      "height": 1500,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Burgk vom Saaleturm.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Burgk_vom_Saaleturm.jpg",
+      "author": "Geisler Martin",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Geisler_Martin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Burgk vom Saaleturm aus gesehen",
+      "alt": {
+        "de": "Schloss Burgk vom Saaleturm aus gesehen",
+        "en": "Schloss Burgk seen from the Saaleturm"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Burgk_Schloss_8169744.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Burgk_Schloss_8169744.jpg/1280px-Burgk_Schloss_8169744.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4829,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 1031,
+      "commonsTitle": "File:Burgk Schloss 8169744.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgk_Schloss_8169744.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgk Castle at the Saale",
+      "alt": {
+        "de": "Schloß Burgk an der Saale",
+        "en": "Burgk Castle at the Saale"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Burgk_Schloss_8169702.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Burgk_Schloss_8169702.jpg/1280px-Burgk_Schloss_8169702.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3563,
+      "height": 4750,
+      "thumbWidth": 1280,
+      "thumbHeight": 1706,
+      "commonsTitle": "File:Burgk Schloss 8169702.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgk_Schloss_8169702.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "View from the Saaleturm to Burgk Castle",
+      "alt": {
+        "de": "Blick vom Saaleturm auf Schloß Burgk",
+        "en": "View from the Saaleturm to Burgk Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Burgk_Schloss_8169744_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Burgk_Schloss_8169744_%28cropped%29.jpg/1280px-Burgk_Schloss_8169744_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2503,
+      "height": 1976,
+      "thumbWidth": 1280,
+      "thumbHeight": 1010,
+      "commonsTitle": "File:Burgk Schloss 8169744 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgk_Schloss_8169744_(cropped).jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgk Castle at the Saale",
+      "alt": {
+        "de": "Schloß Burgk an der Saale",
+        "en": "Burgk Castle at the Saale"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Burgk_Schloss_8169744_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Burgk_Schloss_8169744_%28cropped_2%29.jpg/1280px-Burgk_Schloss_8169744_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1941,
+      "height": 1676,
+      "thumbWidth": 1280,
+      "thumbHeight": 1105,
+      "commonsTitle": "File:Burgk Schloss 8169744 (cropped 2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgk_Schloss_8169744_(cropped_2).jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgk Castle at the Saale",
+      "alt": {
+        "de": "Schloß Burgk an der Saale",
+        "en": "Burgk Castle at the Saale"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Burgk%2C_das_Schloss%2C_Au%C3%9Fenmauer_und_Roter_Turm%2C_Bild_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Burgk%2C_das_Schloss%2C_Au%C3%9Fenmauer_und_Roter_Turm%2C_Bild_3.jpg/1280px-Burgk%2C_das_Schloss%2C_Au%C3%9Fenmauer_und_Roter_Turm%2C_Bild_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5712,
+      "height": 4284,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burgk, das Schloss, Außenmauer und Roter Turm, Bild 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgk,_das_Schloss,_Au%C3%9Fenmauer_und_Roter_Turm,_Bild_3.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgk, the castle, exterior wall and red tower",
+      "alt": {
+        "de": "Burgk, das Schloss, Außenmauer und Roter Turm",
+        "en": "Burgk, the castle, exterior wall and red tower"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Schloss_Burgk%2C_Burgk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Schloss_Burgk%2C_Burgk.jpg/1280px-Schloss_Burgk%2C_Burgk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss Burgk, Burgk.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Burgk,_Burgk.jpg",
+      "author": "Jeannine Mauch",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:MinettesOddsAndEnds&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Burgk",
+      "alt": {
+        "de": "Schloss Burgk",
+        "en": "Schloss Burgk"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Burgk",
+      "en": "Burgk"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.schloss-burgk.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Burgk",
+      "en": "https://en.wikipedia.org/wiki/Burgk_Castle"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1546811",
+    "osm": "https://www.openstreetmap.org/way/204312840",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Burgk"
+  },
+  "meta": {
+    "key": "Q1546811",
+    "osmIds": [
+      "way/204312840"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

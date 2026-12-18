@@ -1,0 +1,105 @@
+{
+  "slug": "weissenburg-soemmerda",
+  "osmId": null,
+  "wikidataId": "Q2556971",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.1762,
+  "lng": 11.0992,
+  "translations": {
+    "de": {
+      "name": "Weißenburg",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Das Gelände der ehemaligen Weißenburg liegt im Nordwesten der Gemarkung Sömmerda in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fenburg_(S%C3%B6mmerda)",
+        "revision": "238240768",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Weißenburg",
+      "description": "castle in Thuringia, Germany",
+      "summary": "The site of the former Weißenburg lies in the northwest of the Sömmerda area in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fenburg_(S%C3%B6mmerda)",
+        "revision": "238240768",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Wei%C3%9Fenburg-S%C3%B6mmerda-2-CTH.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Wei%C3%9Fenburg-S%C3%B6mmerda-2-CTH.JPG/1280px-Wei%C3%9Fenburg-S%C3%B6mmerda-2-CTH.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2144,
+      "height": 1079,
+      "thumbWidth": 1280,
+      "thumbHeight": 644,
+      "commonsTitle": "File:Weißenburg-Sömmerda-2-CTH.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fenburg-S%C3%B6mmerda-2-CTH.JPG",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Weißenburg (Sömmerda), Gehöft",
+      "alt": {
+        "de": "Weißenburg (Sömmerda), Gehöft",
+        "en": "Weißenburg (Sömmerda), farmstead"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Wei%C3%9Fenburg-S%C3%B6mmerda-1-CTH.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Wei%C3%9Fenburg-S%C3%B6mmerda-1-CTH.JPG/1280px-Wei%C3%9Fenburg-S%C3%B6mmerda-1-CTH.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1281,
+      "height": 1520,
+      "thumbWidth": 1280,
+      "thumbHeight": 1519,
+      "commonsTitle": "File:Weißenburg-Sömmerda-1-CTH.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fenburg-S%C3%B6mmerda-1-CTH.JPG",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Weißenburg (Sömmerda)",
+      "alt": {
+        "de": "Weißenburg (Sömmerda)",
+        "en": "Weißenburg (Sömmerda)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Sömmerda",
+      "en": "Sömmerda"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wei%C3%9Fenburg_(S%C3%B6mmerda)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2556971",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wei%C3%9Fenburg_(S%C3%B6mmerda)"
+  },
+  "meta": {
+    "key": "Q2556971",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

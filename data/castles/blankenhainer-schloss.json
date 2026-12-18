@@ -1,0 +1,222 @@
+{
+  "slug": "blankenhainer-schloss",
+  "osmId": "relation/1920559",
+  "wikidataId": "Q15107764",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.85991,
+  "lng": 11.342411,
+  "translations": {
+    "de": {
+      "name": "Blankenhainer Schloss",
+      "description": "Schloss im Landkreis Weimarer Land, Thüringen",
+      "summary": "Das Schloss Blankenhain befindet sich in der Stadt Blankenhain im Landkreis Weimarer Land in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Blankenhainer_Schloss",
+        "revision": "245034988",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Blankenhain",
+      "description": "palace in the Weimarer Land district, Thuringia",
+      "summary": "Schloss Blankenhain is located in the town of Blankenhain in the Weimarer Land district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Blankenhainer_Schloss",
+        "revision": "245034988",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Schloss_Blankenhain.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Schloss_Blankenhain.JPG/1280px-Schloss_Blankenhain.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Blankenhain.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Blankenhain.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Schloss in Blankenhain (Thüringen).",
+      "alt": {
+        "de": "Das Schloss in Blankenhain (Thüringen)",
+        "en": "The castle in Blankenhain (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Blankenhain_schloss_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Blankenhain_schloss_2025.jpg/1280px-Blankenhain_schloss_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Blankenhain schloss 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blankenhain_schloss_2025.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss in Blankenhain, Thüringen, 2025",
+      "alt": {
+        "de": "Schloss in Blankenhain, Thüringen, 2025",
+        "en": "Palace in Blankenhain, Thuringia, 2025"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Ansichten_in_Blankenhain_%2820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Ansichten_in_Blankenhain_%2820%29.jpg/1280px-Ansichten_in_Blankenhain_%2820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 2752,
+      "thumbWidth": 1280,
+      "thumbHeight": 719,
+      "commonsTitle": "File:Ansichten in Blankenhain (20).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ansichten_in_Blankenhain_(20).jpg",
+      "author": "Ilmtaler",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Ilmtaler&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten in Blankenhain Blumenbeet am Schloss",
+      "alt": {
+        "de": "Ansichten in Blankenhain Blumenbeet am Schloss",
+        "en": "Views in Blankenhain: flower bed at the palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Ansichten_in_Blankenhain_%2821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Ansichten_in_Blankenhain_%2821%29.jpg/1280px-Ansichten_in_Blankenhain_%2821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 2752,
+      "thumbWidth": 1280,
+      "thumbHeight": 719,
+      "commonsTitle": "File:Ansichten in Blankenhain (21).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ansichten_in_Blankenhain_(21).jpg",
+      "author": "Ilmtaler",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Ilmtaler&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten in Blankenhain : Fußballfahnen der englischen Manschaft? beim Zugang zum „England Media Centre“ am Schloss, im Zusammenhang mit der „EURO 2024“, wärend derer das Schloss zum Medienzentrum wurde.",
+      "alt": {
+        "de": "Ansichten in Blankenhain : Fußballfahnen der englischen Manschaft? beim Zugang zum „England Media Centre“ am Schloss",
+        "en": "Views in Blankenhain: football flags at the entrance to the “England Media Centre” at the palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Blankenhain_Schloss_Innenhof_VI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Blankenhain_Schloss_Innenhof_VI.jpg/1280px-Blankenhain_Schloss_Innenhof_VI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 2589,
+      "thumbWidth": 1280,
+      "thumbHeight": 719,
+      "commonsTitle": "File:Blankenhain Schloss Innenhof VI.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blankenhain_Schloss_Innenhof_VI.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blankenhain Schloss Innenhof VI",
+      "alt": {
+        "de": "Blankenhain Schloss Innenhof VI",
+        "en": "Blankenhain Palace, inner courtyard VI"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Blankenhain_Schloss_Innenhof_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Blankenhain_Schloss_Innenhof_I.jpg/1280px-Blankenhain_Schloss_Innenhof_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4604,
+      "height": 2589,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Blankenhain Schloss Innenhof I.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blankenhain_Schloss_Innenhof_I.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blankenhain Schloss Innenhof I",
+      "alt": {
+        "de": "Blankenhain Schloss Innenhof I",
+        "en": "Blankenhain Palace, inner courtyard I"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Blankenhain_Schloss_Innenhof_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Blankenhain_Schloss_Innenhof_III.jpg/1280px-Blankenhain_Schloss_Innenhof_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4604,
+      "height": 2589,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Blankenhain Schloss Innenhof III.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blankenhain_Schloss_Innenhof_III.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blankenhain Schloss Innenhof III",
+      "alt": {
+        "de": "Blankenhain Schloss Innenhof III",
+        "en": "Blankenhain Palace, inner courtyard III"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Blankenhain",
+      "en": "Blankenhain"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Blankenhainer_Schloss",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15107764",
+    "osm": "https://www.openstreetmap.org/relation/1920559",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Blankenhain_(Landkreis_Weimarer_Land)"
+  },
+  "meta": {
+    "key": "Q15107764",
+    "osmIds": [
+      "relation/1920559"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "slug": "burg-weissenburg",
+  "osmId": "way/143732323",
+  "wikidataId": "Q1014527",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.730676,
+  "lng": 11.447049,
+  "translations": {
+    "de": {
+      "name": "Burg Weißenburg",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Weißenburg ist eine Höhenburg im Ortsteil Weißen der Gemeinde Uhlstädt-Kirchhasel östlich von Rudolstadt in Thüringen auf einer dicht an der Saale aufragenden Felswand.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Wei%C3%9Fenburg_(Th%C3%BCringen)",
+        "revision": "271070584",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Castle Weißenburg",
+      "description": "castle",
+      "summary": "Burg Weißenburg is a hilltop castle in the district of Weißen of the municipality of Uhlstädt-Kirchhasel, east of Rudolstadt in Thuringia, on a rock face rising close to the Saale.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Wei%C3%9Fenburg_(Th%C3%BCringen)",
+        "revision": "271070584",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Thueringen-Weissenburg-Eingangsseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Thueringen-Weissenburg-Eingangsseite.jpg/1280px-Thueringen-Weissenburg-Eingangsseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 2448,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Thueringen-Weissenburg-Eingangsseite.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thueringen-Weissenburg-Eingangsseite.jpg",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Südseite der Weißenburg in Uhlstädt-Kirchhasel",
+      "alt": {
+        "de": "Südseite der Weißenburg in Uhlstädt-Kirchhasel",
+        "en": "South side of the Weißenburg in Uhlstädt-Kirchhasel"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Schlosswei%C3%9Fenburg_th%C3%BCringen2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Schlosswei%C3%9Fenburg_th%C3%BCringen2.JPG/1280px-Schlosswei%C3%9Fenburg_th%C3%BCringen2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schlossweißenburg thüringen2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlosswei%C3%9Fenburg_th%C3%BCringen2.JPG",
+      "author": "Z thomas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Z_thomas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Denkmalgeschützte Burg Weißenburg in Weißen, Gemeinde Uhlstädt-Kirchhasel",
+      "alt": {
+        "de": "Denkmalgeschützte Burg Weißenburg in Weißen, Gemeinde Uhlstädt-Kirchhasel",
+        "en": "Listed Burg Weißenburg in Weißen, municipality of Uhlstädt-Kirchhasel"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Schlosswei%C3%9Fenburg_th%C3%BCringen1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Schlosswei%C3%9Fenburg_th%C3%BCringen1.JPG/1280px-Schlosswei%C3%9Fenburg_th%C3%BCringen1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schlossweißenburg thüringen1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlosswei%C3%9Fenburg_th%C3%BCringen1.JPG",
+      "author": "Z thomas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Z_thomas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Denkmalgeschützte Burg Weißenburg in Weißen, Gemeinde Uhlstädt-Kirchhasel",
+      "alt": {
+        "de": "Denkmalgeschützte Burg Weißenburg in Weißen, Gemeinde Uhlstädt-Kirchhasel",
+        "en": "Listed Burg Weißenburg in Weißen, municipality of Uhlstädt-Kirchhasel"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Burg_Wei%C3%9Fenburg%2C_Thuringia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Burg_Wei%C3%9Fenburg%2C_Thuringia.jpg/1280px-Burg_Wei%C3%9Fenburg%2C_Thuringia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Weißenburg, Thuringia.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Wei%C3%9Fenburg,_Thuringia.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burg Weißenburg (Thüringen)",
+      "alt": {
+        "de": "Burg Weißenburg (Thüringen)",
+        "en": "Burg Weißenburg (Thüringen)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Wei%C3%9Fenburg_vom_Saaletal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Wei%C3%9Fenburg_vom_Saaletal.jpg/1280px-Wei%C3%9Fenburg_vom_Saaletal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4604,
+      "height": 2593,
+      "thumbWidth": 1280,
+      "thumbHeight": 721,
+      "commonsTitle": "File:Weißenburg vom Saaletal.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fenburg_vom_Saaletal.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Weißenburg vom Saaletal",
+      "alt": {
+        "de": "Weißenburg vom Saaletal",
+        "en": "Weißenburg seen from the Saale valley"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Thueringen-Weissenburg-Suedostseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Thueringen-Weissenburg-Suedostseite.jpg/1280px-Thueringen-Weissenburg-Suedostseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2448,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Thueringen-Weissenburg-Suedostseite.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thueringen-Weissenburg-Suedostseite.jpg",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Südostecke der Weißenburg in Uhlstädt-Kirchhasel",
+      "alt": {
+        "de": "Südostecke der Weißenburg in Uhlstädt-Kirchhasel",
+        "en": "Southeast corner of the Weißenburg in Uhlstädt-Kirchhasel"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1248,
+    "location": {
+      "de": "Uhlstädt-Kirchhasel",
+      "en": "Uhlstädt-Kirchhasel"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Wei%C3%9Fenburg_(Th%C3%BCringen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1014527",
+    "osm": "https://www.openstreetmap.org/way/143732323",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Wei%C3%9Fenburg_(Th%C3%BCringen)"
+  },
+  "meta": {
+    "key": "Q1014527",
+    "osmIds": [
+      "way/143732323"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

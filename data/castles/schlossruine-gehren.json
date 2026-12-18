@@ -1,0 +1,217 @@
+{
+  "slug": "schlossruine-gehren",
+  "osmId": "way/264640794",
+  "wikidataId": "Q16379952",
+  "type": "schloss",
+  "condition": "ruin",
+  "lat": 50.647607,
+  "lng": 11.005331,
+  "translations": {
+    "de": {
+      "name": "Schlossruine Gehren",
+      "description": "Schloss in Deutschland",
+      "summary": "Schloss Gehren war ein Schloss in der Stadt Gehren, heute ein Stadtteil von Ilmenau im Ilm-Kreis in Thüringen. Es ging aus einer mittelalterlichen Wasserburg hervor, wurde zu einer Renaissance-Residenz umgebaut und diente ab dem 17. Jahrhundert als Jagdschloss und Sommersitz der Grafen und späteren Fürsten von Schwarzburg-Sondershausen. Fürst Günther XLIII. nutzte es zwischen 1720 und 1740 als Hauptresidenz. Nach einem Großbrand am 11. September 1933 wurden die Gebäude weitgehend abgerissen; heute sind innerhalb des umgebenden Schlossparks nur noch Reste der Umfassungsmauern erhalten.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), maschinell aus dem Englischen übersetzt von Claude, noch nicht geprüft",
+        "url": "https://en.wikipedia.org/wiki/Schloss_Gehren",
+        "revision": "1377878459",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Castle ruin Gehren",
+      "description": "castle ruin in Thuringia, Germany",
+      "summary": "Schloss Gehren was a castle in the town of Gehren, today a district of Ilmenau in the Ilm-Kreis of Thuringia, Germany. Originating as a medieval water castle (Wasserburg), it was rebuilt as a Renaissance residence and served from the 17th century as a hunting lodge and summer seat of the Counts and later Princes of Schwarzburg-Sondershausen. Prince Günther XLIII used it as his main residence between 1720 and 1740. After a major fire on 11 September 1933 the buildings were largely demolished, and today only fragments of the perimeter walls survive within the surrounding Schlosspark.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Schloss_Gehren",
+        "revision": "1377878459",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Gehren-schloss-2013-012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Gehren-schloss-2013-012.JPG/1280px-Gehren-schloss-2013-012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Gehren-schloss-2013-012.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gehren-schloss-2013-012.JPG",
+      "author": "Peter Schmelzle",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Schmelzle",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlossruine Gehren",
+      "alt": {
+        "de": "Schlossruine Gehren",
+        "en": "Gehren palace ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Gehren_2007-03-16_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Gehren_2007-03-16_01.jpg/1280px-Gehren_2007-03-16_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3024,
+      "height": 2016,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Gehren 2007-03-16 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gehren_2007-03-16_01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gehren, 2007",
+      "alt": {
+        "de": "Gehren, 2007",
+        "en": "Gehren, 2007"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Gehren_2007-03-16_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Gehren_2007-03-16_02.jpg/1280px-Gehren_2007-03-16_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3024,
+      "height": 2016,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Gehren 2007-03-16 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gehren_2007-03-16_02.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gehren, 2007",
+      "alt": {
+        "de": "Gehren, 2007",
+        "en": "Gehren, 2007"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Gehren_2007-03-16_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Gehren_2007-03-16_03.jpg/1280px-Gehren_2007-03-16_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3024,
+      "height": 2016,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Gehren 2007-03-16 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gehren_2007-03-16_03.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gehren, 2007",
+      "alt": {
+        "de": "Gehren, 2007",
+        "en": "Gehren, 2007"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Gehren-schloss-2013-001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Gehren-schloss-2013-001.JPG/1280px-Gehren-schloss-2013-001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Gehren-schloss-2013-001.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gehren-schloss-2013-001.JPG",
+      "author": "Peter Schmelzle",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Schmelzle",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlossruine Gehren",
+      "alt": {
+        "de": "Schlossruine Gehren",
+        "en": "Gehren palace ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Gehren-schloss-2013-002.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gehren-schloss-2013-002.JPG/1280px-Gehren-schloss-2013-002.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Gehren-schloss-2013-002.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gehren-schloss-2013-002.JPG",
+      "author": "Peter Schmelzle",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Schmelzle",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlossruine Gehren",
+      "alt": {
+        "de": "Schlossruine Gehren",
+        "en": "Gehren palace ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Gehren-schloss-2013-003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Gehren-schloss-2013-003.JPG/1280px-Gehren-schloss-2013-003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Gehren-schloss-2013-003.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gehren-schloss-2013-003.JPG",
+      "author": "Peter Schmelzle",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Schmelzle",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlossruine Gehren",
+      "alt": {
+        "de": "Schlossruine Gehren",
+        "en": "Gehren palace ruin"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Ilmenau",
+      "en": "Ilmenau"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": "https://en.wikipedia.org/wiki/Schloss_Gehren"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q16379952",
+    "osm": "https://www.openstreetmap.org/way/264640794",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schlossruine_Gehren"
+  },
+  "meta": {
+    "key": "Q16379952",
+    "osmIds": [
+      "way/264640794"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

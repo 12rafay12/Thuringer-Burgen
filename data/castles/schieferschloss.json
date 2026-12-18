@@ -1,0 +1,83 @@
+{
+  "slug": "schieferschloss",
+  "osmId": null,
+  "wikidataId": "Q15844293",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.991373,
+  "lng": 10.588308,
+  "translations": {
+    "de": {
+      "name": "Schieferschloss",
+      "description": "abgebrochenes Schloss in Sonneborn im Landkreis Gotha in Thüringen",
+      "summary": "Das Schieferschloss befand sich in Sonneborn im Landkreis Gotha in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schieferschloss",
+        "revision": "261222882",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schieferschloss",
+      "description": "demolished building in Sonneborn, Germany",
+      "summary": "The Schieferschloss was located in Sonneborn in the Gotha district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schieferschloss",
+        "revision": "261222882",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Schieferschloss_Sonnenborn_1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Schieferschloss_Sonnenborn_1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 556,
+      "height": 389,
+      "thumbWidth": 1280,
+      "thumbHeight": 896,
+      "commonsTitle": "File:Schieferschloss Sonnenborn 1920.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schieferschloss_Sonnenborn_1920.jpg",
+      "author": "Unknown author Unknown author",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schieferschloss Sonnenborn 1920",
+      "alt": {
+        "de": "Schieferschloss Sonnenborn 1920",
+        "en": "Slate palace Sonnenborn in 1920, Schieferschloss"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Sonneborn",
+      "en": "Sonneborn"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schieferschloss",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15844293",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schieferschloss"
+  },
+  "meta": {
+    "key": "Q15844293",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

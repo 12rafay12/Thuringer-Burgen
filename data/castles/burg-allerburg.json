@@ -1,0 +1,215 @@
+{
+  "slug": "burg-allerburg",
+  "osmId": null,
+  "wikidataId": "Q1010690",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.553,
+  "lng": 10.4142,
+  "translations": {
+    "de": {
+      "name": "Burg Allerburg",
+      "description": "Burgruine bei Bockelnhagen, Thüringen",
+      "summary": "Burg Allerburg, auch Ellerburg genannt, ist die Ruine einer Höhenburg auf dem Allerberg bei Bockelnhagen im Landkreis Eichsfeld in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Allerburg",
+        "revision": "256318720",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Allerburg",
+      "description": "castle ruin near Bockelnhagen, Thuringia, Germany",
+      "summary": "Burg Allerburg, also called Ellerburg, is the ruin of a hilltop castle on the Allerberg near Bockelnhagen in the Eichsfeld district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Allerburg",
+        "revision": "256318720",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Bockelnhagen_Allerburg_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bockelnhagen_Allerburg_05.jpg/1280px-Bockelnhagen_Allerburg_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Bockelnhagen Allerburg 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bockelnhagen_Allerburg_05.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Allerburg auf dem Allerberg bei Bockelnhagen (Eichsfeld) von Westen",
+      "alt": {
+        "de": "Burgruine Allerburg auf dem Allerberg bei Bockelnhagen (Eichsfeld) von Westen",
+        "en": "Allerburg castle ruin on the Allerberg near Bockelnhagen (Eichsfeld), from the west"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Bockelnhagen_Allerburg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Bockelnhagen_Allerburg_02.jpg/1280px-Bockelnhagen_Allerburg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Bockelnhagen Allerburg 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bockelnhagen_Allerburg_02.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Allerburg auf dem Allerberg bei Bockelnhagen (Eichsfeld)",
+      "alt": {
+        "de": "Burgruine Allerburg auf dem Allerberg bei Bockelnhagen (Eichsfeld)",
+        "en": "Allerburg castle ruin on the Allerberg near Bockelnhagen (Eichsfeld)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Bockelnhagen_Allerburg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bockelnhagen_Allerburg_01.jpg/1280px-Bockelnhagen_Allerburg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Bockelnhagen Allerburg 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bockelnhagen_Allerburg_01.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Allerburg auf dem Allerberg bei Bockelnhagen (Eichsfeld)",
+      "alt": {
+        "de": "Burgruine Allerburg auf dem Allerberg bei Bockelnhagen (Eichsfeld)",
+        "en": "Allerburg castle ruin on the Allerberg near Bockelnhagen (Eichsfeld)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Bockelnhagen_Allerburg_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bockelnhagen_Allerburg_03.jpg/1280px-Bockelnhagen_Allerburg_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Bockelnhagen Allerburg 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bockelnhagen_Allerburg_03.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Allerburg auf dem Allerberg bei Bockelnhagen (Eichsfeld) von Norden",
+      "alt": {
+        "de": "Burgruine Allerburg auf dem Allerberg bei Bockelnhagen (Eichsfeld) von Norden",
+        "en": "Allerburg castle ruin on the Allerberg near Bockelnhagen (Eichsfeld), from the north"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Bockelnhagen_Allerburg_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bockelnhagen_Allerburg_04.jpg/1280px-Bockelnhagen_Allerburg_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Bockelnhagen Allerburg 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bockelnhagen_Allerburg_04.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Allerburg auf dem Allerberg bei Bockelnhagen (Eichsfeld) von Süden",
+      "alt": {
+        "de": "Burgruine Allerburg auf dem Allerberg bei Bockelnhagen (Eichsfeld) von Süden",
+        "en": "Allerburg castle ruin on the Allerberg near Bockelnhagen (Eichsfeld), from the south"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Bockelnhagen_Allerburg_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Bockelnhagen_Allerburg_08.jpg/1280px-Bockelnhagen_Allerburg_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Bockelnhagen Allerburg 08.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bockelnhagen_Allerburg_08.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "alter Zufahrts-Hohlweg zur Allerburg von Bockelnhagen (Eichsfeld)",
+      "alt": {
+        "de": "Alter Zufahrts-Hohlweg zur Allerburg von Bockelnhagen (Eichsfeld)",
+        "en": "Old sunken access lane to the Allerburg from Bockelnhagen (Eichsfeld)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Bockelnhagen_Allerburg_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Bockelnhagen_Allerburg_06.jpg/1280px-Bockelnhagen_Allerburg_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2736,
+      "height": 4101,
+      "thumbWidth": 1280,
+      "thumbHeight": 1919,
+      "commonsTitle": "File:Bockelnhagen Allerburg 06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bockelnhagen_Allerburg_06.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Allerburg bei Bockelnhagen (Eichsfeld)",
+      "alt": {
+        "de": "Burgruine Allerburg bei Bockelnhagen (Eichsfeld)",
+        "en": "Allerburg castle ruin near Bockelnhagen (Eichsfeld)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1100,
+    "location": {
+      "de": "Sonnenstein",
+      "en": "Sonnenstein"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Allerburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1010690",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Allerburg"
+  },
+  "meta": {
+    "key": "Q1010690",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

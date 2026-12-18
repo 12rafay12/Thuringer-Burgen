@@ -1,0 +1,221 @@
+{
+  "slug": "rundschloss-oberpoellnitz-triptis",
+  "osmId": "relation/13804671",
+  "wikidataId": "Q120600285",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.749238,
+  "lng": 11.881592,
+  "translations": {
+    "de": {
+      "name": "Rundschloss Oberpöllnitz (Triptis)",
+      "description": "Schloss in Triptis, Thüringen",
+      "summary": "Das Rundschloss Oberpöllnitz in Triptis, mitten im Ortsteil Oberpöllnitz, ist als Rundbau um einen engen ovalen Innenhof ein Unikat in Thüringen. Eine Inschrift über dem Portal nennt das Jahr 1414. Ursprünglich war es eine von einem Wassergraben umgebene Burg, von der Kellergeschoss und Innenhof noch gotische Portale und Gewölbe haben. Im späten 16. Jahrhundert baute Bernhard von Pöllnitz das Herrenhaus des Ritterguts zu einem Wohnschloss um. Dabei entstanden die schlichten Renaissanceformen, die steilen Dächer und ein achteckiger Treppenturm. Nach dem Zweiten Weltkrieg verfiel das Schloss. 1977 verhinderte der Einspruch eines Pfarrers seine Sprengung. 1992/93 förderte die Deutsche Stiftung Denkmalschutz die Sicherung.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Deutsche Stiftung Denkmalschutz: Rundschloss Oberpöllnitz.",
+        "url": "https://www.denkmalschutz.de/denkmal/rundschloss-oberpoellnitz.html",
+        "references": [
+          "https://www.denkmalschutz.de/denkmal/rundschloss-oberpoellnitz.html"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Rundschloss Oberpöllnitz (Triptis)",
+      "description": "Palace in Triptis, Thuringia",
+      "summary": "The Rundschloss (round palace) Oberpöllnitz in Triptis, in the middle of the district of Oberpöllnitz, is unique in Thuringia as a round building around a narrow oval courtyard. An inscription above the portal gives the year 1414. It was originally a castle surrounded by a moat, and Gothic portals and vaults survive in the basement and courtyard. In the late 16th century Bernhard von Pöllnitz converted the manor house of the estate into a residential palace. That produced the plain Renaissance forms, the steep roofs and an octagonal stair tower. After the Second World War the palace fell into disrepair. In 1977 a pastor's objection prevented its demolition by blasting. In 1992/93 the Deutsche Stiftung Denkmalschutz funded its securing.",
+      "source": {
+        "label": "Researched by Claude from: Deutsche Stiftung Denkmalschutz: Rundschloss Oberpöllnitz.",
+        "url": "https://www.denkmalschutz.de/denkmal/rundschloss-oberpoellnitz.html",
+        "references": [
+          "https://www.denkmalschutz.de/denkmal/rundschloss-oberpoellnitz.html"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Schloss_Oberp%C3%B6llnitz_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Schloss_Oberp%C3%B6llnitz_3.jpg/1280px-Schloss_Oberp%C3%B6llnitz_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Oberpöllnitz 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Oberp%C3%B6llnitz_3.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Oberpöllnitz, Thüringen",
+      "alt": {
+        "de": "Schloss Oberpöllnitz, Thüringen",
+        "en": "Schloss Oberpöllnitz, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Schloss_Oberp%C3%B6llnitz_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Schloss_Oberp%C3%B6llnitz_1.jpg/1280px-Schloss_Oberp%C3%B6llnitz_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Oberpöllnitz 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Oberp%C3%B6llnitz_1.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Oberpöllnitz, Thüringen",
+      "alt": {
+        "de": "Schloss Oberpöllnitz, Thüringen",
+        "en": "Schloss Oberpöllnitz, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Schloss_Oberp%C3%B6llnitz_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Schloss_Oberp%C3%B6llnitz_5.jpg/1280px-Schloss_Oberp%C3%B6llnitz_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Oberpöllnitz 5.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Oberp%C3%B6llnitz_5.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Oberpöllnitz, Thüringen",
+      "alt": {
+        "de": "Schloss Oberpöllnitz, Thüringen",
+        "en": "Schloss Oberpöllnitz, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Oberp%C3%B6llnitz_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Oberp%C3%B6llnitz_Schloss.JPG/1280px-Oberp%C3%B6llnitz_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Oberpöllnitz Schloss.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oberp%C3%B6llnitz_Schloss.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle in Oberpöllnitz (Triptis) in Thuringia",
+      "alt": {
+        "de": "Rundschloss in Oberpöllnitz (Triptis) in Thüringen",
+        "en": "Castle in Oberpöllnitz (Triptis) in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Schloss_Oberp%C3%B6llnitz_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Schloss_Oberp%C3%B6llnitz_2.jpg/1280px-Schloss_Oberp%C3%B6llnitz_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3456,
+      "height": 4608,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Schloss Oberpöllnitz 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Oberp%C3%B6llnitz_2.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Oberpöllnitz, Thüringen",
+      "alt": {
+        "de": "Schloss Oberpöllnitz, Thüringen",
+        "en": "Schloss Oberpöllnitz, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Schloss_Oberp%C3%B6llnitz_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Schloss_Oberp%C3%B6llnitz_4.jpg/1280px-Schloss_Oberp%C3%B6llnitz_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3456,
+      "height": 4608,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Schloss Oberpöllnitz 4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Oberp%C3%B6llnitz_4.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Oberpöllnitz, Thüringen",
+      "alt": {
+        "de": "Schloss Oberpöllnitz, Thüringen",
+        "en": "Schloss Oberpöllnitz, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Rundschloss_Oberp%C3%B6llnitz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Rundschloss_Oberp%C3%B6llnitz.jpg/1280px-Rundschloss_Oberp%C3%B6llnitz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2558,
+      "height": 1708,
+      "thumbWidth": 1280,
+      "thumbHeight": 855,
+      "commonsTitle": "File:Rundschloss Oberpöllnitz.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rundschloss_Oberp%C3%B6llnitz.jpg",
+      "author": "Lucas Friese",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Lucas_Friese",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle in Triptis-Oberpöllnitz near Gera/Thuringia",
+      "alt": {
+        "de": "Rundschloss im Triptiser Stadtteil Oberpöllnitz nahe Gera in Ostthüringen",
+        "en": "Castle in Triptis-Oberpöllnitz near Gera/Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Triptis",
+      "en": "Triptis"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q120600285",
+    "osm": "https://www.openstreetmap.org/relation/13804671",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Oberp%C3%B6llnitz"
+  },
+  "meta": {
+    "key": "Q120600285",
+    "osmIds": [
+      "relation/13804671"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

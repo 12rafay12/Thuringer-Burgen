@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-oppurg",
+  "osmId": "way/138745819",
+  "wikidataId": "Q1799052",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.714297,
+  "lng": 11.653914,
+  "translations": {
+    "de": {
+      "name": "Schloss Oppurg",
+      "description": "Schloss im Saale-Orla-Kreis, Thüringen",
+      "summary": "Das Schloss Oppurg ist ein barockes Schloss in Oppurg bei Pößneck (Saale-Orla-Kreis) im Osten Thüringens.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Oppurg",
+        "revision": "269795705",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Oppurg Castle",
+      "description": "building in Oppurg (Germany)",
+      "summary": "Oppurg Castle is a baroque German castle in Oppurg near Pößneck in the Saale-Orla-Kreis district, in Thuringia, Germany.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Oppurg_Castle",
+        "revision": "1329763167",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Oppurg_2005-07-02_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Oppurg_2005-07-02_02.jpg/1280px-Oppurg_2005-07-02_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Oppurg 2005-07-02 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oppurg_2005-07-02_02.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Oppurg, 2005",
+      "alt": {
+        "de": "Oppurg, 2005",
+        "en": "Oppurg, 2005"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Oppurg_2007-03-16_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Oppurg_2007-03-16_02.jpg/1280px-Oppurg_2007-03-16_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3024,
+      "height": 2016,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Oppurg 2007-03-16 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oppurg_2007-03-16_02.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Oppurg, 2007",
+      "alt": {
+        "de": "Oppurg, 2007",
+        "en": "Oppurg, 2007"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Oppurg_2007-03-16_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Oppurg_2007-03-16_01.jpg/1280px-Oppurg_2007-03-16_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3024,
+      "height": 2016,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Oppurg 2007-03-16 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oppurg_2007-03-16_01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Oppurg, 2007",
+      "alt": {
+        "de": "Oppurg, 2007",
+        "en": "Oppurg, 2007"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Oppurg_2005-07-02_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Oppurg_2005-07-02_01.jpg/1280px-Oppurg_2005-07-02_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Oppurg 2005-07-02 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oppurg_2005-07-02_01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Oppurg, 2005",
+      "alt": {
+        "de": "Oppurg, 2005",
+        "en": "Oppurg, 2005"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Oppurg_2005-07-02_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Oppurg_2005-07-02_03.jpg/1280px-Oppurg_2005-07-02_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Oppurg 2005-07-02 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oppurg_2005-07-02_03.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Oppurg, 2005",
+      "alt": {
+        "de": "Oppurg, 2005",
+        "en": "Oppurg, 2005"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Oppurg_2005-07-02_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Oppurg_2005-07-02_04.jpg/1280px-Oppurg_2005-07-02_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Oppurg 2005-07-02 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oppurg_2005-07-02_04.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Oppurg, 2005",
+      "alt": {
+        "de": "Oppurg, 2005",
+        "en": "Oppurg, 2005"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Saxonia_Museum_fuer_saechsische_Vaterlandskunde_IV_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Saxonia_Museum_fuer_saechsische_Vaterlandskunde_IV_33.jpg/1280px-Saxonia_Museum_fuer_saechsische_Vaterlandskunde_IV_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2411,
+      "height": 1880,
+      "thumbWidth": 1280,
+      "thumbHeight": 998,
+      "commonsTitle": "File:Saxonia Museum fuer saechsische Vaterlandskunde IV 33.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saxonia_Museum_fuer_saechsische_Vaterlandskunde_IV_33.jpg",
+      "author": "Museum für saechsische Vaterlandskunde",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": null,
+      "alt": {
+        "de": "Bild von Schloss Oppurg",
+        "en": "Picture of Oppurg Castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Oppurg",
+      "en": "Oppurg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Oppurg",
+      "en": "https://en.wikipedia.org/wiki/Oppurg_Castle"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1799052",
+    "osm": "https://www.openstreetmap.org/way/138745819",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Oppurg_Castle"
+  },
+  "meta": {
+    "key": "Q1799052",
+    "osmIds": [
+      "way/138745819"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

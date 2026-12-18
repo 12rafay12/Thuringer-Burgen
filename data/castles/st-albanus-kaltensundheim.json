@@ -1,0 +1,228 @@
+{
+  "slug": "st-albanus-kaltensundheim",
+  "osmId": "way/264587436",
+  "wikidataId": "Q75126590",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.607374,
+  "lng": 10.159769,
+  "translations": {
+    "de": {
+      "name": "St. Albanus (Kaltensundheim)",
+      "description": "Kirchengebäude in Kaltensundheim, Kaltennordheim, im Landkreis Schmalkalden-Meiningen, Thüringen",
+      "summary": "Die evangelisch-lutherische Wehrkirche St. Albanus steht in der Straße Burg von Kaltensundheim, einem Ortsteil der Stadt Kaltennordheim im Landkreis Schmalkalden-Meiningen in Thüringen. Die Kirchengemeinde gehört zur Pfarrei Kaltensundheim im Kirchenkreis Bad Salzungen-Dermbach der Evangelischen Kirche in Mitteldeutschland.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/St._Albanus_(Kaltensundheim)",
+        "revision": "263889362",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "St. Albanus (Kaltensundheim)",
+      "description": "church building in Landkreis Schmalkalden-Meiningen, Thuringia, Germany",
+      "summary": "The Evangelical Lutheran fortified church of St. Albanus stands on the street Burg in Kaltensundheim, a district of the town of Kaltennordheim in the Schmalkalden-Meiningen district in Thuringia. The parish belongs to the Kaltensundheim parish in the Bad Salzungen-Dermbach church district of the Evangelical Church in Central Germany.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/St._Albanus_(Kaltensundheim)",
+        "revision": "263889362",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Kaltensundheim_Wehrkirche_St._Albanus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Kaltensundheim_Wehrkirche_St._Albanus.jpg/1280px-Kaltensundheim_Wehrkirche_St._Albanus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4445,
+      "height": 3334,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Kaltensundheim Wehrkirche St. Albanus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaltensundheim_Wehrkirche_St._Albanus.jpg",
+      "author": "Störfix",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:St%C3%B6rfix",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wehrkirche \" Sankt Albanus\" zu Kaltensundheim",
+      "alt": {
+        "de": "Wehrkirche \" Sankt Albanus\" zu Kaltensundheim",
+        "en": "Fortified church “Sankt Albanus” in Kaltensundheim"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Kaltensundheim%2C_Ev._Kirche_Kaltennordheim_20241227_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Kaltensundheim%2C_Ev._Kirche_Kaltennordheim_20241227_0001.jpg/1280px-Kaltensundheim%2C_Ev._Kirche_Kaltennordheim_20241227_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5506,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Kaltensundheim, Ev. Kirche Kaltennordheim 20241227 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaltensundheim,_Ev._Kirche_Kaltennordheim_20241227_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kaltennordheim: Kaltensundheim, Ev. Kirche",
+      "alt": {
+        "de": "Bild von St. Albanus (Kaltensundheim)",
+        "en": "Picture of St. Albanus (Kaltensundheim)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Kaltensundheim%2C_Ev._Kirche_Kaltennordheim_20241227_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kaltensundheim%2C_Ev._Kirche_Kaltennordheim_20241227_0002.jpg/1280px-Kaltensundheim%2C_Ev._Kirche_Kaltennordheim_20241227_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Kaltensundheim, Ev. Kirche Kaltennordheim 20241227 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaltensundheim,_Ev._Kirche_Kaltennordheim_20241227_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kaltennordheim: Kaltensundheim, Ev. Kirche",
+      "alt": {
+        "de": "Bild von St. Albanus (Kaltensundheim)",
+        "en": "Picture of St. Albanus (Kaltensundheim)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Kaltensundheim%2C_Ev._Kirche_Kaltennordheim_20241227_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kaltensundheim%2C_Ev._Kirche_Kaltennordheim_20241227_0004.jpg/1280px-Kaltensundheim%2C_Ev._Kirche_Kaltennordheim_20241227_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Kaltensundheim, Ev. Kirche Kaltennordheim 20241227 0004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaltensundheim,_Ev._Kirche_Kaltennordheim_20241227_0004.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kaltennordheim: Kaltensundheim, Ev. Kirche",
+      "alt": {
+        "de": "Bild von St. Albanus (Kaltensundheim)",
+        "en": "Picture of St. Albanus (Kaltensundheim)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Kaltensundheim%2C_Ev._Kirche_Kaltennordheim_20241227_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Kaltensundheim%2C_Ev._Kirche_Kaltennordheim_20241227_0003.jpg/1280px-Kaltensundheim%2C_Ev._Kirche_Kaltennordheim_20241227_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7583,
+      "height": 5056,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Kaltensundheim, Ev. Kirche Kaltennordheim 20241227 0003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaltensundheim,_Ev._Kirche_Kaltennordheim_20241227_0003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kaltennordheim: Kaltensundheim, Ev. Kirche",
+      "alt": {
+        "de": "Bild von St. Albanus (Kaltensundheim)",
+        "en": "Picture of St. Albanus (Kaltensundheim)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Kaltensundheim%2C_Ev._Kirche_Kaltennordheim_20241227_0010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kaltensundheim%2C_Ev._Kirche_Kaltennordheim_20241227_0010.jpg/1280px-Kaltensundheim%2C_Ev._Kirche_Kaltennordheim_20241227_0010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5062,
+      "height": 7593,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:Kaltensundheim, Ev. Kirche Kaltennordheim 20241227 0010.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaltensundheim,_Ev._Kirche_Kaltennordheim_20241227_0010.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kaltennordheim: Kaltensundheim, Ev. Kirche",
+      "alt": {
+        "de": "Bild von St. Albanus (Kaltensundheim)",
+        "en": "Picture of St. Albanus (Kaltensundheim)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Kaltensundheim_1992-10-25_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Kaltensundheim_1992-10-25_01.jpg/1280px-Kaltensundheim_1992-10-25_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Kaltensundheim 1992-10-25 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaltensundheim_1992-10-25_01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kaltensundheim, 1992",
+      "alt": {
+        "de": "Kaltensundheim, 1992",
+        "en": "Kaltensundheim, 1992"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kaltennordheim",
+      "en": "Kaltennordheim"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "church",
+        "basis": "wikidata"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/St._Albanus_(Kaltensundheim)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q75126590",
+    "osm": "https://www.openstreetmap.org/way/264587436",
+    "commons": "https://commons.wikimedia.org/wiki/Category:St._Albanus_(Kaltensundheim)"
+  },
+  "meta": {
+    "key": "Q75126590",
+    "osmIds": [
+      "way/264587436"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

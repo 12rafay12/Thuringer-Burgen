@@ -1,0 +1,217 @@
+{
+  "slug": "burgruine-greifenstein-eichsfeld",
+  "osmId": "node/2213225046",
+  "wikidataId": "Q1015301",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.229929,
+  "lng": 10.112107,
+  "translations": {
+    "de": {
+      "name": "Burgruine Greifenstein (Eichsfeld)",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burgruine Greifenstein ist die Ruine einer Höhenburg auf dem Schloßberg bei Großtöpfer im Landkreis Eichsfeld in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Greifenstein_(Eichsfeld)",
+        "revision": "272741324",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgruine Greifenstein",
+      "description": "castle",
+      "summary": "The Burgruine Greifenstein is the ruin of a hilltop castle on the Schloßberg near Großtöpfer in the Eichsfeld district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Greifenstein_(Eichsfeld)",
+        "revision": "272741324",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Gro%C3%9Ft%C3%B6pfer_-_Burgruine_Greifenstein_-_panoramio_%28Ausschnitt_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Gro%C3%9Ft%C3%B6pfer_-_Burgruine_Greifenstein_-_panoramio_%28Ausschnitt_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 593,
+      "height": 547,
+      "thumbWidth": 1280,
+      "thumbHeight": 1181,
+      "commonsTitle": "File:Großtöpfer - Burgruine Greifenstein - panoramio (Ausschnitt 1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Ft%C3%B6pfer_-_Burgruine_Greifenstein_-_panoramio_(Ausschnitt_1).jpg",
+      "author": "bearbeitet von 79.214er",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:79.214er",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruine der Burg Greifenstein zwischen Kella und Großtöpfer",
+      "alt": {
+        "de": "Ruine der Burg Greifenstein zwischen Kella und Großtöpfer",
+        "en": "Ruin of Burg Greifenstein between Kella and Großtöpfer"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Burg_Greifenstein_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Burg_Greifenstein_%2822%29.jpg/1280px-Burg_Greifenstein_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Greifenstein (22).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Greifenstein_(22).jpg",
+      "author": "DerJupp",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:DerJupp&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruine des Bergfrieds der Burg Greifenstein",
+      "alt": {
+        "de": "Ruine des Bergfrieds der Burg Greifenstein",
+        "en": "Ruined keep of Burg Greifenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Burg_Greifenstein_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Burg_Greifenstein_%2824%29.jpg/1280px-Burg_Greifenstein_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Greifenstein (24).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Greifenstein_(24).jpg",
+      "author": "DerJupp",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:DerJupp&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Detail des Bergfrieds der Burg Greifenstein",
+      "alt": {
+        "de": "Detail des Bergfrieds der Burg Greifenstein",
+        "en": "Detail of the keep of Burg Greifenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Burg_Greifenstein_%2828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Burg_Greifenstein_%2828%29.jpg/1280px-Burg_Greifenstein_%2828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Greifenstein (28).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Greifenstein_(28).jpg",
+      "author": "DerJupp",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:DerJupp&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kellergewölbe der Burg Greifenstein",
+      "alt": {
+        "de": "Kellergewölbe der Burg Greifenstein",
+        "en": "Cellar vault of Burg Greifenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Burg_Greifenstein_%2851%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Burg_Greifenstein_%2851%29.jpg/1280px-Burg_Greifenstein_%2851%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Greifenstein (51).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Greifenstein_(51).jpg",
+      "author": "DerJupp",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:DerJupp&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burggraben der Burg Greifenstein (zwischen Hauptburg li und Vorburg? re)",
+      "alt": {
+        "de": "Burggraben der Burg Greifenstein (zwischen Hauptburg li und Vorburg? re)",
+        "en": "Moat of Burg Greifenstein between the main castle (left) and the outer bailey (right)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Burg_Greifenstein_%2829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Burg_Greifenstein_%2829%29.jpg/1280px-Burg_Greifenstein_%2829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Greifenstein (29).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Greifenstein_(29).jpg",
+      "author": "DerJupp",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:DerJupp&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Mauerrest Burg Greifenstein",
+      "alt": {
+        "de": "Mauerrest Burg Greifenstein",
+        "en": "Wall remains of Burg Greifenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Burg_Greifenstein_%2852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Burg_Greifenstein_%2852%29.jpg/1280px-Burg_Greifenstein_%2852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Greifenstein (52).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Greifenstein_(52).jpg",
+      "author": "DerJupp",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:DerJupp&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burggraben der Burg Greifenstein (zwischen Hauptburg li und Vorburg? re)",
+      "alt": {
+        "de": "Burggraben der Burg Greifenstein (zwischen Hauptburg li und Vorburg? re)",
+        "en": "Moat of Burg Greifenstein between the main castle (left) and the outer bailey (right)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Geismar",
+      "en": "Geismar"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Greifenstein_(Eichsfeld)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1015301",
+    "osm": "https://www.openstreetmap.org/node/2213225046",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burgruine_Greifenstein_(Eichsfeld)"
+  },
+  "meta": {
+    "key": "Q1015301",
+    "osmIds": [
+      "node/2213225046"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

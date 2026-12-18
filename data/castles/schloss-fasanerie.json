@@ -1,0 +1,66 @@
+{
+  "slug": "schloss-fasanerie",
+  "osmId": "way/204035449",
+  "wikidataId": null,
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.505487,
+  "lng": 10.33056,
+  "translations": {
+    "de": {
+      "name": "Schloss Fasanerie",
+      "description": "Schloss in Rhönblick, Thüringen",
+      "summary": "Das Jagdschloss Fasanerie liegt am Rand eines Wäldchens östlich von Hermannsfeld an der Grenze zu Bayern, etwa zehn Kilometer südlich von Meiningen. Das Waldstück wurde schon im 16. Jahrhundert als Tiergarten genutzt und diente ab 1680 den Herzögen von Sachsen-Meiningen als Jagdgrund. Herzog Georg I. ließ um 1790 den schlichten klassizistischen Bau mit zwei Eckpavillons errichten. Ab 1821 war die Fasanerie unter Herzog Bernhard II. ein herzogliches Jagd- und Ausflugsziel, mit Gehegen für Fasane, Rot- und Damwild. Nach der Revolution von 1848 war der Park für alle Bürger zugänglich. Nach dem Zweiten Weltkrieg fanden hier Flüchtlinge, Vertriebene und elternlose Kinder eine Unterkunft, später nutzten Einheiten der Roten Armee und der Grenzpolizei das Schloss.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Jagdschloss Fasanerie (Hermannsfeld).",
+        "url": "https://de.wikipedia.org/wiki/Jagdschloss_Fasanerie_(Hermannsfeld)",
+        "references": [
+          "https://de.wikipedia.org/wiki/Jagdschloss_Fasanerie_(Hermannsfeld)"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Schloss Fasanerie",
+      "description": "Palace in Rhönblick, Thuringia",
+      "summary": "The hunting lodge Fasanerie lies on the edge of a small wood east of Hermannsfeld on the border with Bavaria, about ten kilometres south of Meiningen. The woodland was already used as a game park in the 16th century and from 1680 served as hunting grounds for the Dukes of Saxe-Meiningen. Duke Georg I had the plain classicist building with two corner pavilions built around 1790. From 1821, under Duke Bernhard II, the Fasanerie was a ducal hunting and excursion destination, with enclosures for pheasants, red deer and fallow deer. After the revolution of 1848 the park was open to all citizens. After the Second World War refugees, expellees and orphaned children found shelter here, and later units of the Red Army and the border police used the lodge.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Jagdschloss Fasanerie (Hermannsfeld).",
+        "url": "https://de.wikipedia.org/wiki/Jagdschloss_Fasanerie_(Hermannsfeld)",
+        "references": [
+          "https://de.wikipedia.org/wiki/Jagdschloss_Fasanerie_(Hermannsfeld)"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Rhönblick",
+      "en": "Rhönblick"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/way/204035449",
+    "commons": null
+  },
+  "meta": {
+    "key": "way/204035449",
+    "osmIds": [
+      "way/204035449"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

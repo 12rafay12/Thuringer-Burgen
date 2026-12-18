@@ -1,0 +1,223 @@
+{
+  "slug": "schloss-marisfeld",
+  "osmId": "node/678296874",
+  "wikidataId": "Q86964781",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.555721,
+  "lng": 10.572497,
+  "translations": {
+    "de": {
+      "name": "Schloss Marisfeld",
+      "description": "Schloss Marisfeld in Thüringen",
+      "summary": "Das Schloss Marisfeld wurde ursprünglich als Wasserschloss errichtet und um 1100 erstmals als „Talburg“ erwähnt. Im Mittelalter wurde es mehrfach zerstört, zuletzt 1641. 1665 ließ Eva Maria Magdalena Marschalk von Ostheim das heutige Schloss mit vier Türmen errichten. 1814 kaufte es Christian Friedrich von Stockmar aus Coburg, der es restaurierte. 1936 erwarb es Ludwig Krämer aus Duisburg. Danach diente es als Kindererholungsheim der NSV und ab 1951 als Kinderheim des Kreises Suhl. 1993 übernahm das Diakonische Werk das Haus und rekonstruierte es bis 1997. Seitdem ist es wieder ein Kinder- und Jugendheim.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Marisfeld (Abschnitt Schloss Marisfeld); VG Feldstein: Marisfeld.",
+        "url": "https://de.wikipedia.org/wiki/Marisfeld",
+        "references": [
+          "https://de.wikipedia.org/wiki/Marisfeld",
+          "https://www.verwaltungsgemeinschaft-feldstein.de/verzeichnis/objekt.php?mandat=99462"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Marisfeld Castle",
+      "description": "Schloss Marisfeld in Thuringia",
+      "summary": "Schloss Marisfeld was originally built as a moated palace and is first mentioned around 1100 as a “Talburg” (valley castle). It was destroyed several times in the Middle Ages, most recently in 1641. In 1665 Eva Maria Magdalena Marschalk von Ostheim had the present palace with four towers built. Christian Friedrich von Stockmar of Coburg bought it in 1814 and restored it. Ludwig Krämer of Duisburg acquired it in 1936. It then served as a children's recreation home of the Nazi welfare organisation NSV and, from 1951, as a children's home run by the Suhl district. In 1993 the Diakonie took over the house and reconstructed it by 1997. Since then it has been a children's and youth home again.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Marisfeld (Abschnitt Schloss Marisfeld); VG Feldstein: Marisfeld.",
+        "url": "https://de.wikipedia.org/wiki/Marisfeld",
+        "references": [
+          "https://de.wikipedia.org/wiki/Marisfeld",
+          "https://www.verwaltungsgemeinschaft-feldstein.de/verzeichnis/objekt.php?mandat=99462"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Marisfeld-Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Marisfeld-Schlo%C3%9F.jpg/1280px-Marisfeld-Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5025,
+      "height": 3726,
+      "thumbWidth": 1280,
+      "thumbHeight": 949,
+      "commonsTitle": "File:Marisfeld-Schloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marisfeld-Schlo%C3%9F.jpg",
+      "author": "Störfix",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:St%C3%B6rfix",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss in Marisfeld, Landkreis Hildburghausen",
+      "alt": {
+        "de": "Schloss in Marisfeld, Landkreis Hildburghausen",
+        "en": "Palace in Marisfeld, Hildburghausen district"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Marisfeld_Schlosspark_02_LvT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Marisfeld_Schlosspark_02_LvT.jpg/1280px-Marisfeld_Schlosspark_02_LvT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Marisfeld Schlosspark 02 LvT.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marisfeld_Schlosspark_02_LvT.jpg",
+      "author": "Lord van Tasm",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Lord_van_Tasm",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Teich im Schlosspark Marisfeld",
+      "alt": {
+        "de": "Teich im Schlosspark Marisfeld",
+        "en": "Pond in the palace park of Marisfeld"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Schloss_Marisfeld_03_LvT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Schloss_Marisfeld_03_LvT.jpg/1280px-Schloss_Marisfeld_03_LvT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5312,
+      "height": 3541,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss Marisfeld 03 LvT.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Marisfeld_03_LvT.jpg",
+      "author": "Lord van Tasm",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Lord_van_Tasm",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Marisfeld",
+      "alt": {
+        "de": "Schloss Marisfeld",
+        "en": "Schloss Marisfeld"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Schloss_Marisfeld_05_LvT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Schloss_Marisfeld_05_LvT.jpg/1280px-Schloss_Marisfeld_05_LvT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5127,
+      "height": 3417,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss Marisfeld 05 LvT.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Marisfeld_05_LvT.jpg",
+      "author": "Lord van Tasm",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Lord_van_Tasm",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Marisfeld und Kirche St. Mauritius (links)",
+      "alt": {
+        "de": "Schloss Marisfeld und Kirche St. Mauritius (links)",
+        "en": "Schloss Marisfeld and the church of St. Mauritius (left)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Schloss_Marisfeld_01_LvT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Schloss_Marisfeld_01_LvT.jpg/1280px-Schloss_Marisfeld_01_LvT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5026,
+      "height": 3350,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss Marisfeld 01 LvT.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Marisfeld_01_LvT.jpg",
+      "author": "Lord van Tasm",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Lord_van_Tasm",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Marisfeld",
+      "alt": {
+        "de": "Schloss Marisfeld",
+        "en": "Schloss Marisfeld"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Marisfeld_Castle_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Marisfeld_Castle_3.jpg/1280px-Marisfeld_Castle_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Marisfeld Castle 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marisfeld_Castle_3.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Marisfeld in Thüringen",
+      "alt": {
+        "de": "Schloss Marisfeld in Thüringen",
+        "en": "Schloss Marisfeld in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Marisfeld_Castle_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Marisfeld_Castle_2.jpg/1280px-Marisfeld_Castle_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Marisfeld Castle 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marisfeld_Castle_2.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Marisfeld in Thüringen",
+      "alt": {
+        "de": "Schloss Marisfeld in Thüringen",
+        "en": "Schloss Marisfeld in Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Marisfeld",
+      "en": "Marisfeld"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q86964781",
+    "osm": "https://www.openstreetmap.org/node/678296874",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Marisfeld"
+  },
+  "meta": {
+    "key": "Q86964781",
+    "osmIds": [
+      "node/678296874"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

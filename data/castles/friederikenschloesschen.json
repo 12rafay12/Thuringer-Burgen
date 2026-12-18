@@ -1,0 +1,228 @@
+{
+  "slug": "friederikenschloesschen",
+  "osmId": "way/133535030",
+  "wikidataId": "Q19279910",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.108641,
+  "lng": 10.650738,
+  "translations": {
+    "de": {
+      "name": "Friederikenschlösschen",
+      "description": "Schloss in Bad Langensalza, Unstrut-Hainich-Kreis, Thüringen",
+      "summary": "Das Friederikenschlösschen befindet sich in der Stadt Bad Langensalza im Unstrut-Hainich-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Friederikenschl%C3%B6sschen_(Bad_Langensalza)",
+        "revision": "264044952",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Friederikenschlösschen",
+      "description": "palace in Bad Langensalza, Thuringia, Germany",
+      "summary": "The Friederikenschlösschen is located in the town of Bad Langensalza in the Unstrut-Hainich-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Friederikenschl%C3%B6sschen_(Bad_Langensalza)",
+        "revision": "264044952",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Das_Friederikenschl%C3%B6%C3%9Fchen_in_Bad_Langensalza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Das_Friederikenschl%C3%B6%C3%9Fchen_in_Bad_Langensalza.jpg/1280px-Das_Friederikenschl%C3%B6%C3%9Fchen_in_Bad_Langensalza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3000,
+      "height": 1993,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Das Friederikenschlößchen in Bad Langensalza.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Das_Friederikenschl%C3%B6%C3%9Fchen_in_Bad_Langensalza.jpg",
+      "author": "R.kaelcke",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:R.kaelcke",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "erbaut 1749-1751 als Sommerresidenz für die Herzogenwitwe Friederike von Sachsen-Weißenfels",
+      "alt": {
+        "de": "Erbaut 1749-1751 als Sommerresidenz für die Herzogenwitwe Friederike von Sachsen-Weißenfels, Friederikenschlösschen",
+        "en": "Built 1749–1751 as a summer residence for the dowager duchess Friederike of Saxe-Weissenfels, Friederikenschlösschen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Bad_Langensalza_Historische_Druckerei_im_Schl%C3%B6sschenpark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bad_Langensalza_Historische_Druckerei_im_Schl%C3%B6sschenpark.jpg/1280px-Bad_Langensalza_Historische_Druckerei_im_Schl%C3%B6sschenpark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4992,
+      "height": 3744,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Bad Langensalza Historische Druckerei im Schlösschenpark.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Langensalza_Historische_Druckerei_im_Schl%C3%B6sschenpark.jpg",
+      "author": "Ousw",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ousw",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Bad Langensalza Historische Druckerei im Schlösschenpark",
+      "alt": {
+        "de": "Bad Langensalza Historische Druckerei im Schlösschenpark, Friederikenschlösschen",
+        "en": "Bad Langensalza: historic printing house in the Schlösschenpark, Friederikenschlösschen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Bad_Langensalza_Historische_Druckerei_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Bad_Langensalza_Historische_Druckerei_01.jpg/1280px-Bad_Langensalza_Historische_Druckerei_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4992,
+      "height": 3744,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Bad Langensalza Historische Druckerei 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Langensalza_Historische_Druckerei_01.jpg",
+      "author": "Ousw",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ousw",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Bad Langensalza Historische Druckerei 01",
+      "alt": {
+        "de": "Bad Langensalza Historische Druckerei 01, Friederikenschlösschen",
+        "en": "Bad Langensalza: historic printing house 01, Friederikenschlösschen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Bad_Langensalza_Friederikenschl%C3%B6sschen_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Bad_Langensalza_Friederikenschl%C3%B6sschen_1.jpg/1280px-Bad_Langensalza_Friederikenschl%C3%B6sschen_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4992,
+      "height": 3744,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Bad Langensalza Friederikenschlösschen 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Langensalza_Friederikenschl%C3%B6sschen_1.jpg",
+      "author": "Ousw",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ousw",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Bad Langensalza Friederikenschlösschen 1",
+      "alt": {
+        "de": "Bad Langensalza Friederikenschlösschen 1",
+        "en": "Bad Langensalza: Friederikenschlösschen 1"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bad_Langensalza%2C_Friederikenschl%C3%B6sschen-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Bad_Langensalza%2C_Friederikenschl%C3%B6sschen-001.jpg/1280px-Bad_Langensalza%2C_Friederikenschl%C3%B6sschen-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Bad Langensalza, Friederikenschlösschen-001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Langensalza,_Friederikenschl%C3%B6sschen-001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bad Langensalza, Friederikenschlösschen",
+      "alt": {
+        "de": "Bad Langensalza, Friederikenschlösschen",
+        "en": "Bad Langensalza, Friederikenschlösschen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Bad_Langensalza%2C_Friederikenschl%C3%B6sschen-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bad_Langensalza%2C_Friederikenschl%C3%B6sschen-002.jpg/1280px-Bad_Langensalza%2C_Friederikenschl%C3%B6sschen-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Bad Langensalza, Friederikenschlösschen-002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Langensalza,_Friederikenschl%C3%B6sschen-002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bad Langensalza, Friederikenschlösschen",
+      "alt": {
+        "de": "Bad Langensalza, Friederikenschlösschen",
+        "en": "Bad Langensalza, Friederikenschlösschen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Bad_Langensalza%2C_Friederikenschl%C3%B6sschen-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Bad_Langensalza%2C_Friederikenschl%C3%B6sschen-003.jpg/1280px-Bad_Langensalza%2C_Friederikenschl%C3%B6sschen-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Bad Langensalza, Friederikenschlösschen-003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Langensalza,_Friederikenschl%C3%B6sschen-003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bad Langensalza, Friederikenschlösschen",
+      "alt": {
+        "de": "Bad Langensalza, Friederikenschlösschen",
+        "en": "Bad Langensalza, Friederikenschlösschen"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Langensalza",
+      "en": "Bad Langensalza"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "events",
+        "basis": "wikidata"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Friederikenschl%C3%B6sschen_(Bad_Langensalza)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q19279910",
+    "osm": "https://www.openstreetmap.org/way/133535030",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Friederikenschl%C3%B6sschen_Bad_Langensalza"
+  },
+  "meta": {
+    "key": "Q19279910",
+    "osmIds": [
+      "way/133535030"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

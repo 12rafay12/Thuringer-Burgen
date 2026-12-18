@@ -1,0 +1,66 @@
+{
+  "slug": "schloss-berteroda",
+  "osmId": "way/755282567",
+  "wikidataId": null,
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.027442,
+  "lng": 10.356368,
+  "translations": {
+    "de": {
+      "name": "Schloss Berteroda",
+      "description": "Burg in Eisenach, Thüringen",
+      "summary": "Das Schloss Berteroda steht im östlichen Teil von Berteroda, einem Stadtteil von Eisenach. 1170 übergab Poppo de Sonneborn das Gut „Bernwarterode“ dem Kloster Fulda, das bis in die napoleonische Zeit Mitbesitzer blieb. 1452 erwarb die Adelsfamilie von Harstall aus Mihla das Gut. Ihre Linie starb 1832 im Mannesstamm aus. Das heutige Schloss entstand 1626 auf den Grundmauern älterer Vorgängerbauten, zu denen auch der große Tonnenkeller gehört. Eine Schießscharte an der Nordseite der Mauer trägt die Jahreszahl 1597, an der Westseite steht ein halbrunder Turm. Das Schloss diente als adliger Wohnsitz, als Schule und als Gastwirtschaft und zuletzt als Wohnhaus.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Schloss Berteroda.",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Berteroda",
+        "references": [
+          "https://de.wikipedia.org/wiki/Schloss_Berteroda"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Schloss Berteroda",
+      "description": "Castle in Eisenach, Thuringia",
+      "summary": "Schloss Berteroda stands in the eastern part of Berteroda, a district of Eisenach. In 1170 Poppo de Sonneborn gave the estate “Bernwarterode” to the monastery of Fulda, which remained a co-owner until the Napoleonic period. In 1452 the noble von Harstall family of Mihla acquired the estate. Their line died out in the male line in 1832. The present palace was built in 1626 on the foundations of older buildings, including the large barrel-vaulted cellar. A loophole in the north wall bears the year 1597, and a semicircular tower stands on the west side. The palace served as a noble residence, a school and an inn, and most recently as a residential building.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Schloss Berteroda.",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Berteroda",
+        "references": [
+          "https://de.wikipedia.org/wiki/Schloss_Berteroda"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Eisenach",
+      "en": "Eisenach"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/way/755282567",
+    "commons": null
+  },
+  "meta": {
+    "key": "way/755282567",
+    "osmIds": [
+      "way/755282567"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "schloss-ehrenberg",
+  "osmId": "way/264740327",
+  "wikidataId": "Q1282694",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.955846,
+  "lng": 12.458013,
+  "translations": {
+    "de": {
+      "name": "Schloss Ehrenberg",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Ehrenberg als Bergspornburganlage im ostthüringischen Ehrenberg, unweit der Residenzstadt Altenburg, wurde bereits 1244 erwähnt. Die heutige Anlage wurde hauptsächlich 1878 im Stile der Neorenaissance und des Neobarockes erbaut.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Ehrenberg_(Altenburg)",
+        "revision": "194506581",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Ehrenberg",
+      "description": "spur castle",
+      "summary": "Schloss Ehrenberg, a spur castle complex in Ehrenberg in East Thuringia, not far from the residence town of Altenburg, was mentioned as early as 1244. The present complex was built mainly in 1878 in the Neo-Renaissance and Neo-Baroque styles.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Ehrenberg_(Altenburg)",
+        "revision": "194506581",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Blick_auf_Schloss_Ehrenberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Blick_auf_Schloss_Ehrenberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1216,
+      "height": 1896,
+      "thumbWidth": 1280,
+      "thumbHeight": 1996,
+      "commonsTitle": "File:Blick auf Schloss Ehrenberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_auf_Schloss_Ehrenberg.jpg",
+      "author": "Lucas Friese",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Lucas_Friese",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle in Altenburg-Ehrenberg in Thuringia (Germany)",
+      "alt": {
+        "de": "Schloss in Ehrenberg als Ortsteil der ostthüringischen Skat- und Residenzstadt Altenburg",
+        "en": "Castle in Altenburg-Ehrenberg in Thuringia (Germany)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/EhrenbergSchlo%C3%9FSW.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/EhrenbergSchlo%C3%9FSW.JPG/1280px-EhrenbergSchlo%C3%9FSW.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:EhrenbergSchloßSW.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EhrenbergSchlo%C3%9FSW.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "View of Ehrenberg castle (Altenburg, Thuringia) from the south-west",
+      "alt": {
+        "de": "Blick auf Schloß Ehrenberg (Stadt Altenburg) von Südwesten",
+        "en": "View of Ehrenberg castle (Altenburg, Thuringia) from the south-west"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/EhrenbergABG-Schlo%C3%9F1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/EhrenbergABG-Schlo%C3%9F1.JPG/1280px-EhrenbergABG-Schlo%C3%9F1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3579,
+      "height": 2681,
+      "thumbWidth": 1280,
+      "thumbHeight": 959,
+      "commonsTitle": "File:EhrenbergABG-Schloß1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EhrenbergABG-Schlo%C3%9F1.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ehrenberg Castle (Altenburg, Thuringia)",
+      "alt": {
+        "de": "Schloß Ehrenberg (Stadt Altenburg)",
+        "en": "Ehrenberg Castle (Altenburg, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/EhrenbergABG-Schlo%C3%9F2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/EhrenbergABG-Schlo%C3%9F2.JPG/1280px-EhrenbergABG-Schlo%C3%9F2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3521,
+      "height": 2643,
+      "thumbWidth": 1280,
+      "thumbHeight": 961,
+      "commonsTitle": "File:EhrenbergABG-Schloß2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EhrenbergABG-Schlo%C3%9F2.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ehrenberg Castle (Altenburg, Thuringia)",
+      "alt": {
+        "de": "Schloß Ehrenberg (Stadt Altenburg)",
+        "en": "Ehrenberg Castle (Altenburg, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/EhrenbergABG-Schlo%C3%9F3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/EhrenbergABG-Schlo%C3%9F3.JPG/1280px-EhrenbergABG-Schlo%C3%9F3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3225,
+      "height": 2611,
+      "thumbWidth": 1280,
+      "thumbHeight": 1036,
+      "commonsTitle": "File:EhrenbergABG-Schloß3.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EhrenbergABG-Schlo%C3%9F3.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ehrenberg Castle (Altenburg, Thuringia)",
+      "alt": {
+        "de": "Schloß Ehrenberg (Stadt Altenburg)",
+        "en": "Ehrenberg Castle (Altenburg, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Schloss_Ehrenberg_Fr%C3%BChling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Schloss_Ehrenberg_Fr%C3%BChling.jpg/1280px-Schloss_Ehrenberg_Fr%C3%BChling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2816,
+      "height": 1834,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Schloss Ehrenberg Frühling.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Ehrenberg_Fr%C3%BChling.jpg",
+      "author": "Lucas Friese",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Lucas_Friese",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "The castle of Ehrenberg in spring in the thuringian Altenburg, Germany.",
+      "alt": {
+        "de": "Das Ehrenberger Schloss im Frühling",
+        "en": "The castle of Ehrenberg in spring in the thuringian Altenburg, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Schloss_Ehrenberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Schloss_Ehrenberg.jpg/1280px-Schloss_Ehrenberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2816,
+      "height": 2376,
+      "thumbWidth": 1280,
+      "thumbHeight": 1080,
+      "commonsTitle": "File:Schloss Ehrenberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Ehrenberg.jpg",
+      "author": "Lucas Friese",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Lucas_Friese",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle in Altenburg/Ehrenberg in Thuringia",
+      "alt": {
+        "de": "Schloss Ehrenberg im gleichnamigen Ortsteil der ostthüringischen Skat- und Residenzstadt Altenburg",
+        "en": "Castle in Altenburg/Ehrenberg in Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1244,
+    "location": {
+      "de": "Altenburg",
+      "en": "Altenburg"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Ehrenberg_(Altenburg)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1282694",
+    "osm": "https://www.openstreetmap.org/way/264740327",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Ehrenberg_(Altenburg)"
+  },
+  "meta": {
+    "key": "Q1282694",
+    "osmIds": [
+      "way/264740327"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

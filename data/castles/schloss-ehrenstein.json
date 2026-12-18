@@ -1,0 +1,217 @@
+{
+  "slug": "schloss-ehrenstein",
+  "osmId": "relation/7826332",
+  "wikidataId": "Q2240767",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.829547,
+  "lng": 10.736141,
+  "translations": {
+    "de": {
+      "name": "Schloss Ehrenstein",
+      "description": "Schloss in Deutschland",
+      "summary": "Schloss Ehrenstein ist ein Renaissanceschloss in Ohrdruf in Thüringen. Es handelt sich um einen zweigeschossigen Vierflügelbau.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Ehrenstein",
+        "revision": "272030475",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Ehrenstein Ohrdruf",
+      "description": "building in Ohrdruf (Germany)",
+      "summary": "Schloss Ehrenstein is a Renaissance palace in Ohrdruf in Thuringia. It is a two-storey four-wing building.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Ehrenstein",
+        "revision": "272030475",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Schlos_Ehrenstein_Ohrdruf.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Schlos_Ehrenstein_Ohrdruf.JPG/1280px-Schlos_Ehrenstein_Ohrdruf.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schlos Ehrenstein Ohrdruf.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlos_Ehrenstein_Ohrdruf.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Schloss Ehrenstein in Ohrdruf (Thüringen).",
+      "alt": {
+        "de": "Das Schloss Ehrenstein in Ohrdruf (Thüringen)",
+        "en": "Schloss Ehrenstein in Ohrdruf (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Ohrdruf%2C_Schloss_Ehrenstein%2C_Altes_Amtsgericht_Schlossplatz_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ohrdruf%2C_Schloss_Ehrenstein%2C_Altes_Amtsgericht_Schlossplatz_3.jpg/1280px-Ohrdruf%2C_Schloss_Ehrenstein%2C_Altes_Amtsgericht_Schlossplatz_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5540,
+      "height": 3835,
+      "thumbWidth": 1280,
+      "thumbHeight": 886,
+      "commonsTitle": "File:Ohrdruf, Schloss Ehrenstein, Altes Amtsgericht Schlossplatz 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ohrdruf,_Schloss_Ehrenstein,_Altes_Amtsgericht_Schlossplatz_3.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ohrdruf, Ehrenstein castle, former district court 3 Schlossplatz",
+      "alt": {
+        "de": "Ohrdruf, Schloss Ehrenstein, Altes Amtsgericht Schlossplatz 3",
+        "en": "Ohrdruf, Ehrenstein castle, former district court 3 Schlossplatz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ohrdruf%2C_Michaelisbrunnen_und_Schloss_Ehrenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Ohrdruf%2C_Michaelisbrunnen_und_Schloss_Ehrenstein.jpg/1280px-Ohrdruf%2C_Michaelisbrunnen_und_Schloss_Ehrenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4284,
+      "height": 4895,
+      "thumbWidth": 1280,
+      "thumbHeight": 1463,
+      "commonsTitle": "File:Ohrdruf, Michaelisbrunnen und Schloss Ehrenstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ohrdruf,_Michaelisbrunnen_und_Schloss_Ehrenstein.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ohrdruf, Michael's Fountain and Ehrenstein castle",
+      "alt": {
+        "de": "Ohrdruf, Michaelisbrunnen und Schloss Ehrenstein",
+        "en": "Ohrdruf, Michael's Fountain and Ehrenstein castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ohrdruf_%28Hohenlohischer_Besitz_in_Th%C3%BCringen%29%3B_%22Geometrischer_Grundri%C3%9F_%C3%BCber_das_..._Schloss_zu_Ohrdruf%22_%28und_Umgebung%29%3B_Joh._Zacharias_Krieg%2C_Ing._Haup_-_LABW_-_Hohenlohe-Zentralarchiv_Neuenstein_GA_100_Nr._958_-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Ohrdruf_%28Hohenlohischer_Besitz_in_Th%C3%BCringen%29%3B_%22Geometrischer_Grundri%C3%9F_%C3%BCber_das_..._Schloss_zu_Ohrdruf%22_%28und_Umgebung%29%3B_Joh._Zacharias_Krieg%2C_Ing._Haup_-_LABW_-_Hohenlohe-Zentralarchiv_Neuenstein_GA_100_Nr._958_-1.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4281,
+      "height": 2401,
+      "thumbWidth": 1280,
+      "thumbHeight": 718,
+      "commonsTitle": "File:Ohrdruf (Hohenlohischer Besitz in Thüringen); \"Geometrischer Grundriß über das ... Schloss zu Ohrdruf\" (und Umgebung); Joh. Zacharias Krieg, Ing. Haup - LABW - Hohenlohe-Zentralarchiv Neuenstein GA 100 Nr. 958 -1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ohrdruf_(Hohenlohischer_Besitz_in_Th%C3%BCringen);_%22Geometrischer_Grundri%C3%9F_%C3%BCber_das_..._Schloss_zu_Ohrdruf%22_(und_Umgebung);_Joh._Zacharias_Krieg,_Ing._Haup_-_LABW_-_Hohenlohe-Zentralarchiv_Neuenstein_GA_100_Nr._958_-1.jpg",
+      "author": null,
+      "authorUrl": null,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ohrdruf [Hohenlohischer Besitz in Thüringen]; \"Geometrischer Grundriß über das ... Schloss zu Ohrdruf\" [und Umgebung]; Joh. Zacharias Krieg, Ing. Hauptmann; 20 Ruten = 11,3 cm; 109 x 61 cm; Papier; Federzeichnung; einzelne Abteilungen in Wasserfarben; Schloss und Nebengebäude im Grundriß; Bäume im Aufriß; Erklärung.",
+      "alt": {
+        "de": "Ohrdruf [Hohenlohischer Besitz in Thüringen]; \"Geometrischer Grundriß über das .., Schloss Ehrenstein",
+        "en": "Ohrdruf, Hohenlohe property in Thuringia: geometric ground plan"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/19850702200NR_Ohrdruf_Schlo%C3%9F_Ehrenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/19850702200NR_Ohrdruf_Schlo%C3%9F_Ehrenstein.jpg/1280px-19850702200NR_Ohrdruf_Schlo%C3%9F_Ehrenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3756,
+      "height": 2322,
+      "thumbWidth": 1280,
+      "thumbHeight": 791,
+      "commonsTitle": "File:19850702200NR Ohrdruf Schloß Ehrenstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:19850702200NR_Ohrdruf_Schlo%C3%9F_Ehrenstein.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "02.07.1985 DDR 5807 [99885] Ohrdruf, Schloßplatz 2 (GMP: 50.829537,10.736158): Schloß Ehrenstein. Vierflügeliges Renaissanceschloß Mitte 16. bis Anfang 17. Jahrhundert auf älterer Grundlage. Außenansicht von Südwesten. [F19850702A024.JPG]19850702200NR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Ehrenstein",
+        "en": "Picture of Schloss Ehrenstein Ohrdruf"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Ceratites_evolutus_group_crawling_on_the_seafloor_%E2%80%93_Muschelkalk_diorama_by_Sebastian_Brandt_%28Reco-Brandt%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Ceratites_evolutus_group_crawling_on_the_seafloor_%E2%80%93_Muschelkalk_diorama_by_Sebastian_Brandt_%28Reco-Brandt%29.jpg/1280px-Ceratites_evolutus_group_crawling_on_the_seafloor_%E2%80%93_Muschelkalk_diorama_by_Sebastian_Brandt_%28Reco-Brandt%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3602,
+      "height": 2398,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Ceratites evolutus group crawling on the seafloor – Muschelkalk diorama by Sebastian Brandt (Reco-Brandt).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceratites_evolutus_group_crawling_on_the_seafloor_%E2%80%93_Muschelkalk_diorama_by_Sebastian_Brandt_(Reco-Brandt).jpg",
+      "author": "TB0815",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:TB0815&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Habitat diorama showing a group of Ceratites evolutus crawling across the seafloor. Scientifically accurate paleontological reconstruction of a marine habitat of the Upper Muschelkalk. Diorama by Sebastian Brandt (Reco-Brandt), exhibited at Schloss Ehrenstein.",
+      "alt": {
+        "de": "Habitatdiorama mit einer Gruppe von Ceratites evolutus, die über den Meeresboden kriecht, Schloss Ehrenstein",
+        "en": "Habitat diorama showing a group of Ceratites evolutus crawling across the seafloor, Schloss Ehrenstein Ohrdruf"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Muschelkalk_marine_ecosystem_habitat_diorama_by_Sebastian_Brandt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Muschelkalk_marine_ecosystem_habitat_diorama_by_Sebastian_Brandt.jpg/1280px-Muschelkalk_marine_ecosystem_habitat_diorama_by_Sebastian_Brandt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3602,
+      "height": 2398,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Muschelkalk marine ecosystem habitat diorama by Sebastian Brandt.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muschelkalk_marine_ecosystem_habitat_diorama_by_Sebastian_Brandt.jpg",
+      "author": "TB0815",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:TB0815&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Paleontological habitat diorama in the Ehrenstein Castle Ohrdruf by Sebastian Brandt (Reco-Brandt) reconstructing a Muschelkalk marine ecosystem. The scene includes Placodus , a conodont animal, Encrinus liliiformis , Punctospirella fragilis , Praeclamys reticulata , Gyrolepis , Dollopterus , Acrodus , Ceratites evolutus , Undularia , Loxonema , Germanonautilus , Pleuromya , Myophoria , Pleuronectites , Hoernesia and Coenothyris .",
+      "alt": {
+        "de": "Paläontologisches Habitatdiorama im Schloss Ehrenstein in Ohrdruf von Sebastian Brandt (Reco-Brandt), das ein marines",
+        "en": "Paleontological habitat diorama in the Ehrenstein Castle Ohrdruf by Sebastian Brandt (Reco-Brandt) reconstructing a"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Ohrdruf",
+      "en": "Ohrdruf"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": "http://www.ohrdruf.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Ehrenstein",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2240767",
+    "osm": "https://www.openstreetmap.org/relation/7826332",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Ehrenstein_Ohrdruf"
+  },
+  "meta": {
+    "key": "Q2240767",
+    "osmIds": [
+      "relation/7826332"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

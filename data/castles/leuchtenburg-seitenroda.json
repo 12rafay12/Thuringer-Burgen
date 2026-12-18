@@ -1,0 +1,223 @@
+{
+  "slug": "leuchtenburg-seitenroda",
+  "osmId": "way/266723887",
+  "wikidataId": "Q1821363",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.804077,
+  "lng": 11.612214,
+  "translations": {
+    "de": {
+      "name": "Leuchtenburg",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Leuchtenburg ist eine Höhenburg bei Seitenroda in Thüringen. Die sanierte mittelalterliche Burganlage wird touristisch genutzt und beherbergt die Ausstellung Porzellanwelten Leuchtenburg, ein Museum und als Teil eines modernen Anbaus einen ins Tal hinausragenden begehbaren Steg der Wünsche. Die Burg gewährt auf einem weithin sichtbaren Bergkegel mit einer Höhe von 395 m ü. NN einen weiten Rundblick auf das Mittlere Saaletal sowie das Thüringer Holzland. Die Leuchtenburg gilt als „Königin des Saaletals“. In ihrer langen und wechselvollen Geschichte war die Burganlage mittelalterlicher Amtssitz, Armen- sowie Irren- und Zuchthaus und wird seit Ende des 19. Jahrhunderts touristisch genutzt. Seit 2007 befindet sie sich in Verwaltung der Stiftung Leuchtenburg.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Leuchtenburg_(Seitenroda)",
+        "revision": "272655416",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Leuchtenburg Castle",
+      "description": "castle in Germany",
+      "summary": "The Leuchtenburg is a hilltop castle near Seitenroda in Thuringia. The restored medieval castle complex is used for tourism and houses the exhibition Porzellanwelten Leuchtenburg, a museum and, as part of a modern extension, a walkable Steg der Wünsche (\"bridge of wishes\") projecting out over the valley. The castle, on a conical mountain visible from afar with a height of 395 m above sea level, offers a wide panorama over the middle Saale valley and the Thuringian Holzland. The Leuchtenburg is regarded as the \"Queen of the Saale Valley\". In its long and eventful history, the castle complex was a medieval administrative seat, a poorhouse as well as an asylum and workhouse, and has been used for tourism since the end of the 19th century. Since 2007 it has been managed by the Stiftung Leuchtenburg.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Leuchtenburg_(Seitenroda)",
+        "revision": "272655416",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Leuchtenburg1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Leuchtenburg1.JPG/1280px-Leuchtenburg1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Leuchtenburg1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leuchtenburg1.JPG",
+      "author": "Z thomas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Z_thomas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Leuchtenburg über Seitenroda",
+      "alt": {
+        "de": "Leuchtenburg über Seitenroda",
+        "en": "Leuchtenburg above Seitenroda"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Ausblick_von_der_Leuchtenburg_bei_Kahla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ausblick_von_der_Leuchtenburg_bei_Kahla.jpg/1280px-Ausblick_von_der_Leuchtenburg_bei_Kahla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 17971,
+      "height": 1976,
+      "thumbWidth": 1280,
+      "thumbHeight": 141,
+      "commonsTitle": "File:Ausblick von der Leuchtenburg bei Kahla.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ausblick_von_der_Leuchtenburg_bei_Kahla.jpg",
+      "author": "Je-str",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Je-str&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ausblick vom Bergfried der Leuchtenburg Kahla. Das 360-Grad-Panorama wurde aus 12 Einzelfotos zusammengesetzt.",
+      "alt": {
+        "de": "Ausblick vom Bergfried der Leuchtenburg Kahla",
+        "en": "View from the keep of the Leuchtenburg, Kahla"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Leuchtenburg_2015-10-05_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Leuchtenburg_2015-10-05_03.jpg/1280px-Leuchtenburg_2015-10-05_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Leuchtenburg 2015-10-05 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leuchtenburg_2015-10-05_03.jpg",
+      "author": "(c) Gabriele Köhler",
+      "authorUrl": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Leuchtenburg 2015",
+      "alt": {
+        "de": "Leuchtenburg 2015",
+        "en": "Leuchtenburg 2015"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Leuchtenburg_%28Thuringia%29_Torhaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Leuchtenburg_%28Thuringia%29_Torhaus.jpg/1280px-Leuchtenburg_%28Thuringia%29_Torhaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Leuchtenburg (Thuringia) Torhaus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leuchtenburg_(Thuringia)_Torhaus.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Leuchtenburg (Thuringia)",
+      "alt": {
+        "de": "Leuchtenburg (Thuringia)",
+        "en": "Leuchtenburg (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Leuchtenburg_%28Thuringia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Leuchtenburg_%28Thuringia%29.jpg/1280px-Leuchtenburg_%28Thuringia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Leuchtenburg (Thuringia).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leuchtenburg_(Thuringia).jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Leuchtenburg (Thuringia)",
+      "alt": {
+        "de": "Leuchtenburg (Thuringia)",
+        "en": "Leuchtenburg (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Leuchtenburg_%28Thuringia%29_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Leuchtenburg_%28Thuringia%29_4.jpg/1280px-Leuchtenburg_%28Thuringia%29_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 2557,
+      "thumbWidth": 1280,
+      "thumbHeight": 631,
+      "commonsTitle": "File:Leuchtenburg (Thuringia) 4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leuchtenburg_(Thuringia)_4.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Leuchtenburg (Thuringia)",
+      "alt": {
+        "de": "Leuchtenburg (Thuringia)",
+        "en": "Leuchtenburg (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Leuchtenburg_%28Thuringia%29_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Leuchtenburg_%28Thuringia%29_6.jpg/1280px-Leuchtenburg_%28Thuringia%29_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Leuchtenburg (Thuringia) 6.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leuchtenburg_(Thuringia)_6.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Leuchtenburg (Thuringia)",
+      "alt": {
+        "de": "Leuchtenburg (Thuringia)",
+        "en": "Leuchtenburg (Thuringia)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1221,
+    "location": {
+      "de": "Seitenroda",
+      "en": "Seitenroda"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.leuchtenburg.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Leuchtenburg_(Seitenroda)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1821363",
+    "osm": "https://www.openstreetmap.org/way/266723887",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Leuchtenburg_(Thuringia)"
+  },
+  "meta": {
+    "key": "Q1821363",
+    "osmIds": [
+      "way/266723887"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

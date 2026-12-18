@@ -1,0 +1,105 @@
+{
+  "slug": "burgstelle-schloesschen-tiefenort",
+  "osmId": null,
+  "wikidataId": "Q1016016",
+  "type": "schloss",
+  "condition": "site",
+  "lat": 50.84,
+  "lng": 10.137,
+  "translations": {
+    "de": {
+      "name": "Burgstelle Schlösschen (Tiefenort)",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Schlösschen war eine Befestigungsanlage unbekannter Zeitstellung zwischen Tiefenort und der Krayenburg.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgstelle_Schl%C3%B6sschen_(Tiefenort)",
+        "revision": "215923956",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgstelle Schlösschen (Tiefenort)",
+      "description": "castle",
+      "summary": "Burg Schlösschen was a fortification of unknown date between Tiefenort and the Krayenburg.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgstelle_Schl%C3%B6sschen_(Tiefenort)",
+        "revision": "215923956",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Wallanlage_Schl%C3%B6sschen_bei_Tiefenort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Wallanlage_Schl%C3%B6sschen_bei_Tiefenort.jpg/1280px-Wallanlage_Schl%C3%B6sschen_bei_Tiefenort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1716,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Wallanlage Schlösschen bei Tiefenort.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wallanlage_Schl%C3%B6sschen_bei_Tiefenort.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Der Krayenberg mit Krayenburg und Wallanlage Schlösschen bei Tiefenort im Wartburgkreis",
+      "alt": {
+        "de": "Der Krayenberg mit Krayenburg und Wallanlage Schlösschen bei Tiefenort im Wartburgkreis",
+        "en": "The Krayenberg with Krayenburg and the Schlösschen earthwork near Tiefenort in the Wartburgkreis"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Burgstelle_Schl%C3%B6sschen_%28Tiefenort%29_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Burgstelle_Schl%C3%B6sschen_%28Tiefenort%29_Gel%C3%A4ndemodell.jpg/1280px-Burgstelle_Schl%C3%B6sschen_%28Tiefenort%29_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 1080,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Burgstelle Schlösschen (Tiefenort) Geländemodell.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgstelle_Schl%C3%B6sschen_(Tiefenort)_Gel%C3%A4ndemodell.jpg",
+      "author": "GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0",
+      "authorUrl": null,
+      "license": "dl-de/by-2-0",
+      "licenseUrl": "https://www.govdata.de/dl-de/by-2-0",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Digitales Geländemodell, Auflösung 0,5 m, 3D Ansicht, Rohdaten: © GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0, https://www.geoportal-th.de/de-de/Downloadbereiche/Download-Offene-Geodaten-Thüringen/Download-Höhendaten",
+      "alt": {
+        "de": "Bild von Burgstelle Schlösschen (Tiefenort)",
+        "en": "Picture of Burgstelle Schlösschen (Tiefenort)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Tiefenort",
+      "en": "Tiefenort"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgstelle_Schl%C3%B6sschen_(Tiefenort)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1016016",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burgstelle_Schl%C3%B6sschen_(Tiefenort)"
+  },
+  "meta": {
+    "key": "Q1016016",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

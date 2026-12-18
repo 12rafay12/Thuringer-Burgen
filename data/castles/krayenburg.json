@@ -1,0 +1,195 @@
+{
+  "slug": "krayenburg",
+  "osmId": "way/204530285",
+  "wikidataId": "Q1786967",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.836634,
+  "lng": 10.129097,
+  "translations": {
+    "de": {
+      "name": "Krayenburg",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Krayenburg  ist eine Burgruine in der Gemarkung Tiefenort im Wartburgkreis in Thüringen, die erstmals 1155 urkundliche Erwähnung fand.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Krayenburg",
+        "revision": "266688997",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Krayenburg",
+      "description": "German castle",
+      "summary": "The Krayenburg was a castle situated on the Krayenberg hill in Germany, having the townships of Tiefenort and Merkers-Kieselbach at its foot, and overlooking an extensive section of the Werratal.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Krayenburg",
+        "revision": "1355803402",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Blick_auf_den_Palas_der_Krayenburg_Tiefenort.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Blick_auf_den_Palas_der_Krayenburg_Tiefenort.JPG/1280px-Blick_auf_den_Palas_der_Krayenburg_Tiefenort.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Blick auf den Palas der Krayenburg Tiefenort.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_auf_den_Palas_der_Krayenburg_Tiefenort.JPG",
+      "author": "Jens Murer",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Jens_Murer&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick auf den Palas der Krayenburg,Tiefenort, während des 3. Mittelalterlichen Spektakulums mit einem Kanonenschuss der ansässigen Ritterschaft",
+      "alt": {
+        "de": "Blick auf den Palas der Krayenburg,Tiefenort, während des 3. Mittelalterlichen Spektakulums mit einem Kanonenschuss der",
+        "en": "View of the great hall of the Krayenburg, Tiefenort, during the 3rd medieval spectacle with a cannon shot"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/KrayenburgRuins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/KrayenburgRuins.jpg/1280px-KrayenburgRuins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 2448,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:KrayenburgRuins.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KrayenburgRuins.jpg",
+      "author": "Pufacz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Pufacz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruiny zamku Krayenburg",
+      "alt": {
+        "de": "Ruine der Burg Krayenburg",
+        "en": "Ruins of Krayenburg castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/KrayenburgModel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/KrayenburgModel.jpg/1280px-KrayenburgModel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 2448,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:KrayenburgModel.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KrayenburgModel.jpg",
+      "author": "Pufacz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Pufacz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Makieta zamku Krayenburg odtworzona na podstawie źródeł historycznym wyeksponowana na terenie ruin zamku",
+      "alt": {
+        "de": "Modell der Burg Krayenburg, nach historischen Quellen rekonstruiert und im Bereich der Ruine ausgestellt",
+        "en": "Model of Krayenburg castle, reconstructed from historical sources and displayed in the area of the ruins"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Merkers%2C_Krayenburg%2C_von_S%C3%BCdwesten_Krayenberggemeinde_20250328_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Merkers%2C_Krayenburg%2C_von_S%C3%BCdwesten_Krayenberggemeinde_20250328_0001.jpg/1280px-Merkers%2C_Krayenburg%2C_von_S%C3%BCdwesten_Krayenberggemeinde_20250328_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3241,
+      "height": 2161,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Merkers, Krayenburg, von Südwesten Krayenberggemeinde 20250328 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merkers,_Krayenburg,_von_S%C3%BCdwesten_Krayenberggemeinde_20250328_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Krayenberggemeinde: Merkers, Krayenburg, von Südwesten",
+      "alt": {
+        "de": "Krayenberggemeinde: Merkers, Krayenburg, von Südwesten",
+        "en": "Krayenberggemeinde: Merkers, Krayenburg, from the southwest"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Wallanlage_Schl%C3%B6sschen_bei_Tiefenort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Wallanlage_Schl%C3%B6sschen_bei_Tiefenort.jpg/1280px-Wallanlage_Schl%C3%B6sschen_bei_Tiefenort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1716,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Wallanlage Schlösschen bei Tiefenort.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wallanlage_Schl%C3%B6sschen_bei_Tiefenort.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Der Krayenberg mit Krayenburg und Wallanlage Schlösschen bei Tiefenort im Wartburgkreis",
+      "alt": {
+        "de": "Der Krayenberg mit Krayenburg und Wallanlage Schlösschen bei Tiefenort im Wartburgkreis",
+        "en": "The Krayenberg with Krayenburg and the Schlösschen earthwork near Tiefenort in the Wartburgkreis"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Krayenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Krayenburg.jpg/1280px-Krayenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2304,
+      "height": 3072,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Krayenburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krayenburg.jpg",
+      "author": "Hejkal at German Wikipedia",
+      "authorUrl": "https://en.wikipedia.org/wiki/de:User:Hejkal",
+      "license": "CC BY-SA 2.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Auf der Krayenburg",
+      "alt": {
+        "de": "Auf der Krayenburg",
+        "en": "At the Krayenburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1150,
+    "location": {
+      "de": "Bad Salzungen",
+      "en": "Bad Salzungen"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Krayenburg",
+      "en": "https://en.wikipedia.org/wiki/Krayenburg"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1786967",
+    "osm": "https://www.openstreetmap.org/way/204530285",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Krayenburg"
+  },
+  "meta": {
+    "key": "Q1786967",
+    "osmIds": [
+      "way/204530285"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

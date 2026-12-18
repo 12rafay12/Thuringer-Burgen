@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-untermassfeld",
+  "osmId": "way/264585981",
+  "wikidataId": "Q99932839",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.532948,
+  "lng": 10.415473,
+  "translations": {
+    "de": {
+      "name": "Schloss Untermaßfeld",
+      "description": "ehemaliges Wasserschloss der Grafen von Henneberg in Untermaßfeld, Landkreis Schmalkalden-Meiningen, Thüringen",
+      "summary": "Schloss Untermaßfeld ist ein ehemaliges Wasserschloss der Grafen von Henneberg in Untermaßfeld, Landkreis Schmalkalden-Meiningen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Unterma%C3%9Ffeld",
+        "revision": "264117690",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Untermaßfeld",
+      "description": "building in Untermaßfeld, Germany",
+      "summary": "Schloss Untermaßfeld is a former moated palace of the counts of Henneberg in Untermaßfeld, Schmalkalden-Meiningen district.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Unterma%C3%9Ffeld",
+        "revision": "264117690",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Untermassfeld_mit_Wasserschloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Untermassfeld_mit_Wasserschloss.jpg/1280px-Untermassfeld_mit_Wasserschloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Untermassfeld mit Wasserschloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Untermassfeld_mit_Wasserschloss.jpg",
+      "author": "Winfried Gaenssler",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Winfried_Gaenssler",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Village Untermassfeld with the moated castle",
+      "alt": {
+        "de": "Untermaßfeld mit der einstigen hennebergischen Wasserburg, später Festung und Haftanstalt, Gefängnis für",
+        "en": "Village Untermassfeld with the moated castle, Burg Untermaßfeld"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Torbogen_der_abgerissenen_Zuchthausmauer_Unterma%C3%9Ffeld_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Torbogen_der_abgerissenen_Zuchthausmauer_Unterma%C3%9Ffeld_20250316_0001.jpg/1280px-Torbogen_der_abgerissenen_Zuchthausmauer_Unterma%C3%9Ffeld_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Torbogen der abgerissenen Zuchthausmauer Untermaßfeld 20250316 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torbogen_der_abgerissenen_Zuchthausmauer_Unterma%C3%9Ffeld_20250316_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Untermaßfeld: Torbogen der abgerissenen Zuchthausmauer",
+      "alt": {
+        "de": "Untermaßfeld: Torbogen der abgerissenen Zuchthausmauer",
+        "en": "Untermaßfeld: archway of the demolished prison wall"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Wappenstein_der_Grafen_Henneberg_Unterma%C3%9Ffeld_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Wappenstein_der_Grafen_Henneberg_Unterma%C3%9Ffeld_20250316_0001.jpg/1280px-Wappenstein_der_Grafen_Henneberg_Unterma%C3%9Ffeld_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8428,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 836,
+      "commonsTitle": "File:Wappenstein der Grafen Henneberg Untermaßfeld 20250316 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wappenstein_der_Grafen_Henneberg_Unterma%C3%9Ffeld_20250316_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Untermaßfeld: Wappenstein der Grafen Henneberg",
+      "alt": {
+        "de": "Untermaßfeld: Wappenstein der Grafen Henneberg",
+        "en": "Untermaßfeld: coat-of-arms stone of the Counts of Henneberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Wasserschloss_Ma%C3%9Ffeld_Unterma%C3%9Ffeld_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Wasserschloss_Ma%C3%9Ffeld_Unterma%C3%9Ffeld_20250316_0001.jpg/1280px-Wasserschloss_Ma%C3%9Ffeld_Unterma%C3%9Ffeld_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8383,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 840,
+      "commonsTitle": "File:Wasserschloss Maßfeld Untermaßfeld 20250316 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserschloss_Ma%C3%9Ffeld_Unterma%C3%9Ffeld_20250316_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Untermaßfeld: Wasserschloss Maßfeld",
+      "alt": {
+        "de": "Untermaßfeld: Wasserschloss Maßfeld",
+        "en": "Untermaßfeld: Wasserschloss Maßfeld"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Wasserschloss_Ma%C3%9Ffeld_Unterma%C3%9Ffeld_20250316_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Wasserschloss_Ma%C3%9Ffeld_Unterma%C3%9Ffeld_20250316_0002.jpg/1280px-Wasserschloss_Ma%C3%9Ffeld_Unterma%C3%9Ffeld_20250316_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Wasserschloss Maßfeld Untermaßfeld 20250316 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserschloss_Ma%C3%9Ffeld_Unterma%C3%9Ffeld_20250316_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Untermaßfeld: Wasserschloss Maßfeld",
+      "alt": {
+        "de": "Untermaßfeld: Wasserschloss Maßfeld",
+        "en": "Untermaßfeld: Wasserschloss Maßfeld"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Burg_Unterma%C3%9Ffeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Burg_Unterma%C3%9Ffeld.jpg/1280px-Burg_Unterma%C3%9Ffeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 2016,
+      "thumbWidth": 1280,
+      "thumbHeight": 791,
+      "commonsTitle": "File:Burg Untermaßfeld.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Unterma%C3%9Ffeld.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgo Untermaßfeld",
+      "alt": {
+        "de": "Burg Untermaßfeld",
+        "en": "Burg Untermaßfeld"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Burg_Unterma%C3%9Ffeld_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Burg_Unterma%C3%9Ffeld_1.jpg/1280px-Burg_Unterma%C3%9Ffeld_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 2448,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Untermaßfeld 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Unterma%C3%9Ffeld_1.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgo Untermaßfeld",
+      "alt": {
+        "de": "Burg Untermaßfeld",
+        "en": "Burg Untermaßfeld"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Untermaßfeld",
+      "en": "Untermaßfeld"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Unterma%C3%9Ffeld",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q99932839",
+    "osm": "https://www.openstreetmap.org/way/264585981",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Unterma%C3%9Ffeld"
+  },
+  "meta": {
+    "key": "Q99932839",
+    "osmIds": [
+      "way/264585981"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

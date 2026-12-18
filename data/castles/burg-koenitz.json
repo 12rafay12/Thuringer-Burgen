@@ -1,0 +1,222 @@
+{
+  "slug": "burg-koenitz",
+  "osmId": "way/264659606",
+  "wikidataId": "Q1012778",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.651308,
+  "lng": 11.489421,
+  "translations": {
+    "de": {
+      "name": "Burg Könitz",
+      "description": "Schloss in Deutschland",
+      "summary": "Die Burg Könitz, auch Schloss Könitz genannt, ist eine ehemalige Höhenburg und heutiges Schloss auf dem Schlossberg bei 345 m ü. NN im Ortsteil Könitz der Gemeinde Unterwellenborn im Landkreis Saalfeld-Rudolstadt in Thüringen. Das Schloss ist das Wahrzeichen von Könitz.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_K%C3%B6nitz",
+        "revision": "263009727",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Castle Könitz",
+      "description": "castle",
+      "summary": "Burg Könitz, also called Schloss Könitz, is a former hilltop castle and today's palace on the Schlossberg at 345 m above sea level in the district of Könitz of the municipality of Unterwellenborn in the Saalfeld-Rudolstadt district in Thuringia. The palace is the landmark of Könitz.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_K%C3%B6nitz",
+        "revision": "263009727",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/K%C3%B6nitz_Am_Schlo%C3%9Fberg_16_Burg_%28Schloss%29_mit_Nebengeb%C3%A4uden%2C_Befestigung_und_Grundst%C3%BCck_%28Park%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/K%C3%B6nitz_Am_Schlo%C3%9Fberg_16_Burg_%28Schloss%29_mit_Nebengeb%C3%A4uden%2C_Befestigung_und_Grundst%C3%BCck_%28Park%29.jpg/1280px-K%C3%B6nitz_Am_Schlo%C3%9Fberg_16_Burg_%28Schloss%29_mit_Nebengeb%C3%A4uden%2C_Befestigung_und_Grundst%C3%BCck_%28Park%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 2593,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Könitz Am Schloßberg 16 Burg (Schloss) mit Nebengebäuden, Befestigung und Grundstück (Park).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%B6nitz_Am_Schlo%C3%9Fberg_16_Burg_(Schloss)_mit_Nebengeb%C3%A4uden,_Befestigung_und_Grundst%C3%BCck_(Park).jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Könitz Am Schloßberg 16 Burg (Schloss) mit Nebengebäuden, Befestigung und Grundstück (Park)",
+      "alt": {
+        "de": "Könitz Am Schloßberg 16 Burg (Schloss) mit Nebengebäuden, Befestigung und Grundstück (Park)",
+        "en": "Könitz, Am Schloßberg 16: castle (palace) with outbuildings, fortifications and grounds (park)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Burg_koenitz_october_2025_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Burg_koenitz_october_2025_a.jpg/1280px-Burg_koenitz_october_2025_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burg koenitz october 2025 a.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_koenitz_october_2025_a.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Könitz Oktober 2025",
+      "alt": {
+        "de": "Schloss Könitz Oktober 2025",
+        "en": "Schloss Könitz, October 2025"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/20120704015MDR_K%C3%B6nitz_%28Unterwellenborn%29_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/20120704015MDR_K%C3%B6nitz_%28Unterwellenborn%29_Schlo%C3%9F.jpg/1280px-20120704015MDR_K%C3%B6nitz_%28Unterwellenborn%29_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4298,
+      "height": 3132,
+      "thumbWidth": 1280,
+      "thumbHeight": 933,
+      "commonsTitle": "File:20120704015MDR Könitz (Unterwellenborn) Schloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120704015MDR_K%C3%B6nitz_(Unterwellenborn)_Schlo%C3%9F.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "04.07.2012 07333 Könitz (Unterwellenborn), Schloßberg 16: Schloß (GMP: 50.651241,11.489464). Um 800 begann der Bau der Burganlage durch einen Ritter von Conz. Von seinem Namen leitet sich auch der Name des Adelsgeschlechts Könitz ab. Die Burg ist eine 1438 urkundlich genannte, unregelmäßige Anlage. 1562 wird der Bau des Schlosses in seiner noch heute zu sehenden Form vollendet. Im Westen und Süden je ein Flügel, im Osten mächtiger Bergfried, im Hof Treppenturm mit reichem spätgotischem Balkon, im Westflügel Remter mit Balkendecke. 1608 fällt das Schloss an die Grafen von Schwarzburg-Rudolstadt. In der DDR-Zeit dient das Schloß seit 1955 als Unterkunft für geistig behinderte Menschen / Feierabendheim. Es wird heute [... 2012] von der Arbeiterwohlfahrt Saalfeld-Rudolstadt geführt. Sicht von der Zufahrt. [DSCNn4209-4211.TIF]20120704015MDR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Burg Könitz",
+        "en": "Picture of Castle Könitz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/20120704010DR_K%C3%B6nitz_%28Unterwellenborn%29_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/20120704010DR_K%C3%B6nitz_%28Unterwellenborn%29_Schlo%C3%9F.jpg/1280px-20120704010DR_K%C3%B6nitz_%28Unterwellenborn%29_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1905,
+      "thumbWidth": 1280,
+      "thumbHeight": 953,
+      "commonsTitle": "File:20120704010DR Könitz (Unterwellenborn) Schloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120704010DR_K%C3%B6nitz_(Unterwellenborn)_Schlo%C3%9F.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "04.07.2012 07333 Könitz (Unterwellenborn), Schloßberg 16: Schloß (GMP: 50.651241,11.489464). Um 800 begann der Bau der Burganlage durch einen Ritter von Conz. Von seinem Namen leitet sich auch der Name des Adelsgeschlechts Könitz ab. Die Burg ist eine 1438 urkundlich genannte, unregelmäßige Anlage. 1562 wird der Bau des Schlosses in seiner noch heute zu sehenden Form vollendet. Im Westen und Süden je ein Flügel, im Osten mächtiger Bergfried, im Hof Treppenturm mit reichem spätgotischem Balkon, im Westflügel Remter mit Balkendecke. 1608 fällt das Schloss an die Grafen von Schwarzburg-Rudolstadt. In der DDR-Zeit dient das Schloß seit 1955 als Unterkunft für geistig behinderte Menschen / Feierabendheim. Es wird heute [... 2012] von der Arbeiterwohlfahrt Saalfeld-Rudolstadt geführt. Sicht von der Bergseite. [DSCNn4208.TIF]20120704010DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Burg Könitz",
+        "en": "Picture of Castle Könitz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/20120704055DR_K%C3%B6nitz_%28Unterwellenborn%29_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/20120704055DR_K%C3%B6nitz_%28Unterwellenborn%29_Schlo%C3%9F.jpg/1280px-20120704055DR_K%C3%B6nitz_%28Unterwellenborn%29_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2460,
+      "height": 1878,
+      "thumbWidth": 1280,
+      "thumbHeight": 977,
+      "commonsTitle": "File:20120704055DR Könitz (Unterwellenborn) Schloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120704055DR_K%C3%B6nitz_(Unterwellenborn)_Schlo%C3%9F.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "04.07.2012 07333 Könitz (Unterwellenborn), Schloßberg 16: Schloß (GMP: 50.651241,11.489464). Um 800 begann der Bau der Burganlage durch einen Ritter von Conz. Von seinem Namen leitet sich auch der Name des Adelsgeschlechts Könitz ab. Die Burg ist eine 1438 urkundlich genannte, unregelmäßige Anlage. 1562 wird der Bau des Schlosses in seiner noch heute zu sehenden Form vollendet. Im Westen und Süden je ein Flügel, im Osten mächtiger Bergfried, im Hof Treppenturm mit reichem spätgotischem Balkon, im Westflügel Remter mit Balkendecke. 1608 fällt das Schloss an die Grafen von Schwarzburg-Rudolstadt. In der DDR-Zeit dient das Schloß seit 1955 als Unterkunft für geistig behinderte Menschen / Feierabendheim. Es wird heute [... 2012] von der Arbeiterwohlfahrt Saalfeld-Rudolstadt geführt. Sicht von Südosten. [DSCNn4220.TIF]20120704055DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Burg Könitz",
+        "en": "Picture of Castle Könitz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/20120704035DR_K%C3%B6nitz_%28Unterwellenborn%29_Schlo%C3%9F_Wappen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/20120704035DR_K%C3%B6nitz_%28Unterwellenborn%29_Schlo%C3%9F_Wappen.jpg/1280px-20120704035DR_K%C3%B6nitz_%28Unterwellenborn%29_Schlo%C3%9F_Wappen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2424,
+      "height": 1808,
+      "thumbWidth": 1280,
+      "thumbHeight": 955,
+      "commonsTitle": "File:20120704035DR Könitz (Unterwellenborn) Schloß Wappen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120704035DR_K%C3%B6nitz_(Unterwellenborn)_Schlo%C3%9F_Wappen.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "04.07.2012 07333 Könitz (Unterwellenborn), Schloßberg 16: Schloß (GMP: 50.651241,11.489464). Um 800 begann der Bau der Burganlage durch einen Ritter von Conz. Von seinem Namen leitet sich auch der Name des Adelsgeschlechts Könitz ab. Die Burg ist eine 1438 urkundlich genannte, unregelmäßige Anlage. 1562 wird der Bau des Schlosses in seiner noch heute zu sehenden Form vollendet. Im Westen und Süden je ein Flügel, im Osten mächtiger Bergfried, im Hof Treppenturm mit reichem spätgotischem Balkon, im Westflügel Remter mit Balkendecke. 1608 fällt das Schloss an die Grafen von Schwarzburg-Rudolstadt. In der DDR-Zeit dient das Schloß seit 1955 als Unterkunft für geistig behinderte Menschen / Feierabendheim. Es wird heute [... 2012] von der Arbeiterwohlfahrt Saalfeld-Rudolstadt geführt. Wappenmedaillon über dem Portal am westlichen Wendelstein. [DSCNn4215.TIF]20120704035DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Burg Könitz",
+        "en": "Picture of Castle Könitz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/20120704045DR_K%C3%B6nitz_%28Unterwellenborn%29_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/20120704045DR_K%C3%B6nitz_%28Unterwellenborn%29_Schlo%C3%9F.jpg/1280px-20120704045DR_K%C3%B6nitz_%28Unterwellenborn%29_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2344,
+      "height": 1866,
+      "thumbWidth": 1280,
+      "thumbHeight": 1019,
+      "commonsTitle": "File:20120704045DR Könitz (Unterwellenborn) Schloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120704045DR_K%C3%B6nitz_(Unterwellenborn)_Schlo%C3%9F.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "04.07.2012 07333 Könitz (Unterwellenborn), Schloßberg 16: Schloß (GMP: 50.651241,11.489464). Um 800 begann der Bau der Burganlage durch einen Ritter von Conz. Von seinem Namen leitet sich auch der Name des Adelsgeschlechts Könitz ab. Die Burg ist eine 1438 urkundlich genannte, unregelmäßige Anlage. 1562 wird der Bau des Schlosses in seiner noch heute zu sehenden Form vollendet. Im Westen und Süden je ein Flügel, im Osten mächtiger Bergfried, im Hof Treppenturm mit reichem spätgotischem Balkon, im Westflügel Remter mit Balkendecke. 1608 fällt das Schloss an die Grafen von Schwarzburg-Rudolstadt. In der DDR-Zeit dient das Schloß seit 1955 als Unterkunft für geistig behinderte Menschen / Feierabendheim. Es wird heute [... 2012] von der Arbeiterwohlfahrt Saalfeld-Rudolstadt geführt. Auffahrt. [DSCNn4218.TIF]20120704045DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Burg Könitz",
+        "en": "Picture of Castle Könitz"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Unterwellenborn",
+      "en": "Unterwellenborn"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_K%C3%B6nitz",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1012778",
+    "osm": "https://www.openstreetmap.org/way/264659606",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_K%C3%B6nitz"
+  },
+  "meta": {
+    "key": "Q1012778",
+    "osmIds": [
+      "way/264659606"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

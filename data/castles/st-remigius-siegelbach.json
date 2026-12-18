@@ -1,0 +1,228 @@
+{
+  "slug": "st-remigius-siegelbach",
+  "osmId": "way/264647874",
+  "wikidataId": "Q15853819",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.801579,
+  "lng": 10.93427,
+  "translations": {
+    "de": {
+      "name": "St. Remigius (Siegelbach)",
+      "description": "Kirchengebäude in Arnstadt, Ilm-Kreis, Thüringen",
+      "summary": "Die evangelische Wehrkirche Siegelbach steht am südöstlichen Dorfausgang in Richtung Dannheim im Ortsteil Siegelbach der Stadt Arnstadt im Ilm-Kreis in Thüringen. Die Wehrkirche gehört zum Pfarrbereich Ländlicher Raum in der Region Arnstadt-Ilmenau im Kirchenkreis Gotha der Evangelischen Kirche in Mitteldeutschland.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wehrkirche_Siegelbach",
+        "revision": "267126054",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "St. Remigius (Siegelbach)",
+      "description": "church building in Arnstadt, Thuringia, Germany",
+      "summary": "The Evangelical fortified church of Siegelbach stands at the southeastern village exit towards Dannheim in the district of Siegelbach of the town of Arnstadt in the Ilm-Kreis in Thuringia. The fortified church belongs to the Ländlicher Raum parish area in the Arnstadt-Ilmenau region in the Gotha church district of the Evangelical Church in Central Germany.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wehrkirche_Siegelbach",
+        "revision": "267126054",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Siegelbach_-_Wehrkirche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Siegelbach_-_Wehrkirche.jpg/1280px-Siegelbach_-_Wehrkirche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Siegelbach - Wehrkirche.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siegelbach_-_Wehrkirche.jpg",
+      "author": "Wikswat at German Wikipedia",
+      "authorUrl": "https://en.wikipedia.org/wiki/de:User:Wikswat",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wehrkirche Siegelbach",
+      "alt": {
+        "de": "Wehrkirche Siegelbach",
+        "en": "Fortified church Siegelbach"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/St._Remigius_%28Siegelbach%29_220821.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/St._Remigius_%28Siegelbach%29_220821.jpg/1280px-St._Remigius_%28Siegelbach%29_220821.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3840,
+      "height": 2928,
+      "thumbWidth": 1280,
+      "thumbHeight": 976,
+      "commonsTitle": "File:St. Remigius (Siegelbach) 220821.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Remigius_(Siegelbach)_220821.jpg",
+      "author": "Rubikon79",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Rubikon79&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wehrkirche St. Remigius in Siegelbach (Thüringen), aufgenommen am 21. August 2022",
+      "alt": {
+        "de": "Wehrkirche St. Remigius in Siegelbach (Thüringen), aufgenommen am 21. August 2022",
+        "en": "Fortified church of St. Remigius in Siegelbach (Thuringia), photographed on 21 August 2022"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Siegelbach_%28Arnstadt%29_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Siegelbach_%28Arnstadt%29_-_2.jpg/1280px-Siegelbach_%28Arnstadt%29_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3096,
+      "height": 4128,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Siegelbach (Arnstadt) - 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siegelbach_(Arnstadt)_-_2.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "St. Remigius Kirche in Siegelbach, Arnstadt, Thüringen",
+      "alt": {
+        "de": "St. Remigius Kirche in Siegelbach, Arnstadt, Thüringen",
+        "en": "Church of St. Remigius in Siegelbach, Arnstadt, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Siegelbach_%28Arnstadt%29_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Siegelbach_%28Arnstadt%29_-_1.jpg/1280px-Siegelbach_%28Arnstadt%29_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3096,
+      "height": 4128,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Siegelbach (Arnstadt) - 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siegelbach_(Arnstadt)_-_1.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "St. Remigius Kirche in Siegelbach, Arnstadt, Thüringen",
+      "alt": {
+        "de": "St. Remigius Kirche in Siegelbach, Arnstadt, Thüringen",
+        "en": "Church of St. Remigius in Siegelbach, Arnstadt, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kirche_in_Siegelbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Kirche_in_Siegelbach.jpg/1280px-Kirche_in_Siegelbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 2560,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Kirche in Siegelbach.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirche_in_Siegelbach.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Church in Siegelbach, Thuringia",
+      "alt": {
+        "de": "Kirche in Siegelbach, Arnstadt",
+        "en": "Church in Siegelbach, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/St._Remigius_Kirche%2C_Siegelbach_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/St._Remigius_Kirche%2C_Siegelbach_3.jpg/1280px-St._Remigius_Kirche%2C_Siegelbach_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1632,
+      "height": 1224,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:St. Remigius Kirche, Siegelbach 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Remigius_Kirche,_Siegelbach_3.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Protestantisma defendokirko Sankta Remiĝo en Siegelbach",
+      "alt": {
+        "de": "Evangelische Wehrkirche St. Remigius in Siegelbach",
+        "en": "Protestant fortified church of St. Remigius in Siegelbach"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/St._Remigius_Kirche%2C_Siegelbach_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/St._Remigius_Kirche%2C_Siegelbach_2.jpg/1280px-St._Remigius_Kirche%2C_Siegelbach_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1632,
+      "height": 1224,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:St. Remigius Kirche, Siegelbach 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Remigius_Kirche,_Siegelbach_2.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Protestantisma defendokirko Sankta Remiĝo en Siegelbach",
+      "alt": {
+        "de": "Evangelische Wehrkirche St. Remigius in Siegelbach",
+        "en": "Protestant fortified church of St. Remigius in Siegelbach"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Arnstadt",
+      "en": "Arnstadt"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "church",
+        "basis": "wikidata"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wehrkirche_Siegelbach",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15853819",
+    "osm": "https://www.openstreetmap.org/way/264647874",
+    "commons": "https://commons.wikimedia.org/wiki/Category:St._Remigius_(Siegelbach)"
+  },
+  "meta": {
+    "key": "Q15853819",
+    "osmIds": [
+      "way/264647874"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

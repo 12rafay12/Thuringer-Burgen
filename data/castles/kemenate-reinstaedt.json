@@ -1,0 +1,217 @@
+{
+  "slug": "kemenate-reinstaedt",
+  "osmId": "way/225076389",
+  "wikidataId": "Q1738469",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.809633,
+  "lng": 11.475538,
+  "translations": {
+    "de": {
+      "name": "Kemenate Reinstädt",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Kemenate Reinstädt ist ein massiver Wohnturm aus der Zeit der frühen Renaissance im Zentrum von Reinstädt, einem Dorf in einem Seitental der Saale etwa 20 Kilometer südwestlich von Jena.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Kemenate_Reinst%C3%A4dt",
+        "revision": "271888575",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Kemenate Reinstädt",
+      "description": "castle in Thuringia, Germany",
+      "summary": "The Kemenate Reinstädt is a massive residential tower from the early Renaissance in the centre of Reinstädt, a village in a side valley of the Saale about 20 kilometres southwest of Jena.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Kemenate_Reinst%C3%A4dt",
+        "revision": "271888575",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Kemenate_Reinst%C3%A4dt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Kemenate_Reinst%C3%A4dt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1200,
+      "height": 1600,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Kemenate Reinstädt.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kemenate_Reinst%C3%A4dt.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Kemenate in Reinstädt bei Kahla (Thüringen).",
+      "alt": {
+        "de": "Die Kemenate in Reinstädt bei Kahla (Thüringen)",
+        "en": "The chamber building in Reinstädt near Kahla (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Reinst%C3%A4dt_2003-04-06_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Reinst%C3%A4dt_2003-04-06_18.jpg/1280px-Reinst%C3%A4dt_2003-04-06_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Reinstädt 2003-04-06 18.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinst%C3%A4dt_2003-04-06_18.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Reinstädt 2003",
+      "alt": {
+        "de": "Reinstädt 2003",
+        "en": "Reinstädt 2003"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Reinst%C3%A4dt_Kemenate_2003-04-06_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Reinst%C3%A4dt_Kemenate_2003-04-06_03.jpg/1280px-Reinst%C3%A4dt_Kemenate_2003-04-06_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Reinstädt Kemenate 2003-04-06 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinst%C3%A4dt_Kemenate_2003-04-06_03.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Reinstädt Kemenate 2003",
+      "alt": {
+        "de": "Reinstädt Kemenate 2003",
+        "en": "Reinstädt chamber building 2003"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Reinst%C3%A4dt_Kemenate_2003-04-06_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Reinst%C3%A4dt_Kemenate_2003-04-06_06.jpg/1280px-Reinst%C3%A4dt_Kemenate_2003-04-06_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Reinstädt Kemenate 2003-04-06 06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinst%C3%A4dt_Kemenate_2003-04-06_06.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Reinstädt Kemenate 2003",
+      "alt": {
+        "de": "Reinstädt Kemenate 2003",
+        "en": "Reinstädt chamber building 2003"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Reinst%C3%A4dt_Kemenate_2003-04-06_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Reinst%C3%A4dt_Kemenate_2003-04-06_04.jpg/1280px-Reinst%C3%A4dt_Kemenate_2003-04-06_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Reinstädt Kemenate 2003-04-06 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinst%C3%A4dt_Kemenate_2003-04-06_04.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Reinstädt Kemenate 2003",
+      "alt": {
+        "de": "Reinstädt Kemenate 2003",
+        "en": "Reinstädt chamber building 2003"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Reinst%C3%A4dt_Kemenate_2003-04-06_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Reinst%C3%A4dt_Kemenate_2003-04-06_07.jpg/1280px-Reinst%C3%A4dt_Kemenate_2003-04-06_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Reinstädt Kemenate 2003-04-06 07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinst%C3%A4dt_Kemenate_2003-04-06_07.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Reinstädt Kemenate 2003",
+      "alt": {
+        "de": "Reinstädt Kemenate 2003",
+        "en": "Reinstädt chamber building 2003"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Reinst%C3%A4dt_Kemenate_2003-04-06_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Reinst%C3%A4dt_Kemenate_2003-04-06_09.jpg/1280px-Reinst%C3%A4dt_Kemenate_2003-04-06_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Reinstädt Kemenate 2003-04-06 09.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinst%C3%A4dt_Kemenate_2003-04-06_09.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Reinstädt Kemenate 2003",
+      "alt": {
+        "de": "Reinstädt Kemenate 2003",
+        "en": "Reinstädt chamber building 2003"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Reinstädt",
+      "en": "Reinstädt"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Kemenate_Reinst%C3%A4dt",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1738469",
+    "osm": "https://www.openstreetmap.org/way/225076389",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Kemenate_Reinst%C3%A4dt"
+  },
+  "meta": {
+    "key": "Q1738469",
+    "osmIds": [
+      "way/225076389"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

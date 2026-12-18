@@ -1,0 +1,83 @@
+{
+  "slug": "frauenburg-bei-eisenach",
+  "osmId": null,
+  "wikidataId": "Q1229976",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.9703,
+  "lng": 10.3147,
+  "translations": {
+    "de": {
+      "name": "Frauenburg bei Eisenach",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Frauenburg bei Eisenach ist eine abgegangene heute durch Überbauung nicht mehr präzise lokalisierbare mittelalterliche Höhenburganlage. Die Bedeutung des Namens „Frauenburg“ erklärte man stets als Burg oder Befestigung vor dem Marien- oder Frauentor der Stadtbefestigung.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Frauenburg_bei_Eisenach",
+        "revision": "217742728",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Frauenburg bei Eisenach",
+      "description": "castle",
+      "summary": "The Frauenburg near Eisenach is a lost medieval hilltop castle complex that can no longer be precisely located today because of later building over. The meaning of the name \"Frauenburg\" has always been explained as a castle or fortification in front of the Marien- or Frauentor of the town fortifications.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Frauenburg_bei_Eisenach",
+        "revision": "217742728",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/ESA_HausHainstein_Bild8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/ESA_HausHainstein_Bild8.jpg/1280px-ESA_HausHainstein_Bild8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2037,
+      "height": 1358,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:ESA HausHainstein Bild8.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_HausHainstein_Bild8.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Haus von Osten gesehen - im Hintergrund der bewaldete Metilstein.",
+      "alt": {
+        "de": "Das Haus von Osten gesehen - im Hintergrund der bewaldete Metilstein, Frauenburg bei Eisenach",
+        "en": "The house seen from the east, with the wooded Metilstein in the background, Frauenburg bei Eisenach"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Eisenach",
+      "en": "Eisenach"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Frauenburg_bei_Eisenach",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1229976",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q1229976",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

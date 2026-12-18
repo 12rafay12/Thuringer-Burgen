@@ -1,0 +1,83 @@
+{
+  "slug": "rauchenberg-an-der-hainleite",
+  "osmId": null,
+  "wikidataId": "Q112040027",
+  "type": "burg",
+  "condition": "site",
+  "lat": 51.397833,
+  "lng": 10.731222,
+  "translations": {
+    "de": {
+      "name": "Rauchenberg an der Hainleite",
+      "description": "abgegangene Höhenburg bei Wernrode, einem Stadtteil von Bleicherode im Landkreis Nordhausen im Norden von Thüringen",
+      "summary": "Die Burgruine Rauchenberg an der Hainleite ist eine abgegangene Höhenburg bei Wernrode, einem Stadtteil von Bleicherode im Landkreis Nordhausen im Norden von Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Rauchenberg_an_der_Hainleite",
+        "revision": "228258211",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Rauchenberg an der Hainleite",
+      "description": "lost hilltop castle near Wernrode, a district of Bleicherode in the Nordhausen district in the north of Thuringia",
+      "summary": "The Burgruine Rauchenberg an der Hainleite is a lost hilltop castle near Wernrode, a district of Bleicherode in the Nordhausen district in the north of Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Rauchenberg_an_der_Hainleite",
+        "revision": "228258211",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Rauchenberg_an_der_Hainleite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Rauchenberg_an_der_Hainleite.jpg/1280px-Rauchenberg_an_der_Hainleite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 1017,
+      "thumbWidth": 1280,
+      "thumbHeight": 678,
+      "commonsTitle": "File:Rauchenberg an der Hainleite.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rauchenberg_an_der_Hainleite.jpg",
+      "author": "Ralf Moses",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Ralf_Moses&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Digitales Geländemodell Bild, Auflösung 0,5 m, 3D Ansicht, Rohdaten: © GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0, https://www.geoportal-th.de/de-de/Downloadbereiche/Download-Offene-Geodaten-Thüringen/Download-Höhendaten",
+      "alt": {
+        "de": "Ansicht von Rauchenberg an der Hainleite",
+        "en": "View of Rauchenberg an der Hainleite"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bleicherode",
+      "en": "Bleicherode"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Rauchenberg_an_der_Hainleite",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q112040027",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Rauchenberg_an_der_Hainleite"
+  },
+  "meta": {
+    "key": "Q112040027",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

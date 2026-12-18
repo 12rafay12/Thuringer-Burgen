@@ -1,0 +1,137 @@
+{
+  "slug": "burg-neuhaus-neuhaus-schierschnitz",
+  "osmId": "way/204533293",
+  "wikidataId": "Q1013285",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.314802,
+  "lng": 11.2438,
+  "translations": {
+    "de": {
+      "name": "Burg Neuhaus (Neuhaus-Schierschnitz)",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burg Neuhaus ist die Ruine einer Höhenburg auf 365 m ü. NN in Neuhaus-Schierschnitz in Thüringen. Sie war im 13. Jahrhundert Sitz des Adelsgeschlechts der Schaumberger.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Neuhaus_(Neuhaus-Schierschnitz)",
+        "revision": "264044688",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Neuhaus (Neuhaus-Schierschnitz)",
+      "description": "castle",
+      "summary": "Burg Neuhaus is the ruin of a hilltop castle at 365 m above sea level in Neuhaus-Schierschnitz in Thuringia. In the 13th century it was the seat of the noble family of the Schaumberger.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Neuhaus_(Neuhaus-Schierschnitz)",
+        "revision": "264044688",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Schlossberg-Neuhaus-Schierschnitz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Schlossberg-Neuhaus-Schierschnitz.jpg/1280px-Schlossberg-Neuhaus-Schierschnitz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3456,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schlossberg-Neuhaus-Schierschnitz.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossberg-Neuhaus-Schierschnitz.jpg",
+      "author": "Störfix",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:St%C3%B6rfix",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlossberg Neuhaus-Schierschnitz",
+      "alt": {
+        "de": "Schlossberg Neuhaus-Schierschnitz",
+        "en": "Schlossberg hill in Neuhaus-Schierschnitz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Neuhaus-Schierschnitz_Schlossberg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Neuhaus-Schierschnitz_Schlossberg.JPG/1280px-Neuhaus-Schierschnitz_Schlossberg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1609,
+      "height": 761,
+      "thumbWidth": 1280,
+      "thumbHeight": 605,
+      "commonsTitle": "File:Neuhaus-Schierschnitz Schlossberg.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neuhaus-Schierschnitz_Schlossberg.JPG",
+      "author": "Benreis",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Benreis",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Der Schlossberg mit Burg, Schloss und Kirche in Neuhaus-Schierschnitz",
+      "alt": {
+        "de": "Der Schlossberg mit Burg, Schloss und Kirche in Neuhaus-Schierschnitz",
+        "en": "The Schlossberg with castle, palace and church in Neuhaus-Schierschnitz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Burg_Neuhaus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Burg_Neuhaus.JPG/1280px-Burg_Neuhaus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1351,
+      "height": 926,
+      "thumbWidth": 1280,
+      "thumbHeight": 877,
+      "commonsTitle": "File:Burg Neuhaus.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Neuhaus.JPG",
+      "author": "Benreis",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Benreis",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Burg Neuhaus in Neuhaus-Schierschnitz",
+      "alt": {
+        "de": "Die Burg Neuhaus in Neuhaus-Schierschnitz",
+        "en": "Burg Neuhaus in Neuhaus-Schierschnitz"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Föritztal",
+      "en": "Föritztal"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Neuhaus_(Neuhaus-Schierschnitz)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1013285",
+    "osm": "https://www.openstreetmap.org/way/204533293",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Neuhaus_(Neuhaus-Schierschnitz)"
+  },
+  "meta": {
+    "key": "Q1013285",
+    "osmIds": [
+      "way/204533293"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": [
+      "way/269362120",
+      "way/269362215"
+    ]
+  }
+}

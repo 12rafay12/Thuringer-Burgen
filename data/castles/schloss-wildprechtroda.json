@@ -1,0 +1,217 @@
+{
+  "slug": "schloss-wildprechtroda",
+  "osmId": "way/1192612449",
+  "wikidataId": "Q18630570",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.800944,
+  "lng": 10.245918,
+  "translations": {
+    "de": {
+      "name": "Schloss Wildprechtroda",
+      "description": "Schloss in Wildprechtroda, Bad Salzungen",
+      "summary": "Das Schloss Wildprechtroda steht im Stadtteil Wildprechtroda der Stadt Bad Salzungen im Wartburgkreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Wildprechtroda",
+        "revision": "261540157",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Wildprechtroda",
+      "description": "palace in Wildprechtroda, Bad Salzungen",
+      "summary": "Schloss Wildprechtroda stands in the district of Wildprechtroda of the town of Bad Salzungen in the Wartburgkreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Wildprechtroda",
+        "revision": "261540157",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/WAK_WILDBRECHTRODA_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/WAK_WILDBRECHTRODA_6.jpg/1280px-WAK_WILDBRECHTRODA_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:WAK WILDBRECHTRODA 6.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_WILDBRECHTRODA_6.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wildprechtroda castle.",
+      "alt": {
+        "de": "Schloss Wildprechtroda",
+        "en": "Wildprechtroda castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/WAK_WILDBRECHTRODA_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/WAK_WILDBRECHTRODA_3.jpg/1280px-WAK_WILDBRECHTRODA_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:WAK WILDBRECHTRODA 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_WILDBRECHTRODA_3.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wildprechtroda castle.",
+      "alt": {
+        "de": "Das Schloss in Wildprechtroda",
+        "en": "Wildprechtroda castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/WAK_WILDBRECHTRODA_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/WAK_WILDBRECHTRODA_4.jpg/1280px-WAK_WILDBRECHTRODA_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:WAK WILDBRECHTRODA 4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_WILDBRECHTRODA_4.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle and church in Wildprechtroda.",
+      "alt": {
+        "de": "Schloss und Kirche in Wildprechtroda",
+        "en": "Castle and church in Wildprechtroda"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/WAK_WildprodaSchloss01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/WAK_WildprodaSchloss01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1280,
+      "height": 854,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:WAK WildprodaSchloss01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_WildprodaSchloss01.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Wildprechtroda",
+      "alt": {
+        "de": "Schloss Wildprechtroda",
+        "en": "Schloss Wildprechtroda"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/WAK_WILDBRECHTRODA_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/WAK_WILDBRECHTRODA_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1248,
+      "height": 829,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:WAK WILDBRECHTRODA 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_WILDBRECHTRODA_2.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wildprechtroda castle near Bad Salzungen.",
+      "alt": {
+        "de": "Wildprechtroda bei Bad Salzungen",
+        "en": "Wildprechtroda castle near Bad Salzungen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/WAK_WildprodaSchloss02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/WAK_WildprodaSchloss02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1248,
+      "height": 832,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK WildprodaSchloss02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_WildprodaSchloss02.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Wildprechtroda - Ansicht von Westen",
+      "alt": {
+        "de": "Schloss Wildprechtroda - Ansicht von Westen",
+        "en": "Schloss Wildprechtroda, view from the west"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/WAK_WildprodaSchloss07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/WAK_WildprodaSchloss07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1248,
+      "height": 832,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK WildprodaSchloss07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_WildprodaSchloss07.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Wildprechtroda - Ansicht von Süden",
+      "alt": {
+        "de": "Schloss Wildprechtroda - Ansicht von Süden",
+        "en": "Schloss Wildprechtroda, view from the south"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Thüringen",
+      "en": "Thuringia"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Wildprechtroda",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18630570",
+    "osm": "https://www.openstreetmap.org/way/1192612449",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Wildprechtroda"
+  },
+  "meta": {
+    "key": "Q18630570",
+    "osmIds": [
+      "way/1192612449"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

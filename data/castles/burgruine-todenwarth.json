@@ -1,0 +1,217 @@
+{
+  "slug": "burgruine-todenwarth",
+  "osmId": "relation/15655630",
+  "wikidataId": "Q2664488",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.721039,
+  "lng": 10.362078,
+  "translations": {
+    "de": {
+      "name": "Burgruine Todenwarth",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burgruine Todenwarth ist die Ruine einer spätmittelalterlichen Höhenburg auf 270 m ü. NN im Landkreis Schmalkalden-Meiningen. Sie befindet sich in Sichtweite einer Furtstelle der dem Werratal folgenden mittelalterlichen Heer- und Handelsstraße auf dem nördlichen Steilufer der Werra gegenüber der Ortschaft Wernshausen und gehört zum Gemeindegebiet von Fambach.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Todenwarth",
+        "revision": "260575772",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Todenwarth",
+      "description": "castle ruin in Germany",
+      "summary": "The Burgruine Todenwarth is the ruin of a Late Medieval hilltop castle at 270 m above sea level in the Schmalkalden-Meiningen district. It lies within sight of a ford on the medieval military and trade route following the Werra valley, on the northern steep bank of the Werra opposite the village of Wernshausen, and belongs to the municipal area of Fambach.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Todenwarth",
+        "revision": "260575772",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/SM_Todenwarth_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/SM_Todenwarth_11.jpg/1280px-SM_Todenwarth_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:SM Todenwarth 11.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SM_Todenwarth_11.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Ostseite der einstigen (Zoll-)Burg Todenwarth.",
+      "alt": {
+        "de": "Die Ostseite der einstigen (Zoll-)Burg Todenwarth",
+        "en": "The east side of the former toll castle of Todenwarth"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/SM_Todenwarth_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/SM_Todenwarth_02.jpg/1280px-SM_Todenwarth_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:SM Todenwarth 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SM_Todenwarth_02.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Impressionen vom Ortsteil Todenwarth der Gemeinde Fambach, Landkreis Schmalkalden-Meiningen. Das südliche Gebäude der einstigen (Zoll-)Burg Todenwarth. Im Mittelalter führte die Straße durch die Burg.",
+      "alt": {
+        "de": "Ansichten und Impressionen vom Ortsteil Todenwarth der Gemeinde Fambach, Landkreis Schmalkalden-Meiningen",
+        "en": "Views and impressions of the district of Todenwarth in the municipality of Fambach, Schmalkalden-Meiningen district"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/SM_Todenwarth_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/SM_Todenwarth_03.jpg/1280px-SM_Todenwarth_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:SM Todenwarth 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SM_Todenwarth_03.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Impressionen vom Ortsteil Todenwarth der Gemeinde Fambach, Landkreis Schmalkalden-Meiningen.",
+      "alt": {
+        "de": "Ansichten und Impressionen vom Ortsteil Todenwarth der Gemeinde Fambach, Landkreis Schmalkalden-Meiningen",
+        "en": "Views and impressions of the district of Todenwarth in the municipality of Fambach, Schmalkalden-Meiningen district"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/SM_Todenwarth_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/SM_Todenwarth_05.jpg/1280px-SM_Todenwarth_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:SM Todenwarth 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SM_Todenwarth_05.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Schloß der Wölfe von Todenwarth.",
+      "alt": {
+        "de": "Das Schloß der Wölfe von Todenwarth",
+        "en": "The Wolves' Palace of Todenwarth"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/SM_Todenwarth_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/SM_Todenwarth_07.jpg/1280px-SM_Todenwarth_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:SM Todenwarth 07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SM_Todenwarth_07.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Ostseite der einstigen (Zoll-)Burg Todenwarth.",
+      "alt": {
+        "de": "Die Ostseite der einstigen (Zoll-)Burg Todenwarth",
+        "en": "The east side of the former toll castle of Todenwarth"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/SM_Todenwarth_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/SM_Todenwarth_09.jpg/1280px-SM_Todenwarth_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:SM Todenwarth 09.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SM_Todenwarth_09.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Pforte zum Schloß der Wölfe von Todenwarth.",
+      "alt": {
+        "de": "Pforte zum Schloß der Wölfe von Todenwarth",
+        "en": "Gate to the Wolves' Palace of Todenwarth"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/SM_Todenwarth_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/SM_Todenwarth_12.jpg/1280px-SM_Todenwarth_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:SM Todenwarth 12.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SM_Todenwarth_12.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Denkmalplakette.",
+      "alt": {
+        "de": "Denkmalplakette, Burgruine Todenwarth",
+        "en": "Heritage plaque, Todenwarth"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Fambach",
+      "en": "Fambach"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Todenwarth",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2664488",
+    "osm": "https://www.openstreetmap.org/relation/15655630",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Todenwarth"
+  },
+  "meta": {
+    "key": "Q2664488",
+    "osmIds": [
+      "relation/15655630"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

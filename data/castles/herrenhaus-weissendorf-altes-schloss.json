@@ -1,0 +1,72 @@
+{
+  "slug": "herrenhaus-weissendorf-altes-schloss",
+  "osmId": "way/359804902",
+  "wikidataId": null,
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.675596,
+  "lng": 11.997308,
+  "translations": {
+    "de": {
+      "name": "Herrenhaus Weißendorf (Altes Schloss)",
+      "description": "Schloss in Weißendorf, Thüringen",
+      "summary": "Das Herrenhaus Weißendorf, auch Altes Schloss genannt, steht in Weißendorf im Landkreis Greiz. Es gehörte zum bedeutenden Rittergut der Herren von Dobeneck, die es seit 1495 besaßen. Um 1600 ging das Gut an die Familie von Kauffung und 1643 an die Herren von Zehmen. 1753 verkaufte es Hans Bastian III. von Zehmen an Graf Heinrich XI. Reuß älterer Linie. Später kam es an einen Herrn von Brandenstein, und 1870 erwarb es Hans Friedrich von Zehmen. Seine Witwe verkaufte das Rittergut 1897 an den Pächter. Mit dem Gut war die Gerichtsbarkeit über acht Höfe in Triebes sowie über Weißendorf und Teile von Niederböhmersdorf verbunden. Im früheren Herrenhaus ist heute der Kindergarten des Ortes.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Weißendorf.",
+        "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fendorf",
+        "references": [
+          "https://de.wikipedia.org/wiki/Wei%C3%9Fendorf"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Herrenhaus Weißendorf (Altes Schloss)",
+      "description": "Palace in Weißendorf, Thuringia",
+      "summary": "The Weißendorf manor house, also called the Altes Schloss (Old Palace), stands in Weißendorf in the Greiz district. It belonged to the important manorial estate of the Lords of Dobeneck, who owned it from 1495. Around 1600 the estate passed to the von Kauffung family and in 1643 to the Lords of Zehmen. In 1753 Hans Bastian III von Zehmen sold it to Count Heinrich XI Reuss of the elder line. Later it went to a Mr von Brandenstein, and in 1870 Hans Friedrich von Zehmen bought it. His widow sold the estate to the tenant in 1897. The estate carried jurisdiction over eight farms in Triebes and over Weißendorf and parts of Niederböhmersdorf. The former manor house now holds the village kindergarten.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Weißendorf.",
+        "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fendorf",
+        "references": [
+          "https://de.wikipedia.org/wiki/Wei%C3%9Fendorf"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Weißendorf",
+      "en": "Weißendorf"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "kindergarten",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/way/359804902",
+    "commons": null
+  },
+  "meta": {
+    "key": "way/359804902",
+    "osmIds": [
+      "way/359804902"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

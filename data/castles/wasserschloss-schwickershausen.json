@@ -1,0 +1,89 @@
+{
+  "slug": "wasserschloss-schwickershausen",
+  "osmId": "node/10113718619",
+  "wikidataId": "Q137040184",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.4558,
+  "lng": 10.370837,
+  "translations": {
+    "de": {
+      "name": "Wasserschloss Schwickershausen",
+      "description": "Wasserburg in Grabfeld, Thüringen",
+      "summary": "Das Wasserschloss Schwickershausen gehörte zum Rittergut im Dorf Schwickershausen in der Gemeinde Grabfeld. Das Schloss wurde im Bauernkrieg 1525 zerstört und ab 1540 in den Formen der Renaissance neu erbaut. Es war durch einen ausgemauerten Graben geschützt.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Schwickershausen (Grabfeld).",
+        "url": "https://de.wikipedia.org/wiki/Schwickershausen_(Grabfeld)",
+        "references": [
+          "https://de.wikipedia.org/wiki/Schwickershausen_(Grabfeld)"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Water castle Schwickershausen",
+      "description": "Moated castle in Grabfeld, Thuringia",
+      "summary": "The moated palace Schwickershausen belonged to the manor estate in the village of Schwickershausen in the municipality of Grabfeld. The palace was destroyed in the Peasants' War of 1525 and rebuilt in Renaissance forms from 1540. It was protected by a walled moat.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Schwickershausen (Grabfeld).",
+        "url": "https://de.wikipedia.org/wiki/Schwickershausen_(Grabfeld)",
+        "references": [
+          "https://de.wikipedia.org/wiki/Schwickershausen_(Grabfeld)"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Schwickershausen_Wasserburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Schwickershausen_Wasserburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1199,
+      "height": 952,
+      "thumbWidth": 1280,
+      "thumbHeight": 1016,
+      "commonsTitle": "File:Schwickershausen Wasserburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schwickershausen_Wasserburg.jpg",
+      "author": "Winfried Gänßler ©WinG",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Winfried_Gaenssler",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wasserburg in Schwickershausen",
+      "alt": {
+        "de": "Wasserburg in Schwickershausen",
+        "en": "Moated castle in Schwickershausen"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Grabfeld",
+      "en": "Grabfeld"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": "https://schlossfest-schwickershausen.jimdofree.com",
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q137040184",
+    "osm": "https://www.openstreetmap.org/node/10113718619",
+    "commons": null
+  },
+  "meta": {
+    "key": "Q137040184",
+    "osmIds": [
+      "node/10113718619"
+    ],
+    "mergeBasis": "name+distance",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

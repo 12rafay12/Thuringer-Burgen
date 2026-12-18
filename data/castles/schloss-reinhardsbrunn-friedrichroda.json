@@ -1,0 +1,224 @@
+{
+  "slug": "schloss-reinhardsbrunn-friedrichroda",
+  "osmId": "way/1588187233",
+  "wikidataId": "Q28777287",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.865725,
+  "lng": 10.557452,
+  "translations": {
+    "de": {
+      "name": "Schloss Reinhardsbrunn",
+      "description": "Schloss in Friedrichroda, Thüringen",
+      "summary": "Reinhardsbrunn ist ein Stadtteil der thüringischen Kleinstadt Friedrichroda im Landkreis Gotha. In Reinhardsbrunn befand sich das Hauskloster der Landgrafen von Thüringen. Auf dessen Ruine wurde 1827 das Schloss Reinhardsbrunn errichtet.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Reinhardsbrunn",
+        "revision": "271423967",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Reinhardsbrunn Castle",
+      "description": "castle in Friedrichroda, Germany",
+      "summary": "Reinhardsbrunn is a district of the Thuringian small town of Friedrichroda in the Gotha district. Reinhardsbrunn was the site of the house monastery of the landgraves of Thuringia. On its ruins, Schloss Reinhardsbrunn was built in 1827.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Reinhardsbrunn",
+        "revision": "271423967",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Reinhardsbrunn_Schloss_Winter.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Reinhardsbrunn_Schloss_Winter.JPG/1280px-Reinhardsbrunn_Schloss_Winter.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 1944,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Reinhardsbrunn Schloss Winter.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinhardsbrunn_Schloss_Winter.JPG",
+      "author": "Schatti2408 at German Wikipedia",
+      "authorUrl": "https://en.wikipedia.org/wiki/de:User:Schatti2408",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Schloss von Reinhardsbrunn im Winter",
+      "alt": {
+        "de": "Das Schloss von Reinhardsbrunn im Winter",
+        "en": "Reinhardsbrunn palace in winter"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Reinhardsbrunn_Schloss_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Reinhardsbrunn_Schloss_01.jpg/1280px-Reinhardsbrunn_Schloss_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5297,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 661,
+      "commonsTitle": "File:Reinhardsbrunn Schloss 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinhardsbrunn_Schloss_01.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Reinhardsbrunn von Norden 2020",
+      "alt": {
+        "de": "Schloss Reinhardsbrunn von Norden 2020",
+        "en": "Schloss Reinhardsbrunn from the north, 2020"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Reinhardsbrunn_Schloss_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Reinhardsbrunn_Schloss_04.jpg/1280px-Reinhardsbrunn_Schloss_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5047,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 694,
+      "commonsTitle": "File:Reinhardsbrunn Schloss 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinhardsbrunn_Schloss_04.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Reinhardsbrunn, Jagdschloss des Herzogtums Sachsen-Coburg und Gotha",
+      "alt": {
+        "de": "Schloss Reinhardsbrunn, Jagdschloss des Herzogtums Sachsen-Coburg und Gotha",
+        "en": "Schloss Reinhardsbrunn, hunting lodge of the Duchy of Saxe-Coburg and Gotha"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Lange_SachsenTh%C3%BCringenAnhalt_Heft33_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Lange_SachsenTh%C3%BCringenAnhalt_Heft33_1.jpg/1280px-Lange_SachsenTh%C3%BCringenAnhalt_Heft33_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4388,
+      "height": 3428,
+      "thumbWidth": 1280,
+      "thumbHeight": 1000,
+      "commonsTitle": "File:Lange SachsenThüringenAnhalt Heft33 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lange_SachsenTh%C3%BCringenAnhalt_Heft33_1.jpg",
+      "author": "Ludwig Rohbock / Georg Heisinger",
+      "authorUrl": "https://www.wikidata.org/wiki/Q1159677",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Bildbeschreibung: Schloss Reinhardsbrunn",
+      "alt": {
+        "de": "Bildbeschreibung: Schloss Reinhardsbrunn",
+        "en": "Schloss Reinhardsbrunn"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Hertengalerij_in_Schloss_Reinhardsbrunn%2C_Friedrichroda%2C_Duitsland_Hirschgallerie_%28titel_op_object%29_Schloss_Reinhardsbrunn_%28serietitel_op_object%29_Allemagne_%28serietitel_op_object%29%2C_RP-F-F13873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Hertengalerij_in_Schloss_Reinhardsbrunn%2C_Friedrichroda%2C_Duitsland_Hirschgallerie_%28titel_op_object%29_Schloss_Reinhardsbrunn_%28serietitel_op_object%29_Allemagne_%28serietitel_op_object%29%2C_RP-F-F13873.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4376,
+      "height": 2224,
+      "thumbWidth": 1280,
+      "thumbHeight": 651,
+      "commonsTitle": "File:Hertengalerij in Schloss Reinhardsbrunn, Friedrichroda, Duitsland Hirschgallerie (titel op object) Schloss Reinhardsbrunn (serietitel op object) Allemagne (serietitel op object), RP-F-F13873.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hertengalerij_in_Schloss_Reinhardsbrunn,_Friedrichroda,_Duitsland_Hirschgallerie_(titel_op_object)_Schloss_Reinhardsbrunn_(serietitel_op_object)_Allemagne_(serietitel_op_object),_RP-F-F13873.jpg",
+      "author": "Rijksmuseum",
+      "authorUrl": null,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Identificatie Titel(s): Hertengalerij in Schloss Reinhardsbrunn, Friedrichroda, Duitsland. Hirschgallerie (titel op object). Schloss Reinhardsbrunn (serietitel op object). Allemagne (serietitel op object). Objecttype: stereofoto Objectnummer: RP-F-F13873 Opschriften / Merken: nummer, verso, gedrukt: ‘No 4560.’opschrift, verso, handgeschreven: ‘Henny 17.’ Vervaardiging Vervaardiger: fotograaf: anoniem, uitgever: Adolphe Braun et Cie (vermeld op object) Plaats vervaardiging: fotograaf: Friedrichrodauitgever: Dornach Datering: 1860 - 1866 Materiaal: karton fotopapier Techniek: albuminedruk Afmetingen: secundaire drager: h 85 mm × b 175 mm Onderwerp Wat: hunting trophiescorridor Waar: Schloss Reinhardsbrunn Verwerving en rechten Verwerving: overdracht van beheer 1994 Copyright: Publiek domein",
+      "alt": {
+        "de": "Hirschgalerie in Schloss Reinhardsbrunn, Friedrichroda, Deutschland",
+        "en": "Deer gallery in Schloss Reinhardsbrunn, Friedrichroda, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/20040930430MDR_Reinhardsbrunn_%28Friedrichroda%29_Schlo%C3%9F_von_S%C3%BCd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/20040930430MDR_Reinhardsbrunn_%28Friedrichroda%29_Schlo%C3%9F_von_S%C3%BCd.jpg/1280px-20040930430MDR_Reinhardsbrunn_%28Friedrichroda%29_Schlo%C3%9F_von_S%C3%BCd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4234,
+      "height": 1980,
+      "thumbWidth": 1280,
+      "thumbHeight": 599,
+      "commonsTitle": "File:20040930430MDR Reinhardsbrunn (Friedrichroda) Schloß von Süd.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20040930430MDR_Reinhardsbrunn_(Friedrichroda)_Schlo%C3%9F_von_S%C3%BCd.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "30.09.2004 99894 Reinhardsbrunn (Friedrichroda): Auf dem Gelände eines ehemaligen Benediktinerklosters befindet sich die Schloßanlage Reinhardsbrunn. Unter Herzog Ernst I. von Coburg und Gotha entstand 1826/1827 ein Lustschloss im Stil Neugotik. Baurat Gustav Eberhard (1805-1880) aus Gotha und Carl Alexander Heideloff aus Nürnberg waren die Verantwortlichen für die Bauausführung. Sicht von Süden zum links Schloß (GMP: 50.866408,10.557473). Rechts der Blick in den Hof mit der Ecke Hirschgalerie (GMP: 50.866480,10.557880) / Langer Bau. [DSCN5421+5422.JPG]20040930430MDR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Reinhardsbrunn",
+        "en": "Picture of Reinhardsbrunn Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Lange_SachsenTh%C3%BCringenAnhalt_Heft47_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lange_SachsenTh%C3%BCringenAnhalt_Heft47_2.jpg/1280px-Lange_SachsenTh%C3%BCringenAnhalt_Heft47_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4125,
+      "height": 3142,
+      "thumbWidth": 1280,
+      "thumbHeight": 975,
+      "commonsTitle": "File:Lange SachsenThüringenAnhalt Heft47 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lange_SachsenTh%C3%BCringenAnhalt_Heft47_2.jpg",
+      "author": "Ludwig Rohbock / Joseph Maximilian Kolb",
+      "authorUrl": "https://www.wikidata.org/wiki/Q1159677",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Bildbeschreibung: Schloss Reinhardsbrunn",
+      "alt": {
+        "de": "Bildbeschreibung: Schloss Reinhardsbrunn",
+        "en": "Schloss Reinhardsbrunn"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Friedrichroda",
+      "en": "Friedrichroda"
+    },
+    "heritage": [
+      {
+        "de": "Baudenkmal",
+        "en": "architectural heritage monument"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Reinhardsbrunn",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q28777287",
+    "osm": "https://www.openstreetmap.org/way/1588187233",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Reinhardsbrunn"
+  },
+  "meta": {
+    "key": "Q28777287",
+    "osmIds": [
+      "way/1588187233"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": [
+      "way/288605428"
+    ]
+  }
+}

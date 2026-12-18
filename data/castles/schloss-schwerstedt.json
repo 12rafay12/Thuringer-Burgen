@@ -1,0 +1,68 @@
+{
+  "slug": "schloss-schwerstedt",
+  "osmId": "way/772514421",
+  "wikidataId": null,
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.072952,
+  "lng": 11.289698,
+  "translations": {
+    "de": {
+      "name": "Schloss Schwerstedt",
+      "description": "Schloss in Am Ettersberg, Thüringen",
+      "summary": "Das Schloss Schwerstedt gehörte zum Rittergut Schwerstedt am Nordhang des Ettersberges. Der Ort wird vor 802 in einem Güterverzeichnis der Reichsabtei Hersfeld erstmals erwähnt. Die Herren von Schwerstedt, 1247 und 1302 genannt, waren vielleicht die Verwalter einer Wasserburg im Bereich des späteren Rittergutes. Einige stabile Gebäude und Mauern gehen wohl noch auf diese Veste zurück. Das Rittergut war früher das größte im heutigen Landkreis Weimarer Land. 1884 gehörten ihm mit Schloss und Park 336 Hektar. Zum Gut gehörten eine Brauerei und später eine Brennerei.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Schwerstedt (Am Ettersberg); Am Ettersberg: Schwerstedt.",
+        "url": "https://de.wikipedia.org/wiki/Schwerstedt_(Am_Ettersberg)",
+        "references": [
+          "https://de.wikipedia.org/wiki/Schwerstedt_(Am_Ettersberg)",
+          "https://am-ettersberg.de/orte/schwerstedt"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Schloss Schwerstedt",
+      "description": "Palace in Am Ettersberg, Thuringia",
+      "summary": "Schloss Schwerstedt belonged to the Schwerstedt manor estate on the northern slope of the Ettersberg. The village is first mentioned before 802 in a property register of the imperial abbey of Hersfeld. The Lords of Schwerstedt, named in 1247 and 1302, may have been the stewards of a moated castle in the area of the later manor. Some solid buildings and walls probably still go back to that stronghold. The manor was formerly the largest in what is now the Weimarer Land district. In 1884 it covered 336 hectares including the palace and park. The estate had a brewery and later a distillery.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Schwerstedt (Am Ettersberg); Am Ettersberg: Schwerstedt.",
+        "url": "https://de.wikipedia.org/wiki/Schwerstedt_(Am_Ettersberg)",
+        "references": [
+          "https://de.wikipedia.org/wiki/Schwerstedt_(Am_Ettersberg)",
+          "https://am-ettersberg.de/orte/schwerstedt"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Am Ettersberg",
+      "en": "Am Ettersberg"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/way/772514421",
+    "commons": null
+  },
+  "meta": {
+    "key": "way/772514421",
+    "osmIds": [
+      "way/772514421"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

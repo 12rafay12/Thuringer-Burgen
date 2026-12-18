@@ -1,0 +1,83 @@
+{
+  "slug": "westliche-allzunah",
+  "osmId": null,
+  "wikidataId": "Q19311575",
+  "type": "burg",
+  "condition": "site",
+  "lat": 51.558263,
+  "lng": 10.876705,
+  "translations": {
+    "de": {
+      "name": "Westliche Allzunah",
+      "description": "nicht erhaltene Burg nördlich von Herrmannsacker im Landkreis Nordhausen in Thüringen",
+      "summary": "Die Burg Westliche Allzunah befindet sich nördlich von Herrmannsacker im Landkreis Nordhausen in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Westliche_Allzunah",
+        "revision": "229362803",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Westliche Allzunah",
+      "description": "castle ruin in Landkreis Nordhausen, Germany",
+      "summary": "Burg Westliche Allzunah is located north of Herrmannsacker in the Nordhausen district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Westliche_Allzunah",
+        "revision": "229362803",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Westl._Allzunah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Westl._Allzunah.jpg/1280px-Westl._Allzunah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Westl. Allzunah.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Westl._Allzunah.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgstall der Westlichen Allzunah",
+      "alt": {
+        "de": "Burgstall der Westlichen Allzunah",
+        "en": "Castle site of the Western Allzunah"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Landkreis Nordhausen",
+      "en": "Nordhausen"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Westliche_Allzunah",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q19311575",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Westliche_Allzunah"
+  },
+  "meta": {
+    "key": "Q19311575",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

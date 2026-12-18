@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-rusteberg",
+  "osmId": "way/203974841",
+  "wikidataId": "Q14540275",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.385363,
+  "lng": 10.008463,
+  "translations": {
+    "de": {
+      "name": "Schloss Rusteberg",
+      "description": "Schloss in Marth, Landkreis Eichsfeld, Thüringen",
+      "summary": "Das Schloss Rusteberg gehört zur Gemeinde Marth im Landkreis Eichsfeld in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Rusteberg",
+        "revision": "257719799",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Rusteberg",
+      "description": "palace in Marth, Eichsfeld district, Thuringia",
+      "summary": "Schloss Rusteberg belongs to the municipality of Marth in the Eichsfeld district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Rusteberg",
+        "revision": "257719799",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Schloss_Rusteberg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Schloss_Rusteberg_01.jpg/1280px-Schloss_Rusteberg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3053,
+      "height": 2242,
+      "thumbWidth": 1280,
+      "thumbHeight": 940,
+      "commonsTitle": "File:Schloss Rusteberg 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Rusteberg_01.jpg",
+      "author": "79.214er",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:79.214er",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Rusteberg (Eichsfeld)",
+      "alt": {
+        "de": "Schloss Rusteberg (Eichsfeld)",
+        "en": "Schloss Rusteberg (Eichsfeld)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Schloss_Rusteberg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Schloss_Rusteberg_02.jpg/1280px-Schloss_Rusteberg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 2432,
+      "thumbWidth": 1280,
+      "thumbHeight": 721,
+      "commonsTitle": "File:Schloss Rusteberg 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Rusteberg_02.jpg",
+      "author": "Jan Stubenitzky ( Dehio )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Dehio",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Rusteberg im Eichsfeld von Osten",
+      "alt": {
+        "de": "Schloss Rusteberg im Eichsfeld von Osten",
+        "en": "Schloss Rusteberg in the Eichsfeld from the east"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Haupteingang_SchlossRusteberg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Haupteingang_SchlossRusteberg.JPG/1280px-Haupteingang_SchlossRusteberg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Haupteingang SchlossRusteberg.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haupteingang_SchlossRusteberg.JPG",
+      "author": "79.214er",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:79.214er",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Haupteingang zum Schloss Rusteberg (z.Z. Baustelle)",
+      "alt": {
+        "de": "Haupteingang zum Schloss Rusteberg (z.Z",
+        "en": "Main entrance to Schloss Rusteberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/P460781_Marth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/P460781_Marth.jpg/1280px-P460781_Marth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:P460781 Marth.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P460781_Marth.jpg",
+      "author": "Marthinius",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Marthinius&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick zum Schloss Rusteberg",
+      "alt": {
+        "de": "Blick zum Schloss Rusteberg",
+        "en": "View of Schloss Rusteberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Wanderung_zum_Rusteberg_%2843%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Wanderung_zum_Rusteberg_%2843%29.jpg/1280px-Wanderung_zum_Rusteberg_%2843%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4248,
+      "height": 3142,
+      "thumbWidth": 1280,
+      "thumbHeight": 947,
+      "commonsTitle": "File:Wanderung zum Rusteberg (43).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wanderung_zum_Rusteberg_(43).jpg",
+      "author": "AnDerLinde",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:AnDerLinde&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick zur ehemaligen Schlossanlage auf dem Rusteberg",
+      "alt": {
+        "de": "Blick zur ehemaligen Schlossanlage auf dem Rusteberg",
+        "en": "View of the former palace complex on the Rusteberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Fachklinik_zu_Marth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Fachklinik_zu_Marth.jpg/1280px-Fachklinik_zu_Marth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2657,
+      "height": 1695,
+      "thumbWidth": 1280,
+      "thumbHeight": 817,
+      "commonsTitle": "File:Fachklinik zu Marth.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fachklinik_zu_Marth.jpg",
+      "author": "Barbara Arand",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Nadar13a",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The former office building \"Schloss\" Rusteberg at the foot of the mountain was built in 1749/1750 from sandstone from the demolition of the castle. Today it is used as a specialist clinic.",
+      "alt": {
+        "de": "Das ehemalige Amtshaus \"Schloss\" Rusteberg am Fuße des Berges entstand in den Jahren 1749/1750 aus Sandsteinen des",
+        "en": "The former office building \"Schloss\" Rusteberg at the foot of the mountain was built in 1749/1750 from sandstone from"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ehemaliges_Amtshaus_%28%E2%80%9ESchloss%E2%80%9C%29_Rusteberg_%28Marth%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Ehemaliges_Amtshaus_%28%E2%80%9ESchloss%E2%80%9C%29_Rusteberg_%28Marth%29.jpg/1280px-Ehemaliges_Amtshaus_%28%E2%80%9ESchloss%E2%80%9C%29_Rusteberg_%28Marth%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2524,
+      "height": 1736,
+      "thumbWidth": 1280,
+      "thumbHeight": 880,
+      "commonsTitle": "File:Ehemaliges Amtshaus („Schloss“) Rusteberg (Marth).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ehemaliges_Amtshaus_(%E2%80%9ESchloss%E2%80%9C)_Rusteberg_(Marth).jpg",
+      "author": "Barbara Arand",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Nadar13a",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The former office building \"Schloss\" Rusteberg at the foot of the mountain was built in 1749/1750 from sandstone from the demolition of the castle. Today it is used as a specialist clinic.",
+      "alt": {
+        "de": "Das ehemalige Amtshaus \"Schloss\" Rusteberg am Fuße des Berges entstand in den Jahren 1749/1750 aus Sandsteinen des",
+        "en": "The former office building \"Schloss\" Rusteberg at the foot of the mountain was built in 1749/1750 from sandstone from"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Marth",
+      "en": "Marth"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Rusteberg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q14540275",
+    "osm": "https://www.openstreetmap.org/way/203974841",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Rusteberg"
+  },
+  "meta": {
+    "key": "Q14540275",
+    "osmIds": [
+      "way/203974841"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

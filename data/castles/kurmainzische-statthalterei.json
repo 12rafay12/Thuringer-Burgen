@@ -1,0 +1,222 @@
+{
+  "slug": "kurmainzische-statthalterei",
+  "osmId": "way/1445740194",
+  "wikidataId": "Q1408145",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.974463,
+  "lng": 11.029329,
+  "translations": {
+    "de": {
+      "name": "Kurmainzische Statthalterei",
+      "description": "barocke, dreigeschossige Vierflügelanlage um einen Innenhof in Erfurt",
+      "summary": "Die Kurmainzische Statthalterei ist eine barocke, dreigeschossige Vierflügelanlage um einen Innenhof aus dem 16. bis 18. Jahrhundert. Sie liegt an der Ecke Regierungs- und Meister-Eckehart-Straße im Zentrum von Erfurt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Kurmainzische_Statthalterei",
+        "revision": "253877228",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Kurmainzische Statthalterei",
+      "description": "château in Erfurt, Germany",
+      "summary": "The Kurmainzische Statthalterei is a Baroque, three-storey four-wing complex around an inner courtyard from the 16th to 18th centuries. It lies at the corner of Regierungsstraße and Meister-Eckehart-Straße in the centre of Erfurt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Kurmainzische_Statthalterei",
+        "revision": "253877228",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Erfurt%2C_Kurmainzische_Statthalterei_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Erfurt%2C_Kurmainzische_Statthalterei_2.jpg/1280px-Erfurt%2C_Kurmainzische_Statthalterei_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6000,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Erfurt, Kurmainzische Statthalterei 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erfurt,_Kurmainzische_Statthalterei_2.jpg",
+      "author": "Heiko Fischer",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:DerMaxdorfer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt, Kurmainzische Statthalterei",
+      "alt": {
+        "de": "Erfurt, Kurmainzische Statthalterei",
+        "en": "Erfurt, Electoral Mainz governor's residence, Kurmainzische Statthalterei"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Erfurt_Kurmainzische_Statthalterei_291.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Erfurt_Kurmainzische_Statthalterei_291.jpg/1280px-Erfurt_Kurmainzische_Statthalterei_291.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7728,
+      "height": 5152,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Erfurt Kurmainzische Statthalterei 291.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erfurt_Kurmainzische_Statthalterei_291.jpg",
+      "author": "GFreihalter",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GFreihalter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ehemalige Kurmainzische Statthalterei, heute Thüringer Staatskanzlei, in der Regierungsstraße 73 in der Altstadt in Erfurt (Thüringen/Deutschland)",
+      "alt": {
+        "de": "Ehemalige Kurmainzische Statthalterei, heute Thüringer Staatskanzlei, in der Regierungsstraße 73 in der Altstadt in",
+        "en": "Former Electoral Mainz governor's residence, now the Thuringian State Chancellery, at Regierungsstraße 73 in the old town, Kurmainzische Statthalterei"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Erfurt_Kurmainzische_Statthalterei_293.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Erfurt_Kurmainzische_Statthalterei_293.jpg/1280px-Erfurt_Kurmainzische_Statthalterei_293.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7728,
+      "height": 5152,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Erfurt Kurmainzische Statthalterei 293.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erfurt_Kurmainzische_Statthalterei_293.jpg",
+      "author": "GFreihalter",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GFreihalter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ehemalige Kurmainzische Statthalterei, heute Thüringer Staatskanzlei, in der Regierungsstraße 73 in der Altstadt in Erfurt (Thüringen/Deutschland)",
+      "alt": {
+        "de": "Ehemalige Kurmainzische Statthalterei, heute Thüringer Staatskanzlei, in der Regierungsstraße 73 in der Altstadt in",
+        "en": "Former Electoral Mainz governor's residence, now the Thuringian State Chancellery, at Regierungsstraße 73 in the old town, Kurmainzische Statthalterei"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Erfurt_Kurmainzische_Statthalterei_292.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Erfurt_Kurmainzische_Statthalterei_292.jpg/1280px-Erfurt_Kurmainzische_Statthalterei_292.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7728,
+      "height": 5152,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Erfurt Kurmainzische Statthalterei 292.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erfurt_Kurmainzische_Statthalterei_292.jpg",
+      "author": "GFreihalter",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GFreihalter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ehemalige Kurmainzische Statthalterei, heute Thüringer Staatskanzlei, in der Regierungsstraße 73 in der Altstadt in Erfurt (Thüringen/Deutschland)",
+      "alt": {
+        "de": "Ehemalige Kurmainzische Statthalterei, heute Thüringer Staatskanzlei, in der Regierungsstraße 73 in der Altstadt in",
+        "en": "Former Electoral Mainz governor's residence, now the Thuringian State Chancellery, at Regierungsstraße 73 in the old town, Kurmainzische Statthalterei"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Erfurt_Kurmainzische_Statthalterei_294.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Erfurt_Kurmainzische_Statthalterei_294.jpg/1280px-Erfurt_Kurmainzische_Statthalterei_294.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7728,
+      "height": 5152,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Erfurt Kurmainzische Statthalterei 294.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erfurt_Kurmainzische_Statthalterei_294.jpg",
+      "author": "GFreihalter",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GFreihalter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ehemalige Kurmainzische Statthalterei, heute Thüringer Staatskanzlei, in der Regierungsstraße 73 in der Altstadt in Erfurt (Thüringen/Deutschland)",
+      "alt": {
+        "de": "Ehemalige Kurmainzische Statthalterei, heute Thüringer Staatskanzlei, in der Regierungsstraße 73 in der Altstadt in",
+        "en": "Former Electoral Mainz governor's residence, now the Thuringian State Chancellery, at Regierungsstraße 73 in the old town, Kurmainzische Statthalterei"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Erfurt_Kurmainzische_Statthalterei_295.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Erfurt_Kurmainzische_Statthalterei_295.jpg/1280px-Erfurt_Kurmainzische_Statthalterei_295.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7728,
+      "height": 5152,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Erfurt Kurmainzische Statthalterei 295.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erfurt_Kurmainzische_Statthalterei_295.jpg",
+      "author": "GFreihalter",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GFreihalter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ehemalige Kurmainzische Statthalterei, heute Thüringer Staatskanzlei, in der Regierungsstraße 73 in der Altstadt in Erfurt (Thüringen/Deutschland)",
+      "alt": {
+        "de": "Ehemalige Kurmainzische Statthalterei, heute Thüringer Staatskanzlei, in der Regierungsstraße 73 in der Altstadt in",
+        "en": "Former Electoral Mainz governor's residence, now the Thuringian State Chancellery, at Regierungsstraße 73 in the old town, Kurmainzische Statthalterei"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Erfurt%2C_Kurmainzische_Statthalterei_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Erfurt%2C_Kurmainzische_Statthalterei_3.jpg/1280px-Erfurt%2C_Kurmainzische_Statthalterei_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6000,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Erfurt, Kurmainzische Statthalterei 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erfurt,_Kurmainzische_Statthalterei_3.jpg",
+      "author": "Heiko Fischer",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:DerMaxdorfer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt, Kurmainzische Statthalterei",
+      "alt": {
+        "de": "Erfurt, Kurmainzische Statthalterei",
+        "en": "Erfurt, Electoral Mainz governor's residence, Kurmainzische Statthalterei"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Erfurt",
+      "en": "Erfurt"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Kurmainzische_Statthalterei",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1408145",
+    "osm": "https://www.openstreetmap.org/way/1445740194",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Kurmainzische_Statthalterei_Erfurt"
+  },
+  "meta": {
+    "key": "Q1408145",
+    "osmIds": [
+      "way/1445740194"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

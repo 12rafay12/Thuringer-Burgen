@@ -1,0 +1,60 @@
+{
+  "slug": "burg-braunsdorf",
+  "osmId": null,
+  "wikidataId": "Q15790329",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.7359,
+  "lng": 11.9158,
+  "translations": {
+    "de": {
+      "name": "Burg Braunsdorf",
+      "description": "Burg in Deutschland",
+      "summary": "Die Burg Braunsdorf ist eine abgegangene Wasserburg in Braunsdorf und befand sich im Teich des ehemaligen Gutes im Landkreis Greiz in Thüringen. Der Teich befindet sich am Ostende des Dorfes.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Braunsdorf",
+        "revision": "216561133",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Braunsdorf",
+      "description": "castle in Germany",
+      "summary": "Burg Braunsdorf is a lost moated castle in Braunsdorf, which stood in the pond of the former estate in the Greiz district in Thuringia. The pond lies at the eastern end of the village.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Braunsdorf",
+        "revision": "216561133",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Auma-Weidatal",
+      "en": "Auma-Weidatal"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Braunsdorf",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15790329",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q15790329",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

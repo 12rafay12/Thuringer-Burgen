@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-kannawurf",
+  "osmId": "way/1085770849",
+  "wikidataId": "Q31888643",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.27045,
+  "lng": 11.136872,
+  "translations": {
+    "de": {
+      "name": "Schloss Kannawurf",
+      "description": "Schloss in Deutschland",
+      "summary": "Schloss Kannawurf ist ein Renaissance-Schloss in Kannawurf, Landkreis Sömmerda, Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Kannawurf",
+        "revision": "258421191",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Kannawurf",
+      "description": "château in Kannawurf, Germany",
+      "summary": "Schloss Kannawurf is a Renaissance palace in Kannawurf, Sömmerda district, Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Kannawurf",
+        "revision": "258421191",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Schloss_Kannawurf.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Schloss_Kannawurf.JPG/1280px-Schloss_Kannawurf.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Kannawurf.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Kannawurf.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Westansicht des Renaissance-Schlosses in Kannawurf (Thüringen).",
+      "alt": {
+        "de": "Westansicht des Renaissance-Schlosses in Kannawurf (Thüringen)",
+        "en": "West view of the Renaissance palace in Kannawurf (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Kannawurf_Schloss_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Kannawurf_Schloss_06.jpg/1280px-Kannawurf_Schloss_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5232,
+      "height": 1048,
+      "thumbWidth": 1280,
+      "thumbHeight": 256,
+      "commonsTitle": "File:Kannawurf Schloss 06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kannawurf_Schloss_06.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "»Gefertigt von Gebr. Kühn in Gräfenroda 1853« Schriftzug von den Gebrüdern Kühn (Gräfenroda 1853) am Turmuhrwerk von Renaissance-Schloss Kannawurf (Fotomontage)",
+      "alt": {
+        "de": "Bild von Schloss Kannawurf",
+        "en": "Picture of Schloss Kannawurf"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Kannawurf_Schloss_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Kannawurf_Schloss_01.jpg/1280px-Kannawurf_Schloss_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 2312,
+      "thumbWidth": 1280,
+      "thumbHeight": 740,
+      "commonsTitle": "File:Kannawurf Schloss 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kannawurf_Schloss_01.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Renaissance-Schloss Kannawurf von Westen mit aufgesetzten Zwerchhäusern",
+      "alt": {
+        "de": "Renaissance-Schloss Kannawurf von Westen mit aufgesetzten Zwerchhäusern",
+        "en": "Renaissance palace Kannawurf from the west with added dormer gables"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Kannawurf_Schloss_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Kannawurf_Schloss_05.jpg/1280px-Kannawurf_Schloss_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3848,
+      "height": 3400,
+      "thumbWidth": 1280,
+      "thumbHeight": 1131,
+      "commonsTitle": "File:Kannawurf Schloss 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kannawurf_Schloss_05.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Turmuhrwerk von den Gebrüdern Kühn (Gräfenroda 1853) im Turm von Renaissance-Schloss Kannawurf",
+      "alt": {
+        "de": "Turmuhrwerk von den Gebrüdern Kühn (Gräfenroda 1853) im Turm von Renaissance-Schloss Kannawurf",
+        "en": "Tower clock mechanism by the Kühn brothers (Gräfenroda 1853) in the tower of the Renaissance palace Kannawurf"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Kannawurf_Schloss_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Kannawurf_Schloss_03.jpg/1280px-Kannawurf_Schloss_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Kannawurf Schloss 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kannawurf_Schloss_03.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Renaissance-Schloss Kannawurf, Innenhof mit Rundturm",
+      "alt": {
+        "de": "Renaissance-Schloss Kannawurf, Innenhof mit Rundturm",
+        "en": "Renaissance palace Kannawurf, inner courtyard with round tower"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kannawurf_Schloss_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Kannawurf_Schloss_02.jpg/1280px-Kannawurf_Schloss_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Kannawurf Schloss 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kannawurf_Schloss_02.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Renaissance-Schloss Kannawurf Innenhof",
+      "alt": {
+        "de": "Renaissance-Schloss Kannawurf Innenhof",
+        "en": "Renaissance palace Kannawurf, inner courtyard"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Kannawurf_Schloss_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Kannawurf_Schloss_04.jpg/1280px-Kannawurf_Schloss_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Kannawurf Schloss 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kannawurf_Schloss_04.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Turmuhrwerk von den Gebrüdern Kühn (Gräfenroda 1853) im Turm von Renaissance-Schloss Kannawurf",
+      "alt": {
+        "de": "Turmuhrwerk von den Gebrüdern Kühn (Gräfenroda 1853) im Turm von Renaissance-Schloss Kannawurf",
+        "en": "Tower clock mechanism by the Kühn brothers (Gräfenroda 1853) in the tower of the Renaissance palace Kannawurf"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kannawurf",
+      "en": "Kannawurf"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://kuenstlerhaus-thueringen.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Kannawurf",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q31888643",
+    "osm": "https://www.openstreetmap.org/way/1085770849",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Kannawurf"
+  },
+  "meta": {
+    "key": "Q31888643",
+    "osmIds": [
+      "way/1085770849"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

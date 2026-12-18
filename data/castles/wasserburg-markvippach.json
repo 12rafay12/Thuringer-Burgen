@@ -1,0 +1,155 @@
+{
+  "slug": "wasserburg-markvippach",
+  "osmId": "way/510129982",
+  "wikidataId": "Q136032443",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.079446,
+  "lng": 11.174012,
+  "translations": {
+    "de": {
+      "name": "Wasserburg Markvippach",
+      "description": "Wasserburg in Markvippach, Thüringen",
+      "summary": "Die Wasserburg Markvippach, das Alte Schloss in Markvippach, war ursprünglich eine mittelalterliche, von einem Graben umgebene Herrenburg, die erstmals 1387 erwähnt wird. Um 1620 wurde sie umgebaut. Nach einem Brand des Vorgängerbaus entstand 1812 schräg gegenüber ein Neues Schloss, das nach 1945 auf Grundlage des SMAD-Befehls Nr. 209 abgerissen wurde. Auf dem Gelände liegt seither das kulturelle Zentrum des Ortes. In das Alte Schloss zog die LPG ein, die Räume dienten teils als Ställe. Nach der Wiedervereinigung wurde das Alte Schloss vor dem Verfall gerettet.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wasserburg Markvippach: Historie.",
+        "url": "https://wasserburg-markvippach.com/Historie",
+        "references": [
+          "https://wasserburg-markvippach.com/Historie"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Water castle Markvippach",
+      "description": "Moated castle in Markvippach, Thuringia",
+      "summary": "Wasserburg Markvippach, the Old Palace in Markvippach, was originally a medieval manor castle surrounded by a moat, first mentioned in 1387. It was rebuilt around 1620. After a fire in the earlier building, a New Palace was built diagonally opposite in 1812. It was demolished after 1945 under SMAD Order No. 209, and the site has since been the cultural centre of the village. The agricultural cooperative (LPG) moved into the Old Palace and partly used its rooms as stables. After reunification the Old Palace was saved from decay.",
+      "source": {
+        "label": "Researched by Claude from: Wasserburg Markvippach: Historie.",
+        "url": "https://wasserburg-markvippach.com/Historie",
+        "references": [
+          "https://wasserburg-markvippach.com/Historie"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Markvippach_Wasserschloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Markvippach_Wasserschloss.JPG/1280px-Markvippach_Wasserschloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Markvippach Wasserschloss.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Markvippach_Wasserschloss.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle in Markvippach (Thuringia)",
+      "alt": {
+        "de": "Schloss in Markvippach (Thüringen)",
+        "en": "Castle in Markvippach (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Markvippach_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Markvippach_01.jpg/1280px-Markvippach_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4912,
+      "height": 1080,
+      "thumbWidth": 1280,
+      "thumbHeight": 281,
+      "commonsTitle": "File:Markvippach 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Markvippach_01.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Innenhof der Wasserburg Markvippach",
+      "alt": {
+        "de": "Innenhof der Wasserburg Markvippach",
+        "en": "Inner courtyard of the Markvippach moated castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Markvippach_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Markvippach_02.jpg/1280px-Markvippach_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4334,
+      "height": 2427,
+      "thumbWidth": 1280,
+      "thumbHeight": 717,
+      "commonsTitle": "File:Markvippach 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Markvippach_02.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Zur Wasserburg Markvippach",
+      "alt": {
+        "de": "Zur Wasserburg Markvippach",
+        "en": "To the Markvippach moated castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Markvippach%2C_the_castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Markvippach%2C_the_castle.jpg/1280px-Markvippach%2C_the_castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2551,
+      "height": 1701,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Markvippach, the castle.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Markvippach,_the_castle.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Markvippach, the castle",
+      "alt": {
+        "de": "Markvippach, das Schloss",
+        "en": "Markvippach, the castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Markvippach",
+      "en": "Markvippach"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q136032443",
+    "osm": "https://www.openstreetmap.org/way/510129982",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wasserburg_Markvippach"
+  },
+  "meta": {
+    "key": "Q136032443",
+    "osmIds": [
+      "way/510129982"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

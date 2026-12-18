@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-neideck",
+  "osmId": "way/33340231",
+  "wikidataId": "Q1273164",
+  "type": "schloss",
+  "condition": "ruin",
+  "lat": 50.835238,
+  "lng": 10.951764,
+  "translations": {
+    "de": {
+      "name": "Schloss Neideck",
+      "description": "Schloss in Arnstadt, Thüringen",
+      "summary": "Das Schloss Neideck ist ein ehemaliges Wasserschloss im thüringischen Arnstadt (Ilm-Kreis). Heute ist es, bis auf den Schlossturm, nur noch als Ruine erhalten.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Neideck",
+        "revision": "271669703",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Neideck",
+      "description": "castle in Thuringia, Germany",
+      "summary": "Schloss Neideck is a former moated palace in the Thuringian town of Arnstadt (Ilm-Kreis). Today, apart from the palace tower, it survives only as a ruin.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Neideck",
+        "revision": "271669703",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Arnstadt%2C_Burgruine_Neideck-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Arnstadt%2C_Burgruine_Neideck-001.jpg/1280px-Arnstadt%2C_Burgruine_Neideck-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Arnstadt, Burgruine Neideck-001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnstadt,_Burgruine_Neideck-001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Arnstadt, Burgruine Neideck",
+      "alt": {
+        "de": "Arnstadt, Burgruine Neideck",
+        "en": "Arnstadt, Neideck castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Arnstadt%2C_Burgruine_Neideck-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Arnstadt%2C_Burgruine_Neideck-003.jpg/1280px-Arnstadt%2C_Burgruine_Neideck-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Arnstadt, Burgruine Neideck-003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnstadt,_Burgruine_Neideck-003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Arnstadt, Burgruine Neideck",
+      "alt": {
+        "de": "Arnstadt, Burgruine Neideck",
+        "en": "Arnstadt, Neideck castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Tafel_Bedeutende_G%C3%A4ste_des_Schlosses_Neideck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Tafel_Bedeutende_G%C3%A4ste_des_Schlosses_Neideck.jpg/1280px-Tafel_Bedeutende_G%C3%A4ste_des_Schlosses_Neideck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4080,
+      "height": 2718,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Tafel Bedeutende Gäste des Schlosses Neideck.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tafel_Bedeutende_G%C3%A4ste_des_Schlosses_Neideck.jpg",
+      "author": "Killerblau",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Killerblau",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Tafel Bedeutende Gäste des Schlosses Neideck",
+      "alt": {
+        "de": "Tafel Bedeutende Gäste des Schlosses Neideck",
+        "en": "Board “Important guests of Schloss Neideck”"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Wasserschloss_Neideck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Wasserschloss_Neideck.jpg/1280px-Wasserschloss_Neideck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wasserschloss Neideck.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserschloss_Neideck.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Wasserschloss Neideck, Arnstadt",
+      "alt": {
+        "de": "Wasserschloss Neideck, Arnstadt",
+        "en": "Wasserschloss Neideck, Arnstadt"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Arnstadt%2C_Burgruine_Neideck-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Arnstadt%2C_Burgruine_Neideck-002.jpg/1280px-Arnstadt%2C_Burgruine_Neideck-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 4928,
+      "thumbWidth": 1280,
+      "thumbHeight": 1933,
+      "commonsTitle": "File:Arnstadt, Burgruine Neideck-002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnstadt,_Burgruine_Neideck-002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Arnstadt, Burgruine Neideck",
+      "alt": {
+        "de": "Arnstadt, Burgruine Neideck",
+        "en": "Arnstadt, Neideck castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/ARN-Modell-Stadtschloss-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/ARN-Modell-Stadtschloss-1.jpg/1280px-ARN-Modell-Stadtschloss-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3260,
+      "height": 2445,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:ARN-Modell-Stadtschloss-1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ARN-Modell-Stadtschloss-1.jpg",
+      "author": "SchiDD",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:SchiDD",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Modell des ehem. Arnstädter Stadtschlosses am Neideckturm in Arnstadt",
+      "alt": {
+        "de": "Modell des ehem. Arnstädter Stadtschlosses am Neideckturm in Arnstadt",
+        "en": "Model of the former Arnstadt town palace at the Neideck tower in Arnstadt"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Neptune_grotto_Arnstadt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Neptune_grotto_Arnstadt.JPG/1280px-Neptune_grotto_Arnstadt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3072,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Neptune grotto Arnstadt.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neptune_grotto_Arnstadt.JPG",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Der Neptunbrunnen in Arnstadt.",
+      "alt": {
+        "de": "Der Neptunbrunnen in Arnstadt, Schloss Neideck",
+        "en": "The Neptune fountain in Arnstadt, Schloss Neideck"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Arnstadt",
+      "en": "Arnstadt"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Neideck",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1273164",
+    "osm": "https://www.openstreetmap.org/way/33340231",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Neideck"
+  },
+  "meta": {
+    "key": "Q1273164",
+    "osmIds": [
+      "way/33340231"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

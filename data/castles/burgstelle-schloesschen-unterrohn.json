@@ -1,0 +1,149 @@
+{
+  "slug": "burgstelle-schloesschen-unterrohn",
+  "osmId": null,
+  "wikidataId": "Q1016017",
+  "type": "schloss",
+  "condition": "site",
+  "lat": 50.8312,
+  "lng": 10.1813,
+  "translations": {
+    "de": {
+      "name": "Burgstelle Schlösschen (Unterrohn)",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Schlösschen war eine Befestigungsanlage unbekannter Zeitstellung zwischen Tiefenort und Unterrohn am Steilufer der Werra im heutigen Wartburgkreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgstelle_Schl%C3%B6sschen_(Unterrohn)",
+        "revision": "240090326",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgstelle Schlösschen (Unterrohn)",
+      "description": "castle",
+      "summary": "Burg Schlösschen was a fortification of unknown date between Tiefenort and Unterrohn on the steep bank of the Werra in today's Wartburgkreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgstelle_Schl%C3%B6sschen_(Unterrohn)",
+        "revision": "240090326",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/WAK_Unterrohn%2C_Schloesschen1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/WAK_Unterrohn%2C_Schloesschen1.jpg/1280px-WAK_Unterrohn%2C_Schloesschen1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WAK Unterrohn, Schloesschen1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Unterrohn,_Schloesschen1.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Bodendenkmal Schlösschen bei Unterrohn - Wallrest auf der Nordwestseite - mit Bodendenkmalschild.",
+      "alt": {
+        "de": "Das Bodendenkmal Schlösschen bei Unterrohn - Wallrest auf der Nordwestseite - mit Bodendenkmalschild",
+        "en": "The archaeological monument Schlösschen near Unterrohn: remains of the rampart on the northwest side, with monument sign"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/WAK_Unterrohn%2C_Schloesschen2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/WAK_Unterrohn%2C_Schloesschen2.jpg/1280px-WAK_Unterrohn%2C_Schloesschen2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WAK Unterrohn, Schloesschen2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Unterrohn,_Schloesschen2.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Bodendenkmal Schlösschen bei Unterrohn - Blick von Süden in den weitläufigen Burghof.",
+      "alt": {
+        "de": "Das Bodendenkmal Schlösschen bei Unterrohn - Blick von Süden in den weitläufigen Burghof",
+        "en": "The archaeological monument Schlösschen near Unterrohn: view from the south into the extensive castle courtyard"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/WAK_Unterrohn%2C_Schloesschen3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/WAK_Unterrohn%2C_Schloesschen3.jpg/1280px-WAK_Unterrohn%2C_Schloesschen3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WAK Unterrohn, Schloesschen3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Unterrohn,_Schloesschen3.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Bodendenkmal Schlösschen bei Unterrohn - freigelegte Mauerreste an der Ostseite.",
+      "alt": {
+        "de": "Das Bodendenkmal Schlösschen bei Unterrohn - freigelegte Mauerreste an der Ostseite",
+        "en": "The archaeological monument Schlösschen near Unterrohn: exposed wall remains on the east side"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Burgstelle_Schl%C3%B6sschen_%28Unterrohn%29_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Burgstelle_Schl%C3%B6sschen_%28Unterrohn%29_Gel%C3%A4ndemodell.jpg/1280px-Burgstelle_Schl%C3%B6sschen_%28Unterrohn%29_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 1080,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Burgstelle Schlösschen (Unterrohn) Geländemodell.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgstelle_Schl%C3%B6sschen_(Unterrohn)_Gel%C3%A4ndemodell.jpg",
+      "author": "GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0",
+      "authorUrl": null,
+      "license": "dl-de/by-2-0",
+      "licenseUrl": "https://www.govdata.de/dl-de/by-2-0",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Digitales Geländemodell, Auflösung 0,5 m, 3D Ansicht, Rohdaten: © GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0, https://www.geoportal-th.de/de-de/Downloadbereiche/Download-Offene-Geodaten-Thüringen/Download-Höhendaten",
+      "alt": {
+        "de": "Bild von Burgstelle Schlösschen (Unterrohn)",
+        "en": "Picture of Burgstelle Schlösschen (Unterrohn)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Tiefenort",
+      "en": "Tiefenort"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgstelle_Schl%C3%B6sschen_(Unterrohn)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1016017",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burgstelle_Schl%C3%B6sschen_(Unterrohn)"
+  },
+  "meta": {
+    "key": "Q1016017",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

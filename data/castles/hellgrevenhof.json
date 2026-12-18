@@ -1,0 +1,226 @@
+{
+  "slug": "hellgrevenhof",
+  "osmId": null,
+  "wikidataId": "Q1602834",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.976,
+  "lng": 10.3146,
+  "translations": {
+    "de": {
+      "name": "Hellgrevenhof",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Der Hellgrevenhof ist ein Baudenkmal in der Wartburgstadt Eisenach in Thüringen.\nIm Westen der Altstadt, unmittelbar am ehemaligen Georgentor befindet sich im Hofbereich der Häuser Georgenstraße 43–47 die sogenannte Kemenate des Hellgrevenhofes. Heute befindet sich in dem Gebäudekomplex das Hauptgebäude der Eisenacher Stadtbibliothek. Bei der letzten Sanierung des Gebäudes, Mitte der 1990er Jahre wurde die Baugeschichte erforscht, demnach stellt dieses Steingebäude das wahrscheinlich älteste erhaltene Profangebäude innerhalb der Eisenacher Stadtmauer dar. Zum Denkmalensemble gehört auch der Storchenturm, ein früherer Wach- und Gefangenenturm der Eisenacher Stadtbefestigung.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Hellgrevenhof",
+        "revision": "250786818",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Georgenstraße 43-47, Eisenach",
+      "description": "castle",
+      "summary": "The Hellgrevenhof is a listed building in the Wartburg town of Eisenach in Thuringia. In the west of the old town, directly at the former Georgentor, in the courtyard area of the buildings Georgenstraße 43–47, stands the so-called Kemenate of the Hellgrevenhof. Today the building complex houses the main building of the Eisenach city library. During the last renovation of the building in the mid-1990s, its building history was researched; according to this, this stone building is probably the oldest surviving secular building within the Eisenach city wall. The monument ensemble also includes the Storchenturm, a former watch and prison tower of the Eisenach town fortifications.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Hellgrevenhof",
+        "revision": "250786818",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/ESA_Hellgrevenhof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/ESA_Hellgrevenhof.jpg/1280px-ESA_Hellgrevenhof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2304,
+      "height": 1728,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:ESA Hellgrevenhof.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_Hellgrevenhof.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenach, Kemenate des Hellgrevenhof",
+      "alt": {
+        "de": "Eisenach, Kemenate des Hellgrevenhof",
+        "en": "Eisenach, chamber building of the Hellgrevenhof"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Gorgenstra%C3%9Fe_43a_Eisenach_20191004_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Gorgenstra%C3%9Fe_43a_Eisenach_20191004_001.jpg/1280px-Gorgenstra%C3%9Fe_43a_Eisenach_20191004_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Gorgenstraße 43a Eisenach 20191004 001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gorgenstra%C3%9Fe_43a_Eisenach_20191004_001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenach, Gorgenstraße 43a",
+      "alt": {
+        "de": "Eisenach, Gorgenstraße 43a, Hellgrevenhof",
+        "en": "Eisenach, Gorgenstraße 43a"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Gorgenstra%C3%9Fe_45_Eisenach_20191004_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Gorgenstra%C3%9Fe_45_Eisenach_20191004_001.jpg/1280px-Gorgenstra%C3%9Fe_45_Eisenach_20191004_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Gorgenstraße 45 Eisenach 20191004 001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gorgenstra%C3%9Fe_45_Eisenach_20191004_001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenach, Gorgenstraße 45",
+      "alt": {
+        "de": "Eisenach, Gorgenstraße 45, Hellgrevenhof",
+        "en": "Eisenach, Gorgenstraße 45"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Gorgenstra%C3%9Fe_43_Eisenach_20191004_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Gorgenstra%C3%9Fe_43_Eisenach_20191004_001.jpg/1280px-Gorgenstra%C3%9Fe_43_Eisenach_20191004_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5485,
+      "height": 3662,
+      "thumbWidth": 1280,
+      "thumbHeight": 855,
+      "commonsTitle": "File:Gorgenstraße 43 Eisenach 20191004 001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gorgenstra%C3%9Fe_43_Eisenach_20191004_001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenach, Gorgenstraße 43",
+      "alt": {
+        "de": "Eisenach, Gorgenstraße 43, Hellgrevenhof",
+        "en": "Eisenach, Gorgenstraße 43"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/ESA_Werbung_Storchenturm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/ESA_Werbung_Storchenturm.jpg/1280px-ESA_Werbung_Storchenturm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1717,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:ESA Werbung Storchenturm.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_Werbung_Storchenturm.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Werbeschild im Hellgrevenhof.",
+      "alt": {
+        "de": "Werbeschild im Hellgrevenhof",
+        "en": "Advertising sign in the Hellgrevenhof, Georgenstraße 43-47, Eisenach"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/ESA_Georgenstr43-47_Bild4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/ESA_Georgenstr43-47_Bild4.jpg/1280px-ESA_Georgenstr43-47_Bild4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2545,
+      "height": 1697,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:ESA Georgenstr43-47 Bild4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_Georgenstr43-47_Bild4.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Hauptgebäude Georgenstraße 43 - Hofseite.",
+      "alt": {
+        "de": "Das Hauptgebäude Georgenstraße 43 - Hofseite, Hellgrevenhof",
+        "en": "Main building, Georgenstraße 43, courtyard side"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/ESA_Georgenstr43-47_Bild5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/ESA_Georgenstr43-47_Bild5.jpg/1280px-ESA_Georgenstr43-47_Bild5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2545,
+      "height": 1697,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:ESA Georgenstr43-47 Bild5.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_Georgenstr43-47_Bild5.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Der Ostflügel des Gebäudes Georgenstraße 43 - ist heute eine zertifizierte Wanderherberge.",
+      "alt": {
+        "de": "Der Ostflügel des Gebäudes Georgenstraße 43 - ist heute eine zertifizierte Wanderherberge, Hellgrevenhof",
+        "en": "The east wing of the building at Georgenstraße 43 is now a certified hikers' hostel"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Eisenach",
+      "en": "Eisenach"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "library",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Hellgrevenhof",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1602834",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Georgenstra%C3%9Fe_43-47%2C_Eisenach"
+  },
+  "meta": {
+    "key": "Q1602834",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

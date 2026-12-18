@@ -1,0 +1,231 @@
+{
+  "slug": "rittergut-treben",
+  "osmId": "way/210562737",
+  "wikidataId": "Q115311346",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.052472,
+  "lng": 12.449478,
+  "translations": {
+    "de": {
+      "name": "Rittergut Treben",
+      "description": "Kulturdenkmal in Thüringen: Barockschloss mit Park, Brennerei, Mälzerei und Mühle in Treben",
+      "summary": "Das Rittergut Treben in Treben im Altenburger Land ist ein denkmalgeschütztes Ensemble aus dem Herrenhaus und zwei weiteren Gebäuden. Der nördliche Teil des Herrenhauses war ursprünglich eine Burganlage der Burggrafen von Altenburg. Heute ist das Rittergut Sitz der Verwaltungsgemeinschaft Pleißenaue. Dort finden außerdem regelmäßig Konzerte, Kabarett, Lesungen, Vorträge und Ausstellungen statt.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Treben (Abschnitt Rittergut Treben).",
+        "url": "https://de.wikipedia.org/wiki/Treben",
+        "references": [
+          "https://de.wikipedia.org/wiki/Treben"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Rittergut Treben",
+      "description": "building in Treben (Germany)",
+      "summary": "Rittergut Treben in Treben in the Altenburger Land is a listed ensemble of the manor house and two further buildings. The northern part of the manor house was originally a castle of the Burgraves of Altenburg. Today the manor is the seat of the Pleißenaue administrative community. Concerts, cabaret, readings, talks and exhibitions are also held there regularly.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Treben (Abschnitt Rittergut Treben).",
+        "url": "https://de.wikipedia.org/wiki/Treben",
+        "references": [
+          "https://de.wikipedia.org/wiki/Treben"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/TrebenRittergut2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/TrebenRittergut2.JPG/1280px-TrebenRittergut2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3628,
+      "height": 2645,
+      "thumbWidth": 1280,
+      "thumbHeight": 933,
+      "commonsTitle": "File:TrebenRittergut2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TrebenRittergut2.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Treben Estate (Altenburger Land district, Thuringia)",
+      "alt": {
+        "de": "Rittergut Treben (Altenburger Land)",
+        "en": "Treben Estate (Altenburger Land district, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/TrebenRittergut6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/TrebenRittergut6.JPG/1280px-TrebenRittergut6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:TrebenRittergut6.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TrebenRittergut6.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Treben Estate (Altenburger Land district, Thuringia)",
+      "alt": {
+        "de": "Rittergut Treben (Altenburger Land)",
+        "en": "Treben Estate (Altenburger Land district, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/TrebenRittergut4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/TrebenRittergut4.JPG/1280px-TrebenRittergut4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3628,
+      "height": 2633,
+      "thumbWidth": 1280,
+      "thumbHeight": 929,
+      "commonsTitle": "File:TrebenRittergut4.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TrebenRittergut4.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Treben Estate (Altenburger Land district, Thuringia)",
+      "alt": {
+        "de": "Rittergut Treben (Altenburger Land)",
+        "en": "Treben Estate (Altenburger Land district, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/TrebenRittergut1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/TrebenRittergut1.JPG/1280px-TrebenRittergut1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3606,
+      "height": 2693,
+      "thumbWidth": 1280,
+      "thumbHeight": 956,
+      "commonsTitle": "File:TrebenRittergut1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TrebenRittergut1.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Treben Estate (Altenburger Land district, Thuringia)",
+      "alt": {
+        "de": "Rittergut Treben (Altenburger Land)",
+        "en": "Treben Estate (Altenburger Land district, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/TrebenRittergut3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/TrebenRittergut3.JPG/1280px-TrebenRittergut3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3597,
+      "height": 2677,
+      "thumbWidth": 1280,
+      "thumbHeight": 953,
+      "commonsTitle": "File:TrebenRittergut3.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TrebenRittergut3.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Treben Estate (Altenburger Land district, Thuringia)",
+      "alt": {
+        "de": "Rittergut Treben (Altenburger Land)",
+        "en": "Treben Estate (Altenburger Land district, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Treben01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Treben01.jpg/1280px-Treben01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2941,
+      "height": 1480,
+      "thumbWidth": 1280,
+      "thumbHeight": 644,
+      "commonsTitle": "File:Treben01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Treben01.jpg",
+      "author": "Dundak",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Dundak",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Rittergut Treben (Thüringen)",
+      "alt": {
+        "de": "Rittergut Treben (Thüringen)",
+        "en": "Rittergut Treben (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/TrebenRittergut5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/TrebenRittergut5.JPG/1280px-TrebenRittergut5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2736,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:TrebenRittergut5.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TrebenRittergut5.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Treben Estate (Altenburger Land district, Thuringia)",
+      "alt": {
+        "de": "Rittergut Treben (Altenburger Land)",
+        "en": "Treben Estate (Altenburger Land district, Thuringia)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Treben",
+      "en": "Treben"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "events",
+        "basis": "text"
+      },
+      {
+        "kind": "office",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q115311346",
+    "osm": "https://www.openstreetmap.org/way/210562737",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Rittergut_Treben"
+  },
+  "meta": {
+    "key": "Q115311346",
+    "osmIds": [
+      "way/210562737"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "slug": "schloss-friedensburg",
+  "osmId": "way/204320971",
+  "wikidataId": "Q1703871",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.565334,
+  "lng": 11.458883,
+  "translations": {
+    "de": {
+      "name": "Schloss Friedensburg",
+      "description": "Schloss in Leutenberg, Landkreis Saalfeld-Rudolstadt, Thüringen",
+      "summary": "Das Schloss Friedensburg, die frühere Burg Leutenberg ist eine Schlossburg über dem Sormitztal bei Leutenberg im Südosten Thüringens. Es war Residenz der Grafen von Schwarzburg-Leutenberg, stammt aus dem frühen 16. Jahrhundert und wird heute als dermatologisches Spezialkrankenhaus genutzt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Friedensburg",
+        "revision": "272741328",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Friedensburg Castle",
+      "description": "hospital in Germany",
+      "summary": "Friedensburg Castle is an early 16th-century castle overlooking the valley of the Sormitz at Leutenberg in southeast Thuringia, Germany. It was formerly the residence of the Counts of Schwarzburg-Leutenberg and today is a dermatological medical facility.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Friedensburg_Castle",
+        "revision": "1320393779",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Schloss_Friedensburg_Leutenberg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Schloss_Friedensburg_Leutenberg.JPG/1280px-Schloss_Friedensburg_Leutenberg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Friedensburg Leutenberg.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Friedensburg_Leutenberg.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Schloss Friedensburg bei Leutenberg (Thüringen).",
+      "alt": {
+        "de": "Das Schloss Friedensburg bei Leutenberg (Thüringen)",
+        "en": "Schloss Friedensburg near Leutenberg (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Leutenberg-Schloss-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Leutenberg-Schloss-2.jpg/1280px-Leutenberg-Schloss-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4284,
+      "height": 2097,
+      "thumbWidth": 1280,
+      "thumbHeight": 627,
+      "commonsTitle": "File:Leutenberg-Schloss-2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leutenberg-Schloss-2.jpg",
+      "author": "SchiDD",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:SchiDD",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Friedensburg in Leutenberg",
+      "alt": {
+        "de": "Schloss Friedensburg in Leutenberg",
+        "en": "Schloss Friedensburg in Leutenberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/20120704355MDR_Leutenberg_Schlo%C3%9F_Friedensburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/20120704355MDR_Leutenberg_Schlo%C3%9F_Friedensburg.jpg/1280px-20120704355MDR_Leutenberg_Schlo%C3%9F_Friedensburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3502,
+      "height": 3020,
+      "thumbWidth": 1280,
+      "thumbHeight": 1104,
+      "commonsTitle": "File:20120704355MDR Leutenberg Schloß Friedensburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120704355MDR_Leutenberg_Schlo%C3%9F_Friedensburg.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "04.07.2012 07388 Leutenberg, Schloßstraße 25: Schloß Friedensburg (GMP: 50.565317,11.459104). Die Baugeschichte der Burg beginnt im 9. Jahrhundert. Unregelmäßige, den Gegebenheiten des Geländes angepaßte Anlage, im Kern spätgotisch 15. Jh., im 17. Jh. um- und ausgebaut, Sie war Sitz der 1187 erstmals erwähnten Ministerialen von Lutenburg (Leutenberg). Später folgten die Grafen von Schwarzburg-Leutenberg als Burgherren (zwischen 1362 und 1564). Nach Brand 1934 wiederhergestellt. Nach dem Wiederaufbau diente die Schloßburg, die sich seit 1935 in Landesbesitz befand, als Ferienheim und später als Haus für den Ministerrat der DDR. Zwischen 1991 und 1993 wurde sie erneut umfassend saniert und dient seitdem als Fachkrankenhaus für Dermatologie. Schloßhof. [DSCNn4242-4243.TIF]20120704355MDR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Friedensburg",
+        "en": "Picture of Friedensburg Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Leutenberg-Schloss-6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Leutenberg-Schloss-6.jpg/1280px-Leutenberg-Schloss-6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3363,
+      "height": 3039,
+      "thumbWidth": 1280,
+      "thumbHeight": 1157,
+      "commonsTitle": "File:Leutenberg-Schloss-6.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leutenberg-Schloss-6.jpg",
+      "author": "SchiDD",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:SchiDD",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlosshof im Schloss Friedensburg in Leutenberg",
+      "alt": {
+        "de": "Schlosshof im Schloss Friedensburg in Leutenberg",
+        "en": "Courtyard of Schloss Friedensburg in Leutenberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Leutenberg-Schloss-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Leutenberg-Schloss-3.jpg/1280px-Leutenberg-Schloss-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 2176,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Leutenberg-Schloss-3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leutenberg-Schloss-3.jpg",
+      "author": "SchiDD",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:SchiDD",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tor von Schloss Friedensburg in Leutenberg",
+      "alt": {
+        "de": "Tor von Schloss Friedensburg in Leutenberg",
+        "en": "Gate of Schloss Friedensburg in Leutenberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Leutenberg-Schloss-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Leutenberg-Schloss-1.jpg/1280px-Leutenberg-Schloss-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3096,
+      "height": 2064,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Leutenberg-Schloss-1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leutenberg-Schloss-1.jpg",
+      "author": "SchiDD",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:SchiDD",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Friedensburg in Leutenberg",
+      "alt": {
+        "de": "Schloss Friedensburg in Leutenberg",
+        "en": "Schloss Friedensburg in Leutenberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Friedensburg_Leutenberg_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Friedensburg_Leutenberg_3.jpg/1280px-Friedensburg_Leutenberg_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3072,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Friedensburg Leutenberg 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Friedensburg_Leutenberg_3.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Friedensburg Leutenberg",
+      "alt": {
+        "de": "Friedensburg Leutenberg",
+        "en": "Friedensburg Leutenberg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Leutenberg",
+      "en": "Leutenberg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "health",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.schlossfriedensburg.de/startseite.html",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Friedensburg",
+      "en": "https://en.wikipedia.org/wiki/Friedensburg_Castle"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1703871",
+    "osm": "https://www.openstreetmap.org/way/204320971",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Friedensburg_(Leutenberg)"
+  },
+  "meta": {
+    "key": "Q1703871",
+    "osmIds": [
+      "way/204320971"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

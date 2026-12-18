@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-landsberg-meiningen",
+  "osmId": "way/204000520",
+  "wikidataId": "Q2242032",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.600689,
+  "lng": 10.394738,
+  "translations": {
+    "de": {
+      "name": "Schloss Landsberg (Meiningen)",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Landsberg in Meiningen ist ein ehemaliges Lustschloss der Herzöge von Sachsen-Meiningen und beherbergte bis Dezember 2013 ein romantisches First-Class-Hotel.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Landsberg_(Meiningen)",
+        "revision": "266540541",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloß Landsberg",
+      "description": "German castle",
+      "summary": "Schloss Landsberg in Meiningen is a former pleasure palace of the dukes of Saxe-Meiningen and housed a romantic first-class hotel until December 2013.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Landsberg_(Meiningen)",
+        "revision": "266540541",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Schloss_Landsberg_%28Th%C3%BCringen%29%2C_Nachtaufnahme.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Schloss_Landsberg_%28Th%C3%BCringen%29%2C_Nachtaufnahme.jpg/1280px-Schloss_Landsberg_%28Th%C3%BCringen%29%2C_Nachtaufnahme.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1325,
+      "thumbWidth": 1280,
+      "thumbHeight": 1060,
+      "commonsTitle": "File:Schloss Landsberg (Thüringen), Nachtaufnahme.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Landsberg_(Th%C3%BCringen),_Nachtaufnahme.jpg",
+      "author": "Heinrich Frhr. v. Berlepsch",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=Heinrich_Frhr._v._Berlepsch&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Landsberg (Thuringia) near Meiningen at night",
+      "alt": {
+        "de": "Schloss Landsberg (Thüringen), Nachtaufnahme",
+        "en": "Schloss Landsberg (Thuringia) near Meiningen at night"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Lange_SachsenTh%C3%BCringenAnhalt_Heft26_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Lange_SachsenTh%C3%BCringenAnhalt_Heft26_3.jpg/1280px-Lange_SachsenTh%C3%BCringenAnhalt_Heft26_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4141,
+      "height": 3557,
+      "thumbWidth": 1280,
+      "thumbHeight": 1099,
+      "commonsTitle": "File:Lange SachsenThüringenAnhalt Heft26 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lange_SachsenTh%C3%BCringenAnhalt_Heft26_3.jpg",
+      "author": "Ludwig Rohbock / Friedrich Foltz",
+      "authorUrl": "https://www.wikidata.org/wiki/Q1159677",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Bildbeschreibung: Schloss Landesberg bei Meinigen",
+      "alt": {
+        "de": "Bildbeschreibung: Schloss Landesberg bei Meinigen, Schloss Landsberg (Meiningen)",
+        "en": "Schloss Landsberg near Meiningen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Ansichten_Deutschland_Bokelmann_096.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ansichten_Deutschland_Bokelmann_096.jpg/1280px-Ansichten_Deutschland_Bokelmann_096.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4046,
+      "height": 3357,
+      "thumbWidth": 1280,
+      "thumbHeight": 1062,
+      "commonsTitle": "File:Ansichten Deutschland Bokelmann 096.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ansichten_Deutschland_Bokelmann_096.jpg",
+      "author": "Ludwig Rohbock / Friedrich Foltz",
+      "authorUrl": "https://www.wikidata.org/wiki/Q1159677",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloß Landsberg, (bei Meiningen)",
+      "alt": {
+        "de": "Schloß Landsberg, (bei Meiningen)",
+        "en": "Schloß Landsberg (near Meiningen)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Meyers_Universum_Band_18_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Meyers_Universum_Band_18_41.jpg/1280px-Meyers_Universum_Band_18_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3841,
+      "height": 3073,
+      "thumbWidth": 1280,
+      "thumbHeight": 1024,
+      "commonsTitle": "File:Meyers Universum Band 18 41.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meyers_Universum_Band_18_41.jpg",
+      "author": "Meyer’s Universum, oder Abbildung und Beschreibung des Sehenswerthesten und Merkwürdigsten der Natur und Kunst auf der ganzen Erde. 18. Band Bibliographisches Institut, Hildburghausen",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burg Landsberg bei Meiningen",
+      "alt": {
+        "de": "Burg Landsberg bei Meiningen",
+        "en": "Burg Landsberg bei Meiningen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Castle_of_Landsberg%2C_Meiningen%2C_Thuringia%2C_Germany-LCCN2002720751.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Castle_of_Landsberg%2C_Meiningen%2C_Thuringia%2C_Germany-LCCN2002720751.jpg/1280px-Castle_of_Landsberg%2C_Meiningen%2C_Thuringia%2C_Germany-LCCN2002720751.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3655,
+      "height": 2706,
+      "thumbWidth": 1280,
+      "thumbHeight": 948,
+      "commonsTitle": "File:Castle of Landsberg, Meiningen, Thuringia, Germany-LCCN2002720751.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_of_Landsberg,_Meiningen,_Thuringia,_Germany-LCCN2002720751.jpg",
+      "author": null,
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": null,
+      "alt": {
+        "de": "Bild von Schloss Landsberg (Meiningen)",
+        "en": "Picture of Schloß Landsberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Meiningen%2C_Schloss_Landsberg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Meiningen%2C_Schloss_Landsberg.JPG/1280px-Meiningen%2C_Schloss_Landsberg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Meiningen, Schloss Landsberg.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meiningen,_Schloss_Landsberg.JPG",
+      "author": "Wolkenkratzer",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Wolkenkratzer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Meiningen, Schloss Landsberg",
+      "alt": {
+        "de": "Meiningen, Schloss Landsberg",
+        "en": "Meiningen, Schloss Landsberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Burg_Landsberg_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Burg_Landsberg_1900.jpg/1280px-Burg_Landsberg_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3501,
+      "height": 2493,
+      "thumbWidth": 1280,
+      "thumbHeight": 911,
+      "commonsTitle": "File:Burg Landsberg 1900.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Landsberg_1900.jpg",
+      "author": "Unknown author Unknown author",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burg Landsberg",
+      "alt": {
+        "de": "Burg Landsberg",
+        "en": "Burg Landsberg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1200,
+    "location": {
+      "de": "Meiningen",
+      "en": "Meiningen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Landsberg_(Meiningen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2242032",
+    "osm": "https://www.openstreetmap.org/way/204000520",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Landsberg_(Meiningen)"
+  },
+  "meta": {
+    "key": "Q2242032",
+    "osmIds": [
+      "way/204000520"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

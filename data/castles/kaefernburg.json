@@ -1,0 +1,220 @@
+{
+  "slug": "kaefernburg",
+  "osmId": null,
+  "wikidataId": "Q1795293",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.8189,
+  "lng": 10.9795,
+  "translations": {
+    "de": {
+      "name": "Käfernburg",
+      "description": "ehemalige Höhenburg bei Arnstadt",
+      "summary": "Die Käfernburg, die früher Kevernburg hieß, war eine Höhenburg bei 383,2 m ü. NN auf dem Schlossberg über dem Ortsteil Angelhausen-Oberndorf der Stadt Arnstadt im Ilm-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/K%C3%A4fernburg_(Burg)",
+        "revision": "257601857",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Kevernburg",
+      "description": "1100 castle in Arnstadt, Thuringia, Germany",
+      "summary": "The Käfernburg, formerly called Kevernburg, was a hilltop castle at 383.2 m above sea level on the Schlossberg above the district of Angelhausen-Oberndorf of the town of Arnstadt in the Ilm-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/K%C3%A4fernburg_(Burg)",
+        "revision": "257601857",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/K%C3%A4fernburg_Modell.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/K%C3%A4fernburg_Modell.JPG/1280px-K%C3%A4fernburg_Modell.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Käfernburg Modell.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%A4fernburg_Modell.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Former Castle Käfernburg in Thuringia",
+      "alt": {
+        "de": "Modell der früheren Käfernburg bei Arnstadt in Thüringen",
+        "en": "Former Castle Käfernburg in Thuringia, Kevernburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/K%C3%A4fernburg%2C_Blick_von_N_auf_den_%C3%B6stl._Wallgraben_und_Hauptburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/K%C3%A4fernburg%2C_Blick_von_N_auf_den_%C3%B6stl._Wallgraben_und_Hauptburg.jpg/1280px-K%C3%A4fernburg%2C_Blick_von_N_auf_den_%C3%B6stl._Wallgraben_und_Hauptburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Käfernburg, Blick von N auf den östl. Wallgraben und Hauptburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%A4fernburg,_Blick_von_N_auf_den_%C3%B6stl._Wallgraben_und_Hauptburg.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hauptburg mit vorgelagertem Graben und Wall",
+      "alt": {
+        "de": "Hauptburg mit vorgelagertem Graben und Wall, Käfernburg",
+        "en": "Main castle with ditch and rampart in front, Kevernburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Picture_of_Kevernburg_%28Arnstadt%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Picture_of_Kevernburg_%28Arnstadt%29.JPG/1280px-Picture_of_Kevernburg_%28Arnstadt%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3072,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Picture of Kevernburg (Arnstadt).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picture_of_Kevernburg_(Arnstadt).JPG",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Zeichnung der Kevernburg (Arnstadt)",
+      "alt": {
+        "de": "Zeichnung der Kevernburg (Arnstadt), Käfernburg",
+        "en": "Drawing of the Kevernburg (Arnstadt)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Mountain_of_the_castle_Kevernburg_%28Arnstadt%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Mountain_of_the_castle_Kevernburg_%28Arnstadt%29.JPG/1280px-Mountain_of_the_castle_Kevernburg_%28Arnstadt%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3072,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Mountain of the castle Kevernburg (Arnstadt).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mountain_of_the_castle_Kevernburg_(Arnstadt).JPG",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgberg der Kevernburg in Arnstadt.",
+      "alt": {
+        "de": "Burgberg der Kevernburg in Arnstadt, Käfernburg",
+        "en": "Castle hill of the Kevernburg in Arnstadt"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Former_well_of_the_castle_Kevernburg_%28Arnstadt%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Former_well_of_the_castle_Kevernburg_%28Arnstadt%29.JPG/1280px-Former_well_of_the_castle_Kevernburg_%28Arnstadt%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3072,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Former well of the castle Kevernburg (Arnstadt).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Former_well_of_the_castle_Kevernburg_(Arnstadt).JPG",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Stelle des ehemaligen Burgbrunnens der Kevernburg (Arnstadt)",
+      "alt": {
+        "de": "Stelle des ehemaligen Burgbrunnens der Kevernburg (Arnstadt), Käfernburg",
+        "en": "Site of the former castle well of the Kevernburg (Arnstadt)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Information_about_Kevernburg_%28Arnstadt%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Information_about_Kevernburg_%28Arnstadt%29.JPG/1280px-Information_about_Kevernburg_%28Arnstadt%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3072,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Information about Kevernburg (Arnstadt).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Information_about_Kevernburg_(Arnstadt).JPG",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Informationsschild unterhalb der Kevernburg (Arnstadt)",
+      "alt": {
+        "de": "Informationsschild unterhalb der Kevernburg (Arnstadt), Käfernburg",
+        "en": "Information sign below the Kevernburg (Arnstadt)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/K%C3%A4fernburg_Arnstadt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/K%C3%A4fernburg_Arnstadt.jpg/1280px-K%C3%A4fernburg_Arnstadt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3072,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Käfernburg Arnstadt.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%A4fernburg_Arnstadt.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Käfernburg Arnstadt",
+      "alt": {
+        "de": "Käfernburg Arnstadt",
+        "en": "Käfernburg, Arnstadt, Kevernburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1100,
+    "location": {
+      "de": "Arnstadt",
+      "en": "Arnstadt"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/K%C3%A4fernburg_(Burg)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1795293",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:K%C3%A4fernburg"
+  },
+  "meta": {
+    "key": "Q1795293",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

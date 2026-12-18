@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-hue-de-grais",
+  "osmId": "way/586121031",
+  "wikidataId": "Q19308671",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.42179,
+  "lng": 10.738646,
+  "translations": {
+    "de": {
+      "name": "Schloss Hue de Grais",
+      "description": "Rittergut in Wolkramshausen",
+      "summary": "Das Schloss Hue de Grais, auch als Neuwilckesches Rittergut bekannt, steht in Wolkramshausen im Landkreis Nordhausen in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Hue_de_Grais",
+        "revision": "270910608",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Hue de Grais",
+      "description": "building in Wolkramshausen (Germany)",
+      "summary": "Schloss Hue de Grais, also known as the Neuwilckesches Rittergut, stands in Wolkramshausen in the Nordhausen district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Hue_de_Grais",
+        "revision": "270910608",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Schloss_Hue_de_Grais_Wolkramshausen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Schloss_Hue_de_Grais_Wolkramshausen.jpg/1280px-Schloss_Hue_de_Grais_Wolkramshausen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Hue de Grais Wolkramshausen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Hue_de_Grais_Wolkramshausen.jpg",
+      "author": "Wikiwerth",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikiwerth&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansicht des Schloss Hue de Grais in Wolkramshausen Blick aus Süden auf die Straßenfront",
+      "alt": {
+        "de": "Ansicht des Schloss Hue de Grais in Wolkramshausen Blick aus Süden auf die Straßenfront",
+        "en": "View of Schloss Hue de Grais in Wolkramshausen, looking from the south at the street front"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Schloss_Hue_de_Grais_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Schloss_Hue_de_Grais_2022.jpg/1280px-Schloss_Hue_de_Grais_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5166,
+      "height": 3425,
+      "thumbWidth": 1280,
+      "thumbHeight": 849,
+      "commonsTitle": "File:Schloss Hue de Grais 2022.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Hue_de_Grais_2022.jpg",
+      "author": "Wikiwerth",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikiwerth&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Hue de Grais 2022 nach Anbringung der barocken Gitter auf der Straßenseite",
+      "alt": {
+        "de": "Schloss Hue de Grais 2022 nach Anbringung der barocken Gitter auf der Straßenseite",
+        "en": "Schloss Hue de Grais in 2022 after the Baroque railings were installed on the street side"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Wolkramshausen_1986-10-18_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Wolkramshausen_1986-10-18_04.jpg/1280px-Wolkramshausen_1986-10-18_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4394,
+      "height": 2884,
+      "thumbWidth": 1280,
+      "thumbHeight": 840,
+      "commonsTitle": "File:Wolkramshausen 1986-10-18 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wolkramshausen_1986-10-18_04.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wolkramshausen 1986",
+      "alt": {
+        "de": "Wolkramshausen 1986, Schloss Hue de Grais",
+        "en": "Wolkramshausen 1986, Schloss Hue de Grais"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Wolkramshausen_1986-10-18_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Wolkramshausen_1986-10-18_10.jpg/1280px-Wolkramshausen_1986-10-18_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4348,
+      "height": 2881,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Wolkramshausen 1986-10-18 10.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wolkramshausen_1986-10-18_10.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wolkramshausen 1986",
+      "alt": {
+        "de": "Wolkramshausen 1986, Schloss Hue de Grais",
+        "en": "Wolkramshausen 1986, Schloss Hue de Grais"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Schloss_Hue_de_Grais_Stra%C3%9Fenseite_Detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Schloss_Hue_de_Grais_Stra%C3%9Fenseite_Detail.jpg/1280px-Schloss_Hue_de_Grais_Stra%C3%9Fenseite_Detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Hue de Grais Straßenseite Detail.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Hue_de_Grais_Stra%C3%9Fenseite_Detail.jpg",
+      "author": "Wikiwerth",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikiwerth&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Hue de Grais in Wolkramshausen von der Straßenseite aus gesehen. Nach der Fassadensanierung im Jahr 2020.",
+      "alt": {
+        "de": "Schloss Hue de Grais in Wolkramshausen von der Straßenseite aus gesehen",
+        "en": "Schloss Hue de Grais in Wolkramshausen seen from the street side"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Schloss_Hue_de_Grais_Stra%C3%9Fenseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Schloss_Hue_de_Grais_Stra%C3%9Fenseite.jpg/1280px-Schloss_Hue_de_Grais_Stra%C3%9Fenseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Hue de Grais Straßenseite.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Hue_de_Grais_Stra%C3%9Fenseite.jpg",
+      "author": "Wikiwerth",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikiwerth&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Hue de Grais in Wolkramshausen von der Straßenseite aus gesehen. Links erkennbar schließt sich an das Haupthaus der Bibliotheksbau an.",
+      "alt": {
+        "de": "Schloss Hue de Grais in Wolkramshausen von der Straßenseite aus gesehen",
+        "en": "Schloss Hue de Grais in Wolkramshausen seen from the street side"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Schloss_Hue_de_Grais_Stra%C3%9Fenseite_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Schloss_Hue_de_Grais_Stra%C3%9Fenseite_2022.jpg/1280px-Schloss_Hue_de_Grais_Stra%C3%9Fenseite_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 2937,
+      "thumbWidth": 1280,
+      "thumbHeight": 932,
+      "commonsTitle": "File:Schloss Hue de Grais Straßenseite 2022.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Hue_de_Grais_Stra%C3%9Fenseite_2022.jpg",
+      "author": "Wikiwerth",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikiwerth&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Hue de Grais Straßenseite 2022 nach Anbringung barocker Gitter",
+      "alt": {
+        "de": "Schloss Hue de Grais Straßenseite 2022 nach Anbringung barocker Gitter",
+        "en": "Schloss Hue de Grais, street side, 2022, after the Baroque railings were installed"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Wolkramshausen",
+      "en": "Wolkramshausen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Hue_de_Grais",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q19308671",
+    "osm": "https://www.openstreetmap.org/way/586121031",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Hue_de_Grais"
+  },
+  "meta": {
+    "key": "Q19308671",
+    "osmIds": [
+      "way/586121031"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

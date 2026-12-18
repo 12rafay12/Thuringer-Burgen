@@ -1,0 +1,83 @@
+{
+  "slug": "burg-arnshaugk",
+  "osmId": null,
+  "wikidataId": "Q697472",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.7292,
+  "lng": 11.7485,
+  "translations": {
+    "de": {
+      "name": "Burg Arnshaugk",
+      "description": "Ortsteil von Neustadt an der Orla",
+      "summary": "Die Burg Arnshaugk war ein strategisch bedeutender Punkt des Orlagebietes und Zentrum des mittelalterlichen Herrschaftsgebietes Arnshaugk im Orlagau. Nach der Burg benannte sich mit Otto von Lobdeburg-Arnshaugk in der Mitte des 13. Jahrhunderts eine Linie der freien Herren von Lobdeburg bei Jena.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Arnshaugk",
+        "revision": "249871461",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Arnshaugk",
+      "description": "castle",
+      "summary": "Burg Arnshaugk was a strategically important point in the Orla region and the centre of the medieval domain of Arnshaugk in the Orlagau. In the mid-13th century, a line of the free lords of Lobdeburg near Jena named itself after the castle, with Otto von Lobdeburg-Arnshaugk.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Arnshaugk",
+        "revision": "249871461",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Neustadt_an_der_Orla_1650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Neustadt_an_der_Orla_1650.jpg/1280px-Neustadt_an_der_Orla_1650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2876,
+      "height": 996,
+      "thumbWidth": 1280,
+      "thumbHeight": 443,
+      "commonsTitle": "File:Neustadt an der Orla 1650.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neustadt_an_der_Orla_1650.jpg",
+      "author": "Merian; Foto: H.-P.Haack, Leipzig 21:13, 30. Jun. 2007 (CEST)",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:H.-P.Haack",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Kupferstich 10,5 x 32cm von Merian (1650)",
+      "alt": {
+        "de": "Kupferstich 10,5 x 32cm von Merian (1650), Burg Arnshaugk",
+        "en": "Copper engraving, 10.5 x 32 cm, by Merian (1650), Burg Arnshaugk"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Neustadt an der Orla",
+      "en": "Neustadt an der Orla"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Arnshaugk",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q697472",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q697472",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

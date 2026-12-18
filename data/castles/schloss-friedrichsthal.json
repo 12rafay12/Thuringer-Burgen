@@ -1,0 +1,226 @@
+{
+  "slug": "schloss-friedrichsthal",
+  "osmId": "way/25689744",
+  "wikidataId": "Q2241085",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.947173,
+  "lng": 10.710685,
+  "translations": {
+    "de": {
+      "name": "Schloss Friedrichsthal",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Friedrichsthal in Gotha (Thüringen) ist eine barocke Schlossanlage östlich des Schlosses Friedenstein aus dem ersten Jahrzehnt des 18. Jahrhunderts.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Friedrichsthal",
+        "revision": "269016845",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Friedrichsthal",
+      "description": "palace in Thuringia",
+      "summary": "Schloss Friedrichsthal is an 18th-century palace located in Gotha, Thuringia, Germany. It is located east of Friedenstein Palace.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Schloss_Friedrichsthal",
+        "revision": "1226228050",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Orangerie_Gotha_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Orangerie_Gotha_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 900,
+      "height": 200,
+      "thumbWidth": 1280,
+      "thumbHeight": 284,
+      "commonsTitle": "File:Orangerie Gotha 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orangerie_Gotha_2.jpg",
+      "author": "Stefan Christian Hoja",
+      "authorUrl": null,
+      "license": "CC BY-SA 2.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gotha, Orangerie und Schloss Friedrichsthal",
+      "alt": {
+        "de": "Gotha, Orangerie und Schloss Friedrichsthal",
+        "en": "Gotha, orangery and Schloss Friedrichsthal"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/GLAM_Gotha_Schloss_Friedrichsthal-6199.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/GLAM_Gotha_Schloss_Friedrichsthal-6199.jpg/1280px-GLAM_Gotha_Schloss_Friedrichsthal-6199.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8192,
+      "height": 5464,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:GLAM Gotha Schloss Friedrichsthal-6199.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GLAM_Gotha_Schloss_Friedrichsthal-6199.jpg",
+      "author": "GodeNehler",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GodeNehler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Friedrichsthal (Gotha)",
+      "alt": {
+        "de": "Schloss Friedrichsthal (Gotha)",
+        "en": "Schloss Friedrichsthal (Gotha)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/GLAM_Gotha_Schlo%C3%9F_Friedrichsthal-7152.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/GLAM_Gotha_Schlo%C3%9F_Friedrichsthal-7152.jpg/1280px-GLAM_Gotha_Schlo%C3%9F_Friedrichsthal-7152.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8013,
+      "height": 4977,
+      "thumbWidth": 1280,
+      "thumbHeight": 795,
+      "commonsTitle": "File:GLAM Gotha Schloß Friedrichsthal-7152.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GLAM_Gotha_Schlo%C3%9F_Friedrichsthal-7152.jpg",
+      "author": "GodeNehler",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GodeNehler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloß Friedrichsthal in Gotha",
+      "alt": {
+        "de": "Schloß Friedrichsthal in Gotha",
+        "en": "Schloß Friedrichsthal in Gotha"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/J29_720_Schloss_Friedrichsthal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/J29_720_Schloss_Friedrichsthal.jpg/1280px-J29_720_Schloss_Friedrichsthal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5934,
+      "height": 3956,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:J29 720 Schloss Friedrichsthal.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J29_720_Schloss_Friedrichsthal.jpg",
+      "author": "Falk2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Falk2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Von der Friedrichstraße auf der Westseite, gegenüber der Orangerie. Das Gebäude wird von der Thüringer Fachschule für Bau, Verkehr und Wirtschaft genutzt.",
+      "alt": {
+        "de": "Von der Friedrichstraße auf der Westseite, gegenüber der Orangerie, Schloss Friedrichsthal",
+        "en": "From Friedrichstraße on the west side, opposite the orangery, Schloss Friedrichsthal"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Gotha_zamek_Friedrichsthal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Gotha_zamek_Friedrichsthal.jpg/1280px-Gotha_zamek_Friedrichsthal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Gotha zamek Friedrichsthal.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gotha_zamek_Friedrichsthal.jpg",
+      "author": "Andrzej Otrębski",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Andrzej_O",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gotha - Friedrichsthal castle",
+      "alt": {
+        "de": "Gotha - Schloss Friedrichsthal",
+        "en": "Gotha - Friedrichsthal castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Schloss_Friedrichsthal_%28Gotha%29_Spiegelsaal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Schloss_Friedrichsthal_%28Gotha%29_Spiegelsaal.jpg/1280px-Schloss_Friedrichsthal_%28Gotha%29_Spiegelsaal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Friedrichsthal (Gotha) Spiegelsaal.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Friedrichsthal_(Gotha)_Spiegelsaal.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kastelo Friedrichsthal (Gotha), spegula salonego",
+      "alt": {
+        "de": "Schloss Friedrichsthal (Gotha), Spiegelsaal",
+        "en": "Schloss Friedrichsthal (Gotha), mirror hall"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Schloss_Friedrichsthal_%28Gotha%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Schloss_Friedrichsthal_%28Gotha%29_2.jpg/1280px-Schloss_Friedrichsthal_%28Gotha%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Friedrichsthal (Gotha) 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Friedrichsthal_(Gotha)_2.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kastelo Friedrichsthal (Gotha)",
+      "alt": {
+        "de": "Kastelo Friedrichsthal (Gotha)",
+        "en": "Kastelo Friedrichsthal (Gotha)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Gotha",
+      "en": "Gotha"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      },
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Friedrichsthal",
+      "en": "https://en.wikipedia.org/wiki/Schloss_Friedrichsthal"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2241085",
+    "osm": "https://www.openstreetmap.org/way/25689744",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Friedrichsthal_(Gotha)"
+  },
+  "meta": {
+    "key": "Q2241085",
+    "osmIds": [
+      "way/25689744"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

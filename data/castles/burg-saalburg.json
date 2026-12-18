@@ -1,0 +1,70 @@
+{
+  "slug": "burg-saalburg",
+  "osmId": "way/425560819",
+  "wikidataId": null,
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.500349,
+  "lng": 11.728081,
+  "translations": {
+    "de": {
+      "name": "Burg Saalburg",
+      "description": "Burgruine in Saalburg-Ebersdorf, Thüringen",
+      "summary": "Die Burg Saalburg lag auf einem Bergsporn über der Saale in Saalburg, einem Ortsteil von Saalburg-Ebersdorf im Saale-Orla-Kreis. Die Herren von Lobdeburg gründeten sie vor 1216, um den Saaleübergang der alten Handelsstraße von Nürnberg nach Leipzig zu kontrollieren. Mit etwa 250 Metern Länge zählte sie zu den größten mitteldeutschen Burgen ihrer Zeit. 1320 fiel die Herrschaft an die Vögte von Gera. Nach 1320 wurde die Burg erstmals zerstört. 1530 wurde sie als Residenz der Herren von Gera ausgebaut, 1564 brannte das Schloss. 1913 stürzte der Bergfried ein. Nach Grabungen 2007/2008 ist das Gelände eine öffentliche Freifläche mit nachgebildeten Mauerzügen. Sichtbar sind der Stumpf des Bergfrieds und die Kellerwand der Kemenate.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Burgenwelt: Schloss Saalburg; Wikipedia: Saalburg (Saalburg-Ebersdorf); Saalburg-Ebersdorf: Die Saalburg.",
+        "url": "https://www.burgenwelt.org/deutschland/saalburg/object.php",
+        "references": [
+          "https://www.burgenwelt.org/deutschland/saalburg/object.php",
+          "https://de.wikipedia.org/wiki/Saalburg_(Saalburg-Ebersdorf)",
+          "https://www.saalburg-ebersdorf.de/seite/603032/die-saalburg.html"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Saalburg Castle",
+      "description": "Castle ruin in Saalburg-Ebersdorf, Thuringia",
+      "summary": "Saalburg Castle stood on a spur above the Saale in Saalburg, a district of Saalburg-Ebersdorf in the Saale-Orla district. The Lords of Lobdeburg founded it before 1216 to control the Saale crossing on the old trade road from Nuremberg to Leipzig. At about 250 metres long it was one of the largest castles in central Germany of its time. In 1320 the lordship passed to the Vögte of Gera. After 1320 the castle was destroyed for the first time. In 1530 it was extended as a residence of the Lords of Gera, and the palace burned in 1564. The keep collapsed in 1913. Since excavations in 2007/2008 the site has been an open public space with replicas of the excavated wall lines. The stump of the keep and the cellar wall of the chamber building are visible.",
+      "source": {
+        "label": "Researched by Claude from: Burgenwelt: Schloss Saalburg; Wikipedia: Saalburg (Saalburg-Ebersdorf); Saalburg-Ebersdorf: Die Saalburg.",
+        "url": "https://www.burgenwelt.org/deutschland/saalburg/object.php",
+        "references": [
+          "https://www.burgenwelt.org/deutschland/saalburg/object.php",
+          "https://de.wikipedia.org/wiki/Saalburg_(Saalburg-Ebersdorf)",
+          "https://www.saalburg-ebersdorf.de/seite/603032/die-saalburg.html"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Saalburg-Ebersdorf",
+      "en": "Saalburg-Ebersdorf"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/way/425560819",
+    "commons": null
+  },
+  "meta": {
+    "key": "way/425560819",
+    "osmIds": [
+      "way/425560819"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "slug": "schloss-kromsdorf-kromsdorf",
+  "osmId": "way/28005184",
+  "wikidataId": "Q1713990",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.003917,
+  "lng": 11.369534,
+  "translations": {
+    "de": {
+      "name": "Schloss Kromsdorf",
+      "description": "Schloss in Deutschland",
+      "summary": "Schloss Kromsdorf ist ein Renaissanceschloss im Ortsteil Kromsdorf der thüringischen Gemeinde Ilmtal-Weinstraße, etwa fünf Kilometer nordöstlich von Weimar im Landkreis Weimarer Land. Zusammen mit Schloss Tiefurt und Burg Denstedt bildet es eine Dreiergruppe an der Ilm liegender Schlossanlagen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Kromsdorf",
+        "revision": "270146931",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Kromsdorf",
+      "description": "château in Kromsdorf, Germany",
+      "summary": "Schloss Kromsdorf is a Renaissance palace in the district of Kromsdorf of the Thuringian municipality of Ilmtal-Weinstraße, about five kilometres northeast of Weimar in the Weimarer Land district. Together with Schloss Tiefurt and Burg Denstedt, it forms a group of three palace complexes on the Ilm.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Kromsdorf",
+        "revision": "270146931",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/170811-Kromsdorf3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/170811-Kromsdorf3.jpg/1280px-170811-Kromsdorf3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3488,
+      "height": 2616,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:170811-Kromsdorf3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:170811-Kromsdorf3.jpg",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Renaissance castle of Kromsdorf (district of Weimarer Land, Thuringia)",
+      "alt": {
+        "de": "Renaissanceschloß Kromsdorf, Parkseite",
+        "en": "Renaissance castle of Kromsdorf (district of Weimarer Land, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Schlo%C3%9F_Kromsdorf_an_der_Ilm%2C_Schlo%C3%9Fpark%2C_S%C3%BCdmauer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Schlo%C3%9F_Kromsdorf_an_der_Ilm%2C_Schlo%C3%9Fpark%2C_S%C3%BCdmauer.JPG/1280px-Schlo%C3%9F_Kromsdorf_an_der_Ilm%2C_Schlo%C3%9Fpark%2C_S%C3%BCdmauer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloß Kromsdorf an der Ilm, Schloßpark, Südmauer.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlo%C3%9F_Kromsdorf_an_der_Ilm,_Schlo%C3%9Fpark,_S%C3%BCdmauer.JPG",
+      "author": "MichaelWE",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:MichaelWE&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloß Kromsdorf, 1666-68, mit Schloßpark, der an 3 Seiten von einer Mauer begrenzt ist, in der Mauer 64 Nischen mit Sandsteinbüsten histor. Herrscher, Naturwissenschaftler, kirchl. Würdenträger usw. als Porträtgalerie",
+      "alt": {
+        "de": "Schloß Kromsdorf, 1666-68, mit Schloßpark, der an 3 Seiten von einer Mauer begrenzt ist, in der Mauer 64 Nischen mit",
+        "en": "Schloß Kromsdorf, 1666–68, with palace park enclosed on three sides by a wall with 64 niches"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Schloss_Kromsdorf%2C_S%C3%BCdseite.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Schloss_Kromsdorf%2C_S%C3%BCdseite.JPG/1280px-Schloss_Kromsdorf%2C_S%C3%BCdseite.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Kromsdorf, Südseite.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Kromsdorf,_S%C3%BCdseite.JPG",
+      "author": "MichaelWE",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:MichaelWE&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Südseite Schloss Kromsdorf mit sanierter Fassade und Treppenturm,",
+      "alt": {
+        "de": "Südseite Schloss Kromsdorf mit sanierter Fassade und Treppenturm",
+        "en": "South side of Schloss Kromsdorf with renovated façade and stair tower"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Schloss_Kromsdorf.%2C_portrait_sculpture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Schloss_Kromsdorf.%2C_portrait_sculpture.jpg/1280px-Schloss_Kromsdorf.%2C_portrait_sculpture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Kromsdorf., portrait sculpture.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Kromsdorf.,_portrait_sculpture.jpg",
+      "author": "Gerda Arendt",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Gerda_Arendt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Kromsdorf., portrait sculpture, oe of many in the wall around the park",
+      "alt": {
+        "de": "Schloss Kromsdorf, Porträtskulptur, eine von vielen in der Mauer um den Park",
+        "en": "Schloss Kromsdorf., portrait sculpture, oe of many in the wall around the park"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Schloss_Kromsdorf%2C_old_sycamore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Schloss_Kromsdorf%2C_old_sycamore.jpg/1280px-Schloss_Kromsdorf%2C_old_sycamore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Kromsdorf, old sycamore.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Kromsdorf,_old_sycamore.jpg",
+      "author": "Gerda Arendt",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Gerda_Arendt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Kromsdorf, old sycamore",
+      "alt": {
+        "de": "Schloss Kromsdorf, alter Bergahorn",
+        "en": "Schloss Kromsdorf, old sycamore"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Schloss_Kromsdorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Schloss_Kromsdorf.jpg/1280px-Schloss_Kromsdorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3788,
+      "height": 2869,
+      "thumbWidth": 1280,
+      "thumbHeight": 969,
+      "commonsTitle": "File:Schloss Kromsdorf.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Kromsdorf.jpg",
+      "author": "Gerda Arendt",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Gerda_Arendt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Kromsdorf",
+      "alt": {
+        "de": "Schloss Kromsdorf",
+        "en": "Schloss Kromsdorf"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/KromsdorfMauer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/KromsdorfMauer.JPG/1280px-KromsdorfMauer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3488,
+      "height": 2616,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:KromsdorfMauer.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KromsdorfMauer.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wall of Kromsdorf Castle gardens with emperor's busts (district of Weimarer Land, Thuringia)",
+      "alt": {
+        "de": "Mauer des Kromsdorfer Schloßgartens mit Kaiserbüsten",
+        "en": "Wall of Kromsdorf Castle gardens with emperor's busts (district of Weimarer Land, Thuringia)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kromsdorf",
+      "en": "Kromsdorf"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Kromsdorf",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1713990",
+    "osm": "https://www.openstreetmap.org/way/28005184",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Kromsdorf"
+  },
+  "meta": {
+    "key": "Q1713990",
+    "osmIds": [
+      "way/28005184"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": [
+      "way/33731373"
+    ]
+  }
+}

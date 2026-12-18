@@ -1,0 +1,83 @@
+{
+  "slug": "burg-muench",
+  "osmId": null,
+  "wikidataId": "Q1013175",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.8205,
+  "lng": 11.9321,
+  "translations": {
+    "de": {
+      "name": "Burg Münch",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Münch, auch Wasserschloss genannt, ist eine abgegangene Wasserburg in der Stadt Münchenbernsdorf (Schlossstraße) im Landkreis Greiz in Thüringen",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_M%C3%BCnch",
+        "revision": "216741538",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Münch",
+      "description": "castle",
+      "summary": "Burg Münch, also called Wasserschloss, is a lost moated castle in the town of Münchenbernsdorf (Schlossstraße) in the Greiz district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_M%C3%BCnch",
+        "revision": "216741538",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/M%C3%BCnchenbernsdorfNSchlo%C3%9Fstr.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/M%C3%BCnchenbernsdorfNSchlo%C3%9Fstr.JPG/1280px-M%C3%BCnchenbernsdorfNSchlo%C3%9Fstr.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3488,
+      "height": 2616,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:MünchenbernsdorfNSchloßstr.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchenbernsdorfNSchlo%C3%9Fstr.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Neue Schlossstrasse in Münchenbernsdorf (Greiz district, Thuringia)",
+      "alt": {
+        "de": "Neue Schloßstraße in Münchenbernsdorf",
+        "en": "Neue Schlossstrasse in Münchenbernsdorf (Greiz district, Thuringia)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Münchenbernsdorf",
+      "en": "Münchenbernsdorf"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_M%C3%BCnch",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1013175",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q1013175",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

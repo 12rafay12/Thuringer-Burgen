@@ -1,0 +1,222 @@
+{
+  "slug": "ehrenburg-plaue",
+  "osmId": "way/632095653",
+  "wikidataId": "Q1299969",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.77913,
+  "lng": 10.895961,
+  "translations": {
+    "de": {
+      "name": "Ehrenburg (Plaue)",
+      "description": "Burg in Plaue, Ilm-Kreis, Thüringen",
+      "summary": "Die Ehrenburg ist eine Höhenburg am westlichen Hang des Geratals oberhalb der Stadt Plaue im Ilm-Kreis in Thüringen (Deutschland).",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Ehrenburg_(Plaue)",
+        "revision": "270093555",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Ehrenburg",
+      "description": "castle in Thuringia, Germany",
+      "summary": "The Ehrenburg is a castle overlooking the city of Plaue in Thuringia (Germany).",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Ehrenburg_(Plaue)",
+        "revision": "1341726926",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Plaue_Burg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Plaue_Burg.JPG/1280px-Plaue_Burg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2856,
+      "height": 2252,
+      "thumbWidth": 1280,
+      "thumbHeight": 1009,
+      "commonsTitle": "File:Plaue Burg.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaue_Burg.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ehrenburg über dem Städtchen Plaue in Thüringen.",
+      "alt": {
+        "de": "Ehrenburg über dem Städtchen Plaue in Thüringen",
+        "en": "Ehrenburg above the small town of Plaue in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ehrenburg_Plaue_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ehrenburg_Plaue_2.jpg/1280px-Ehrenburg_Plaue_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Ehrenburg Plaue 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ehrenburg_Plaue_2.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Ehrenburg in Plaue, Thüringen",
+      "alt": {
+        "de": "Ehrenburg in Plaue, Thüringen",
+        "en": "Ehrenburg in Plaue, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ehrenburg_Plaue_2021_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Ehrenburg_Plaue_2021_1.jpg/1280px-Ehrenburg_Plaue_2021_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Ehrenburg Plaue 2021 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ehrenburg_Plaue_2021_1.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Ehrenburg in Plaue, Thüringen",
+      "alt": {
+        "de": "Ehrenburg in Plaue, Thüringen",
+        "en": "Ehrenburg in Plaue, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Ehrenburg_Plaue_2021_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ehrenburg_Plaue_2021_2.jpg/1280px-Ehrenburg_Plaue_2021_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Ehrenburg Plaue 2021 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ehrenburg_Plaue_2021_2.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Ehrenburg in Plaue, Thüringen",
+      "alt": {
+        "de": "Ehrenburg in Plaue, Thüringen",
+        "en": "Ehrenburg in Plaue, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ehrenburg_Plaue_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ehrenburg_Plaue_1.jpg/1280px-Ehrenburg_Plaue_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3024,
+      "height": 4032,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Ehrenburg Plaue 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ehrenburg_Plaue_1.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Baum auf der Ehrenburg in Plaue, Thüringen",
+      "alt": {
+        "de": "Baum auf der Ehrenburg in Plaue, Thüringen",
+        "en": "Tree on the Ehrenburg in Plaue, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Plaue-ehrenburg-2013-a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Plaue-ehrenburg-2013-a.jpg/1280px-Plaue-ehrenburg-2013-a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 1944,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Plaue-ehrenburg-2013-a.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaue-ehrenburg-2013-a.jpg",
+      "author": "Peter Schmelzle",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Schmelzle",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ehrenburg in Plaue",
+      "alt": {
+        "de": "Ehrenburg in Plaue",
+        "en": "Ehrenburg in Plaue"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/V7_pg173_Ehrenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/V7_pg173_Ehrenburg.jpg/1280px-V7_pg173_Ehrenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2185,
+      "height": 1421,
+      "thumbWidth": 1280,
+      "thumbHeight": 832,
+      "commonsTitle": "File:V7 pg173 Ehrenburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:V7_pg173_Ehrenburg.jpg",
+      "author": null,
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": null,
+      "alt": {
+        "de": "Bild von Ehrenburg (Plaue)",
+        "en": "Picture of Ehrenburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Plaue",
+      "en": "Plaue"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Ehrenburg_(Plaue)",
+      "en": "https://en.wikipedia.org/wiki/Ehrenburg_(Plaue)"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1299969",
+    "osm": "https://www.openstreetmap.org/way/632095653",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Ehrenburg_(Plaue)"
+  },
+  "meta": {
+    "key": "Q1299969",
+    "osmIds": [
+      "way/632095653"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

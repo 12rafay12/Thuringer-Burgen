@@ -1,0 +1,217 @@
+{
+  "slug": "schloss-tuempling",
+  "osmId": "way/195121109",
+  "wikidataId": "Q18603998",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.062165,
+  "lng": 11.703459,
+  "translations": {
+    "de": {
+      "name": "Schloss Tümpling",
+      "description": "Schloss im Saale-Holzland-Kreis in Thüringen",
+      "summary": "Das Schloss Tümpling steht im Ortsteil Tümpling der Stadt Dornburg-Camburg im Saale-Holzland-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_T%C3%BCmpling",
+        "revision": "264379897",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Herrensitz Tümpling",
+      "description": "château in Tümplingen, Saale-Holzland-Kreis, Thüringen",
+      "summary": "Schloss Tümpling stands in the district of Tümpling of the town of Dornburg-Camburg in the Saale-Holzland-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_T%C3%BCmpling",
+        "revision": "264379897",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/T%C3%BCmplingSchlo%C3%9F1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/T%C3%BCmplingSchlo%C3%9F1.JPG/1280px-T%C3%BCmplingSchlo%C3%9F1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3537,
+      "height": 2700,
+      "thumbWidth": 1280,
+      "thumbHeight": 977,
+      "commonsTitle": "File:TümplingSchloß1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%BCmplingSchlo%C3%9F1.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tümpling Castle (Dornburg-Camburg, Saale-Holzland-Kreis, Thuringia)",
+      "alt": {
+        "de": "Schloß Tümpling (Stadt Dornburg-Camburg)",
+        "en": "Tümpling Castle (Dornburg-Camburg, Saale-Holzland-Kreis, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/T%C3%BCmpling_1998-04-13_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/T%C3%BCmpling_1998-04-13_01.jpg/1280px-T%C3%BCmpling_1998-04-13_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2778,
+      "thumbWidth": 1280,
+      "thumbHeight": 832,
+      "commonsTitle": "File:Tümpling 1998-04-13 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%BCmpling_1998-04-13_01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tümpling, 1998",
+      "alt": {
+        "de": "Tümpling, 1998",
+        "en": "Tümpling, 1998"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/T%C3%BCmpling_1998-04-13_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/T%C3%BCmpling_1998-04-13_10.jpg/1280px-T%C3%BCmpling_1998-04-13_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2562,
+      "thumbWidth": 1280,
+      "thumbHeight": 768,
+      "commonsTitle": "File:Tümpling 1998-04-13 10.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%BCmpling_1998-04-13_10.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tümpling, 1998",
+      "alt": {
+        "de": "Tümpling, 1998",
+        "en": "Tümpling, 1998"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/T%C3%BCmplingSchlo%C3%9F4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/T%C3%BCmplingSchlo%C3%9F4.JPG/1280px-T%C3%BCmplingSchlo%C3%9F4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:TümplingSchloß4.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%BCmplingSchlo%C3%9F4.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tümpling Castle (Dornburg-Camburg, Saale-Holzland-Kreis, Thuringia)",
+      "alt": {
+        "de": "Schloß Tümpling (Stadt Dornburg-Camburg)",
+        "en": "Tümpling Castle (Dornburg-Camburg, Saale-Holzland-Kreis, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/T%C3%BCmplingSchlo%C3%9F3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/T%C3%BCmplingSchlo%C3%9F3.JPG/1280px-T%C3%BCmplingSchlo%C3%9F3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3489,
+      "height": 2630,
+      "thumbWidth": 1280,
+      "thumbHeight": 965,
+      "commonsTitle": "File:TümplingSchloß3.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%BCmplingSchlo%C3%9F3.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tümpling Castle (Dornburg-Camburg, Saale-Holzland-Kreis, Thuringia)",
+      "alt": {
+        "de": "Schloß Tümpling (Stadt Dornburg-Camburg)",
+        "en": "Tümpling Castle (Dornburg-Camburg, Saale-Holzland-Kreis, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/T%C3%BCmplingSchlo%C3%9F5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/T%C3%BCmplingSchlo%C3%9F5.JPG/1280px-T%C3%BCmplingSchlo%C3%9F5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3105,
+      "height": 2191,
+      "thumbWidth": 1280,
+      "thumbHeight": 903,
+      "commonsTitle": "File:TümplingSchloß5.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%BCmplingSchlo%C3%9F5.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tümpling Castle (Dornburg-Camburg, Saale-Holzland-Kreis, Thuringia)",
+      "alt": {
+        "de": "Schloß Tümpling (Stadt Dornburg-Camburg)",
+        "en": "Tümpling Castle (Dornburg-Camburg, Saale-Holzland-Kreis, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/T%C3%BCmplingSchlo%C3%9F2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/T%C3%BCmplingSchlo%C3%9F2.JPG/1280px-T%C3%BCmplingSchlo%C3%9F2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2664,
+      "height": 3629,
+      "thumbWidth": 1280,
+      "thumbHeight": 1744,
+      "commonsTitle": "File:TümplingSchloß2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%BCmplingSchlo%C3%9F2.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tümpling Castle (Dornburg-Camburg, Saale-Holzland-Kreis, Thuringia)",
+      "alt": {
+        "de": "Schloß Tümpling (Stadt Dornburg-Camburg)",
+        "en": "Tümpling Castle (Dornburg-Camburg, Saale-Holzland-Kreis, Thuringia)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Dornburg-Camburg",
+      "en": "Dornburg-Camburg"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_T%C3%BCmpling",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18603998",
+    "osm": "https://www.openstreetmap.org/way/195121109",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Herrensitz_T%C3%BCmpling"
+  },
+  "meta": {
+    "key": "Q18603998",
+    "osmIds": [
+      "way/195121109"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

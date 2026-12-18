@@ -1,0 +1,68 @@
+{
+  "slug": "hessenkuppe",
+  "osmId": "node/10226073874",
+  "wikidataId": null,
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.716055,
+  "lng": 10.074549,
+  "translations": {
+    "de": {
+      "name": "Hessenkuppe",
+      "description": "Burgruine in Dermbach, Thüringen",
+      "summary": "Die Hessenkuppe, auch Röderburg oder Röderberg genannt, ist mit 691,6 m ü. NHN der nördliche Nebengipfel der Sachsenburg in der Vorderen Rhön, etwa 1,8 km südwestlich von Oberalba, einem Gemeindeteil von Dermbach. Auf dem Gipfel liegen aus Basaltsteinen aufgeschüttete Ringwälle, die als Bauwerk der frühen Latènezeit gedeutet werden. Alte Grenzsteine zeigen, dass hier früher die Grenze zu Hessen verlief. In der Literatur wird die Anlage zusammen mit weiteren Wallanlagen der Umgebung, etwa auf dem Umpfen und dem Baier, als Teil eines ausgedehnten keltischen Befestigungssystems genannt.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Sachsenburg (Rhön); Wikipedia: Fischbach/Rhön.",
+        "url": "https://de.wikipedia.org/wiki/Sachsenburg_(Rh%C3%B6n)",
+        "references": [
+          "https://de.wikipedia.org/wiki/Sachsenburg_(Rh%C3%B6n)",
+          "https://de.wikipedia.org/wiki/Fischbach/Rh%C3%B6n"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Hessenkuppe",
+      "description": "Castle ruin in Dermbach, Thuringia",
+      "summary": "The Hessenkuppe, also called Röderburg or Röderberg, is the northern secondary summit of the Sachsenburg in the Vordere Rhön, at 691.6 m above sea level. It lies about 1.8 km south-west of Oberalba, a district of Dermbach. The summit carries ring ramparts piled up from basalt stones, which are interpreted as an early La Tène period structure. Old boundary stones show that the border with Hesse once ran here. The literature names the site, together with other earthworks nearby such as those on the Umpfen and the Baier, as part of an extensive Celtic system of fortifications.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Sachsenburg (Rhön); Wikipedia: Fischbach/Rhön.",
+        "url": "https://de.wikipedia.org/wiki/Sachsenburg_(Rh%C3%B6n)",
+        "references": [
+          "https://de.wikipedia.org/wiki/Sachsenburg_(Rh%C3%B6n)",
+          "https://de.wikipedia.org/wiki/Fischbach/Rh%C3%B6n"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Dermbach",
+      "en": "Dermbach"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/node/10226073874",
+    "commons": null
+  },
+  "meta": {
+    "key": "node/10226073874",
+    "osmIds": [
+      "node/10226073874"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

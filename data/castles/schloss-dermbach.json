@@ -1,0 +1,217 @@
+{
+  "slug": "schloss-dermbach",
+  "osmId": "way/1055631754",
+  "wikidataId": "Q1637398",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.718003,
+  "lng": 10.117724,
+  "translations": {
+    "de": {
+      "name": "Schloss Dermbach",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Dermbach ist heute ein Baudenkmal in der Gemeinde Dermbach im Wartburgkreis und befindet sich im nördlichen Teil der Ortslage. Auf der gegenüberliegenden Straßenseite zum Hof befindet sich das Franziskanerkloster mit einer repräsentativen Kirche.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Dermbach",
+        "revision": "251523241",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Dermbach",
+      "description": "château",
+      "summary": "Schloss Dermbach is today a listed building in the municipality of Dermbach in the Wartburgkreis and is located in the northern part of the village. On the opposite side of the street from the courtyard stands the Franciscan monastery with an impressive church.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Dermbach",
+        "revision": "251523241",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/WAK_DERMBACH_SCHLOSS01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/WAK_DERMBACH_SCHLOSS01.jpg/1280px-WAK_DERMBACH_SCHLOSS01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1716,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK DERMBACH SCHLOSS01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_DERMBACH_SCHLOSS01.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The castle in Dermbach village.",
+      "alt": {
+        "de": "Das Dermbacher Schloss",
+        "en": "The castle in Dermbach village"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Schloss_Dermbach_20250406_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Schloss_Dermbach_20250406_0002.jpg/1280px-Schloss_Dermbach_20250406_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Schloss Dermbach 20250406 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Dermbach_20250406_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dermbach: Schloss",
+      "alt": {
+        "de": "Dermbach: Schloss",
+        "en": "Dermbach: palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Schloss_Dermbach%2C_n%C3%B6rdliches_Nebengeb%C3%A4ude_Dermbach_20250323_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Schloss_Dermbach%2C_n%C3%B6rdliches_Nebengeb%C3%A4ude_Dermbach_20250323_0003.jpg/1280px-Schloss_Dermbach%2C_n%C3%B6rdliches_Nebengeb%C3%A4ude_Dermbach_20250323_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8409,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 838,
+      "commonsTitle": "File:Schloss Dermbach, nördliches Nebengebäude Dermbach 20250323 0003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Dermbach,_n%C3%B6rdliches_Nebengeb%C3%A4ude_Dermbach_20250323_0003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dermbach: Schloss Dermbach, nördliches Nebengebäude",
+      "alt": {
+        "de": "Dermbach: Schloss Dermbach, nördliches Nebengebäude",
+        "en": "Dermbach: Schloss Dermbach, northern outbuilding"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Schloss_Dermbach_Dermbach_20250323_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Schloss_Dermbach_Dermbach_20250323_0004.jpg/1280px-Schloss_Dermbach_Dermbach_20250323_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8383,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 840,
+      "commonsTitle": "File:Schloss Dermbach Dermbach 20250323 0004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Dermbach_Dermbach_20250323_0004.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dermbach: Schloss Dermbach",
+      "alt": {
+        "de": "Dermbach: Schloss Dermbach",
+        "en": "Dermbach: Schloss Dermbach"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Schloss_Dermbach%2C_s%C3%BCdliches_Nebengeb%C3%A4ude_Dermbach_20250323_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Schloss_Dermbach%2C_s%C3%BCdliches_Nebengeb%C3%A4ude_Dermbach_20250323_0004.jpg/1280px-Schloss_Dermbach%2C_s%C3%BCdliches_Nebengeb%C3%A4ude_Dermbach_20250323_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8372,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 842,
+      "commonsTitle": "File:Schloss Dermbach, südliches Nebengebäude Dermbach 20250323 0004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Dermbach,_s%C3%BCdliches_Nebengeb%C3%A4ude_Dermbach_20250323_0004.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dermbach: Schloss Dermbach, südliches Nebengebäude",
+      "alt": {
+        "de": "Dermbach: Schloss Dermbach, südliches Nebengebäude",
+        "en": "Dermbach: Schloss Dermbach, southern outbuilding"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Schloss_Dermbach_20250406_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Schloss_Dermbach_20250406_0001.jpg/1280px-Schloss_Dermbach_20250406_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8261,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss Dermbach 20250406 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Dermbach_20250406_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dermbach: Schloss",
+      "alt": {
+        "de": "Dermbach: Schloss",
+        "en": "Dermbach: palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Schloss_Dermbach%2C_Einfriedung_Dermbach_20250323_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Schloss_Dermbach%2C_Einfriedung_Dermbach_20250323_0002.jpg/1280px-Schloss_Dermbach%2C_Einfriedung_Dermbach_20250323_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8257,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss Dermbach, Einfriedung Dermbach 20250323 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Dermbach,_Einfriedung_Dermbach_20250323_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dermbach: Schloss Dermbach, Einfriedung",
+      "alt": {
+        "de": "Dermbach: Schloss Dermbach, Einfriedung",
+        "en": "Dermbach: Schloss Dermbach, enclosure"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Dermbach",
+      "en": "Dermbach"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Dermbach",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1637398",
+    "osm": "https://www.openstreetmap.org/way/1055631754",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Dermbach"
+  },
+  "meta": {
+    "key": "Q1637398",
+    "osmIds": [
+      "way/1055631754"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

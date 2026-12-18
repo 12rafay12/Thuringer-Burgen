@@ -1,0 +1,221 @@
+{
+  "slug": "schloss-bedheim",
+  "osmId": "way/40755865",
+  "wikidataId": "Q100157406",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.390958,
+  "lng": 10.651096,
+  "translations": {
+    "de": {
+      "name": "Schloss Bedheim",
+      "description": "Schloss Bedheim in Thüringen",
+      "summary": "Das Schloss Bedheim in Bedheim, einem Ortsteil von Römhild, ist über Jahrhunderte gewachsen und nicht nach einem einheitlichen Plan gebaut worden. Im Mittelalter entstand an einem Südhang vermutlich zusammen mit einer wehrhaften Kirche eine Burg, möglicherweise ein Weiherhaus mit Halsgraben. Die ältesten heute sichtbaren Bauteile stammen aus der späten Renaissance, als die Familie von Heßberg das Schloss nach der Zerstörung in den Bauernkriegen wieder aufbaute. Ein dreiflügeliges Schloss wurde es 1736, als Philipp von Heßberg die einzelnen Gebäude verbinden ließ. Im Rokoko ließ Prinz Joseph von Sachsen-Hildburghausen es zu einem Sommersitz ausbauen. 1779 kaufte die Familie Rühle von Lilienstern das Schloss. In den 1990er Jahren wurde es mit Hilfe der Deutschen Stiftung Denkmalschutz und der Freistaaten Thüringen und Bayern gesichert.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Schloss Bedheim: Eine Geschichte über 800 Jahre.",
+        "url": "http://www.schloss.bedheim.de/schloss/schloss",
+        "references": [
+          "http://www.schloss.bedheim.de/schloss/schloss"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Castle Bedheim",
+      "description": "Bedheim Castle in Thuringia",
+      "summary": "Schloss Bedheim in Bedheim, a district of Römhild, grew over the centuries and was not built to a single plan. In the Middle Ages a castle was built on a south slope, probably together with a fortified church, possibly a moated manor house with a neck ditch. The oldest parts visible today date from the late Renaissance, when the von Heßberg family rebuilt the palace after its destruction in the Peasants' War. It became a three-wing palace in 1736, when Philipp von Heßberg had the separate buildings joined. In the Rococo period Prince Joseph of Saxe-Hildburghausen had it extended into a summer residence. The Rühle von Lilienstern family bought the palace in 1779. In the 1990s it was secured with help from the Deutsche Stiftung Denkmalschutz and the states of Thuringia and Bavaria.",
+      "source": {
+        "label": "Researched by Claude from: Schloss Bedheim: Eine Geschichte über 800 Jahre.",
+        "url": "http://www.schloss.bedheim.de/schloss/schloss",
+        "references": [
+          "http://www.schloss.bedheim.de/schloss/schloss"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Bedheim-Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Bedheim-Schloss.jpg/1280px-Bedheim-Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4663,
+      "height": 3109,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Bedheim-Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bedheim-Schloss.jpg",
+      "author": "Störfix",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:St%C3%B6rfix",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Bedheim, OT von Gleichamberg, Landkreis Hildburghausen",
+      "alt": {
+        "de": "Schloss Bedheim, OT von Gleichamberg, Landkreis Hildburghausen",
+        "en": "Schloss Bedheim, district of Gleichamberg, Hildburghausen district"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0005.jpg/1280px-Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Bedheim, Schloss Römhild 20250304 0005.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bedheim,_Schloss_R%C3%B6mhild_20250304_0005.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Römhild: Bedheim, Schloss",
+      "alt": {
+        "de": "Römhild: Bedheim, Schloss",
+        "en": "Römhild: Bedheim, palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0006.jpg/1280px-Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Bedheim, Schloss Römhild 20250304 0006.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bedheim,_Schloss_R%C3%B6mhild_20250304_0006.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Römhild: Bedheim, Schloss",
+      "alt": {
+        "de": "Römhild: Bedheim, Schloss",
+        "en": "Römhild: Bedheim, palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0007.jpg/1280px-Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Bedheim, Schloss Römhild 20250304 0007.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bedheim,_Schloss_R%C3%B6mhild_20250304_0007.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Römhild: Bedheim, Schloss",
+      "alt": {
+        "de": "Römhild: Bedheim, Schloss",
+        "en": "Römhild: Bedheim, palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0002.jpg/1280px-Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8428,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 836,
+      "commonsTitle": "File:Bedheim, Schloss Römhild 20250304 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bedheim,_Schloss_R%C3%B6mhild_20250304_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Römhild: Bedheim, Schloss",
+      "alt": {
+        "de": "Römhild: Bedheim, Schloss",
+        "en": "Römhild: Bedheim, palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0004.jpg/1280px-Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8428,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 836,
+      "commonsTitle": "File:Bedheim, Schloss Römhild 20250304 0004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bedheim,_Schloss_R%C3%B6mhild_20250304_0004.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Römhild: Bedheim, Schloss",
+      "alt": {
+        "de": "Römhild: Bedheim, Schloss",
+        "en": "Römhild: Bedheim, palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0010.jpg/1280px-Bedheim%2C_Schloss_R%C3%B6mhild_20250304_0010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8321,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 847,
+      "commonsTitle": "File:Bedheim, Schloss Römhild 20250304 0010.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bedheim,_Schloss_R%C3%B6mhild_20250304_0010.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Römhild: Bedheim, Schloss",
+      "alt": {
+        "de": "Römhild: Bedheim, Schloss",
+        "en": "Römhild: Bedheim, palace"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Römhild",
+      "en": "Römhild"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": "http://www.schloss.bedheim.de/",
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q100157406",
+    "osm": "https://www.openstreetmap.org/way/40755865",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Bedheim"
+  },
+  "meta": {
+    "key": "Q100157406",
+    "osmIds": [
+      "way/40755865"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

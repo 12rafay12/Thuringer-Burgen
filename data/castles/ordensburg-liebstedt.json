@@ -1,0 +1,222 @@
+{
+  "slug": "ordensburg-liebstedt",
+  "osmId": "way/204240966",
+  "wikidataId": "Q1643715",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.045942,
+  "lng": 11.40997,
+  "translations": {
+    "de": {
+      "name": "Ordensburg Liebstedt",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Ordensburg Liebstedt, auch Wasserburg Liebstedt genannt, befindet sich in der Berggasse 95 in Liebstedt, einem Ortsteil der Landgemeinde Ilmtal-Weinstraße im Landkreis Weimarer Land in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Ordensburg_Liebstedt",
+        "revision": "272762399",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Ordensburg Liebstedt",
+      "description": "castle in Thuringia, Germany",
+      "summary": "The Ordensburg Liebstedt, also called Wasserburg Liebstedt, is located at Berggasse 95 in Liebstedt, a district of the rural municipality of Ilmtal-Weinstraße in the Weimarer Land district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Ordensburg_Liebstedt",
+        "revision": "272762399",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Ordensburg_Liebstedt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Ordensburg_Liebstedt.JPG/1280px-Ordensburg_Liebstedt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Ordensburg Liebstedt.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ordensburg_Liebstedt.JPG",
+      "author": "Murray Bosinsky",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Ordensburg Liebstedt",
+      "alt": {
+        "de": "Ordensburg Liebstedt",
+        "en": "Ordensburg Liebstedt"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Ordensburg_Liebstedt_-_Liebstedt_-_Weimarer_Land_-_20120325_-_565.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ordensburg_Liebstedt_-_Liebstedt_-_Weimarer_Land_-_20120325_-_565.JPG/1280px-Ordensburg_Liebstedt_-_Liebstedt_-_Weimarer_Land_-_20120325_-_565.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3872,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 857,
+      "commonsTitle": "File:Ordensburg Liebstedt - Liebstedt - Weimarer Land - 20120325 - 565.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ordensburg_Liebstedt_-_Liebstedt_-_Weimarer_Land_-_20120325_-_565.JPG",
+      "author": "TOMMES-WIKI",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:TOMMES-WIKI",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ordensburg Liebstedt, Liebstedt, Weimarer Land, Thüringen, Deutschland",
+      "alt": {
+        "de": "Ordensburg Liebstedt, Liebstedt, Weimarer Land, Thüringen, Deutschland",
+        "en": "Ordensburg Liebstedt, Liebstedt, Weimarer Land, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Liebstedt_2003-06-28_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Liebstedt_2003-06-28_05.jpg/1280px-Liebstedt_2003-06-28_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Liebstedt 2003-06-28 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liebstedt_2003-06-28_05.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Luftbild von Liebstedt (AP)",
+      "alt": {
+        "de": "Luftbild von Liebstedt (AP)",
+        "en": "Aerial view of Liebstedt"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Liebstedt%2C_Ordensburg%2C_Kreuzritter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Liebstedt%2C_Ordensburg%2C_Kreuzritter.jpg/1280px-Liebstedt%2C_Ordensburg%2C_Kreuzritter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2551,
+      "height": 1701,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Liebstedt, Ordensburg, Kreuzritter.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liebstedt,_Ordensburg,_Kreuzritter.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Liebstedt, orden castle, crusader",
+      "alt": {
+        "de": "Liebstedt, Ordensburg, Kreuzritter",
+        "en": "Liebstedt, orden castle, crusader"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Liebstedt%2C_die_Ordensburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Liebstedt%2C_die_Ordensburg.jpg/1280px-Liebstedt%2C_die_Ordensburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2551,
+      "height": 1701,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Liebstedt, die Ordensburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liebstedt,_die_Ordensburg.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Liebstedt, the orden castle",
+      "alt": {
+        "de": "Liebstedt, die Ordensburg",
+        "en": "Liebstedt, the orden castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Liebstedt%2C_Ordensburg%2C_der_innere_Hof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Liebstedt%2C_Ordensburg%2C_der_innere_Hof.jpg/1280px-Liebstedt%2C_Ordensburg%2C_der_innere_Hof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2551,
+      "height": 1701,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Liebstedt, Ordensburg, der innere Hof.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liebstedt,_Ordensburg,_der_innere_Hof.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Liebstedt, orden castle, the inner yard",
+      "alt": {
+        "de": "Liebstedt, Ordensburg, der innere Hof",
+        "en": "Liebstedt, orden castle, the inner yard"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Liebstedt%2C_orden_castle%2C_the_inner_yard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Liebstedt%2C_orden_castle%2C_the_inner_yard.jpg/1280px-Liebstedt%2C_orden_castle%2C_the_inner_yard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2445,
+      "height": 1630,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Liebstedt, orden castle, the inner yard.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liebstedt,_orden_castle,_the_inner_yard.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Liebstedt, orden castle, the inner yard",
+      "alt": {
+        "de": "Liebstedt, Ordensburg, der innere Hof",
+        "en": "Liebstedt, orden castle, the inner yard"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 900,
+    "location": {
+      "de": "Liebstedt",
+      "en": "Liebstedt"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.burg-liebstedt.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Ordensburg_Liebstedt",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1643715",
+    "osm": "https://www.openstreetmap.org/way/204240966",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Ordensburg_Liebstedt"
+  },
+  "meta": {
+    "key": "Q1643715",
+    "osmIds": [
+      "way/204240966"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "schloss-bischofroda",
+  "osmId": "way/204365666",
+  "wikidataId": "Q1268857",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.05645,
+  "lng": 10.361746,
+  "translations": {
+    "de": {
+      "name": "Schloss Bischofroda",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Bischofroda ist ein Schloss in der Gemeinde Bischofroda im Wartburgkreis. Es befindet sich im westlichen Teil der Ortslage, unmittelbar südlich der Dorfkirche. Das Schloss ist ein geschütztes Baudenkmal.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Bischofroda",
+        "revision": "269637562",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Bischofroda",
+      "description": "Castle in Germany",
+      "summary": "Schloss Bischofroda is a palace in the municipality of Bischofroda in the Wartburgkreis. It is located in the western part of the village, directly south of the village church. The palace is a protected listed building.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Bischofroda",
+        "revision": "269637562",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/WAK_Bischofroda_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/WAK_Bischofroda_009.jpg/1280px-WAK_Bischofroda_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1716,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Bischofroda 009.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Bischofroda_009.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Schloss Bischofroda im Wartburgkreis.",
+      "alt": {
+        "de": "Ansichten und Details zum Schloss Bischofroda im Wartburgkreis",
+        "en": "Views and details of Schloss Bischofroda in the Wartburgkreis"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Bischofroda%2C_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Bischofroda%2C_Schloss.jpg/1280px-Bischofroda%2C_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2885,
+      "height": 1769,
+      "thumbWidth": 1280,
+      "thumbHeight": 785,
+      "commonsTitle": "File:Bischofroda, Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bischofroda,_Schloss.jpg",
+      "author": "JuliaRoeser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:JuliaRoeser&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bischofroda, Wartburgkreis",
+      "alt": {
+        "de": "Bischofroda, Wartburgkreis",
+        "en": "Bischofroda, Wartburgkreis"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/WAK_Bischofroda_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/WAK_Bischofroda_011.jpg/1280px-WAK_Bischofroda_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1716,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Bischofroda 011.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Bischofroda_011.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Schloss Bischofroda im Wartburgkreis.",
+      "alt": {
+        "de": "Ansichten und Details zum Schloss Bischofroda im Wartburgkreis",
+        "en": "Views and details of Schloss Bischofroda in the Wartburgkreis"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/WAK_Bischofroda_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/WAK_Bischofroda_012.jpg/1280px-WAK_Bischofroda_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1716,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Bischofroda 012.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Bischofroda_012.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Schloss Bischofroda im Wartburgkreis.",
+      "alt": {
+        "de": "Ansichten und Details zum Schloss Bischofroda im Wartburgkreis",
+        "en": "Views and details of Schloss Bischofroda in the Wartburgkreis"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/WAK_Bischofroda_014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/WAK_Bischofroda_014.jpg/1280px-WAK_Bischofroda_014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1716,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Bischofroda 014.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Bischofroda_014.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Schloss Bischofroda im Wartburgkreis.",
+      "alt": {
+        "de": "Ansichten und Details zum Schloss Bischofroda im Wartburgkreis",
+        "en": "Views and details of Schloss Bischofroda in the Wartburgkreis"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/WAK_Bischofroda_010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/WAK_Bischofroda_010.jpg/1280px-WAK_Bischofroda_010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2268,
+      "height": 1512,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Bischofroda 010.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Bischofroda_010.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Schloss Bischofroda im Wartburgkreis.",
+      "alt": {
+        "de": "Ansichten und Details zum Schloss Bischofroda im Wartburgkreis",
+        "en": "Views and details of Schloss Bischofroda in the Wartburgkreis"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/WAK_Bischofroda_013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/WAK_Bischofroda_013.jpg/1280px-WAK_Bischofroda_013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1413,
+      "height": 2119,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:WAK Bischofroda 013.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Bischofroda_013.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Schloss Bischofroda im Wartburgkreis.",
+      "alt": {
+        "de": "Ansichten und Details zum Schloss Bischofroda im Wartburgkreis",
+        "en": "Views and details of Schloss Bischofroda in the Wartburgkreis"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1752,
+    "location": {
+      "de": "Bischofroda",
+      "en": "Bischofroda"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Bischofroda",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1268857",
+    "osm": "https://www.openstreetmap.org/way/204365666",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Bischofroda"
+  },
+  "meta": {
+    "key": "Q1268857",
+    "osmIds": [
+      "way/204365666"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

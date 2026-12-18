@@ -1,0 +1,105 @@
+{
+  "slug": "burg-grimmenstein",
+  "osmId": null,
+  "wikidataId": "Q1012049",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.9458,
+  "lng": 10.7044,
+  "translations": {
+    "de": {
+      "name": "Burg Grimmenstein",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Grimmenstein war eine Höhenburg vermutlich aus dem 11. Jahrhundert. Im 16. Jahrhundert wurde diese durch ein Renaissanceschloss samt Festung ersetzt, welche 1567 geschleift wurden. An gleicher Stelle steht bis heute das im 17. Jahrhundert errichtete Schloss Friedenstein in Gotha.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Grimmenstein_(Gotha)",
+        "revision": "256922873",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Grimmenstein",
+      "description": "castle",
+      "summary": "Burg Grimmenstein was a hilltop castle, probably from the 11th century. In the 16th century it was replaced by a Renaissance palace with a fortress, which were razed in 1567. On the same site stands to this day Schloss Friedenstein in Gotha, built in the 17th century.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Grimmenstein_(Gotha)",
+        "revision": "256922873",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Gotha1572.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Gotha1572.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 600,
+      "height": 304,
+      "thumbWidth": 1280,
+      "thumbHeight": 649,
+      "commonsTitle": "File:Gotha1572.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gotha1572.jpg",
+      "author": "Unknown author Unknown author",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Holzschnitt aus dem Jahr 1572 von der Stadt Gotha",
+      "alt": {
+        "de": "Holzschnitt aus dem Jahr 1572 von der Stadt Gotha, Burg Grimmenstein",
+        "en": "Woodcut from 1572 of the city of Gotha, Burg Grimmenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Friedenstein_gotha_schlosskirche_portal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Friedenstein_gotha_schlosskirche_portal.jpg/1280px-Friedenstein_gotha_schlosskirche_portal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 2401,
+      "thumbWidth": 1280,
+      "thumbHeight": 1921,
+      "commonsTitle": "File:Friedenstein gotha schlosskirche portal.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Friedenstein_gotha_schlosskirche_portal.jpg",
+      "author": "Stefan C. Hoja",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Etielle",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gotha, Friedenstein Palace, entrance palace chapel (spoil of Grimmenstein Castle; sculptor Simon Schröter, 1553)",
+      "alt": {
+        "de": "Gotha, Schloss Friedenstein, Eingang zur Schlosskirche (Spolie der Burg Grimmenstein; Bildhauer Simon Schröter, 1553)",
+        "en": "Gotha, Friedenstein Palace, entrance palace chapel (spoil of Grimmenstein Castle; sculptor Simon Schröter, 1553)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Gotha",
+      "en": "Gotha"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Grimmenstein_(Gotha)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1012049",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Grimmenstein"
+  },
+  "meta": {
+    "key": "Q1012049",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

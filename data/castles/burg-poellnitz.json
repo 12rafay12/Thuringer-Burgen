@@ -1,0 +1,195 @@
+{
+  "slug": "burg-poellnitz",
+  "osmId": "way/204533294",
+  "wikidataId": "Q1013529",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.75517,
+  "lng": 11.958843,
+  "translations": {
+    "de": {
+      "name": "Burg Pöllnitz",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burg Pöllnitz ist die Ruine einer Wasserburg am Pöllnitzbach im Ortsteil Niederpöllnitz der Gemeinde Harth-Pöllnitz im Landkreis Greiz in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_P%C3%B6llnitz",
+        "revision": "271839866",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Pöllnitz",
+      "description": "castle",
+      "summary": "Burg Pöllnitz is the ruin of a moated castle on the Pöllnitzbach in the district of Niederpöllnitz of the municipality of Harth-Pöllnitz in the Greiz district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_P%C3%B6llnitz",
+        "revision": "271839866",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Burg_P%C3%B6llnitz_02_Bergfried.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Burg_P%C3%B6llnitz_02_Bergfried.jpg/1280px-Burg_P%C3%B6llnitz_02_Bergfried.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:Burg Pöllnitz 02 Bergfried.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_P%C3%B6llnitz_02_Bergfried.jpg",
+      "author": "Rainer Kunze",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Pöllnitz castle keep",
+      "alt": {
+        "de": "Burg Pöllnitz Bergfied",
+        "en": "Burg Pöllnitz castle keep"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Burg_P%C3%B6llnitz_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Burg_P%C3%B6llnitz_2.jpg/1280px-Burg_P%C3%B6llnitz_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Pöllnitz 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_P%C3%B6llnitz_2.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burg Pöllnitz in Thüringen",
+      "alt": {
+        "de": "Burg Pöllnitz in Thüringen",
+        "en": "Burg Pöllnitz in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Niederp%C3%B6llnitz_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Niederp%C3%B6llnitz_tower.jpg/1280px-Niederp%C3%B6llnitz_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3456,
+      "height": 5184,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:Niederpöllnitz tower.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Niederp%C3%B6llnitz_tower.jpg",
+      "author": "Thillux",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Thillux&amp;action=edit&amp;redlink=1",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "tower nearby the village square of Niederpöllnitz",
+      "alt": {
+        "de": "Turm in der Nähe des Dorfplatzes von Niederpöllnitz",
+        "en": "Tower nearby the village square of Niederpöllnitz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Burg_P%C3%B6llnitz_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Burg_P%C3%B6llnitz_1.jpg/1280px-Burg_P%C3%B6llnitz_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3456,
+      "height": 4608,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Burg Pöllnitz 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_P%C3%B6llnitz_1.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burg Pöllnitz in Thüringen",
+      "alt": {
+        "de": "Burg Pöllnitz in Thüringen",
+        "en": "Burg Pöllnitz in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Burg_P%C3%B6llnitz_03_Bergfried.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Burg_P%C3%B6llnitz_03_Bergfried.jpg/1280px-Burg_P%C3%B6llnitz_03_Bergfried.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:Burg Pöllnitz 03 Bergfried.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_P%C3%B6llnitz_03_Bergfried.jpg",
+      "author": "Rainer Kunze",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Pöllnitz castle keep",
+      "alt": {
+        "de": "Burg Pöllnitz Bergfied",
+        "en": "Burg Pöllnitz castle keep"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Burg_P%C3%B6llnitz_01_Bergfied.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Burg_P%C3%B6llnitz_01_Bergfied.jpg/1280px-Burg_P%C3%B6llnitz_01_Bergfied.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1914,
+      "height": 2904,
+      "thumbWidth": 1280,
+      "thumbHeight": 1942,
+      "commonsTitle": "File:Burg Pöllnitz 01 Bergfied.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_P%C3%B6llnitz_01_Bergfied.jpg",
+      "author": "Rainer Kunze",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Pöllnitz castle keep",
+      "alt": {
+        "de": "Burg Pöllnitz Bergfied",
+        "en": "Burg Pöllnitz castle keep"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Harth-Pöllnitz",
+      "en": "Harth-Pöllnitz"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_P%C3%B6llnitz",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1013529",
+    "osm": "https://www.openstreetmap.org/way/204533294",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_P%C3%B6llnitz"
+  },
+  "meta": {
+    "key": "Q1013529",
+    "osmIds": [
+      "way/204533294"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

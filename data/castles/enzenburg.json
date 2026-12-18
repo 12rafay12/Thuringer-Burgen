@@ -1,0 +1,105 @@
+{
+  "slug": "enzenburg",
+  "osmId": null,
+  "wikidataId": "Q1345969",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.8735,
+  "lng": 11.191,
+  "translations": {
+    "de": {
+      "name": "Enzenburg",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Enzenburg oder Weißenburg ist eine abgegangene spätmittelalterliche Turmhügelburg (Motte) in der Nähe von Kranichfeld im Weimarer Land in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Enzenburg",
+        "revision": "272822488",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Enzenburg",
+      "description": "castle",
+      "summary": "The Enzenburg or Weißenburg is a lost Late Medieval motte (tower hill castle) near Kranichfeld in the Weimarer Land in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Enzenburg",
+        "revision": "272822488",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Enzenburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Enzenburg.JPG/1280px-Enzenburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Enzenburg.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Enzenburg.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle Wall Enzenburg in Thuringia",
+      "alt": {
+        "de": "Ehemalige Burganlage Enzenburg in Thüringen",
+        "en": "Castle Wall Enzenburg in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Kranichfeld_Nach_Nordwest_vorspringende_Landzunge_oberhalb_des_ehemaligen_Entzenr%C3%B6der_Sees%2C_2%2C5_km_n%C3%B6rdlich_des_Oberschlosses.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Kranichfeld_Nach_Nordwest_vorspringende_Landzunge_oberhalb_des_ehemaligen_Entzenr%C3%B6der_Sees%2C_2%2C5_km_n%C3%B6rdlich_des_Oberschlosses.jpg/1280px-Kranichfeld_Nach_Nordwest_vorspringende_Landzunge_oberhalb_des_ehemaligen_Entzenr%C3%B6der_Sees%2C_2%2C5_km_n%C3%B6rdlich_des_Oberschlosses.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 2606,
+      "thumbWidth": 1280,
+      "thumbHeight": 724,
+      "commonsTitle": "File:Kranichfeld Nach Nordwest vorspringende Landzunge oberhalb des ehemaligen Entzenröder Sees, 2,5 km nördlich des Oberschlosses.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kranichfeld_Nach_Nordwest_vorspringende_Landzunge_oberhalb_des_ehemaligen_Entzenr%C3%B6der_Sees,_2,5_km_n%C3%B6rdlich_des_Oberschlosses.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kranichfeld Nach Nordwest vorspringende Landzunge oberhalb des ehemaligen Entzenröder Sees, 2,5 km nördlich des Oberschlosses Wasserburg, Weißenburg, Enzenburg",
+      "alt": {
+        "de": "Kranichfeld Nach Nordwest vorspringende Landzunge oberhalb des ehemaligen Entzenröder Sees, 2,5 km nördlich des, Enzenburg",
+        "en": "Kranichfeld: promontory projecting northwest above the former Entzenröder See, Enzenburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kranichfeld",
+      "en": "Kranichfeld"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Enzenburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1345969",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Enzenburg_(Kranichfeld)"
+  },
+  "meta": {
+    "key": "Q1345969",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

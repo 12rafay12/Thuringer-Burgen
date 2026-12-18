@@ -1,0 +1,60 @@
+{
+  "slug": "burg-tennstedt",
+  "osmId": null,
+  "wikidataId": "Q15108296",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.152298,
+  "lng": 10.838528,
+  "translations": {
+    "de": {
+      "name": "Burg Tennstedt",
+      "description": "abgegangene Wasserburg in Bad Tennstedt im Unstrut-Hainich-Kreis in Thüringen",
+      "summary": "Die Burg Tennstedt ist eine abgegangene Wasserburg in Bad Tennstedt im heutigen Unstrut-Hainich-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Tennstedt",
+        "revision": "214043597",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Tennstedt",
+      "description": "lost moated castle in Bad Tennstedt in the Unstrut-Hainich-Kreis in Thuringia",
+      "summary": "Burg Tennstedt is a lost moated castle in Bad Tennstedt in today's Unstrut-Hainich-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Tennstedt",
+        "revision": "214043597",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Tennstedt",
+      "en": "Bad Tennstedt"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Tennstedt",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15108296",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q15108296",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

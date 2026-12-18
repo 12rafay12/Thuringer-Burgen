@@ -1,0 +1,173 @@
+{
+  "slug": "alte-burg-ettersburg",
+  "osmId": "node/2806795213",
+  "wikidataId": "Q117196401",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.030901,
+  "lng": 11.276117,
+  "translations": {
+    "de": {
+      "name": "Alte Burg",
+      "description": "eingetragenes Bodendenkmal auf der Liste der Kulturdenkmale in Ettersburg",
+      "summary": "Die Ruine der Alten Burg Ettersburg befindet sich nahe am Anfang der Zeitschneise am Park von Schloss Ettersburg bei Weimar. Sie liegt unmittelbar südlich des Verbindungsweges vom Forsthaus Ettersburg zum Schloss. Dieser Bergsporn ist ein eingetragenes Bodendenkmal auf der Liste der Kulturdenkmale in Ettersburg. Er ist vom Dorf nur durch die Senke des Baches Lache getrennt. Das Tal wird auch Pfaffengrund genannt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Alte_Burg_(Ettersburg)",
+        "revision": "248955179",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Alte Burg",
+      "description": "listed ground monument on the list of cultural monuments in Ettersburg",
+      "summary": "The ruin of the Alte Burg Ettersburg lies close to the start of the Zeitschneise at the park of Schloss Ettersburg near Weimar. It lies directly south of the path connecting the Ettersburg forester's lodge with the palace. This rocky spur is a listed ground monument on the list of cultural monuments in Ettersburg. It is separated from the village only by the hollow of the Lache stream. The valley is also called Pfaffengrund.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Alte_Burg_(Ettersburg)",
+        "revision": "248955179",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Alte_Burg_%28Ettersburg%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Alte_Burg_%28Ettersburg%29_1.jpg/1280px-Alte_Burg_%28Ettersburg%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Alte Burg (Ettersburg) 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alte_Burg_(Ettersburg)_1.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Alte Burg (Ettersburg)",
+      "alt": {
+        "de": "Alte Burg (Ettersburg)",
+        "en": "Alte Burg (Ettersburg)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Alte_Burg_%28Ettersburg%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Alte_Burg_%28Ettersburg%29_2.jpg/1280px-Alte_Burg_%28Ettersburg%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Alte Burg (Ettersburg) 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alte_Burg_(Ettersburg)_2.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Alte Burg (Ettersburg)",
+      "alt": {
+        "de": "Alte Burg (Ettersburg)",
+        "en": "Alte Burg (Ettersburg)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Alte_Burg_%28Ettersburg%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Alte_Burg_%28Ettersburg%29_3.jpg/1280px-Alte_Burg_%28Ettersburg%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Alte Burg (Ettersburg) 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alte_Burg_(Ettersburg)_3.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Alte Burg (Ettersburg)",
+      "alt": {
+        "de": "Alte Burg (Ettersburg)",
+        "en": "Alte Burg (Ettersburg)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Alte_Burg_%28Ettersburg%29_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Alte_Burg_%28Ettersburg%29_4.jpg/1280px-Alte_Burg_%28Ettersburg%29_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3346,
+      "height": 4751,
+      "thumbWidth": 1280,
+      "thumbHeight": 1817,
+      "commonsTitle": "File:Alte Burg (Ettersburg) 4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alte_Burg_(Ettersburg)_4.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Alte Burg (Ettersburg)",
+      "alt": {
+        "de": "Alte Burg (Ettersburg)",
+        "en": "Alte Burg (Ettersburg)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Alte_Burg_-_Ettersburg_bei_Weimar_-_Infotafel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Alte_Burg_-_Ettersburg_bei_Weimar_-_Infotafel.jpg/1280px-Alte_Burg_-_Ettersburg_bei_Weimar_-_Infotafel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Alte Burg - Ettersburg bei Weimar - Infotafel.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alte_Burg_-_Ettersburg_bei_Weimar_-_Infotafel.jpg",
+      "author": "Sipalius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Sipalius",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Infotafel am Aufgang zum Bodendenkmal Alte Burg südöstlich von Schloss Ettersburg bei Weimar",
+      "alt": {
+        "de": "Die Infotafel am Aufgang zum Bodendenkmal Alte Burg südöstlich von Schloss Ettersburg bei Weimar",
+        "en": "The information board at the path up to the archaeological monument Alte Burg, southeast of Schloss Ettersburg near Weimar"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Ettersburg",
+      "en": "Ettersburg"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Alte_Burg_(Ettersburg)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q117196401",
+    "osm": "https://www.openstreetmap.org/node/2806795213",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Alte_Burg_(Ettersburg)"
+  },
+  "meta": {
+    "key": "Q117196401",
+    "osmIds": [
+      "node/2806795213"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

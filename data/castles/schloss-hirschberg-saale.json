@@ -1,0 +1,217 @@
+{
+  "slug": "schloss-hirschberg-saale",
+  "osmId": "node/907248391",
+  "wikidataId": "Q2241584",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.404323,
+  "lng": 11.822529,
+  "translations": {
+    "de": {
+      "name": "Schloss Hirschberg (Saale)",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Hirschberg ist ein Barockgebäude in Hirschberg (Saale), Saale-Orla-Kreis, Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Hirschberg_(Saale)",
+        "revision": "253908773",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Hirschberg",
+      "description": "palace in Germany",
+      "summary": "Schloss Hirschberg is a Baroque building in Hirschberg (Saale), Saale-Orla-Kreis, Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Hirschberg_(Saale)",
+        "revision": "253908773",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Hirschberg_%28Saale%29-2008-03d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Hirschberg_%28Saale%29-2008-03d.jpg/1280px-Hirschberg_%28Saale%29-2008-03d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3456,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Hirschberg (Saale)-2008-03d.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hirschberg_(Saale)-2008-03d.jpg",
+      "author": "Störfix",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:St%C3%B6rfix",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hirschberg im Saale-Orla-Kreis, Schloss",
+      "alt": {
+        "de": "Hirschberg im Saale-Orla-Kreis, Schloss",
+        "en": "Hirschberg in the Saale-Orla district, palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Schloss_Hirschberg_2014_xy_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Schloss_Hirschberg_2014_xy_2.JPG/1280px-Schloss_Hirschberg_2014_xy_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Hirschberg 2014 xy 2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Hirschberg_2014_xy_2.JPG",
+      "author": "PeterBraun74",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:PeterBraun74",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Hirschberg, Saale-Orla-Kreis",
+      "alt": {
+        "de": "Schloss Hirschberg, Saale-Orla-Kreis",
+        "en": "Schloss Hirschberg, Saale-Orla district"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Schloss_Hirschberg_2014_xy_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Schloss_Hirschberg_2014_xy_3.JPG/1280px-Schloss_Hirschberg_2014_xy_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Hirschberg 2014 xy 3.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Hirschberg_2014_xy_3.JPG",
+      "author": "PeterBraun74",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:PeterBraun74",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Hirschberg, Saale-Orla-Kreis",
+      "alt": {
+        "de": "Schloss Hirschberg, Saale-Orla-Kreis",
+        "en": "Schloss Hirschberg, Saale-Orla district"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Schloss_Hirschberg_2014_xy_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Schloss_Hirschberg_2014_xy_1.JPG/1280px-Schloss_Hirschberg_2014_xy_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Hirschberg 2014 xy 1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Hirschberg_2014_xy_1.JPG",
+      "author": "PeterBraun74",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:PeterBraun74",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Hirschberg, Saale-Orla-Kreis",
+      "alt": {
+        "de": "Schloss Hirschberg, Saale-Orla-Kreis",
+        "en": "Schloss Hirschberg, Saale-Orla district"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Schloss_Hirschberg_2014_xy_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Schloss_Hirschberg_2014_xy_4.JPG/1280px-Schloss_Hirschberg_2014_xy_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Hirschberg 2014 xy 4.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Hirschberg_2014_xy_4.JPG",
+      "author": "PeterBraun74",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:PeterBraun74",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Hirschberg, Saale-Orla-Kreis",
+      "alt": {
+        "de": "Schloss Hirschberg, Saale-Orla-Kreis",
+        "en": "Schloss Hirschberg, Saale-Orla district"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Schloss_Hirschberg_2014_xy_7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Schloss_Hirschberg_2014_xy_7.JPG/1280px-Schloss_Hirschberg_2014_xy_7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Hirschberg 2014 xy 7.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Hirschberg_2014_xy_7.JPG",
+      "author": "PeterBraun74",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:PeterBraun74",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Hirschberg, Saale-Orla-Kreis",
+      "alt": {
+        "de": "Schloss Hirschberg, Saale-Orla-Kreis",
+        "en": "Schloss Hirschberg, Saale-Orla district"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Schloss_Hirschberg_2014_xy_8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Schloss_Hirschberg_2014_xy_8.JPG/1280px-Schloss_Hirschberg_2014_xy_8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Hirschberg 2014 xy 8.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Hirschberg_2014_xy_8.JPG",
+      "author": "PeterBraun74",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:PeterBraun74",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Hirschberg, Saale-Orla-Kreis",
+      "alt": {
+        "de": "Schloss Hirschberg, Saale-Orla-Kreis",
+        "en": "Schloss Hirschberg, Saale-Orla district"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Hirschberg",
+      "en": "Hirschberg"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Hirschberg_(Saale)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2241584",
+    "osm": "https://www.openstreetmap.org/node/907248391",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Hirschberg_(Saale)"
+  },
+  "meta": {
+    "key": "Q2241584",
+    "osmIds": [
+      "node/907248391"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

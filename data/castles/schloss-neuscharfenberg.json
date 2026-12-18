@@ -1,0 +1,217 @@
+{
+  "slug": "schloss-neuscharfenberg",
+  "osmId": "way/204371616",
+  "wikidataId": "Q2242664",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.981869,
+  "lng": 10.433138,
+  "translations": {
+    "de": {
+      "name": "Schloss Neuscharfenberg",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Neuscharfenberg ist ein Schloss in Wenigenlupnitz, einem Ortsteil der Gemeinde Hörselberg-Hainich im Wartburgkreis. Es befindet sich am Ostrand und erhebt sich auf dem Hochufer der Nesse. Das Schloss ist ein geschütztes Baudenkmal und dient heute als Wohnheim der Diakonie.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Neuscharfenberg",
+        "revision": "269964600",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Neuscharfenberg",
+      "description": "palace in Germany",
+      "summary": "Schloss Neuscharfenberg is a palace in Wenigenlupnitz, a district of the municipality of Hörselberg-Hainich in the Wartburgkreis. It is located on the eastern edge and rises on the high bank of the Nesse. The palace is a protected listed building and today serves as a residential home of the Diakonie.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Neuscharfenberg",
+        "revision": "269964600",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/WAK_Wenigenlupnitz_017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/WAK_Wenigenlupnitz_017.jpg/1280px-WAK_Wenigenlupnitz_017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1717,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Wenigenlupnitz 017.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Wenigenlupnitz_017.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Schloss in Wenigenlupnitz.",
+      "alt": {
+        "de": "Ansichten und Details zum Schloss in Wenigenlupnitz, Schloss Neuscharfenberg",
+        "en": "Views and details of the palace in Wenigenlupnitz, Schloss Neuscharfenberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Schlo%C3%9F_Neuscharfenberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Schlo%C3%9F_Neuscharfenberg.jpg/1280px-Schlo%C3%9F_Neuscharfenberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4862,
+      "height": 3337,
+      "thumbWidth": 1280,
+      "thumbHeight": 879,
+      "commonsTitle": "File:Schloß Neuscharfenberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlo%C3%9F_Neuscharfenberg.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "kastelo Neuscharfenberg apud Wenigenlupnitz",
+      "alt": {
+        "de": "Burg Neuscharfenberg bei Wenigenlupnitz",
+        "en": "Neuscharfenberg castle near Wenigenlupnitz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/WAK_Wenigenlupnitz_023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/WAK_Wenigenlupnitz_023.jpg/1280px-WAK_Wenigenlupnitz_023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1717,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Wenigenlupnitz 023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Wenigenlupnitz_023.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Schloss in Wenigenlupnitz.",
+      "alt": {
+        "de": "Ansichten und Details zum Schloss in Wenigenlupnitz, Schloss Neuscharfenberg",
+        "en": "Views and details of the palace in Wenigenlupnitz, Schloss Neuscharfenberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/WAK_Wenigenlupnitz_031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/WAK_Wenigenlupnitz_031.jpg/1280px-WAK_Wenigenlupnitz_031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1717,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Wenigenlupnitz 031.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Wenigenlupnitz_031.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Schloss in Wenigenlupnitz.",
+      "alt": {
+        "de": "Ansichten und Details zum Schloss in Wenigenlupnitz, Schloss Neuscharfenberg",
+        "en": "Views and details of the palace in Wenigenlupnitz, Schloss Neuscharfenberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/WAK_Wenigenlupnitz_018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/WAK_Wenigenlupnitz_018.jpg/1280px-WAK_Wenigenlupnitz_018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2575,
+      "height": 1717,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Wenigenlupnitz 018.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Wenigenlupnitz_018.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Schloss in Wenigenlupnitz.",
+      "alt": {
+        "de": "Ansichten und Details zum Schloss in Wenigenlupnitz, Schloss Neuscharfenberg",
+        "en": "Views and details of the palace in Wenigenlupnitz, Schloss Neuscharfenberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/WAK_Wenigenlupnitz_019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/WAK_Wenigenlupnitz_019.jpg/1280px-WAK_Wenigenlupnitz_019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2575,
+      "height": 1717,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Wenigenlupnitz 019.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Wenigenlupnitz_019.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Schloss in Wenigenlupnitz.",
+      "alt": {
+        "de": "Ansichten und Details zum Schloss in Wenigenlupnitz, Schloss Neuscharfenberg",
+        "en": "Views and details of the palace in Wenigenlupnitz, Schloss Neuscharfenberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/WAK_Wenigenlupnitz_020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/WAK_Wenigenlupnitz_020.jpg/1280px-WAK_Wenigenlupnitz_020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2575,
+      "height": 1717,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Wenigenlupnitz 020.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Wenigenlupnitz_020.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Schloss in Wenigenlupnitz.",
+      "alt": {
+        "de": "Ansichten und Details zum Schloss in Wenigenlupnitz, Schloss Neuscharfenberg",
+        "en": "Views and details of the palace in Wenigenlupnitz, Schloss Neuscharfenberg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Hörselberg-Hainich",
+      "en": "Hörselberg-Hainich"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Neuscharfenberg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2242664",
+    "osm": "https://www.openstreetmap.org/way/204371616",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Neuscharfenberg"
+  },
+  "meta": {
+    "key": "Q2242664",
+    "osmIds": [
+      "way/204371616"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

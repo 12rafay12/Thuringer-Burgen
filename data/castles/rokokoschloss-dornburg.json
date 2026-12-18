@@ -1,0 +1,224 @@
+{
+  "slug": "rokokoschloss-dornburg",
+  "osmId": "way/333363458",
+  "wikidataId": "Q79024909",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.005984,
+  "lng": 11.668064,
+  "translations": {
+    "de": {
+      "name": "Rokokoschloss Dornburg",
+      "description": "Schloss in Dornburg, Thüringen",
+      "summary": "Das Rokokoschloss ist das mittlere und jüngste der drei Dornburger Schlösser. Ab 1732 ließ Herzog Ernst August von Sachsen-Weimar-Eisenach dafür über 21 Bürgerhäuser abreißen. Wegen Baumängeln musste der erste Bau wieder weichen. Der Baumeister Gottfried Heinrich Krohne errichtete bis 1747 das heutige Hauptgebäude mit Seitenpavillons. Ab 1776 wohnte Goethe hier bei dienstlichen Aufenthalten. 1816/17 richtete Herzog Carl August es als Sommerschloss ein. Im Winter 1818/19 tagte hier der erste Landtag des Herzogtums, das erste Parlament einer konstitutionellen Monarchie in Deutschland. Seit 1900 war es Museum. Um 2000 wurde es geschlossen und saniert. Seit Juni 2006 ist es wieder für Besucher offen.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Dornburger Schlösser. Nicht geprüft.",
+        "url": "https://de.wikipedia.org/wiki/Dornburger_Schl%C3%B6sser",
+        "references": [
+          "https://de.wikipedia.org/wiki/Dornburger_Schl%C3%B6sser"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Rokokoschloss Dornburg",
+      "description": "palace in Dornburg, Thuringia, Germany",
+      "summary": "The Rococo Palace is the middle and youngest of the three Dornburg palaces. From 1732 Duke Ernst August of Saxe-Weimar-Eisenach had more than 21 townhouses torn down for it. Because of construction defects the first building had to be demolished. The master builder Gottfried Heinrich Krohne built the present main building with side pavilions by 1747. From 1776 Goethe stayed here on official visits. In 1816/17 Duke Carl August fitted it out as a summer palace. In the winter of 1818/19 the first Landtag of the duchy met here, the first parliament of a constitutional monarchy in Germany. From 1900 it was used as a museum. Around 2000 it was closed and renovated. Since June 2006 it has been open to visitors again.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Dornburger Schlösser. Not reviewed.",
+        "url": "https://de.wikipedia.org/wiki/Dornburger_Schl%C3%B6sser",
+        "references": [
+          "https://de.wikipedia.org/wiki/Dornburger_Schl%C3%B6sser"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Dornburg_-_Rokokoschloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Dornburg_-_Rokokoschloss.jpg/1280px-Dornburg_-_Rokokoschloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3122,
+      "height": 2150,
+      "thumbWidth": 1280,
+      "thumbHeight": 881,
+      "commonsTitle": "File:Dornburg - Rokokoschloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornburg_-_Rokokoschloss.jpg",
+      "author": "Franzfoto",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Franzfoto",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dornburg - Rokokoschloss.jpg",
+      "alt": {
+        "de": "Dornburg - Rokokoschloss",
+        "en": "Dornburg: Rococo Palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Dornburg_Rokokoschloss_2022CF_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Dornburg_Rokokoschloss_2022CF_07.jpg/1280px-Dornburg_Rokokoschloss_2022CF_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 11068,
+      "height": 7802,
+      "thumbWidth": 1280,
+      "thumbHeight": 902,
+      "commonsTitle": "File:Dornburg Rokokoschloss 2022CF 07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornburg_Rokokoschloss_2022CF_07.jpg",
+      "author": "Clemensfranz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Clemensfranz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dornburg in Thüringen. Das Rokokoschloss ist das mittlere der drei Schlosser.",
+      "alt": {
+        "de": "Dornburg in Thüringen",
+        "en": "Dornburg in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Dornburg_Rokokoschloss_2022CF_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Dornburg_Rokokoschloss_2022CF_01.jpg/1280px-Dornburg_Rokokoschloss_2022CF_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6192,
+      "height": 4128,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Dornburg Rokokoschloss 2022CF 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornburg_Rokokoschloss_2022CF_01.jpg",
+      "author": "Clemensfranz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Clemensfranz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dornburg in Thüringen. Das Rokokoschloss ist das mittlere der drei Schlosser.",
+      "alt": {
+        "de": "Dornburg in Thüringen",
+        "en": "Dornburg in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Dornburg_Rokokoschloss_2022CF_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Dornburg_Rokokoschloss_2022CF_03.jpg/1280px-Dornburg_Rokokoschloss_2022CF_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6192,
+      "height": 4128,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Dornburg Rokokoschloss 2022CF 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornburg_Rokokoschloss_2022CF_03.jpg",
+      "author": "Clemensfranz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Clemensfranz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dornburg in Thüringen. Das Rokokoschloss ist das mittlere der drei Schlosser.",
+      "alt": {
+        "de": "Dornburg in Thüringen",
+        "en": "Dornburg in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Dornburg_Rokokoschloss_2022CF_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Dornburg_Rokokoschloss_2022CF_02.jpg/1280px-Dornburg_Rokokoschloss_2022CF_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6192,
+      "height": 4128,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Dornburg Rokokoschloss 2022CF 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornburg_Rokokoschloss_2022CF_02.jpg",
+      "author": "Clemensfranz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Clemensfranz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dornburg in Thüringen. Das Rokokoschloss ist das mittlere der drei Schlosser.",
+      "alt": {
+        "de": "Dornburg in Thüringen",
+        "en": "Dornburg in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Dornburg_Rokokoschloss_2022CF_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Dornburg_Rokokoschloss_2022CF_04.jpg/1280px-Dornburg_Rokokoschloss_2022CF_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6192,
+      "height": 4128,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Dornburg Rokokoschloss 2022CF 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornburg_Rokokoschloss_2022CF_04.jpg",
+      "author": "Clemensfranz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Clemensfranz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dornburg in Thüringen. Das Rokokoschloss ist das mittlere der drei Schlosser.",
+      "alt": {
+        "de": "Dornburg in Thüringen",
+        "en": "Dornburg in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Dornburg_Rokokoschloss_2022CF_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Dornburg_Rokokoschloss_2022CF_05.jpg/1280px-Dornburg_Rokokoschloss_2022CF_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6192,
+      "height": 4128,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Dornburg Rokokoschloss 2022CF 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornburg_Rokokoschloss_2022CF_05.jpg",
+      "author": "Clemensfranz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Clemensfranz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dornburg in Thüringen. Das Rokokoschloss ist das mittlere der drei Schlosser.",
+      "alt": {
+        "de": "Dornburg in Thüringen",
+        "en": "Dornburg in Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Dornburg-Camburg",
+      "en": "Dornburg-Camburg"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Dornburger_Schl%C3%B6sser",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q79024909",
+    "osm": "https://www.openstreetmap.org/way/333363458",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Dornburger_Schl%C3%B6sser%2C_Rokokoschloss"
+  },
+  "meta": {
+    "key": "Q79024909",
+    "osmIds": [
+      "way/333363458"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": [
+      "Q79025431",
+      "Q79024165"
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "burg-liebenstein-wartburgkreis",
+  "osmId": "way/124180069",
+  "wikidataId": "Q1012956",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.817765,
+  "lng": 10.361948,
+  "translations": {
+    "de": {
+      "name": "Burg Liebenstein (Wartburgkreis)",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burgruine Liebenstein ist eine ehemalige Höhenburg auf 460 m ü. NN am Südwesthang des Thüringer Waldes. Sie liegt nördlich oberhalb der Stadt Bad Liebenstein auf dem Schloss- bzw. Burgberg.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Liebenstein_(Wartburgkreis)",
+        "revision": "254875235",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Liebenstein",
+      "description": "castle",
+      "summary": "The Burgruine Liebenstein is a former hilltop castle at 460 m above sea level on the southwestern slope of the Thuringian Forest. It lies north above the town of Bad Liebenstein on the Schlossberg, or Burgberg.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Liebenstein_(Wartburgkreis)",
+        "revision": "254875235",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Burgruine_BaLi_2008b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Burgruine_BaLi_2008b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1154,
+      "height": 1194,
+      "thumbWidth": 1280,
+      "thumbHeight": 1324,
+      "commonsTitle": "File:Burgruine BaLi 2008b.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_BaLi_2008b.jpg",
+      "author": "Suerborn",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Suerborn",
+      "license": "CC BY-SA 2.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Liebenstein bei Bad Liebenstein (Blick aus nordwestlicher Richtung)",
+      "alt": {
+        "de": "Burgruine Liebenstein bei Bad Liebenstein (Blick aus nordwestlicher Richtung)",
+        "en": "Burg Liebenstein castle ruin near Bad Liebenstein, view from the northwest"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Liebenstein_ruins_%28SM_6016z%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Liebenstein_ruins_%28SM_6016z%29.png/1280px-Liebenstein_ruins_%28SM_6016z%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6798,
+      "height": 5100,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Liebenstein ruins (SM 6016z).png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liebenstein_ruins_(SM_6016z).png",
+      "author": "Georg Melchior Kraus",
+      "authorUrl": "https://en.wikipedia.org/wiki/en:Georg_Melchior_Kraus",
+      "license": "PDM-owner",
+      "licenseUrl": null,
+      "licenseStatus": "check",
+      "attributionRequired": false,
+      "caption": "architecture · landscape · castle · ruin of a building ~ architecture · names of cities and villages (LIEBENSTEIN, BAD)",
+      "alt": {
+        "de": "Architektur · Landschaft · Burg, Schloss · Ruine eines Gebäudes · Namen von Städten und Dörfern (LIEBENSTEIN, BAD)",
+        "en": "Architecture · landscape · castle · ruin of a building ~ architecture · names of cities and villages (LIEBENSTEIN, BAD)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ansichten_Deutschland_Bokelmann_098.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ansichten_Deutschland_Bokelmann_098.jpg/1280px-Ansichten_Deutschland_Bokelmann_098.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4926,
+      "height": 3505,
+      "thumbWidth": 1280,
+      "thumbHeight": 911,
+      "commonsTitle": "File:Ansichten Deutschland Bokelmann 098.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ansichten_Deutschland_Bokelmann_098.jpg",
+      "author": "Ludwig Rohbock",
+      "authorUrl": "https://www.wikidata.org/wiki/Q1159677",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Ruine Liebenstein (Sachsen Meiningen)",
+      "alt": {
+        "de": "Ruine Liebenstein (Sachsen Meiningen)",
+        "en": "Liebenstein ruin (Saxe-Meiningen)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/20040928150NR_Bad_Liebenstein_Burgruine_Liebenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/20040928150NR_Bad_Liebenstein_Burgruine_Liebenstein.jpg/1280px-20040928150NR_Bad_Liebenstein_Burgruine_Liebenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4801,
+      "height": 3204,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:20040928150NR Bad Liebenstein Burgruine Liebenstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20040928150NR_Bad_Liebenstein_Burgruine_Liebenstein.jpg",
+      "author": "Ursula Schilder",
+      "authorUrl": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "28.09.2004 36448 Bad Liebenstein: Burgruine Liebenstein (GMP: 50.817778,10.361778). [F]20040928150NR.JPG/Schilder",
+      "alt": {
+        "de": "Bild von Burg Liebenstein (Wartburgkreis)",
+        "en": "Picture of Burg Liebenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Burgruine_Liebenstein_1992-08-17_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Burgruine_Liebenstein_1992-08-17_02.jpg/1280px-Burgruine_Liebenstein_1992-08-17_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4254,
+      "height": 2730,
+      "thumbWidth": 1280,
+      "thumbHeight": 821,
+      "commonsTitle": "File:Burgruine Liebenstein 1992-08-17 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Liebenstein_1992-08-17_02.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Liebenstein, 1992",
+      "alt": {
+        "de": "Burgruine Liebenstein, 1992",
+        "en": "Liebenstein castle ruin, 1992"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Lange_SachsenTh%C3%BCringenAnhalt_Heft22_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Lange_SachsenTh%C3%BCringenAnhalt_Heft22_3.jpg/1280px-Lange_SachsenTh%C3%BCringenAnhalt_Heft22_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4247,
+      "height": 3257,
+      "thumbWidth": 1280,
+      "thumbHeight": 982,
+      "commonsTitle": "File:Lange SachsenThüringenAnhalt Heft22 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lange_SachsenTh%C3%BCringenAnhalt_Heft22_3.jpg",
+      "author": "Ludwig Rohbock / Ludwig Oeder",
+      "authorUrl": "https://www.wikidata.org/wiki/Q1159677",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Bildbeschreibung: Bad Liebenstein (Sachsen Meiningen)",
+      "alt": {
+        "de": "Bildbeschreibung: Bad Liebenstein (Sachsen Meiningen)",
+        "en": "Bad Liebenstein (Saxe-Meiningen)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Meyers_Universum_Band_18_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Meyers_Universum_Band_18_09.jpg/1280px-Meyers_Universum_Band_18_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3913,
+      "height": 3210,
+      "thumbWidth": 1280,
+      "thumbHeight": 1050,
+      "commonsTitle": "File:Meyers Universum Band 18 09.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meyers_Universum_Band_18_09.jpg",
+      "author": "Meyer’s Universum, oder Abbildung und Beschreibung des Sehenswerthesten und Merkwürdigsten der Natur und Kunst auf der ganzen Erde. 18. Band Bibliographisches Institut, Hildburghausen",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burg und Bad Liebenstein im Herzogthum Meiningen",
+      "alt": {
+        "de": "Burg und Bad Liebenstein im Herzogthum Meiningen",
+        "en": "Burg and Bad Liebenstein in the Duchy of Meiningen"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Liebenstein",
+      "en": "Bad Liebenstein"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Liebenstein_(Wartburgkreis)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1012956",
+    "osm": "https://www.openstreetmap.org/way/124180069",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Liebenstein_(Bad_Liebenstein)"
+  },
+  "meta": {
+    "key": "Q1012956",
+    "osmIds": [
+      "way/124180069"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "slug": "schloss-ichstedt",
+  "osmId": "way/485554791",
+  "wikidataId": "Q107136607",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.382071,
+  "lng": 11.204032,
+  "translations": {
+    "de": {
+      "name": "Schloss Ichstedt",
+      "description": "Schloss in der Ortschaft Ichstedt in Bad Frankenhausen/Kyffhäuser im Kyffhäuserkreis im Norden von Thüringen.",
+      "summary": "Das sogenannte Schloss Ichstedt steht in der seit 2019 zur Stadt Bad Frankenhausen/Kyffhäuser gehörenden Ortschaft Ichstedt im Kyffhäuserkreis im Norden von Thüringen. Die Ruine wird aufgrund ihres Namens mitunter auch in Verzeichnissen echter Schlösser und Burgen erwähnt, obwohl es sich lediglich um ein vergleichsweise kleines Herrenhaus handelte.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Ichstedt",
+        "revision": "253746030",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Ichstedt Palace",
+      "description": "building in Bad Frankenhausen, Germany",
+      "summary": "The so-called Schloss Ichstedt stands in the village of Ichstedt, which has belonged to the town of Bad Frankenhausen/Kyffhäuser since 2019, in the Kyffhäuserkreis in the north of Thuringia. Because of its name, the ruin is sometimes also mentioned in directories of genuine palaces and castles, although it was only a comparatively small manor house.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Ichstedt",
+        "revision": "253746030",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ichstedt%2C_die_Ruine_der_Wasserburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Ichstedt%2C_die_Ruine_der_Wasserburg.jpg/1280px-Ichstedt%2C_die_Ruine_der_Wasserburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4624,
+      "height": 3432,
+      "thumbWidth": 1280,
+      "thumbHeight": 950,
+      "commonsTitle": "File:Ichstedt, die Ruine der Wasserburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ichstedt,_die_Ruine_der_Wasserburg.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ichstedt, the ruined water castle",
+      "alt": {
+        "de": "Ichstedt, die Ruine der Wasserburg",
+        "en": "Ichstedt, the ruined water castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Ichstedt%2C_Schlo%C3%9F%2C_ehem._Wasserburg%2C_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Ichstedt%2C_Schlo%C3%9F%2C_ehem._Wasserburg%2C_2010.jpg/1280px-Ichstedt%2C_Schlo%C3%9F%2C_ehem._Wasserburg%2C_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Ichstedt, Schloß, ehem. Wasserburg, 2010.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ichstedt,_Schlo%C3%9F,_ehem._Wasserburg,_2010.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "eine ehemalige Wasserburg",
+      "alt": {
+        "de": "Eine ehemalige Wasserburg, Schloss Ichstedt",
+        "en": "A former moated castle, Ichstedt Palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ichstedt%2C_ruin%C3%B6ses_Schlo%C3%9F%2C_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Ichstedt%2C_ruin%C3%B6ses_Schlo%C3%9F%2C_2010.jpg/1280px-Ichstedt%2C_ruin%C3%B6ses_Schlo%C3%9F%2C_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Ichstedt, ruinöses Schloß, 2010.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ichstedt,_ruin%C3%B6ses_Schlo%C3%9F,_2010.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "historisches Gebäude in Ichstedt - umzäuntes Gelände",
+      "alt": {
+        "de": "Historisches Gebäude in Ichstedt - umzäuntes Gelände",
+        "en": "Historic building in Ichstedt, fenced site"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Frankenhausen/Kyffhäuser",
+      "en": "Bad Frankenhausen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Ichstedt",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q107136607",
+    "osm": "https://www.openstreetmap.org/way/485554791",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Ichstedt"
+  },
+  "meta": {
+    "key": "Q107136607",
+    "osmIds": [
+      "way/485554791"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

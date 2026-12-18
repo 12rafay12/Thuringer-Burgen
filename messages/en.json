@@ -1,0 +1,132 @@
+{
+  "metadata": {
+    "siteName": "Thüringer-Burgen"
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "homeLink": "Thüringer-Burgen, home",
+    "photoCredit": "Photo: <a>{author}</a>, <l>{license}</l>",
+    "breadcrumbLabel": "Path to this page"
+  },
+  "language": {
+    "label": "Language",
+    "de": "Deutsch",
+    "en": "English"
+  },
+  "home": {
+    "metaTitle": "Thüringer-Burgen: Castles and Palaces in Thuringia",
+    "metaDescription": "Interactive map of {total} castles, palaces, fortresses and ruins in Thuringia. Search by name or place, filter by type and open a page for each castle.",
+    "ogAlt": "Thüringer-Burgen: map of the castles and palaces of Thuringia",
+    "title": "Castles and palaces in Thuringia",
+    "intro": "{total} castles, palaces, fortresses and ruins in Thuringia. Find them on the map or in the list.",
+    "ctaMap": "Open the map",
+    "ctaFeatured": "Selected places"
+  },
+  "explorer": {
+    "searchLabel": "Name or place",
+    "searchPlaceholder": "e.g. Wartburg",
+    "kindLegend": "Type",
+    "kindAll": "All",
+    "kindCastle": "Castles",
+    "kindPalace": "Palaces",
+    "kindFortress": "Fortresses",
+    "ruinsOnly": "Ruins only",
+    "useLegend": "Used today as",
+    "useHint": "Shows places that have all the uses you pick.",
+    "useSelected": "{count} selected",
+    "resultCount": "{count} of {total} shown",
+    "noResultsTitle": "No match.",
+    "noResultsHint": "Check the spelling or remove a filter.",
+    "resetFilters": "Reset filters",
+    "listLabel": "List of castles, palaces and fortresses",
+    "mapLabel": "Map of the castles, palaces and fortresses of Thuringia. The list holds the same entries.",
+    "mapLoading": "Loading map"
+  },
+  "kinds": {
+    "burg": "Castle",
+    "schloss": "Palace",
+    "festung": "Fortress",
+    "wallanlage": "Fortification",
+    "ruin": "Ruin"
+  },
+  "uses": {
+    "hotel": "Hotel",
+    "hostel": "Youth hostel",
+    "restaurant": "Restaurant",
+    "brewery": "Brewery",
+    "museum": "Museum",
+    "library": "Library",
+    "archive": "Archive",
+    "events": "Events",
+    "office": "Offices and administration",
+    "housing": "Housing",
+    "health": "Health care",
+    "kindergarten": "Kindergarten",
+    "viewpoint": "Lookout tower",
+    "church": "Church"
+  },
+  "footer": {
+    "sources": "Map data © <osm>OpenStreetMap</osm> contributors. Castle data from OpenStreetMap and Wikidata, texts from Wikipedia (CC BY-SA 4.0), images from Wikimedia Commons."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This address does not exist. The home page shows every castle on the map.",
+    "home": "Go to the map"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "text": "The page could not be loaded. Try again.",
+    "retry": "Reload"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "map": "Map"
+  },
+  "featured": {
+    "title": "Selected castles and palaces",
+    "intro": "{count} places from different parts of Thuringia."
+  },
+  "mapSection": {
+    "title": "Every castle on one map",
+    "text": "Zoom in: groups split into single castles, palaces and fortresses. The state of Thuringia is highlighted.",
+    "cta": "Open the full map"
+  },
+  "map": {
+    "metaTitle": "Thüringer-Burgen: Map of Castles and Palaces",
+    "metaDescription": "Map of {total} castles, palaces, fortresses and ruins in Thuringia. Groups zoom open; the list beside the map searches and filters by name, place and type.",
+    "title": "Map of castles and palaces",
+    "intro": "{total} entries. Pick a point on the map or search by name or place.",
+    "breadcrumb": "Map"
+  },
+  "breadcrumb": {
+    "home": "Home"
+  },
+  "castle": {
+    "metaTitle": "{name}: {kind} in {location} | Thüringer-Burgen",
+    "metaTitleNoPlace": "{name}: {kind} in Thuringia | Thüringer-Burgen",
+    "metaDescriptionFallback": "{name}: {kind} in Thuringia. Location on the map, photos with credits, key facts and further links at Thüringer-Burgen.",
+    "about": "About this site",
+    "noText": "There is no description for this site yet.",
+    "textSource": "Source: <a>{label}</a>",
+    "facts": "At a glance",
+    "factKind": "Type",
+    "factUses": "Used today as",
+    "factPlace": "Place",
+    "factOrigin": "Origin",
+    "factHeritage": "Heritage status",
+    "factCoordinates": "Coordinates",
+    "coordinates": "{lat}° N, {lng}° E",
+    "locator": "Location in Thuringia",
+    "locatorLabel": "Map of Thuringia showing the location of {name}",
+    "allOnMap": "See all castles on the map",
+    "links": "Further links",
+    "linkWebsite": "Official website",
+    "linkWikipedia": "Wikipedia article",
+    "linkWikidata": "Wikidata entry",
+    "linkOsm": "OpenStreetMap",
+    "linkCommons": "Photos on Wikimedia Commons",
+    "gallery": "Photos",
+    "nearby": "Nearby",
+    "nearbyDistance": "{km} km"
+  }
+}

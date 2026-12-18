@@ -1,0 +1,222 @@
+{
+  "slug": "halbes-schloss",
+  "osmId": "way/89424074",
+  "wikidataId": "Q18604033",
+  "type": "schloss",
+  "condition": "ruin",
+  "lat": 50.961193,
+  "lng": 12.588615,
+  "translations": {
+    "de": {
+      "name": "Halbes Schloss",
+      "description": "ehemaliges Rittergut in Langenleuba-Niederhain",
+      "summary": "Halbes Schloss ist der Name eines ehemaligen Schlosses, als Herrenhaus eines Rittergutes in Langenleuba-Niederhain im Landkreis Altenburger Land (Thüringen).",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Halbes_Schloss",
+        "revision": "268288816",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Halbes Schloss",
+      "description": "former knight's estate in Langenleuba-Niederhain",
+      "summary": "Halbes Schloss is the name of a former palace, the manor house of a knight's estate in Langenleuba-Niederhain in the Altenburger Land district (Thuringia).",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Halbes_Schloss",
+        "revision": "268288816",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/231010-LangenlNdSchlo%C3%9F2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/231010-LangenlNdSchlo%C3%9F2.jpg/1280px-231010-LangenlNdSchlo%C3%9F2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2864,
+      "height": 2144,
+      "thumbWidth": 1280,
+      "thumbHeight": 958,
+      "commonsTitle": "File:231010-LangenlNdSchloß2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:231010-LangenlNdSchlo%C3%9F2.jpg",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Entrance of the \"half-castle\" of Langenleuba-Niederhain (district of Altenburger Land, Thuringia). That's a baroque building of 1707/11, the southern wing has been demolished in 1838.",
+      "alt": {
+        "de": "Eingang des \"Halben Schlosses\" in Langenleuba-Niederhain (Barockbau von 1707/11, Südflügel 1838 abgerissen)",
+        "en": "Entrance of the \"half-castle\" of Langenleuba-Niederhain (district of Altenburger Land, Thuringia), Halbes Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/HSLNAnsichtWassergraben.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/HSLNAnsichtWassergraben.jpg/1280px-HSLNAnsichtWassergraben.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 16382,
+      "height": 3776,
+      "thumbWidth": 1280,
+      "thumbHeight": 295,
+      "commonsTitle": "File:HSLNAnsichtWassergraben.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HSLNAnsichtWassergraben.jpg",
+      "author": "Halbes Schloss Langenleuba Niederhain",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Halbes_Schloss_Langenleuba_Niederhain&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansicht des Schlosses vom Wall des ehemaligen Wassergrabens auf die Südseite und die Reste der ehemaligen Wirtschaftsgebäude des Ritterguts.",
+      "alt": {
+        "de": "Ansicht des Schlosses vom Wall des ehemaligen Wassergrabens auf die Südseite und die Reste der ehemaligen, Halbes Schloss",
+        "en": "View of the palace from the rampart of the former moat to the south side and the remains of the former, Halbes Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/HSLNansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/HSLNansicht.jpg/1280px-HSLNansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6056,
+      "height": 4034,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:HSLNansicht.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HSLNansicht.jpg",
+      "author": "Halbes Schloss Langenleuba Niederhain",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Halbes_Schloss_Langenleuba_Niederhain&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansicht des Schlosses 2023",
+      "alt": {
+        "de": "Ansicht des Schlosses 2023, Halbes Schloss",
+        "en": "View of the palace in 2023, Halbes Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Halbes_Schloss_um_1830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Halbes_Schloss_um_1830.jpg/1280px-Halbes_Schloss_um_1830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3123,
+      "height": 2000,
+      "thumbWidth": 1280,
+      "thumbHeight": 820,
+      "commonsTitle": "File:Halbes Schloss um 1830.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halbes_Schloss_um_1830.jpg",
+      "author": "Unknown author Unknown author",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Halbes Schloss Langenleuba um 1830, vor dem Teilabriss im Jahr 1838.",
+      "alt": {
+        "de": "Halbes Schloss Langenleuba um 1830, vor dem Teilabriss im Jahr 1838",
+        "en": "Half of Schloss Langenleuba around 1830, before the partial demolition in 1838, Halbes Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/HSLNInnenhof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/HSLNInnenhof.jpg/1280px-HSLNInnenhof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3024,
+      "height": 4032,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:HSLNInnenhof.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HSLNInnenhof.jpg",
+      "author": "Halbes Schloss Langenleuba Niederhain",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Halbes_Schloss_Langenleuba_Niederhain&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Innenhof des Schlosses mit erfolgten Sicherungsarbeiten",
+      "alt": {
+        "de": "Innenhof des Schlosses mit erfolgten Sicherungsarbeiten, Halbes Schloss",
+        "en": "Inner courtyard of the palace with completed securing work, Halbes Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Langenleuba-NiederhHalbesSchl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Langenleuba-NiederhHalbesSchl.jpg/1280px-Langenleuba-NiederhHalbesSchl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2864,
+      "height": 2144,
+      "thumbWidth": 1280,
+      "thumbHeight": 958,
+      "commonsTitle": "File:Langenleuba-NiederhHalbesSchl.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Langenleuba-NiederhHalbesSchl.jpg",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "\"Half-Castle\" in Langenleuba-Niederhain (district of Altenburger Land, Thuringia)",
+      "alt": {
+        "de": "\"Halbes Schloß\" in Langenleuba-Niederhain",
+        "en": "\"Half-Castle\" in Langenleuba-Niederhain (district of Altenburger Land, Thuringia), Halbes Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Langenleuba-Niederhain%2C_das_Halbe_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Langenleuba-Niederhain%2C_das_Halbe_Schloss.jpg/1280px-Langenleuba-Niederhain%2C_das_Halbe_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2551,
+      "height": 1752,
+      "thumbWidth": 1280,
+      "thumbHeight": 879,
+      "commonsTitle": "File:Langenleuba-Niederhain, das Halbe Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Langenleuba-Niederhain,_das_Halbe_Schloss.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Langenleuba-Niederhain, the palace",
+      "alt": {
+        "de": "Langenleuba-Niederhain, das Halbe Schloss",
+        "en": "Langenleuba-Niederhain, the palace, Halbes Schloss"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Langenleuba-Niederhain",
+      "en": "Langenleuba-Niederhain"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://halbes-schloss.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Halbes_Schloss",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18604033",
+    "osm": "https://www.openstreetmap.org/way/89424074",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Halbes_Schloss_(Langenleuba-Niederhain)"
+  },
+  "meta": {
+    "key": "Q18604033",
+    "osmIds": [
+      "way/89424074"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "sommerstein-vogtei",
+  "osmId": null,
+  "wikidataId": "Q19309247",
+  "type": "burg",
+  "condition": "site",
+  "lat": 51.15863,
+  "lng": 10.44592,
+  "translations": {
+    "de": {
+      "name": "Sommerstein",
+      "description": "ehemalige Burganlage in Niederdorla, Thüringen, Deutschland",
+      "summary": "Die abgegangene Burg Sommerstein befand sich in der jetzigen Gemarkung der Landgemeinde Vogtei im Ortsteil Niederdorla im Unstrut-Hainich-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Sommerstein_(Niederdorla)",
+        "revision": "239969187",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Sommerstein",
+      "description": "German castle",
+      "summary": "The lost Burg Sommerstein was located in the present area of the rural municipality of Vogtei in the district of Niederdorla in the Unstrut-Hainich-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Sommerstein_(Niederdorla)",
+        "revision": "239969187",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Vogtei",
+      "en": "Vogtei"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Sommerstein_(Niederdorla)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q19309247",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q19309247",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

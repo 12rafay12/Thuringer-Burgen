@@ -1,0 +1,68 @@
+{
+  "slug": "staatliche-buecher-und-kupferstichsammlung-greiz-stiftung-der-aelteren-linie-des-hauses-reuss-bibliothek",
+  "osmId": "way/36211580",
+  "wikidataId": "Q28738155",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.657753,
+  "lng": 12.192234,
+  "translations": {
+    "de": {
+      "name": "Staatliche Bücher- und Kupferstichsammlung Greiz, Stiftung der Älteren Linie des Hauses Reuß, Bibliothek",
+      "description": "Bibliothek in Greiz, Deutschland",
+      "summary": "Das Sommerpalais in Greiz ist ein kleines Schloss im Greizer Park und ein Beispiel für Frühklassizismus im mitteldeutschen Raum. Es befindet sich seit 1994 im Besitz der Stiftung Thüringer Schlösser und Gärten.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Sommerpalais_(Greiz)",
+        "revision": "267477779",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Staatliche Bücher- und Kupferstichsammlung Greiz, Stiftung der Älteren Linie des Hauses Reuß, Bibliothek",
+      "description": "library in Germany",
+      "summary": "The Sommerpalais in Greiz is a small palace in the Greizer Park and an example of Early Classicism in the Central German region. Since 1994 it has been owned by the Stiftung Thüringer Schlösser und Gärten.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Sommerpalais_(Greiz)",
+        "revision": "267477779",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Greiz",
+      "en": "Greiz"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "library",
+        "basis": "wikidata"
+      }
+    ]
+  },
+  "links": {
+    "website": "http://www.sommerpalais-greiz.de",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Sommerpalais_(Greiz)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q28738155",
+    "osm": "https://www.openstreetmap.org/way/36211580",
+    "commons": null
+  },
+  "meta": {
+    "key": "Q28738155",
+    "osmIds": [
+      "way/36211580"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

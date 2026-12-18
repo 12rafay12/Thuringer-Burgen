@@ -1,0 +1,222 @@
+{
+  "slug": "burg-denstedt",
+  "osmId": "way/78882964",
+  "wikidataId": "Q1011431",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.000749,
+  "lng": 11.382559,
+  "translations": {
+    "de": {
+      "name": "Burg Denstedt",
+      "description": "Schloss in Deutschland",
+      "summary": "Die Burg Denstedt liegt auf einem flachen Bergsporn westlich des Ortes. Denstedt gehört zur Gemeinde Ilmtal-Weinstraße und liegt etwa 8 km nordöstlich von Weimar.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Denstedt",
+        "revision": "269545899",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Denstedt",
+      "description": "castle",
+      "summary": "Burg Denstedt lies on a flat rocky spur west of the village. Denstedt belongs to the municipality of Ilmtal-Weinstraße and lies about 8 km northeast of Weimar.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Denstedt",
+        "revision": "269545899",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Burg_Denstedt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Burg_Denstedt.jpg/1280px-Burg_Denstedt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Denstedt.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Denstedt.jpg",
+      "author": "BrThomas at de.wikipedia",
+      "authorUrl": "https://de.wikipedia.org/wiki/User:BrThomas",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Denstedt",
+      "alt": {
+        "de": "Burg Denstedt",
+        "en": "Burg Denstedt"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Burg_Denstedt_in_Denstedt%2C_Ilmtal-Weinstra%C3%9Fe_P4160328.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Burg_Denstedt_in_Denstedt%2C_Ilmtal-Weinstra%C3%9Fe_P4160328.jpg/1280px-Burg_Denstedt_in_Denstedt%2C_Ilmtal-Weinstra%C3%9Fe_P4160328.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burg Denstedt in Denstedt, Ilmtal-Weinstraße P4160328.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Denstedt_in_Denstedt,_Ilmtal-Weinstra%C3%9Fe_P4160328.jpg",
+      "author": "Worldfootage",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Worldfootage",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Denstedt in Denstedt, Ilmtal-Weinstraße",
+      "alt": {
+        "de": "Burg Denstedt in Denstedt, Ilmtal-Weinstraße",
+        "en": "Burg Denstedt in Denstedt, Ilmtal-Weinstraße"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Denstedt_1996-10-27_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Denstedt_1996-10-27_01.jpg/1280px-Denstedt_1996-10-27_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4311,
+      "height": 2845,
+      "thumbWidth": 1280,
+      "thumbHeight": 845,
+      "commonsTitle": "File:Denstedt 1996-10-27 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denstedt_1996-10-27_01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Denstedt, 1996",
+      "alt": {
+        "de": "Denstedt, 1996",
+        "en": "Denstedt, 1996"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Denstedt_Schloss_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Denstedt_Schloss_2.JPG/1280px-Denstedt_Schloss_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Denstedt Schloss 2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denstedt_Schloss_2.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle in Denstedt in Thuringia",
+      "alt": {
+        "de": "Schloss Denstedt in Thüringen",
+        "en": "Castle in Denstedt in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/19880412305NR_Denstedt_%28Kromsdorf%29_Burg_bzw_Altes_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/19880412305NR_Denstedt_%28Kromsdorf%29_Burg_bzw_Altes_Schlo%C3%9F.jpg/1280px-19880412305NR_Denstedt_%28Kromsdorf%29_Burg_bzw_Altes_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3780,
+      "height": 2759,
+      "thumbWidth": 1280,
+      "thumbHeight": 934,
+      "commonsTitle": "File:19880412305NR Denstedt (Kromsdorf) Burg bzw Altes Schloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:19880412305NR_Denstedt_(Kromsdorf)_Burg_bzw_Altes_Schlo%C3%9F.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "12.04.1988 DDR 5301 [99441] Denstedt (Kromsdorf), Karl-Marx-Straße 2 (GMP: 51.000857,11.382606): Burg Denstedt (auch: Altes Schloß Denstedt). Ursprünge vermutlich aus dem 11. Jahrhundert, damals im Besitz der Familie derer von Denstedt (Gerboto von Degenstede). Die Burg in ihrer heutigen Form stammt aus dem 16. Jh. und wurde unter Einbeziehung des spätmittelalterlichen Bergfrieds von der Familie von Gans errichtet. Unter Johannes Lyncker von Lützenwick erfolgte 1699 die Erweiterung nach Westen durch einen Anbau. Das 1945 enteignete Gut wurde von der Roten Armee zunächst als Schlachtstützpunkt genutzt und ging dann in Volkseigentum über. Das Volkseigene Gut (VEG) Schöndorf ließ eine elektrische Getreidemühle einbauen. Ab 1984 von der LPG Kromsdorf bewirtschaftet. Sicht von Nordwesten. [R19880412A16.JPG]19880412305NR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Burg Denstedt",
+        "en": "Picture of Burg Denstedt"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/19880412300NR_Denstedt_%28Kromsdorf%29_Burg_bzw_Altes_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/19880412300NR_Denstedt_%28Kromsdorf%29_Burg_bzw_Altes_Schlo%C3%9F.jpg/1280px-19880412300NR_Denstedt_%28Kromsdorf%29_Burg_bzw_Altes_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3707,
+      "height": 2738,
+      "thumbWidth": 1280,
+      "thumbHeight": 945,
+      "commonsTitle": "File:19880412300NR Denstedt (Kromsdorf) Burg bzw Altes Schloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:19880412300NR_Denstedt_(Kromsdorf)_Burg_bzw_Altes_Schlo%C3%9F.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "12.04.1988 DDR 5301 [99441] Denstedt (Kromsdorf), Karl-Marx-Straße 2 (GMP: 51.000857,11.382606): Burg Denstedt (auch: Altes Schloß Denstedt). Ursprünge vermutlich aus dem 11. Jahrhundert, damals im Besitz der Familie derer von Denstedt (Gerboto von Degenstede). Die Burg in ihrer heutigen Form stammt aus dem 16. Jh. und wurde unter Einbeziehung des spätmittelalterlichen Bergfrieds von der Familie von Gans errichtet. Unter Johannes Lyncker von Lützenwick erfolgte 1699 die Erweiterung nach Westen durch einen Anbau. Das 1945 enteignete Gut wurde von der Roten Armee zunächst als Schlachtstützpunkt genutzt und ging dann in Volkseigentum über. Das Volkseigene Gut (VEG) Schöndorf ließ eine elektrische Getreidemühle einbauen. Ab 1984 von der LPG Kromsdorf bewirtschaftet. Sicht von Nordwesten. [R19880412A15.JPG]19880412300NR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Burg Denstedt",
+        "en": "Picture of Burg Denstedt"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/19880412310NR_Denstedt_%28Kromsdorf%29_Burg_bzw_Altes_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/19880412310NR_Denstedt_%28Kromsdorf%29_Burg_bzw_Altes_Schlo%C3%9F.jpg/1280px-19880412310NR_Denstedt_%28Kromsdorf%29_Burg_bzw_Altes_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3573,
+      "height": 2924,
+      "thumbWidth": 1280,
+      "thumbHeight": 1048,
+      "commonsTitle": "File:19880412310NR Denstedt (Kromsdorf) Burg bzw Altes Schloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:19880412310NR_Denstedt_(Kromsdorf)_Burg_bzw_Altes_Schlo%C3%9F.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "12.04.1988 DDR 5301 [99441] Denstedt (Kromsdorf), Karl-Marx-Straße 2 (GMP: 51.000857,11.382606): Burg Denstedt (auch: Altes Schloß Denstedt). Ursprünge vermutlich aus dem 11. Jahrhundert, damals im Besitz der Familie derer von Denstedt (Gerboto von Degenstede). Die Burg in ihrer heutigen Form stammt aus dem 16. Jh. und wurde unter Einbeziehung des spätmittelalterlichen Bergfrieds von der Familie von Gans errichtet. Unter Johannes Lyncker von Lützenwick erfolgte 1699 die Erweiterung nach Westen durch einen Anbau. Das 1945 enteignete Gut wurde von der Roten Armee zunächst als Schlachtstützpunkt genutzt und ging dann in Volkseigentum über. Das Volkseigene Gut (VEG) Schöndorf ließ eine elektrische Getreidemühle einbauen. Ab 1984 von der LPG Kromsdorf bewirtschaftet. Sicht von Südosten. [R19880412B01.JPG]19880412310NR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Burg Denstedt",
+        "en": "Picture of Burg Denstedt"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kromsdorf",
+      "en": "Kromsdorf"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Denstedt",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1011431",
+    "osm": "https://www.openstreetmap.org/way/78882964",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Denstedt"
+  },
+  "meta": {
+    "key": "Q1011431",
+    "osmIds": [
+      "way/78882964"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

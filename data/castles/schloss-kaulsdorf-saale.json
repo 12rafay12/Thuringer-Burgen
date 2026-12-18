@@ -1,0 +1,156 @@
+{
+  "slug": "schloss-kaulsdorf-saale",
+  "osmId": "way/264658934",
+  "wikidataId": "Q15127691",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.622544,
+  "lng": 11.430471,
+  "translations": {
+    "de": {
+      "name": "Schloss Kaulsdorf (Saale)",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Kaulsdorf befindet sich im gleichnamigen Ort im Landkreis Saalfeld-Rudolstadt in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Kaulsdorf_(Saale)",
+        "revision": "264837001",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Kaulsdorf",
+      "description": "palace in Germany",
+      "summary": "Schloss Kaulsdorf is located in the village of the same name in the Saalfeld-Rudolstadt district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Kaulsdorf_(Saale)",
+        "revision": "264837001",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Schloss_Kaulsdorf_%28Saale%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Schloss_Kaulsdorf_%28Saale%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1024,
+      "height": 768,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Kaulsdorf (Saale).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Kaulsdorf_(Saale).JPG",
+      "author": "R.josiger",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:R.josiger&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Kaulsdorf/Saale",
+      "alt": {
+        "de": "Schloss Kaulsdorf/Saale",
+        "en": "Schloss Kaulsdorf/Saale"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Kaulsdorf_Lastweg_1a_Schloss_mit_Grundst%C3%BCck_und_Einfriedung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Kaulsdorf_Lastweg_1a_Schloss_mit_Grundst%C3%BCck_und_Einfriedung.jpg/1280px-Kaulsdorf_Lastweg_1a_Schloss_mit_Grundst%C3%BCck_und_Einfriedung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2782,
+      "height": 3479,
+      "thumbWidth": 1280,
+      "thumbHeight": 1601,
+      "commonsTitle": "File:Kaulsdorf Lastweg 1a Schloss mit Grundstück und Einfriedung.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaulsdorf_Lastweg_1a_Schloss_mit_Grundst%C3%BCck_und_Einfriedung.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kaulsdorf Lastweg 1a Schloss mit Grundstück und Einfriedung",
+      "alt": {
+        "de": "Kaulsdorf Lastweg 1a Schloss mit Grundstück und Einfriedung",
+        "en": "Kaulsdorf, Lastweg 1a: palace with grounds and enclosure"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/20120704100DR_Kaulsdorf_%28Saale%29_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/20120704100DR_Kaulsdorf_%28Saale%29_Schlo%C3%9F.jpg/1280px-20120704100DR_Kaulsdorf_%28Saale%29_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2393,
+      "height": 1880,
+      "thumbWidth": 1280,
+      "thumbHeight": 1006,
+      "commonsTitle": "File:20120704100DR Kaulsdorf (Saale) Schloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120704100DR_Kaulsdorf_(Saale)_Schlo%C3%9F.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "04.07.2012 07338 Kaulsdorf (Saale): Schloß Kaulsdorf, Edelhof (GMP: 50.622514,11.430735). Das jetzige Schloß wurde 1678 auf den Grundmauern einer vormaligen Burg errichtet. Die Gemeinde nutzte das Schloß im späten 19. bis ins 20. Jahrhundert als Armenhaus. Der achteckigen Fachwerkaufsatz auf dem Turm ist eine historisierende Zutat von 1921. Heute Privatbesitz. [DSCNn4225.TIF]20120704100DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Kaulsdorf (Saale)",
+        "en": "Picture of Schloss Kaulsdorf"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/20120704105DR_Kaulsdorf_%28Saale%29_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/20120704105DR_Kaulsdorf_%28Saale%29_Schlo%C3%9F.jpg/1280px-20120704105DR_Kaulsdorf_%28Saale%29_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1844,
+      "height": 2457,
+      "thumbWidth": 1280,
+      "thumbHeight": 1706,
+      "commonsTitle": "File:20120704105DR Kaulsdorf (Saale) Schloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120704105DR_Kaulsdorf_(Saale)_Schlo%C3%9F.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "04.07.2012 07338 Kaulsdorf (Saale): Schloß Kaulsdorf, Edelhof (GMP: 50.622514,11.430735). Das jetzige Schloß wurde 1678 auf den Grundmauern einer vormaligen Burg errichtet. Die Gemeinde nutzte das Schloß im späten 19. bis ins 20. Jahrhundert als Armenhaus. Der achteckigen Fachwerkaufsatz auf dem Turm ist eine historisierende Zutat von 1921. Heute Privatbesitz. [DSCNn4226.TIF]20120704105DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Kaulsdorf (Saale)",
+        "en": "Picture of Schloss Kaulsdorf"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kaulsdorf",
+      "en": "Kaulsdorf"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.schloesser-thueringen.de/schloss-kaulsdorf",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Kaulsdorf_(Saale)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15127691",
+    "osm": "https://www.openstreetmap.org/way/264658934",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Kaulsdorf_(Saale)"
+  },
+  "meta": {
+    "key": "Q15127691",
+    "osmIds": [
+      "way/264658934"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

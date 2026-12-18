@@ -1,0 +1,83 @@
+{
+  "slug": "wasserburg-erffa",
+  "osmId": null,
+  "wikidataId": "Q1677261",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.9923,
+  "lng": 10.5447,
+  "translations": {
+    "de": {
+      "name": "Wasserburg Erffa",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Wasserburg Erffa ist eine abgegangene, im Mittelalter errichtete Befestigungsanlage an der Nesse bei Friedrichswerth im Landkreis Gotha in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Erffa",
+        "revision": "247378362",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wasserburg Erffa",
+      "description": "castle in Thuringia, Germany",
+      "summary": "The Wasserburg Erffa is a lost fortification built in the Middle Ages on the Nesse near Friedrichswerth in the Gotha district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Erffa",
+        "revision": "247378362",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Wasserburg_Erffa.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Wasserburg_Erffa.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 645,
+      "height": 661,
+      "thumbWidth": 1280,
+      "thumbHeight": 1312,
+      "commonsTitle": "File:Wasserburg Erffa.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserburg_Erffa.png",
+      "author": "N.N. Abzeichnung einer Urkunde im Turmknopf von Schloss Friedrichswerth, publiziert in der Ortschronik Friedrichswerth 1898.",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "A drawing of Erffa castle.",
+      "alt": {
+        "de": "Eine Zeichnung der Burg Erffa",
+        "en": "A drawing of Erffa castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Friedrichswerth",
+      "en": "Friedrichswerth"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wasserburg_Erffa",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1677261",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wasserburg_Erffa"
+  },
+  "meta": {
+    "key": "Q1677261",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

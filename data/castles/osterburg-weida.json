@@ -1,0 +1,222 @@
+{
+  "slug": "osterburg-weida",
+  "osmId": "way/204351544",
+  "wikidataId": "Q2035158",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.77277,
+  "lng": 12.056777,
+  "translations": {
+    "de": {
+      "name": "Osterburg (Weida)",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Osterburg befindet sich auf einem Berg im Zentrum der Stadt Weida im thüringischen Landkreis Greiz.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Osterburg_(Weida)",
+        "revision": "262098414",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Osterburg",
+      "description": "castle in Weida, Germany",
+      "summary": "The Osterburg is a castle located conspicuously on a hill in the middle of the town of Weida in the county of Greiz in the German state of Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Osterburg_(Weida)",
+        "revision": "1365001115",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Weida_-_Osterburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Weida_-_Osterburg.jpg/1280px-Weida_-_Osterburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2000,
+      "height": 1275,
+      "thumbWidth": 1280,
+      "thumbHeight": 816,
+      "commonsTitle": "File:Weida - Osterburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weida_-_Osterburg.jpg",
+      "author": "Zacke82",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Zacke82",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Osterburg in Weida",
+      "alt": {
+        "de": "Die Osterburg in Weida",
+        "en": "The Osterburg in Weida"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Weida_Osterburg_323.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Weida_Osterburg_323.jpg/1280px-Weida_Osterburg_323.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7728,
+      "height": 5152,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Weida Osterburg 323.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weida_Osterburg_323.jpg",
+      "author": "GFreihalter",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GFreihalter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Osterburg in Weida im Landkreis Greiz in Thüringen/Deutschland",
+      "alt": {
+        "de": "Osterburg in Weida im Landkreis Greiz in Thüringen/Deutschland",
+        "en": "Osterburg in Weida, Greiz district, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Weida_Osterburg_322.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Weida_Osterburg_322.jpg/1280px-Weida_Osterburg_322.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7586,
+      "height": 5057,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Weida Osterburg 322.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weida_Osterburg_322.jpg",
+      "author": "GFreihalter",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GFreihalter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Osterburg in Weida im Landkreis Greiz in Thüringen/Deutschland",
+      "alt": {
+        "de": "Osterburg in Weida im Landkreis Greiz in Thüringen/Deutschland",
+        "en": "Osterburg in Weida, Greiz district, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Weida_Osterburg_325.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Weida_Osterburg_325.jpg/1280px-Weida_Osterburg_325.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7468,
+      "height": 4978,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Weida Osterburg 325.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weida_Osterburg_325.jpg",
+      "author": "GFreihalter",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GFreihalter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Osterburg in Weida im Landkreis Greiz in Thüringen/Deutschland",
+      "alt": {
+        "de": "Osterburg in Weida im Landkreis Greiz in Thüringen/Deutschland",
+        "en": "Osterburg in Weida, Greiz district, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Weida_2013-04_0419_Osterburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Weida_2013-04_0419_Osterburg.JPG/1280px-Weida_2013-04_0419_Osterburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Weida 2013-04 0419 Osterburg.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weida_2013-04_0419_Osterburg.JPG",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Weida, Thuringia, Germany, in April 2013: View towards Osterburg castle",
+      "alt": {
+        "de": "Weida, Thüringen, Deutschland, im April 2013: Blick zur Osterburg",
+        "en": "Weida, Thuringia, Germany, in April 2013: View towards Osterburg castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Weida_2013-04_0420_Osterburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Weida_2013-04_0420_Osterburg.JPG/1280px-Weida_2013-04_0420_Osterburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Weida 2013-04 0420 Osterburg.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weida_2013-04_0420_Osterburg.JPG",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Weida, Thuringia, Germany, in April 2013: View towards Osterburg castle",
+      "alt": {
+        "de": "Weida, Thüringen, Deutschland, im April 2013: Blick zur Osterburg",
+        "en": "Weida, Thuringia, Germany, in April 2013: View towards Osterburg castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Weida_2013-04_0423_Osterburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Weida_2013-04_0423_Osterburg.JPG/1280px-Weida_2013-04_0423_Osterburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Weida 2013-04 0423 Osterburg.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weida_2013-04_0423_Osterburg.JPG",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Weida, Thuringia, Germany, in April 2013: View towards Osterburg castle",
+      "alt": {
+        "de": "Weida, Thüringen, Deutschland, im April 2013: Blick zur Osterburg",
+        "en": "Weida, Thuringia, Germany, in April 2013: View towards Osterburg castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1163,
+    "location": {
+      "de": "Weida",
+      "en": "Weida"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Osterburg_(Weida)",
+      "en": "https://en.wikipedia.org/wiki/Osterburg_(Weida)"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2035158",
+    "osm": "https://www.openstreetmap.org/way/204351544",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Osterburg_Weida"
+  },
+  "meta": {
+    "key": "Q2035158",
+    "osmIds": [
+      "way/204351544"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

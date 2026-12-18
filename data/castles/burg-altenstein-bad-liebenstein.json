@@ -1,0 +1,219 @@
+{
+  "slug": "burg-altenstein-bad-liebenstein",
+  "osmId": "way/264588485",
+  "wikidataId": "Q1010753",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.835171,
+  "lng": 10.34854,
+  "translations": {
+    "de": {
+      "name": "Burg Altenstein (Bad Liebenstein)",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": " Burg Altenstein war eine mittelalterliche Spornburg auf 450 m ü. NN bei Schweina und Bad Liebenstein im Thüringer Wald.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Altenstein_(Bad_Liebenstein)",
+        "revision": "251062906",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Altenstein",
+      "description": "castle",
+      "summary": "Burg Altenstein was a medieval spur castle at 450 m above sea level near Schweina and Bad Liebenstein in the Thuringian Forest.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Altenstein_(Bad_Liebenstein)",
+        "revision": "251062906",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Burg_Altenstein_um_1500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Burg_Altenstein_um_1500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1125,
+      "height": 1027,
+      "thumbWidth": 1280,
+      "thumbHeight": 1168,
+      "commonsTitle": "File:Burg Altenstein um 1500.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Altenstein_um_1500.jpg",
+      "author": "Pfarramt Schweina im Auftrag der Sachs.-Meinigischen Kulturkommission",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Kopie einer Ansicht von Schloss Altenstein auf einem Gemälde in der Dorfkirche von Schweina.",
+      "alt": {
+        "de": "Kopie einer Ansicht von Schloss Altenstein auf einem Gemälde in der Dorfkirche von Schweina",
+        "en": "Copy of a view of Schloss Altenstein from a painting in the village church of Schweina"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Altenst_Park_Beet6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Altenst_Park_Beet6.JPG/1280px-Altenst_Park_Beet6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Altenst Park Beet6.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altenst_Park_Beet6.JPG",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gehölzgruppe und Blumenbeet am Bergfried der Burgruine.",
+      "alt": {
+        "de": "Gehölzgruppe und Blumenbeet am Bergfried der Burgruine, Burg Altenstein (Bad Liebenstein)",
+        "en": "Group of shrubs and a flower bed at the keep of the castle ruin, Altenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Altenst_Burgmauern.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Altenst_Burgmauern.JPG/1280px-Altenst_Burgmauern.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Altenst Burgmauern.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altenst_Burgmauern.JPG",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Terrassenmauern am Schloss Altenstein bestehen in Teilen aus den mittelalterlichen Resten der Ringmauer der Vorgängerburg.",
+      "alt": {
+        "de": "Die Terrassenmauern am Schloss Altenstein bestehen in Teilen aus den mittelalterlichen Resten der Ringmauer der",
+        "en": "The terrace walls at Schloss Altenstein partly consist of medieval remains of the ring wall"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/V1_pg305_Altenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/V1_pg305_Altenstein.jpg/1280px-V1_pg305_Altenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2229,
+      "height": 1385,
+      "thumbWidth": 1280,
+      "thumbHeight": 795,
+      "commonsTitle": "File:V1 pg305 Altenstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:V1_pg305_Altenstein.jpg",
+      "author": null,
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": null,
+      "alt": {
+        "de": "Bild von Burg Altenstein (Bad Liebenstein)",
+        "en": "Picture of Altenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Altensteiner_Park_unterm_Schloss_1995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Altensteiner_Park_unterm_Schloss_1995.jpg/1280px-Altensteiner_Park_unterm_Schloss_1995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1979,
+      "height": 1354,
+      "thumbWidth": 1280,
+      "thumbHeight": 876,
+      "commonsTitle": "File:Altensteiner Park unterm Schloss 1995.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altensteiner_Park_unterm_Schloss_1995.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Unterm Schloss Altenstein - einstige Ringmauer der Burg und umlaufender Parkweg.",
+      "alt": {
+        "de": "Unterm Schloss Altenstein - einstige Ringmauer der Burg und umlaufender Parkweg",
+        "en": "Below Schloss Altenstein: the former ring wall of the castle and the path around it"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Altenst_Burgmauerpart.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Altenst_Burgmauerpart.JPG/1280px-Altenst_Burgmauerpart.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1932,
+      "height": 2576,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Altenst Burgmauerpart.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altenst_Burgmauerpart.JPG",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Mittelalterliche Mauerreste der Vorgängerburg.",
+      "alt": {
+        "de": "Mittelalterliche Mauerreste der Vorgängerburg, Burg Altenstein (Bad Liebenstein)",
+        "en": "Medieval wall remains of the predecessor castle, Altenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Schweina11_-_zur_Fr%C3%BChgeschichte_des_Altensteins.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Schweina11_-_zur_Fr%C3%BChgeschichte_des_Altensteins.JPG/1280px-Schweina11_-_zur_Fr%C3%BChgeschichte_des_Altensteins.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1932,
+      "height": 2576,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Schweina11 - zur Frühgeschichte des Altensteins.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schweina11_-_zur_Fr%C3%BChgeschichte_des_Altensteins.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Infotafel im Altensteiner Park zu Sehenswürdigkeiten und Naturdenkmalen - hier eine Erläuterungstafel zur Frühgeschichte Schweinas und zur mittelalterlichen Burganlage.",
+      "alt": {
+        "de": "Infotafel im Altensteiner Park zu Sehenswürdigkeiten und Naturdenkmalen - hier eine Erläuterungstafel zur",
+        "en": "Information board in the Altenstein park about sights and natural monuments"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Liebenstein",
+      "en": "Bad Liebenstein"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Altenstein_(Bad_Liebenstein)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1010753",
+    "osm": "https://www.openstreetmap.org/way/264588485",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Altenstein_(Bad_Liebenstein)"
+  },
+  "meta": {
+    "key": "Q1010753",
+    "osmIds": [
+      "way/264588485"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": [
+      "Q458439"
+    ]
+  }
+}

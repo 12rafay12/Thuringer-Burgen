@@ -1,0 +1,222 @@
+{
+  "slug": "steinsches-schloss",
+  "osmId": "way/98154905",
+  "wikidataId": "Q2341572",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.800002,
+  "lng": 10.296613,
+  "translations": {
+    "de": {
+      "name": "Steinsches Schloss",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Steinsche Schloss ist ein ehemaliger Adelssitz in Barchfeld im Wartburgkreis, Thüringen. Es befindet sich auf dem Grundstück „Schlossweg 5“ am Westrand der historischen Ortslage an der Stelle einer früheren Wasserburg in der Talaue der Werra. Das Schloss ist eine Ruine und ein geschütztes Baudenkmal. Es wurde 2012 von der Gemeinde erworben und wird inzwischen schrittweise saniert, u. a. für eine Nutzung als Versammlungs- und Festsaal.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Steinsches_Schloss_(Barchfeld)",
+        "revision": "255114485",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Steinsches Schloss",
+      "description": "palace in Germany",
+      "summary": "The Steinsches Schloss is a former noble seat in Barchfeld in the Wartburgkreis, Thuringia. It is located on the property \"Schlossweg 5\" on the western edge of the historic village area, on the site of a former moated castle in the Werra valley floodplain. The palace is a ruin and a protected listed building. It was acquired by the municipality in 2012 and is now being restored step by step, among other things for use as an assembly and festival hall.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Steinsches_Schloss_(Barchfeld)",
+        "revision": "255114485",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Steinsches_Schloss%2C_Barchfeld%2C_30._Mai_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Steinsches_Schloss%2C_Barchfeld%2C_30._Mai_2012.jpg/1280px-Steinsches_Schloss%2C_Barchfeld%2C_30._Mai_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Steinsches Schloss, Barchfeld, 30. Mai 2012.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steinsches_Schloss,_Barchfeld,_30._Mai_2012.jpg",
+      "author": "Cosal",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Cosal",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle \"Steinsches Schloss\" in Barchfeld (30 May 2012)",
+      "alt": {
+        "de": "Das „Steinsche Schloss“ in Barchfeld (30. Mai 2012)",
+        "en": "Castle \"Steinsches Schloss\" in Barchfeld (30 May 2012)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Bachfeld%2C_Steinsches_Schloss_Barchfeld-Immelborn_20250328_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Bachfeld%2C_Steinsches_Schloss_Barchfeld-Immelborn_20250328_0001.jpg/1280px-Bachfeld%2C_Steinsches_Schloss_Barchfeld-Immelborn_20250328_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8261,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Bachfeld, Steinsches Schloss Barchfeld-Immelborn 20250328 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bachfeld,_Steinsches_Schloss_Barchfeld-Immelborn_20250328_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Barchfeld-Immelborn: Bachfeld, Steinsches Schloss",
+      "alt": {
+        "de": "Barchfeld-Immelborn: Bachfeld, Steinsches Schloss",
+        "en": "Barchfeld-Immelborn: Barchfeld, Steinsches Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Bachfeld%2C_Steinsches_Schloss_Barchfeld-Immelborn_20250328_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Bachfeld%2C_Steinsches_Schloss_Barchfeld-Immelborn_20250328_0002.jpg/1280px-Bachfeld%2C_Steinsches_Schloss_Barchfeld-Immelborn_20250328_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5505,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Bachfeld, Steinsches Schloss Barchfeld-Immelborn 20250328 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bachfeld,_Steinsches_Schloss_Barchfeld-Immelborn_20250328_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Barchfeld-Immelborn: Bachfeld, Steinsches Schloss",
+      "alt": {
+        "de": "Barchfeld-Immelborn: Bachfeld, Steinsches Schloss",
+        "en": "Barchfeld-Immelborn: Barchfeld, Steinsches Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Bachfeld%2C_Steinsches_Schloss_Barchfeld-Immelborn_20250328_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bachfeld%2C_Steinsches_Schloss_Barchfeld-Immelborn_20250328_0003.jpg/1280px-Bachfeld%2C_Steinsches_Schloss_Barchfeld-Immelborn_20250328_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7622,
+      "height": 5081,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Bachfeld, Steinsches Schloss Barchfeld-Immelborn 20250328 0003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bachfeld,_Steinsches_Schloss_Barchfeld-Immelborn_20250328_0003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Barchfeld-Immelborn: Bachfeld, Steinsches Schloss",
+      "alt": {
+        "de": "Barchfeld-Immelborn: Bachfeld, Steinsches Schloss",
+        "en": "Barchfeld-Immelborn: Barchfeld, Steinsches Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Bachfeld%2C_Steinsches_Schloss_Barchfeld-Immelborn_20250328_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bachfeld%2C_Steinsches_Schloss_Barchfeld-Immelborn_20250328_0004.jpg/1280px-Bachfeld%2C_Steinsches_Schloss_Barchfeld-Immelborn_20250328_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5006,
+      "height": 7684,
+      "thumbWidth": 1280,
+      "thumbHeight": 1965,
+      "commonsTitle": "File:Bachfeld, Steinsches Schloss Barchfeld-Immelborn 20250328 0004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bachfeld,_Steinsches_Schloss_Barchfeld-Immelborn_20250328_0004.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Barchfeld-Immelborn: Bachfeld, Steinsches Schloss",
+      "alt": {
+        "de": "Barchfeld-Immelborn: Bachfeld, Steinsches Schloss",
+        "en": "Barchfeld-Immelborn: Barchfeld, Steinsches Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/WAK_Barchfeld_010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/WAK_Barchfeld_010.jpg/1280px-WAK_Barchfeld_010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1716,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Barchfeld 010.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Barchfeld_010.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Gefallenendenkmal in der Parkanlage von Barchfeld.",
+      "alt": {
+        "de": "Das Gefallenendenkmal in der Parkanlage von Barchfeld, Steinsches Schloss",
+        "en": "The war memorial in the park of Barchfeld, Steinsches Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/WAK_Barchfeld_55%2C_Steinsches_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/WAK_Barchfeld_55%2C_Steinsches_Schloss.jpg/1280px-WAK_Barchfeld_55%2C_Steinsches_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WAK Barchfeld 55, Steinsches Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Barchfeld_55,_Steinsches_Schloss.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Barchfeld",
+      "alt": {
+        "de": "Barchfeld, Steinsches Schloss",
+        "en": "Barchfeld, Steinsches Schloss"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Barchfeld-Immelborn",
+      "en": "Barchfeld-Immelborn"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Steinsches_Schloss_(Barchfeld)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2341572",
+    "osm": "https://www.openstreetmap.org/way/98154905",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Steinsches_Schloss"
+  },
+  "meta": {
+    "key": "Q2341572",
+    "osmIds": [
+      "way/98154905"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "burg-landeswehre",
+  "osmId": "node/2145285359",
+  "wikidataId": "Q1012822",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.600221,
+  "lng": 10.394651,
+  "translations": {
+    "de": {
+      "name": "Burg Landeswehre",
+      "description": "Burgruine in Meiningen, Deutschland",
+      "summary": "Die Burg Landeswehre, auch Veste Landeswehre genannt, war eine mittelalterliche Gipfelburg auf dem Gipfel eines solitär stehenden Bergkegels, dem Landsberg, der nördlich der Stadt Meiningen in das Werratal hineinragt. Heute befindet sich auf dem größten Teil der Burganlage das neugotische Schloss Landsberg.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Landeswehre",
+        "revision": "247063559",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Landeswehre",
+      "description": "castle",
+      "summary": "Burg Landeswehre, also called Veste Landeswehre, was a medieval summit castle on the top of a solitary conical mountain, the Landsberg, which projects into the Werra valley north of the town of Meiningen. Today the neo-Gothic Schloss Landsberg stands on most of the castle complex.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Landeswehre",
+        "revision": "247063559",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Landsberg3-Meiningen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Landsberg3-Meiningen.JPG/1280px-Landsberg3-Meiningen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4176,
+      "height": 2784,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Landsberg3-Meiningen.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landsberg3-Meiningen.JPG",
+      "author": "Kramer96",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Kramer96",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Rest vom Bergfried der Burg Landeswehre in Meiningen, heute integriert in das Schloss Landsberg.",
+      "alt": {
+        "de": "Rest vom Bergfried der Burg Landeswehre in Meiningen, heute integriert in das Schloss Landsberg",
+        "en": "Remains of the keep of Burg Landeswehre in Meiningen, now integrated into Schloss Landsberg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Meiningen",
+      "en": "Meiningen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Landeswehre",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1012822",
+    "osm": "https://www.openstreetmap.org/node/2145285359",
+    "commons": null
+  },
+  "meta": {
+    "key": "Q1012822",
+    "osmIds": [
+      "node/2145285359"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "merlinsburg",
+  "osmId": "way/204207800",
+  "wikidataId": "Q1921928",
+  "type": "schloss",
+  "condition": "site",
+  "lat": 50.625869,
+  "lng": 10.160352,
+  "translations": {
+    "de": {
+      "name": "Merlinsburg",
+      "description": "Schloss in Deutschland",
+      "summary": "Die Burg Merlinsburg ist eine abgegangene im Mittelalter errichtete Niederungsburg in der Stadt Kaltennordheim im Landkreis Schmalkalden-Meiningen in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Merlinsburg",
+        "revision": "217819495",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Merlinsburg",
+      "description": "palace in Germany",
+      "summary": "Burg Merlinsburg is a lost lowland castle built in the Middle Ages in the town of Kaltennordheim in the Schmalkalden-Meiningen district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Merlinsburg",
+        "revision": "217819495",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/WAK_MERLINSBURG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/WAK_MERLINSBURG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1068,
+      "height": 965,
+      "thumbWidth": 1280,
+      "thumbHeight": 1157,
+      "commonsTitle": "File:WAK MERLINSBURG.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_MERLINSBURG.jpg",
+      "author": "N.N.",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Drawing of the Merlinsburg castle in Kaltennordheim.",
+      "alt": {
+        "de": "Zeichnung der Merlinsburg in Kaltennordheim",
+        "en": "Drawing of the Merlinsburg castle in Kaltennordheim"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/WAK_Kaltennordheim_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/WAK_Kaltennordheim_011.jpg/1280px-WAK_Kaltennordheim_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1717,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Kaltennordheim 011.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Kaltennordheim_011.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Mauerreste der Merlinsburg an der Südwestseite des Schlosses.",
+      "alt": {
+        "de": "Mauerreste der Merlinsburg an der Südwestseite des Schlosses",
+        "en": "Wall remains of the Merlinsburg on the southwest side of the palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/WAK_Kaltennordheim_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/WAK_Kaltennordheim_006.jpg/1280px-WAK_Kaltennordheim_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2575,
+      "height": 1717,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Kaltennordheim 006.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Kaltennordheim_006.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Mauerreste der Ringmauer der Merlinsburg an der Südostecke des Schlosses.",
+      "alt": {
+        "de": "Mauerreste der Ringmauer der Merlinsburg an der Südostecke des Schlosses",
+        "en": "Wall remains of the ring wall of the Merlinsburg at the southeast corner of the palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/WAK_Kaltennordheim_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/WAK_Kaltennordheim_008.jpg/1280px-WAK_Kaltennordheim_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2575,
+      "height": 1717,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Kaltennordheim 008.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Kaltennordheim_008.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick von Süden in den Bereich des ehemaligen Burggrabens der Merlinsburg",
+      "alt": {
+        "de": "Blick von Süden in den Bereich des ehemaligen Burggrabens der Merlinsburg",
+        "en": "View from the south into the area of the former moat of the Merlinsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/WAK_Kaltennordheim_017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/WAK_Kaltennordheim_017.jpg/1280px-WAK_Kaltennordheim_017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2502,
+      "height": 1668,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Kaltennordheim 017.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Kaltennordheim_017.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Mauerreste der östlichen Ringmauer, Ansicht vom Schlosshof.",
+      "alt": {
+        "de": "Mauerreste der östlichen Ringmauer, Ansicht vom Schlosshof, Merlinsburg",
+        "en": "Wall remains of the eastern ring wall, view from the palace courtyard, Merlinsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/WAK_Kaltennordheim_019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/WAK_Kaltennordheim_019.jpg/1280px-WAK_Kaltennordheim_019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2502,
+      "height": 1668,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Kaltennordheim 019.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Kaltennordheim_019.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Mauerpartie am nordöstlichen Schlosshof.",
+      "alt": {
+        "de": "Mauerpartie am nordöstlichen Schlosshof, Merlinsburg",
+        "en": "Wall section at the northeast palace courtyard, Merlinsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/WAK_Kaltennordheim_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/WAK_Kaltennordheim_012.jpg/1280px-WAK_Kaltennordheim_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1619,
+      "height": 2429,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:WAK Kaltennordheim 012.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Kaltennordheim_012.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Amtshaus des Schlosses steht auf erhaltenen Grundmauern der Merlinsburg.",
+      "alt": {
+        "de": "Das Amtshaus des Schlosses steht auf erhaltenen Grundmauern der Merlinsburg",
+        "en": "The administration building of the palace stands on preserved foundation walls of the Merlinsburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kaltennordheim",
+      "en": "Kaltennordheim"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Merlinsburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1921928",
+    "osm": "https://www.openstreetmap.org/way/204207800",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Merlinsburg"
+  },
+  "meta": {
+    "key": "Q1921928",
+    "osmIds": [
+      "way/204207800"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "slug": "reichsburg-kyffhausen",
+  "osmId": "way/204245288",
+  "wikidataId": "Q2139442",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.413399,
+  "lng": 11.108027,
+  "translations": {
+    "de": {
+      "name": "Reichsburg Kyffhausen",
+      "description": "Burgruine in Steinthaleben, Kyffhäuserland, Kyffhäuserkreis, Thüringen",
+      "summary": "Die Reichsburg Kyffhausen ist eine mittelalterliche Burgruine im Kyffhäusergebirge auf dem 439,7 m ü. NN hohen Kyffhäuserburgberg in der Gemarkung Steinthaleben der Gemeinde Kyffhäuserland unweit der Stadt Bad Frankenhausen im Kyffhäuserkreis, Thüringen, nahe der Grenze zum ebenfalls thüringisch geprägten Teil Sachsen-Anhalts.\nBei der Reichsburg handelt es sich um drei einzelne, durch Abschnittsgräben voneinander getrennte mittelalterliche Befestigungen. Diese Burgen werden Ober-, Mittel- und Unterburg genannt. Bei einer Länge von über 600 und einer Breite von rund 60 Metern bilden sie gemeinsam eine der größten Burganlagen Deutschlands. Zusammen mit dem Burgmuseum und dem im Burggelände befindlichen Kyffhäuserdenkmal ist die Burg eines der am stärksten besuchten Fremdenverkehrsziele in Deutschland, das besonders durch die Barbarossa- oder Kyffhäusersage weithin bekannt ist.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Reichsburg_Kyffhausen",
+        "revision": "270284789",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Kyffhausen Castle",
+      "description": "medieval castle ruin in Kyffhäuserland, Thruringia, Germany",
+      "summary": "The Imperial Castle of Kyffhausen is a medieval castle ruin, situated in the Kyffhäuser hills in the German state of Thuringia, close to its border with Saxony-Anhalt. Probably founded about 1000, it superseded the nearby imperial palace (Kaiserpfalz) of Tilleda under the rule of the Hohenstaufen emperors during the 12th and 13th centuries. Together with the Kyffhäuser Monument, erected on the castle grounds between 1890 and 1896, it is today a popular tourist destination. The castle is variously known in English as Kyffhausen Castle, Kyffhauser Castle, Kyffhäuser Castle, and Kyffhaueser Castle.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Kyffhausen_Castle",
+        "revision": "1254507676",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Kyffh%C3%A4user_-_Denkmalsanlage_vom_Turm_aus_ReiKi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Kyffh%C3%A4user_-_Denkmalsanlage_vom_Turm_aus_ReiKi.jpg/1280px-Kyffh%C3%A4user_-_Denkmalsanlage_vom_Turm_aus_ReiKi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3052,
+      "height": 2730,
+      "thumbWidth": 1280,
+      "thumbHeight": 1145,
+      "commonsTitle": "File:Kyffhäuser - Denkmalsanlage vom Turm aus ReiKi.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyffh%C3%A4user_-_Denkmalsanlage_vom_Turm_aus_ReiKi.jpg",
+      "author": "Reinhard Kirchner",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kyffhäuserdenkmal - Anlage vom Turm aus",
+      "alt": {
+        "de": "Kyffhäuserdenkmal - Anlage vom Turm aus, Reichsburg Kyffhausen",
+        "en": "Kyffhäuser Monument: the complex seen from the tower, Kyffhausen Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Die_Gartenlaube_%281872%29_b_640.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Die_Gartenlaube_%281872%29_b_640.jpg/1280px-Die_Gartenlaube_%281872%29_b_640.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5057,
+      "height": 3403,
+      "thumbWidth": 1280,
+      "thumbHeight": 861,
+      "commonsTitle": "File:Die Gartenlaube (1872) b 640.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1872)_b_640.jpg",
+      "author": "various",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "This image has been extracted from another file",
+      "alt": {
+        "de": "Diese Datei ist ein Ausschnitt aus einer anderen Datei, Reichsburg Kyffhausen",
+        "en": "This image has been extracted from another file, Kyffhausen Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Luftaufnahme_von_Burghof_und_Denkmal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Luftaufnahme_von_Burghof_und_Denkmal.jpg/1280px-Luftaufnahme_von_Burghof_und_Denkmal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4762,
+      "height": 3559,
+      "thumbWidth": 1280,
+      "thumbHeight": 957,
+      "commonsTitle": "File:Luftaufnahme von Burghof und Denkmal.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luftaufnahme_von_Burghof_und_Denkmal.jpg",
+      "author": "Burghof Kyffhäuser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Burghof_Kyffh%C3%A4user&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Luftaufnahme von Burghof und Denkmal",
+      "alt": {
+        "de": "Luftaufnahme von Burghof und Denkmal, Reichsburg Kyffhausen",
+        "en": "Aerial view of the castle courtyard and monument, Kyffhausen Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Kyffh%C3%A4user_ca_1980_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Kyffh%C3%A4user_ca_1980_01.jpg/1280px-Kyffh%C3%A4user_ca_1980_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4356,
+      "height": 2838,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Kyffhäuser ca 1980 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyffh%C3%A4user_ca_1980_01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kyffhäuser, um 1980",
+      "alt": {
+        "de": "Kyffhäuser, um 1980, Reichsburg Kyffhausen",
+        "en": "Kyffhäuser, around 1980, Kyffhausen Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Kyffh%C3%A4user_ca_1980_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Kyffh%C3%A4user_ca_1980_04.jpg/1280px-Kyffh%C3%A4user_ca_1980_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4350,
+      "height": 2802,
+      "thumbWidth": 1280,
+      "thumbHeight": 824,
+      "commonsTitle": "File:Kyffhäuser ca 1980 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyffh%C3%A4user_ca_1980_04.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kyffhäuser, um 1980",
+      "alt": {
+        "de": "Kyffhäuser, um 1980, Reichsburg Kyffhausen",
+        "en": "Kyffhäuser, around 1980, Kyffhausen Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Kyffh%C3%A4user_ca_1980_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Kyffh%C3%A4user_ca_1980_02.jpg/1280px-Kyffh%C3%A4user_ca_1980_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4344,
+      "height": 2814,
+      "thumbWidth": 1280,
+      "thumbHeight": 829,
+      "commonsTitle": "File:Kyffhäuser ca 1980 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyffh%C3%A4user_ca_1980_02.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kyffhäuser, um 1980",
+      "alt": {
+        "de": "Kyffhäuser, um 1980, Reichsburg Kyffhausen",
+        "en": "Kyffhäuser, around 1980, Kyffhausen Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Kyffh%C3%A4user_ca_1980_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kyffh%C3%A4user_ca_1980_03.jpg/1280px-Kyffh%C3%A4user_ca_1980_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4311,
+      "height": 2785,
+      "thumbWidth": 1280,
+      "thumbHeight": 827,
+      "commonsTitle": "File:Kyffhäuser ca 1980 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyffh%C3%A4user_ca_1980_03.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kyffhäuser, um 1980",
+      "alt": {
+        "de": "Kyffhäuser, um 1980, Reichsburg Kyffhausen",
+        "en": "Kyffhäuser, around 1980, Kyffhausen Castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kyffhäuserland",
+      "en": "Kyffhäuserland"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Reichsburg_Kyffhausen",
+      "en": "https://en.wikipedia.org/wiki/Kyffhausen_Castle"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2139442",
+    "osm": "https://www.openstreetmap.org/way/204245288",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Kyffhausen"
+  },
+  "meta": {
+    "key": "Q2139442",
+    "osmIds": [
+      "way/204245288",
+      "way/204245293",
+      "node/311964349"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

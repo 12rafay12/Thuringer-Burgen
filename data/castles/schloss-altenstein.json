@@ -1,0 +1,224 @@
+{
+  "slug": "schloss-altenstein",
+  "osmId": "way/129927454",
+  "wikidataId": "Q458439",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.83511,
+  "lng": 10.34917,
+  "translations": {
+    "de": {
+      "name": "Schloss Altenstein",
+      "description": "Schloss in Thüringen, Deutschland",
+      "summary": " Schloss Altenstein wurde 1736 als ein Wohnschloss (Landhaus) der Meininger Herzöge erbaut und nach 1800 als Sommerresidenz erweitert. Das Schloss befindet sich in einem weitläufigen Parkgelände, dem Altensteiner Park, und bildet mit den Nebengebäuden den Stadtteil Altenstein des Kurortes Bad Liebenstein im Wartburgkreis in Thüringen. Der Nachbarort Steinbach liegt etwa einen Kilometer östlich und die historische Ortslage von Schweina 1,2 Kilometer südlich vom Schloss; zum Stadtzentrum von Bad Liebenstein sind es etwa zwei Kilometer.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Altenstein",
+        "revision": "269354190",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Altenstein Palace",
+      "description": "schloss (palace) upon a rocky hill on the south-western slope of the Thuringian Forest",
+      "summary": "Schloss Altenstein is a schloss upon a rocky hill on the south-western slope of the Thuringian Forest, not far from Eisenach, Thuringia, Germany. It was the summer residence of the Dukes of Saxe-Meiningen, and is surrounded by 160 hectares of English landscape garden, which contain, among other objects of interest, a cavern 300 metres long, through which flows a large and rapid stream.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Altenstein_Palace",
+        "revision": "1370619826",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Schloss_Altenstein%2C_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Schloss_Altenstein%2C_2.jpg/1280px-Schloss_Altenstein%2C_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5760,
+      "height": 3840,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss Altenstein, 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Altenstein,_2.jpg",
+      "author": "Rainer Lippert",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Rainer_Lippert",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Altenstein",
+      "alt": {
+        "de": "Schloss Altenstein",
+        "en": "Schloss Altenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Bad-Liebenstein-Schloss-Altenstein-vS%C3%BCdOst-DSC00602-7x3B-274x53G-PanoZ-17-08-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Bad-Liebenstein-Schloss-Altenstein-vS%C3%BCdOst-DSC00602-7x3B-274x53G-PanoZ-17-08-2023.jpg/1280px-Bad-Liebenstein-Schloss-Altenstein-vS%C3%BCdOst-DSC00602-7x3B-274x53G-PanoZ-17-08-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 17627,
+      "height": 3681,
+      "thumbWidth": 1280,
+      "thumbHeight": 267,
+      "commonsTitle": "File:Bad-Liebenstein-Schloss-Altenstein-vSüdOst-DSC00602-7x3B-274x53G-PanoZ-17-08-2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad-Liebenstein-Schloss-Altenstein-vS%C3%BCdOst-DSC00602-7x3B-274x53G-PanoZ-17-08-2023.jpg",
+      "author": "Joachim Köhler",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Joachim_K%C3%B6hler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bad Liebenstein /Thuringia, city district Altenstein , Palace and Palace Park 2023: approx. 270° panorama of the palace from the south-east, to the left of the palace the terrace gardens, the carpet bed and the Idolino statue with fountain can be seen, to the right of the palace the large fountain basin and further to the right (behind the viewer) the Bonifatius rock;",
+      "alt": {
+        "de": "Bad Liebenstein/Thüringen, Stadtteil Altenstein, Schloss und Schlosspark 2023: ca. 270°-Panorama des Schlosses von",
+        "en": "Bad Liebenstein/Thuringia, city district Altenstein, Palace and Palace Park 2023: approx. 270° panorama of the palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Bad-Liebenstein-Schloss-Altenstein-vS%C3%BCdOst-IMG_8615-9x3B-360x180G-PanoS-20-08-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Bad-Liebenstein-Schloss-Altenstein-vS%C3%BCdOst-IMG_8615-9x3B-360x180G-PanoS-20-08-2023.jpg/1280px-Bad-Liebenstein-Schloss-Altenstein-vS%C3%BCdOst-IMG_8615-9x3B-360x180G-PanoS-20-08-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 11572,
+      "height": 5786,
+      "thumbWidth": 1280,
+      "thumbHeight": 640,
+      "commonsTitle": "File:Bad-Liebenstein-Schloss-Altenstein-vSüdOst-IMG 8615-9x3B-360x180G-PanoS-20-08-2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad-Liebenstein-Schloss-Altenstein-vS%C3%BCdOst-IMG_8615-9x3B-360x180G-PanoS-20-08-2023.jpg",
+      "author": "Joachim Köhler",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Joachim_K%C3%B6hler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bad Liebenstein /Thuringia, city district Altenstein , Palace and Palace Park 2023: 360°×180° panorama of the palace from the south-east, to the left of the palace the terrace gardens, the carpet bed and the Idolino statue with fountain can be seen, to the right of the palace the large fountain basin and further to the right (behind the viewer) the Bonifatius rock;",
+      "alt": {
+        "de": "Bad Liebenstein/Thüringen, Stadtteil Altenstein, Schloss und Schlosspark 2023: 360°×180°-Panorama des Schlosses von",
+        "en": "Bad Liebenstein/Thuringia, city district Altenstein, Palace and Palace Park 2023: 360°×180° panorama of the palace from"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Bad-Liebenstein-Schlosspark-Altenstein-Hofmarschallamt-IMG_8648-9x3B-360x180G-PanoS-20-08-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bad-Liebenstein-Schlosspark-Altenstein-Hofmarschallamt-IMG_8648-9x3B-360x180G-PanoS-20-08-2023.jpg/1280px-Bad-Liebenstein-Schlosspark-Altenstein-Hofmarschallamt-IMG_8648-9x3B-360x180G-PanoS-20-08-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 11570,
+      "height": 5785,
+      "thumbWidth": 1280,
+      "thumbHeight": 640,
+      "commonsTitle": "File:Bad-Liebenstein-Schlosspark-Altenstein-Hofmarschallamt-IMG 8648-9x3B-360x180G-PanoS-20-08-2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad-Liebenstein-Schlosspark-Altenstein-Hofmarschallamt-IMG_8648-9x3B-360x180G-PanoS-20-08-2023.jpg",
+      "author": "Joachim Köhler",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Joachim_K%C3%B6hler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bad Liebenstein /Thuringia, city district Altenstein , Palace and Palace Park 2023: 360°×180° panorama of the Court Marshal's Office with the southern (left) and the northern Cavaliers' House (right);",
+      "alt": {
+        "de": "Bad Liebenstein/Thüringen, Stadtteil Altenstein, Schloss und Schlosspark 2023: 360°×180°-Panorama des Hofmarschallamtes",
+        "en": "Bad Liebenstein/Thuringia, city district Altenstein, Palace and Palace Park 2023: 360°×180° panorama of the Court"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Schloss_und_Park_Altenstein_Pic2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Schloss_und_Park_Altenstein_Pic2.jpg/1280px-Schloss_und_Park_Altenstein_Pic2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4023,
+      "height": 2903,
+      "thumbWidth": 1280,
+      "thumbHeight": 924,
+      "commonsTitle": "File:Schloss und Park Altenstein Pic2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_und_Park_Altenstein_Pic2.jpg",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bilderserie zu OSM-Belegmotiven aus Bad Liebenstein. Bildmotiv: Infotafel mit Lageplan der Stiftung Thüringer Schlösser und Gärten zur Burgruine Altenstein, Schloss Altenstein mit Nebengebäuden und Parkanlage im Wartburgkreis.",
+      "alt": {
+        "de": "Bild von Schloss Altenstein",
+        "en": "Picture of Altenstein Palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Altenstein_Schloss_%26_Park_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Altenstein_Schloss_%26_Park_05.jpg/1280px-Altenstein_Schloss_%26_Park_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Altenstein Schloss & Park 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altenstein_Schloss_%26_Park_05.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Luisenthaler Wasserfall am Schlosspark Altenstein",
+      "alt": {
+        "de": "Luisenthaler Wasserfall am Schlosspark Altenstein",
+        "en": "Luisenthal waterfall in the Altenstein palace park"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Altenstein_Schloss_%26_Park_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Altenstein_Schloss_%26_Park_06.jpg/1280px-Altenstein_Schloss_%26_Park_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2680,
+      "thumbWidth": 1280,
+      "thumbHeight": 940,
+      "commonsTitle": "File:Altenstein Schloss & Park 06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altenstein_Schloss_%26_Park_06.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Teufelsbrücke im Schlosspark Altenstein",
+      "alt": {
+        "de": "Teufelsbrücke im Schlosspark Altenstein",
+        "en": "Devil's Bridge in the Altenstein palace park"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Liebenstein",
+      "en": "Bad Liebenstein"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Altenstein",
+      "en": "https://en.wikipedia.org/wiki/Altenstein_Palace"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q458439",
+    "osm": "https://www.openstreetmap.org/way/129927454",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Altenstein"
+  },
+  "meta": {
+    "key": "Q458439",
+    "osmIds": [
+      "way/129927454"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": [
+      "Q1010753"
+    ]
+  }
+}

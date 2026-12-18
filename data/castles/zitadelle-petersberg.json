@@ -1,0 +1,222 @@
+{
+  "slug": "zitadelle-petersberg",
+  "osmId": "way/28468056",
+  "wikidataId": "Q206200",
+  "type": "festung",
+  "condition": "unknown",
+  "lat": 50.978896,
+  "lng": 11.017597,
+  "translations": {
+    "de": {
+      "name": "Zitadelle Petersberg",
+      "description": "Stadtfestung des 17. bis 19. Jahrhunderts in Erfurt, Thüringen",
+      "summary": "Die Zitadelle Petersberg ist eine ursprünglich kurmainzische, später preußische Stadtfestung des 17. bis 19. Jahrhunderts im Zentrum der thüringischen Landeshauptstadt Erfurt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Zitadelle_Petersberg",
+        "revision": "262980459",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Petersberg Citadel",
+      "description": "baroque fortress in Erfurt, Thuringia, Germany",
+      "summary": "Petersberg Citadel in Erfurt, central Germany, is one of the largest\nand best-preserved town fortresses in Europe. The citadel was built on Petersberg hill, in the north-western part of the old town centre from 1665, when Erfurt was governed by the Electorate of Mainz. It is surrounded by over two kilometres of stone walls and is 36 hectares in size.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Petersberg_Citadel",
+        "revision": "1365034518",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Luftbild_Petersberg_Erfurt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Luftbild_Petersberg_Erfurt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1158,
+      "height": 768,
+      "thumbWidth": 1280,
+      "thumbHeight": 849,
+      "commonsTitle": "File:Luftbild Petersberg Erfurt.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luftbild_Petersberg_Erfurt.jpg",
+      "author": "TomKidd",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Luftbild aus Richtung Norden von der Zitadelle Petersberg in Erfurt",
+      "alt": {
+        "de": "Luftbild aus Richtung Norden von der Zitadelle Petersberg in Erfurt",
+        "en": "Aerial view from the north of the Petersberg citadel in Erfurt"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Erfurt_-_Petersberg_-_St._Severi_-_Dom_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Erfurt_-_Petersberg_-_St._Severi_-_Dom_01.jpg/1280px-Erfurt_-_Petersberg_-_St._Severi_-_Dom_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5879,
+      "height": 2791,
+      "thumbWidth": 1280,
+      "thumbHeight": 608,
+      "commonsTitle": "File:Erfurt - Petersberg - St. Severi - Dom 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erfurt_-_Petersberg_-_St._Severi_-_Dom_01.jpg",
+      "author": "H. Zell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Llez",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "View from the Petersberg Citadel on Erfurt with St. Severus' Church and the Erfurt Cathedral , Thuringia , Germany",
+      "alt": {
+        "de": "Blick von der Zitadelle Petersberg auf Erfurt mit der Severikirche und dem Dom, Thüringen, Deutschland",
+        "en": "View from the Petersberg Citadel on Erfurt with St. Severus' Church and the Erfurt Cathedral, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Erfurt_-_Petersberg_-_St._Severi_-_Dom_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Erfurt_-_Petersberg_-_St._Severi_-_Dom_02.jpg/1280px-Erfurt_-_Petersberg_-_St._Severi_-_Dom_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5724,
+      "height": 3729,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Erfurt - Petersberg - St. Severi - Dom 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erfurt_-_Petersberg_-_St._Severi_-_Dom_02.jpg",
+      "author": "H. Zell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Llez",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "View from the Petersberg Citadel on Erfurt with St. Severus' Church and the Erfurt Cathedral , Thuringia , Germany",
+      "alt": {
+        "de": "Blick von der Zitadelle Petersberg auf Erfurt mit der Severikirche und dem Dom, Thüringen, Deutschland",
+        "en": "View from the Petersberg Citadel on Erfurt with St. Severus' Church and the Erfurt Cathedral, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/2021-09-16_Erfurt_bei_Nacht_1DX_3971_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2021-09-16_Erfurt_bei_Nacht_1DX_3971_by_Stepro.jpg/1280px-2021-09-16_Erfurt_bei_Nacht_1DX_3971_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4743,
+      "height": 3162,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:2021-09-16 Erfurt bei Nacht 1DX 3971 by Stepro.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-09-16_Erfurt_bei_Nacht_1DX_3971_by_Stepro.jpg",
+      "author": "Steffen Prößdorf",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Stepro",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt by night: stairs to the Petersberg Citadel by night",
+      "alt": {
+        "de": "Erfurt bei Nacht: Treppe zur Zitadelle Petersberg bei Nacht",
+        "en": "Erfurt by night: stairs to the Petersberg Citadel by night"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Erfurt_400_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Erfurt_400_22.jpg/1280px-Erfurt_400_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6960,
+      "height": 4640,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Erfurt 400 22.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erfurt_400_22.jpg",
+      "author": "FrDr",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:FrDr&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt",
+      "alt": {
+        "de": "Erfurt, Zitadelle Petersberg",
+        "en": "Erfurt, Petersberg Citadel"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Zitadelle_Petersberg_in_Erfurt_2014_%2852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Zitadelle_Petersberg_in_Erfurt_2014_%2852%29.jpg/1280px-Zitadelle_Petersberg_in_Erfurt_2014_%2852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5420,
+      "height": 3613,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Zitadelle Petersberg in Erfurt 2014 (52).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zitadelle_Petersberg_in_Erfurt_2014_(52).jpg",
+      "author": "Eremeev",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Eremeev",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "This image was uploaded as part of Wiki Loves Monuments 2014 .",
+      "alt": {
+        "de": "Dieses Bild wurde im Rahmen des Wettbewerbs Wiki Loves Monuments 2014 hochgeladen, Zitadelle Petersberg",
+        "en": "This image was uploaded as part of Wiki Loves Monuments 2014, Petersberg Citadel"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Erfurt_Cytadela_Petersberg_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Erfurt_Cytadela_Petersberg_03.jpg/1280px-Erfurt_Cytadela_Petersberg_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Erfurt Cytadela Petersberg 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erfurt_Cytadela_Petersberg_03.jpg",
+      "author": "Andrzej Otrębski",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Andrzej_O",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt - Petersberg Citadel",
+      "alt": {
+        "de": "Erfurt - Zitadelle Petersberg",
+        "en": "Erfurt - Petersberg Citadel"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1665,
+    "location": {
+      "de": "Erfurt",
+      "en": "Erfurt"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Zitadelle_Petersberg",
+      "en": "https://en.wikipedia.org/wiki/Petersberg_Citadel"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q206200",
+    "osm": "https://www.openstreetmap.org/way/28468056",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Zitadelle_Petersberg_(Erfurt)"
+  },
+  "meta": {
+    "key": "Q206200",
+    "osmIds": [
+      "way/28468056"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

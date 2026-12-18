@@ -1,0 +1,112 @@
+{
+  "slug": "wetzelstein",
+  "osmId": "way/199158221",
+  "wikidataId": "Q1689744",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.630249,
+  "lng": 11.379021,
+  "translations": {
+    "de": {
+      "name": "Wetzelstein",
+      "description": "Schloss in Deutschland",
+      "summary": "Wetzelstein ist eine denkmalgeschützte Villa im thüringischen Saalfeld.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wetzelstein",
+        "revision": "250957746",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Wetzelstein",
+      "description": "villa in Germany",
+      "summary": "Wetzelstein is a listed villa in the Thuringian town of Saalfeld.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wetzelstein",
+        "revision": "250957746",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Wetzelstein-1-von_NW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Wetzelstein-1-von_NW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1137,
+      "height": 640,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Wetzelstein-1-von NW.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wetzelstein-1-von_NW.jpg",
+      "author": "Kerstin Zapf",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wetzelstein, Saalfeld",
+      "alt": {
+        "de": "Wetzelstein, Saalfeld",
+        "en": "Wetzelstein, Saalfeld"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Schloss_Wetzelstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Schloss_Wetzelstein.jpg/1280px-Schloss_Wetzelstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Wetzelstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wetzelstein.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Wetzelstein in Thüringen",
+      "alt": {
+        "de": "Schloss Wetzelstein in Thüringen",
+        "en": "Schloss Wetzelstein in Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Saalfeld/Saale",
+      "en": "Saalfeld"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.schloss-wetzelstein.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wetzelstein",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1689744",
+    "osm": "https://www.openstreetmap.org/way/199158221",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Wetzelstein"
+  },
+  "meta": {
+    "key": "Q1689744",
+    "osmIds": [
+      "way/199158221"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

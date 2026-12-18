@@ -1,0 +1,129 @@
+{
+  "slug": "burgstelle-rudolfstein",
+  "osmId": "way/782191900",
+  "wikidataId": "Q1016009",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.95654,
+  "lng": 10.312425,
+  "translations": {
+    "de": {
+      "name": "Burgstelle Rudolfstein",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Rudolfstein ist eine abgegangene Spornburg auf 325 m ü. NN benannt nach Rudolf III. Schenk von Vargula, einem der angesehensten Thüringer Ritter und Hofbeamten (Mundschenk) der Thüringer Landgrafen. Die Burg ist ein Bodendenkmal im südlichen Stadtgebiet von Eisenach; sie befindet sich auf einem markanten Felsvorsprung ca. 1500 m südöstlich der Wartburg über der sogenannten „Milchkammer“.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgstelle_Rudolfstein",
+        "revision": "237981207",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Rudolfstein",
+      "description": "castle",
+      "summary": "Burg Rudolfstein is a lost spur castle at 325 m above sea level named after Rudolf III Schenk von Vargula, one of the most respected Thuringian knights and court officials (cupbearer) of the Thuringian landgraves. The castle is a ground monument in the southern urban area of Eisenach; it stands on a prominent rocky outcrop about 1,500 m southeast of the Wartburg above the so-called \"Milchkammer\".",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgstelle_Rudolfstein",
+        "revision": "237981207",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/ESA_Rudolf.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/ESA_Rudolf.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 419,
+      "height": 571,
+      "thumbWidth": 1280,
+      "thumbHeight": 1744,
+      "commonsTitle": "File:ESA Rudolf.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_Rudolf.png",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Map of the Rudolfstein",
+      "alt": {
+        "de": "Lageplan zur Burgstelle Rudolfstein",
+        "en": "Map of the Rudolfstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Infotafel_Rudolfstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Infotafel_Rudolfstein.jpg/1280px-Infotafel_Rudolfstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1716,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Infotafel Rudolfstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Infotafel_Rudolfstein.jpg",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wanderung zum Rudolfstein, diese Schautafel am Wanderweg informiert zum Bodendenkmal. Die Tafel ist wenige Wochen zuvor abgebrochen worden und seit dem nicht mehr vorhanden.",
+      "alt": {
+        "de": "Wanderung zum Rudolfstein, diese Schautafel am Wanderweg informiert zum Bodendenkmal",
+        "en": "Hike to the Rudolfstein: this display board on the trail informs about the archaeological monument"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/ESA_RUDOLFSTEIN_1995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/ESA_RUDOLFSTEIN_1995.jpg/1280px-ESA_RUDOLFSTEIN_1995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1549,
+      "height": 1006,
+      "thumbWidth": 1280,
+      "thumbHeight": 831,
+      "commonsTitle": "File:ESA RUDOLFSTEIN 1995.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_RUDOLFSTEIN_1995.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The castle Rudolfstein in Eisenach.",
+      "alt": {
+        "de": "Die Burgstelle Rudolfstein in Eisenach",
+        "en": "The castle Rudolfstein in Eisenach"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Eisenach",
+      "en": "Eisenach"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgstelle_Rudolfstein",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1016009",
+    "osm": "https://www.openstreetmap.org/way/782191900",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Rudolfstein_(Eisenach)"
+  },
+  "meta": {
+    "key": "Q1016009",
+    "osmIds": [
+      "way/782191900"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

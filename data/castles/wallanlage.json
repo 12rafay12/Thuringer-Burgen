@@ -1,0 +1,52 @@
+{
+  "slug": "wallanlage",
+  "osmId": "node/10226073871",
+  "wikidataId": null,
+  "type": "wallanlage",
+  "condition": "ruin",
+  "lat": 50.708135,
+  "lng": 9.974558,
+  "translations": {
+    "de": {
+      "name": "Wallanlage",
+      "description": "Wallanlage in Geisa, Thüringen",
+      "summary": null,
+      "source": null
+    },
+    "en": {
+      "name": "Wallanlage",
+      "description": "Earthwork in Geisa, Thuringia",
+      "summary": null,
+      "source": null
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Geisa",
+      "en": "Geisa"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/node/10226073871",
+    "commons": null
+  },
+  "meta": {
+    "key": "node/10226073871",
+    "osmIds": [
+      "node/10226073871"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

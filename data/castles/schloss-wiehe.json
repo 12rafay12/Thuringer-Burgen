@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-wiehe",
+  "osmId": "relation/2345353",
+  "wikidataId": "Q15127870",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.262996,
+  "lng": 11.413404,
+  "translations": {
+    "de": {
+      "name": "Schloss Wiehe",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Wiehe steht in Wiehe im Kyffhäuserkreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Wiehe",
+        "revision": "270906517",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Wiehe",
+      "description": "château in Wiehe, Germany",
+      "summary": "Schloss Wiehe stands in Wiehe in the Kyffhäuserkreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Wiehe",
+        "revision": "270906517",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Schloss_Wiehe_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Schloss_Wiehe_05.jpg/1280px-Schloss_Wiehe_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Wiehe 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wiehe_05.jpg",
+      "author": "Catatine",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Catatine",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Wiehe, Stadt Roßleben-Wiehe",
+      "alt": {
+        "de": "Schloss Wiehe, Stadt Roßleben-Wiehe",
+        "en": "Schloss Wiehe, town of Roßleben-Wiehe"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Turm%2C_Buttst%C3%A4dter_Stra%C3%9Fe_12_Wiehe_P4080533.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Turm%2C_Buttst%C3%A4dter_Stra%C3%9Fe_12_Wiehe_P4080533.jpg/1280px-Turm%2C_Buttst%C3%A4dter_Stra%C3%9Fe_12_Wiehe_P4080533.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Turm, Buttstädter Straße 12 Wiehe P4080533.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turm,_Buttst%C3%A4dter_Stra%C3%9Fe_12_Wiehe_P4080533.jpg",
+      "author": "Worldfootage",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Worldfootage",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Turm, Buttstädter Straße 12",
+      "alt": {
+        "de": "Turm, Buttstädter Straße 12, Schloss Wiehe",
+        "en": "Tower, Buttstädter Straße 12, Schloss Wiehe"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/06571_Wiehe%2C_Germany_-_panoramio_-_Carsten_Wiehe_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/06571_Wiehe%2C_Germany_-_panoramio_-_Carsten_Wiehe_%281%29.jpg/1280px-06571_Wiehe%2C_Germany_-_panoramio_-_Carsten_Wiehe_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3351,
+      "thumbWidth": 1280,
+      "thumbHeight": 931,
+      "commonsTitle": "File:06571 Wiehe, Germany - panoramio - Carsten Wiehe (1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:06571_Wiehe,_Germany_-_panoramio_-_Carsten_Wiehe_(1).jpg",
+      "author": "Carsten Wiehe",
+      "authorUrl": "https://web.archive.org/web/20161103121019/http://www.panoramio.com/user/1627378?with_photo_id=132438446",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "06571 Wiehe, Germany Schloss Wiehe",
+      "alt": {
+        "de": "Schloss Wiehe, 06571 Wiehe, Deutschland",
+        "en": "06571 Wiehe, Germany Schloss Wiehe"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Schloss_Wiehe_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Schloss_Wiehe_06.jpg/1280px-Schloss_Wiehe_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Wiehe 06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wiehe_06.jpg",
+      "author": "Catatine",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Catatine",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Wiehe, Stadt Roßleben-Wiehe",
+      "alt": {
+        "de": "Schloss Wiehe, Stadt Roßleben-Wiehe",
+        "en": "Schloss Wiehe, town of Roßleben-Wiehe"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Schloss_Wiehe_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Schloss_Wiehe_01.jpg/1280px-Schloss_Wiehe_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3000,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Schloss Wiehe 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wiehe_01.jpg",
+      "author": "Catatine",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Catatine",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Informationsstele zum Schloss Wiehe",
+      "alt": {
+        "de": "Informationsstele zum Schloss Wiehe",
+        "en": "Information stele about Schloss Wiehe"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Schloss_Wiehe_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Schloss_Wiehe_02.jpg/1280px-Schloss_Wiehe_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3000,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Schloss Wiehe 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wiehe_02.jpg",
+      "author": "Catatine",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Catatine",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Informationsstele zum Schloss Wiehe",
+      "alt": {
+        "de": "Informationsstele zum Schloss Wiehe",
+        "en": "Information stele about Schloss Wiehe"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Schloss_Wiehe_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Schloss_Wiehe_03.jpg/1280px-Schloss_Wiehe_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3000,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Schloss Wiehe 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wiehe_03.jpg",
+      "author": "Catatine",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Catatine",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Wiehe, Stadt Roßleben-Wiehe",
+      "alt": {
+        "de": "Schloss Wiehe, Stadt Roßleben-Wiehe",
+        "en": "Schloss Wiehe, town of Roßleben-Wiehe"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Wiehe",
+      "en": "Wiehe"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Wiehe",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15127870",
+    "osm": "https://www.openstreetmap.org/relation/2345353",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Wiehe"
+  },
+  "meta": {
+    "key": "Q15127870",
+    "osmIds": [
+      "relation/2345353"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

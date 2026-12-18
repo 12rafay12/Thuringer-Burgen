@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-stolberg-schwarza",
+  "osmId": "node/316252077",
+  "wikidataId": "Q18175150",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.620117,
+  "lng": 10.532745,
+  "translations": {
+    "de": {
+      "name": "Schloss Stolberg (Schwarza)",
+      "description": "Gebäude in Deutschland",
+      "summary": "Schloss Stolberg ist der frühere Besitz der Grafen von Stolberg in Schwarza im Landkreis Schmalkalden-Meiningen in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Stolberg_(Schwarza)",
+        "revision": "260292938",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Stolberg (Thüringer Wald)",
+      "description": "building in Germany",
+      "summary": "Schloss Stolberg is the former property of the counts of Stolberg in Schwarza in the Schmalkalden-Meiningen district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Stolberg_(Schwarza)",
+        "revision": "260292938",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Schloss_Stolberg_%28Th%C3%BCringer_Wald%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Schloss_Stolberg_%28Th%C3%BCringer_Wald%29.jpg/1280px-Schloss_Stolberg_%28Th%C3%BCringer_Wald%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Stolberg (Thüringer Wald).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Stolberg_(Th%C3%BCringer_Wald).jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Stolberg (Thüringer Wald)",
+      "alt": {
+        "de": "Schloss Stolberg (Thüringer Wald)",
+        "en": "Schloss Stolberg (Thüringer Wald)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Schwarza_schloss_stolberg_july_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Schwarza_schloss_stolberg_july_2026.jpg/1280px-Schwarza_schloss_stolberg_july_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schwarza schloss stolberg july 2026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schwarza_schloss_stolberg_july_2026.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Stolberg in Schwarza, Juli 2026",
+      "alt": {
+        "de": "Schloss Stolberg in Schwarza, Juli 2026",
+        "en": "Schloss Stolberg in Schwarza, July 2026"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Schwarza_Schloss_Stolberg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Schwarza_Schloss_Stolberg.JPG/1280px-Schwarza_Schloss_Stolberg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schwarza Schloss Stolberg.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schwarza_Schloss_Stolberg.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle in Schwarza (Thüringer Wald) in Thuringia",
+      "alt": {
+        "de": "Schloss Stolberg in Schwarza (Thüringer Wald) in Thüringen",
+        "en": "Castle in Schwarza (Thüringer Wald) in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/20040926640DR_Schwarza_Schlo%C3%9F_Stolberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/20040926640DR_Schwarza_Schlo%C3%9F_Stolberg.jpg/1280px-20040926640DR_Schwarza_Schlo%C3%9F_Stolberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2610,
+      "height": 1989,
+      "thumbWidth": 1280,
+      "thumbHeight": 975,
+      "commonsTitle": "File:20040926640DR Schwarza Schloß Stolberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20040926640DR_Schwarza_Schlo%C3%9F_Stolberg.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "26.09.2004 98547 Schwarza, Zella-Meiniger-Straße 3 / Ecke Hauptstraße: Schloß Stolberg (GMP: 50.620161,10.532792) in Schwarza. Einstige Wasserburg, im Kern 13. Jahrhundert. 1535-1538 wurde im Auftrag des Grafen Albrecht von Henneberg und seiner Ehefrau Catharina, geb. Gräfin von Stolberg, das Schloß errichtet. Zu Beginn des 18. Jahrhunderts wurde dieses erneut umgebaut und erweitert, der Nordflügel entstand 1730-1735. Schloß Stolberg ist der frühere Besitz der Grafen von Stolberg in Schwarza im Landkreis Schmalkalden-Meiningen in Thüringen. In der DDR-Zeit gemeinnützige Verwendung als Sitz der Gemeindeverwaltung, für Kulturräume, das Standesamt und eine Bibliothek. Derzeit ruinöser Zustand, unzugänglich, ungenutzt. [DSCN5169.JPG]20040926640DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Stolberg (Schwarza)",
+        "en": "Picture of Schloss Stolberg (Thüringer Wald)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/20040926670DR_Schwarza_Schlo%C3%9F_Stolberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/20040926670DR_Schwarza_Schlo%C3%9F_Stolberg.jpg/1280px-20040926670DR_Schwarza_Schlo%C3%9F_Stolberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2533,
+      "height": 1875,
+      "thumbWidth": 1280,
+      "thumbHeight": 947,
+      "commonsTitle": "File:20040926670DR Schwarza Schloß Stolberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20040926670DR_Schwarza_Schlo%C3%9F_Stolberg.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "26.09.2004 98547 Schwarza, Zella-Meiniger-Straße 3 / Ecke Hauptstraße: Schloß Stolberg (GMP: 50.620161,10.532792) in Schwarza. Einstige Wasserburg, im Kern 13. Jahrhundert. 1535-1538 wurde im Auftrag des Grafen Albrecht von Henneberg und seiner Ehefrau Catharina, geb. Gräfin von Stolberg, das Schloß errichtet. Zu Beginn des 18. Jahrhunderts wurde dieses erneut umgebaut und erweitert, der Nordflügel entstand 1730-1735. Schloß Stolberg ist der frühere Besitz der Grafen von Stolberg in Schwarza im Landkreis Schmalkalden-Meiningen in Thüringen. In der DDR-Zeit gemeinnützige Verwendung als Sitz der Gemeindeverwaltung, für Kulturräume, das Standesamt und eine Bibliothek. Derzeit ruinöser Zustand, unzugänglich, ungenutzt. [DSCN5156.JPG]20040926670DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Stolberg (Schwarza)",
+        "en": "Picture of Schloss Stolberg (Thüringer Wald)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/20040926660DR_Schwarza_Schlo%C3%9F_Stolberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/20040926660DR_Schwarza_Schlo%C3%9F_Stolberg.jpg/1280px-20040926660DR_Schwarza_Schlo%C3%9F_Stolberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2530,
+      "height": 1914,
+      "thumbWidth": 1280,
+      "thumbHeight": 968,
+      "commonsTitle": "File:20040926660DR Schwarza Schloß Stolberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20040926660DR_Schwarza_Schlo%C3%9F_Stolberg.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "26.09.2004 98547 Schwarza, Zella-Meiniger-Straße 3 / Ecke Hauptstraße: Schloß Stolberg (GMP: 50.620161,10.532792) in Schwarza. Einstige Wasserburg, im Kern 13. Jahrhundert. 1535-1538 wurde im Auftrag des Grafen Albrecht von Henneberg und seiner Ehefrau Catharina, geb. Gräfin von Stolberg, das Schloß errichtet. Zu Beginn des 18. Jahrhunderts wurde dieses erneut umgebaut und erweitert, der Nordflügel entstand 1730-1735. Schloß Stolberg ist der frühere Besitz der Grafen von Stolberg in Schwarza im Landkreis Schmalkalden-Meiningen in Thüringen. In der DDR-Zeit gemeinnützige Verwendung als Sitz der Gemeindeverwaltung, für Kulturräume, das Standesamt und eine Bibliothek. Derzeit ruinöser Zustand, unzugänglich, ungenutzt. Sicht im Hof. [DSCN5155.JPG]20040926660DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Stolberg (Schwarza)",
+        "en": "Picture of Schloss Stolberg (Thüringer Wald)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Schwarza_1988-05-14_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Schwarza_1988-05-14_05.jpg/1280px-Schwarza_1988-05-14_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2008,
+      "height": 1348,
+      "thumbWidth": 1280,
+      "thumbHeight": 859,
+      "commonsTitle": "File:Schwarza 1988-05-14 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schwarza_1988-05-14_05.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "1988 in Schwarza",
+      "alt": {
+        "de": "Bild von Schloss Stolberg (Schwarza)",
+        "en": "Picture of Schloss Stolberg (Thüringer Wald)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Schwarza",
+      "en": "Schwarza"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Stolberg_(Schwarza)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18175150",
+    "osm": "https://www.openstreetmap.org/node/316252077",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Stolberg_(Th%C3%BCringer_Wald)"
+  },
+  "meta": {
+    "key": "Q18175150",
+    "osmIds": [
+      "node/316252077"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

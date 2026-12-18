@@ -1,0 +1,224 @@
+{
+  "slug": "niederburg-kranichfeld",
+  "osmId": "way/204212602",
+  "wikidataId": "Q99773039",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.853788,
+  "lng": 11.204372,
+  "translations": {
+    "de": {
+      "name": "Niederburg",
+      "description": "Burg in Kranichfeld, Thüringen, Deutschland",
+      "summary": "Die Niederburg ist eine der beiden Burgen der thüringischen Stadt Kranichfeld.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Niederburg_(Kranichfeld)",
+        "revision": "265471304",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Niederburg",
+      "description": "castle in Kranichfeld, Thuringia, Germany",
+      "summary": "The Niederburg is one of the two castles of the Thuringian town of Kranichfeld.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Niederburg_(Kranichfeld)",
+        "revision": "265471304",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Niederburg_%28Kranichfeld%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Niederburg_%28Kranichfeld%29_1.jpg/1280px-Niederburg_%28Kranichfeld%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3072,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Niederburg (Kranichfeld) 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Niederburg_(Kranichfeld)_1.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Niederburg (Kranichfeld) 1",
+      "alt": {
+        "de": "Niederburg (Kranichfeld) 1",
+        "en": "Lower Castle (Kranichfeld) 1, Niederburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Kranichfeld%2C_Niederburg-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Kranichfeld%2C_Niederburg-001.jpg/1280px-Kranichfeld%2C_Niederburg-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6019,
+      "height": 3987,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Kranichfeld, Niederburg-001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kranichfeld,_Niederburg-001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kranichfeld, Niederburg-001",
+      "alt": {
+        "de": "Kranichfeld, Niederburg-001",
+        "en": "Kranichfeld, Lower Castle 001, Niederburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kranichfeld_Nach_Nordwesten_vorspringender_Bergsporn_dicht_%C3%B6stlich_Kranichfelds_Burganlage%2C_Niederburg%2C_Planhof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Kranichfeld_Nach_Nordwesten_vorspringender_Bergsporn_dicht_%C3%B6stlich_Kranichfelds_Burganlage%2C_Niederburg%2C_Planhof.jpg/1280px-Kranichfeld_Nach_Nordwesten_vorspringender_Bergsporn_dicht_%C3%B6stlich_Kranichfelds_Burganlage%2C_Niederburg%2C_Planhof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4407,
+      "height": 2480,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Kranichfeld Nach Nordwesten vorspringender Bergsporn dicht östlich Kranichfelds Burganlage, Niederburg, Planhof.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kranichfeld_Nach_Nordwesten_vorspringender_Bergsporn_dicht_%C3%B6stlich_Kranichfelds_Burganlage,_Niederburg,_Planhof.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kranichfeld Nach Nordwesten vorspringender Bergsporn dicht östlich Kranichfelds Burganlage, Niederburg, Planhof",
+      "alt": {
+        "de": "Kranichfeld Nach Nordwesten vorspringender Bergsporn dicht östlich Kranichfelds Burganlage, Niederburg, Planhof",
+        "en": "Kranichfeld: spur projecting northwest just east of the Kranichfeld castle complex, Lower Castle, Planhof, Niederburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Oberschloss_Kranichfeld_Bergfried_Aussicht_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Oberschloss_Kranichfeld_Bergfried_Aussicht_08.jpg/1280px-Oberschloss_Kranichfeld_Bergfried_Aussicht_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Oberschloss Kranichfeld Bergfried Aussicht 08.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oberschloss_Kranichfeld_Bergfried_Aussicht_08.jpg",
+      "author": "NutzerAusBerlin",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:NutzerAusBerlin&amp;action=edit&amp;redlink=1",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Aussicht vom Bergfried des Oberschlosses Kranichfeld im Weimarer Land, Thüringen. Im Bild: Blick über das Ilmtal auf die Niederburg.",
+      "alt": {
+        "de": "Aussicht vom Bergfried des Oberschlosses Kranichfeld im Weimarer Land, Thüringen, Niederburg",
+        "en": "View from the keep of the Upper Castle of Kranichfeld in the Weimarer Land, Thuringia, Niederburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Kranichfeld_Niederschloss_und_Planhof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kranichfeld_Niederschloss_und_Planhof.jpg/1280px-Kranichfeld_Niederschloss_und_Planhof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3678,
+      "height": 2067,
+      "thumbWidth": 1280,
+      "thumbHeight": 719,
+      "commonsTitle": "File:Kranichfeld Niederschloss und Planhof.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kranichfeld_Niederschloss_und_Planhof.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kranichfeld Niederschloss und Planhof",
+      "alt": {
+        "de": "Kranichfeld Niederschloss und Planhof, Niederburg",
+        "en": "Kranichfeld Lower Castle and Planhof, Niederburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Niederburg_%28Kranichfeld%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Niederburg_%28Kranichfeld%29_2.jpg/1280px-Niederburg_%28Kranichfeld%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3072,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Niederburg (Kranichfeld) 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Niederburg_(Kranichfeld)_2.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Niederburg (Kranichfeld)",
+      "alt": {
+        "de": "Niederburg (Kranichfeld)",
+        "en": "Lower Castle (Kranichfeld), Niederburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Niederburg_%28Kranichfeld%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Niederburg_%28Kranichfeld%29_3.jpg/1280px-Niederburg_%28Kranichfeld%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3072,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Niederburg (Kranichfeld) 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Niederburg_(Kranichfeld)_3.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Niederburg (Kranichfeld)",
+      "alt": {
+        "de": "Niederburg (Kranichfeld)",
+        "en": "Lower Castle (Kranichfeld), Niederburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kranichfeld",
+      "en": "Kranichfeld"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Niederburg_(Kranichfeld)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q99773039",
+    "osm": "https://www.openstreetmap.org/way/204212602",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Niederburg_(Kranichfeld)"
+  },
+  "meta": {
+    "key": "Q99773039",
+    "osmIds": [
+      "way/204212602"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": [
+      "way/186924502"
+    ]
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "slug": "museum-neues-schloss-rauenstein",
+  "osmId": "way/204046170",
+  "wikidataId": "Q18629298",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.4197,
+  "lng": 11.052947,
+  "translations": {
+    "de": {
+      "name": "Museum Neues Schloss Rauenstein",
+      "description": "Museum in Frankenblick, Deutschland",
+      "summary": "Das Museum Neues Schloss Rauenstein steht in Rauenstein, einem Ortsteil der Gemeinde Frankenblick im Landkreis Sonneberg in Thüringen. Das Museum wurde 1999 als Rauensteiner Porzellankabinett eröffnet.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Museum_Neues_Schloss_Rauenstein",
+        "revision": "260924319",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Neues Schloss Rauenstein",
+      "description": "museum in Germany",
+      "summary": "The Museum Neues Schloss Rauenstein stands in Rauenstein, a district of the municipality of Frankenblick in the Sonneberg district in Thuringia. The museum was opened in 1999 as the Rauensteiner Porzellankabinett (\"Rauenstein porcelain cabinet\").",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Museum_Neues_Schloss_Rauenstein",
+        "revision": "260924319",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Rauenstein-Neues-Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Rauenstein-Neues-Schloss.jpg/1280px-Rauenstein-Neues-Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3995,
+      "height": 2996,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Rauenstein-Neues-Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rauenstein-Neues-Schloss.jpg",
+      "author": "Störfix",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:St%C3%B6rfix",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Neues Schloss in Rauenstein, OT der Gemeinde Frankenblick",
+      "alt": {
+        "de": "Neues Schloss in Rauenstein, OT der Gemeinde Frankenblick",
+        "en": "New Palace in Rauenstein, district of the municipality of Frankenblick"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Relief_vor_dem_Neuen_Schlo%C3%9F_%28Rauenstein%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Relief_vor_dem_Neuen_Schlo%C3%9F_%28Rauenstein%29.jpg/1280px-Relief_vor_dem_Neuen_Schlo%C3%9F_%28Rauenstein%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Relief vor dem Neuen Schloß (Rauenstein).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Relief_vor_dem_Neuen_Schlo%C3%9F_(Rauenstein).jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "shtonaj reliefoj apud la Nova Kastelo (Rauenstein)",
+      "alt": {
+        "de": "Steinreliefs beim Neuen Schloss (Rauenstein)",
+        "en": "Stone reliefs near the New Palace (Rauenstein)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Rauenstein-Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Rauenstein-Schloss.jpg/1280px-Rauenstein-Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4992,
+      "height": 3744,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Rauenstein-Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rauenstein-Schloss.jpg",
+      "author": "Störfix",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:St%C3%B6rfix",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss in Rauenstein, OT der Gemeinde Frankenblick",
+      "alt": {
+        "de": "Schloss in Rauenstein, OT der Gemeinde Frankenblick",
+        "en": "Palace in Rauenstein, district of the municipality of Frankenblick"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Neues_Schloss_Rauenstein_-_Besuchereingang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Neues_Schloss_Rauenstein_-_Besuchereingang.jpg/1280px-Neues_Schloss_Rauenstein_-_Besuchereingang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Neues Schloss Rauenstein - Besuchereingang.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Rauenstein_-_Besuchereingang.jpg",
+      "author": "Kmbrst",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Kmbrst&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Neues Schloss Rauenstein vom Schönberg",
+      "alt": {
+        "de": "Neues Schloss Rauenstein vom Schönberg",
+        "en": "Neues Schloss Rauenstein from the Schönberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Neues_Schloss_Rauenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Neues_Schloss_Rauenstein.jpg/1280px-Neues_Schloss_Rauenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Neues Schloss Rauenstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Rauenstein.jpg",
+      "author": "Kmbrst",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Kmbrst&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Neues Schloss Rauenstein vom Schaumberger Platz",
+      "alt": {
+        "de": "Neues Schloss Rauenstein vom Schaumberger Platz",
+        "en": "Neues Schloss Rauenstein from the Schaumberger Platz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Neues_Schloss_Rauenstein_-_Nordansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Neues_Schloss_Rauenstein_-_Nordansicht.jpg/1280px-Neues_Schloss_Rauenstein_-_Nordansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Neues Schloss Rauenstein - Nordansicht.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Rauenstein_-_Nordansicht.jpg",
+      "author": "Kmbrst",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Kmbrst&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Neues Schloss Rauenstein von Norden",
+      "alt": {
+        "de": "Neues Schloss Rauenstein von Norden",
+        "en": "Neues Schloss Rauenstein from the north"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Rauensteiner_Porzellan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Rauensteiner_Porzellan.jpg/1280px-Rauensteiner_Porzellan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Rauensteiner Porzellan.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rauensteiner_Porzellan.jpg",
+      "author": "Kmbrst",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Kmbrst&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Rauensteiner Porzellan- Vogelmotiv",
+      "alt": {
+        "de": "Rauensteiner Porzellan- Vogelmotiv",
+        "en": "Rauenstein porcelain with a bird motif"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 2016,
+    "location": {
+      "de": "Frankenblick",
+      "en": "Frankenblick"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://museum-rauenstein.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Museum_Neues_Schloss_Rauenstein",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18629298",
+    "osm": "https://www.openstreetmap.org/way/204046170",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Neues_Schloss_Rauenstein"
+  },
+  "meta": {
+    "key": "Q18629298",
+    "osmIds": [
+      "way/204046170"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": [
+      "Q1013587"
+    ]
+  }
+}

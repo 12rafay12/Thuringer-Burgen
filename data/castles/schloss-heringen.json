@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-heringen",
+  "osmId": "way/35311993",
+  "wikidataId": "Q1749916",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.448152,
+  "lng": 10.876989,
+  "translations": {
+    "de": {
+      "name": "Schloss Heringen",
+      "description": "Schloss in Deutschland",
+      "summary": "Schloss Heringen ist eine Schlossanlage der Renaissance in der thüringischen Stadt Heringen/Helme.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Heringen",
+        "revision": "263534389",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Heringen",
+      "description": "building in Heringen/Helme (Germany)",
+      "summary": "Schloss Heringen is a Renaissance palace complex in the Thuringian town of Heringen/Helme.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Heringen",
+        "revision": "263534389",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Schloss_Heringen_Helme_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Schloss_Heringen_Helme_2015.jpg/1280px-Schloss_Heringen_Helme_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3287,
+      "height": 2466,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Heringen Helme 2015.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Heringen_Helme_2015.jpg",
+      "author": "GFHund",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GFHund",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das renovierte Schloss in Heringen an der Helme.",
+      "alt": {
+        "de": "Das renovierte Schloss in Heringen an der Helme",
+        "en": "The renovated palace in Heringen on the Helme"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Heringen_%28Helme%29_Schloss_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Heringen_%28Helme%29_Schloss_02.jpg/1280px-Heringen_%28Helme%29_Schloss_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4352,
+      "height": 1600,
+      "thumbWidth": 1280,
+      "thumbHeight": 471,
+      "commonsTitle": "File:Heringen (Helme) Schloss 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heringen_(Helme)_Schloss_02.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Heringen (Helme), Wirtschaftsgebäude",
+      "alt": {
+        "de": "Schloss Heringen (Helme), Wirtschaftsgebäude",
+        "en": "Schloss Heringen (Helme), farm building"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Heringen_%28Helme%29%2C_Blick_zum_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Heringen_%28Helme%29%2C_Blick_zum_Schloss.jpg/1280px-Heringen_%28Helme%29%2C_Blick_zum_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2741,
+      "thumbWidth": 1280,
+      "thumbHeight": 821,
+      "commonsTitle": "File:Heringen (Helme), Blick zum Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heringen_(Helme),_Blick_zum_Schloss.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Heringen (Helme), view to the castle",
+      "alt": {
+        "de": "Heringen (Helme), Blick zum Schloss",
+        "en": "Heringen (Helme), view to the castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Heringen_%28Helme%29_Schloss_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Heringen_%28Helme%29_Schloss_10.jpg/1280px-Heringen_%28Helme%29_Schloss_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4120,
+      "height": 3488,
+      "thumbWidth": 1280,
+      "thumbHeight": 1084,
+      "commonsTitle": "File:Heringen (Helme) Schloss 10.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heringen_(Helme)_Schloss_10.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Originale Einzeigeruhr (1697) aus dem Südostturm des Alten Schlosses Heringen (Helme) mit Gravur 1697 auf dem senkrecheten Kronenrad",
+      "alt": {
+        "de": "Originale Einzeigeruhr (1697) aus dem Südostturm des Alten Schlosses Heringen (Helme) mit Gravur 1697 auf dem",
+        "en": "Original single-hand clock (1697) from the southeast tower of the Old Palace in Heringen (Helme), engraved 1697"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Heringen_%28Helme%29%2C_das_Schloss_und_Wirtschaftsgeb%C3%A4ude.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Heringen_%28Helme%29%2C_das_Schloss_und_Wirtschaftsgeb%C3%A4ude.jpg/1280px-Heringen_%28Helme%29%2C_das_Schloss_und_Wirtschaftsgeb%C3%A4ude.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4081,
+      "height": 2818,
+      "thumbWidth": 1280,
+      "thumbHeight": 884,
+      "commonsTitle": "File:Heringen (Helme), das Schloss und Wirtschaftsgebäude.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heringen_(Helme),_das_Schloss_und_Wirtschaftsgeb%C3%A4ude.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Heringen (Helme), the castle and economical building",
+      "alt": {
+        "de": "Heringen (Helme), das Schloss und Wirtschaftsgebäude",
+        "en": "Heringen (Helme), the castle and economical building"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Heringen_%28Helme%29%2C_das_Schloss%2C_Bild_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Heringen_%28Helme%29%2C_das_Schloss%2C_Bild_2.jpg/1280px-Heringen_%28Helme%29%2C_das_Schloss%2C_Bild_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4058,
+      "height": 2840,
+      "thumbWidth": 1280,
+      "thumbHeight": 896,
+      "commonsTitle": "File:Heringen (Helme), das Schloss, Bild 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heringen_(Helme),_das_Schloss,_Bild_2.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Heringen (Helme), the castle",
+      "alt": {
+        "de": "Heringen (Helme), das Schloss",
+        "en": "Heringen (Helme), the castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Schloss_Heringen_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Schloss_Heringen_2012.jpg/1280px-Schloss_Heringen_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4034,
+      "height": 3027,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Heringen 2012.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Heringen_2012.jpg",
+      "author": "GFHund",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GFHund",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle at Heringen / Helme (2012)",
+      "alt": {
+        "de": "Schloss in Heringen an der Helme, Mai 2012",
+        "en": "Castle at Heringen / Helme (2012)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Heringen/Helme",
+      "en": "Heringen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Heringen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1749916",
+    "osm": "https://www.openstreetmap.org/way/35311993",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Heringen%2FHelme"
+  },
+  "meta": {
+    "key": "Q1749916",
+    "osmIds": [
+      "way/35311993"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "schlossruine-herbsleben",
+  "osmId": "way/204242521",
+  "wikidataId": "Q2244678",
+  "type": "schloss",
+  "condition": "ruin",
+  "lat": 51.120565,
+  "lng": 10.84149,
+  "translations": {
+    "de": {
+      "name": "Schlossruine Herbsleben",
+      "description": "Schloss in Deutschland",
+      "summary": "Die Schlossruine von Herbsleben ist eine Ruine in Herbsleben im Unstrut-Hainich-Kreis in Thüringen. Sie liegt am Ende der Hauptstraße in Richtung Bad Tennstedt. Der Eingang zum Gelände befindet sich gegenüber der Einmündung der Schlossgasse in die Hauptstraße. Das intakte Schloss wurde zur DDR-Zeit 1958 abgerissen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schlossruine_Herbsleben",
+        "revision": "238642823",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schlossruine Herbsleben",
+      "description": "palace in Germany",
+      "summary": "The Schlossruine of Herbsleben is a ruin in Herbsleben in the Unstrut-Hainich-Kreis in Thuringia. It lies at the end of Hauptstraße in the direction of Bad Tennstedt. The entrance to the grounds is opposite the junction of Schlossgasse with Hauptstraße. The intact palace was demolished in 1958, in the GDR era.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schlossruine_Herbsleben",
+        "revision": "238642823",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Herbsleben-Schloss-6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Herbsleben-Schloss-6.JPG/1280px-Herbsleben-Schloss-6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4288,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Herbsleben-Schloss-6.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herbsleben-Schloss-6.JPG",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlossruine Herbsleben",
+      "alt": {
+        "de": "Schlossruine Herbsleben",
+        "en": "Herbsleben palace ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Herbsleben_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Herbsleben_01.jpg/1280px-Herbsleben_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6866,
+      "height": 2636,
+      "thumbWidth": 1280,
+      "thumbHeight": 491,
+      "commonsTitle": "File:Herbsleben 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herbsleben_01.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlossruine Herbsleben",
+      "alt": {
+        "de": "Schlossruine Herbsleben",
+        "en": "Herbsleben palace ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Herbsleben-Schloss-2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Herbsleben-Schloss-2.JPG/1280px-Herbsleben-Schloss-2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4288,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Herbsleben-Schloss-2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herbsleben-Schloss-2.JPG",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlossruine Herbsleben",
+      "alt": {
+        "de": "Schlossruine Herbsleben",
+        "en": "Herbsleben palace ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Herbsleben-Schloss-4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Herbsleben-Schloss-4.JPG/1280px-Herbsleben-Schloss-4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4288,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Herbsleben-Schloss-4.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herbsleben-Schloss-4.JPG",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlossruine Herbsleben",
+      "alt": {
+        "de": "Schlossruine Herbsleben",
+        "en": "Herbsleben palace ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Herbsleben-Schloss-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Herbsleben-Schloss-1.JPG/1280px-Herbsleben-Schloss-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4189,
+      "height": 2782,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Herbsleben-Schloss-1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herbsleben-Schloss-1.JPG",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlossruine Herbsleben",
+      "alt": {
+        "de": "Schlossruine Herbsleben",
+        "en": "Herbsleben palace ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Herbsleben-Schloss-3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Herbsleben-Schloss-3.JPG/1280px-Herbsleben-Schloss-3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3954,
+      "height": 2626,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Herbsleben-Schloss-3.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herbsleben-Schloss-3.JPG",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlossruine Herbsleben",
+      "alt": {
+        "de": "Schlossruine Herbsleben",
+        "en": "Herbsleben palace ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Schlossruine%2C_23%2C_Herbsleben%2C_Unstrut-Hainich-Kreis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Schlossruine%2C_23%2C_Herbsleben%2C_Unstrut-Hainich-Kreis.jpg/1280px-Schlossruine%2C_23%2C_Herbsleben%2C_Unstrut-Hainich-Kreis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3456,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schlossruine, 23, Herbsleben, Unstrut-Hainich-Kreis.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossruine,_23,_Herbsleben,_Unstrut-Hainich-Kreis.jpg",
+      "author": "GeorgDerReisende",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:GeorgDerReisende&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Teil der Schlossruine von Herbsleben",
+      "alt": {
+        "de": "Teil der Schlossruine von Herbsleben",
+        "en": "Part of the palace ruin of Herbsleben"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Herbsleben",
+      "en": "Herbsleben"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schlossruine_Herbsleben",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2244678",
+    "osm": "https://www.openstreetmap.org/way/204242521",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schlossruine_Herbsleben"
+  },
+  "meta": {
+    "key": "Q2244678",
+    "osmIds": [
+      "way/204242521"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

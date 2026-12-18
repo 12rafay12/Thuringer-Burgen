@@ -1,0 +1,217 @@
+{
+  "slug": "schloss-schleiz",
+  "osmId": "way/1335993520",
+  "wikidataId": "Q2243374",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.576762,
+  "lng": 11.811994,
+  "translations": {
+    "de": {
+      "name": "Schloss Schleiz",
+      "description": "zerstörtes Schloss in Deutschland",
+      "summary": "Das Schloss Schleiz in Schleiz war im Besitz der Grafen und Fürsten von Reuß und lag in Thüringen. Nach Bombardierung während des Luftangriffes auf Schleiz im April 1945 und dem Abtragen der Ruinen 1950 existieren nur noch die beiden Türme. Das Schloss wurde bis heute nicht erneuert.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Schleiz",
+        "revision": "259296677",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Schleiz",
+      "description": "Château in Schleiz",
+      "summary": "Schloss Schleiz in Schleiz belonged to the counts and princes of Reuss and was located in Thuringia. After bombing during the air raid on Schleiz in April 1945 and the removal of the ruins in 1950, only the two towers survive. The palace has not been rebuilt to this day.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Schleiz",
+        "revision": "259296677",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Turmruine_Schleiz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Turmruine_Schleiz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1200,
+      "height": 1600,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Turmruine Schleiz.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turmruine_Schleiz.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruine eines Turms des Schleizer Schlosses.",
+      "alt": {
+        "de": "Ruine eines Turms des Schleizer Schlosses",
+        "en": "Ruin of a tower of Schleiz palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Schlossruine_Schleiz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Schlossruine_Schleiz.JPG/1280px-Schlossruine_Schleiz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schlossruine Schleiz.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossruine_Schleiz.JPG",
+      "author": "Thomas doerfer",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thomas_doerfer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlossruine Schleiz",
+      "alt": {
+        "de": "Schlossruine Schleiz",
+        "en": "Schleiz palace ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/T%C3%BCrme_von_Schloss_Schleiz_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/T%C3%BCrme_von_Schloss_Schleiz_%283%29.jpg/1280px-T%C3%BCrme_von_Schloss_Schleiz_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Türme von Schloss Schleiz (3).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%BCrme_von_Schloss_Schleiz_(3).jpg",
+      "author": "Aagnverglaser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aagnverglaser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Türme von Schloss Schleiz",
+      "alt": {
+        "de": "Türme von Schloss Schleiz",
+        "en": "Towers of Schloss Schleiz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Schloss_Schleiz_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Schloss_Schleiz_%281%29.jpg/1280px-Schloss_Schleiz_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Schleiz (1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Schleiz_(1).jpg",
+      "author": "Aagnverglaser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aagnverglaser",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Schleiz",
+      "alt": {
+        "de": "Schloss Schleiz",
+        "en": "Schloss Schleiz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Schloss_Schleiz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Schloss_Schleiz.jpg/1280px-Schloss_Schleiz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3072,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Schleiz.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Schleiz.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Schleiz",
+      "alt": {
+        "de": "Schloss Schleiz",
+        "en": "Schloss Schleiz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Schloss_Schleiz_Polizei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Schloss_Schleiz_Polizei.jpg/1280px-Schloss_Schleiz_Polizei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3072,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Schleiz Polizei.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Schleiz_Polizei.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Schleiz Polizei",
+      "alt": {
+        "de": "Schloss Schleiz Polizei",
+        "en": "Schloss Schleiz, police station"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/T%C3%BCrme_von_Schloss_Schleiz_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/T%C3%BCrme_von_Schloss_Schleiz_%282%29.jpg/1280px-T%C3%BCrme_von_Schloss_Schleiz_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3000,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Türme von Schloss Schleiz (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%BCrme_von_Schloss_Schleiz_(2).jpg",
+      "author": "Aagnverglaser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aagnverglaser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Türme von Schloss Schleiz",
+      "alt": {
+        "de": "Türme von Schloss Schleiz",
+        "en": "Towers of Schloss Schleiz"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Schleiz",
+      "en": "Schleiz"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Schleiz",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2243374",
+    "osm": "https://www.openstreetmap.org/way/1335993520",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Schleiz"
+  },
+  "meta": {
+    "key": "Q2243374",
+    "osmIds": [
+      "way/1335993520"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

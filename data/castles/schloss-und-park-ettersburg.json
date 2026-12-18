@@ -1,0 +1,223 @@
+{
+  "slug": "schloss-und-park-ettersburg",
+  "osmId": "relation/2742364",
+  "wikidataId": "Q1725605",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.032407,
+  "lng": 11.274022,
+  "translations": {
+    "de": {
+      "name": "Schloss und Park Ettersburg",
+      "description": "Schloss bei Weimar in Thüringen",
+      "summary": "Schloss und Park Ettersburg liegen beim thüringischen Ettersburg auf dem Ettersberg, einem lang gestreckten Höhenzug nördlich von Weimar. Seit 1998 gehören sie als Teil des Ensembles „Klassisches Weimar“ zum UNESCO-Welterbe.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_und_Park_Ettersburg",
+        "revision": "269906695",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Ettersburg Castle and Park",
+      "description": "Castle and surrounding park near Weimar, Germany",
+      "summary": "Schloss Ettersburg is a palace with its extended park near Weimar, Thuringia, Germany. It sits on the Ettersberg. From 1998 it has been part of the ensemble Klassisches Weimar, a World Heritage Site.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Schloss_Ettersburg",
+        "revision": "1353673042",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Weimar_-_2016-09-22_-_Schloss_Ettersburg_%28019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Weimar_-_2016-09-22_-_Schloss_Ettersburg_%28019%29.jpg/1280px-Weimar_-_2016-09-22_-_Schloss_Ettersburg_%28019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 2667,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Weimar - 2016-09-22 - Schloss Ettersburg (019).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weimar_-_2016-09-22_-_Schloss_Ettersburg_(019).jpg",
+      "author": "Tsungam",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tsungam",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Ettersburg bei Weimar, Ansicht von der Zeitschneise am Ettersberg",
+      "alt": {
+        "de": "Schloss Ettersburg bei Weimar, Ansicht von der Zeitschneise am Ettersberg",
+        "en": "Schloss Ettersburg near Weimar, view from the Zeitschneise on the Ettersberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Ettersburg_castle_church_park_july_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ettersburg_castle_church_park_july_2024.jpg/1280px-Ettersburg_castle_church_park_july_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Ettersburg castle church park july 2024.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ettersburg_castle_church_park_july_2024.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Ettersburg castle, church and part of the park, Germany, July 2024",
+      "alt": {
+        "de": "Schloss Ettersburg, Kirche und Teil des Parks, Deutschland, Juli 2024",
+        "en": "Ettersburg castle, church and part of the park, Germany, July 2024"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Schloss_Ettersburg_Drohnenaufnahme_Sommer_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Schloss_Ettersburg_Drohnenaufnahme_Sommer_2019.jpg/1280px-Schloss_Ettersburg_Drohnenaufnahme_Sommer_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5000,
+      "height": 3373,
+      "thumbWidth": 1280,
+      "thumbHeight": 863,
+      "commonsTitle": "File:Schloss Ettersburg Drohnenaufnahme Sommer 2019.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Ettersburg_Drohnenaufnahme_Sommer_2019.jpg",
+      "author": "Iphigenie.E.",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Iphigenie.E.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Drohnenaufnahme Schloss Ettersburg bei Weimar August 2019",
+      "alt": {
+        "de": "Drohnenaufnahme Schloss Ettersburg bei Weimar August 2019",
+        "en": "Drone photo of Schloss Ettersburg near Weimar, August 2019"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Lange_SachsenTh%C3%BCringenAnhalt_Heft32_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Lange_SachsenTh%C3%BCringenAnhalt_Heft32_1.jpg/1280px-Lange_SachsenTh%C3%BCringenAnhalt_Heft32_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4310,
+      "height": 3484,
+      "thumbWidth": 1280,
+      "thumbHeight": 1035,
+      "commonsTitle": "File:Lange SachsenThüringenAnhalt Heft32 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lange_SachsenTh%C3%BCringenAnhalt_Heft32_1.jpg",
+      "author": "Ludwig Rohbock / Johann Poppel",
+      "authorUrl": "https://www.wikidata.org/wiki/Q1159677",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Bildbeschreibung: Jagdschloss Ettersburg bei Weimar",
+      "alt": {
+        "de": "Bildbeschreibung: Jagdschloss Ettersburg bei Weimar",
+        "en": "Hunting lodge Ettersburg near Weimar"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Schloss_Ettersburg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Schloss_Ettersburg_01.jpg/1280px-Schloss_Ettersburg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss Ettersburg 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Ettersburg_01.jpg",
+      "author": "Holger Eberle",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Holgereberle&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": null,
+      "alt": {
+        "de": "Bild von Schloss und Park Ettersburg",
+        "en": "Picture of Ettersburg Castle and Park"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Schloss_und_Park_Ettersburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Schloss_und_Park_Ettersburg.jpg/1280px-Schloss_und_Park_Ettersburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss und Park Ettersburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_und_Park_Ettersburg.jpg",
+      "author": "Holger Eberle",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Holgereberle&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": null,
+      "alt": {
+        "de": "Bild von Schloss und Park Ettersburg",
+        "en": "Picture of Ettersburg Castle and Park"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Ettersburg_castle_and_church_germany_july_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Ettersburg_castle_and_church_germany_july_2024.jpg/1280px-Ettersburg_castle_and_church_germany_july_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4240,
+      "height": 2978,
+      "thumbWidth": 1280,
+      "thumbHeight": 899,
+      "commonsTitle": "File:Ettersburg castle and church germany july 2024.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ettersburg_castle_and_church_germany_july_2024.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Ettersburg castle and church St. Justinus und St. Laurentius, Germany July 2024",
+      "alt": {
+        "de": "Schloss Ettersburg und Kirche St. Justinus und St. Laurentius, Deutschland, Juli 2024",
+        "en": "Ettersburg castle and church St. Justinus und St. Laurentius, Germany July 2024"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Ettersburg",
+      "en": "Ettersburg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_und_Park_Ettersburg",
+      "en": "https://en.wikipedia.org/wiki/Schloss_Ettersburg"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1725605",
+    "osm": "https://www.openstreetmap.org/relation/2742364",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Ettersburg"
+  },
+  "meta": {
+    "key": "Q1725605",
+    "osmIds": [
+      "relation/2742364",
+      "way/55893693"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

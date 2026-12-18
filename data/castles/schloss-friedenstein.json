@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-friedenstein",
+  "osmId": "relation/27111",
+  "wikidataId": "Q875568",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.945719,
+  "lng": 10.704538,
+  "translations": {
+    "de": {
+      "name": "Schloss Friedenstein",
+      "description": "Schloss in Gotha (Thüringen), beherbergt heute Museen und Kunstsammlungen",
+      "summary": "Schloss Friedenstein ist die ehemalige Residenz der Herzöge von Sachsen-Coburg und Gotha in der thüringischen Stadt Gotha. Die Vierflügelanlage im frühbarocken Stil wurde ab 1643 an der Stelle des geschleiften landesherrlichen Schlosses Grimmenstein errichtet. Es ist einer der bedeutendsten Schlossneubauten Deutschlands aus dem 17. Jahrhundert und beherbergt heute mehrere Museen und Einrichtungen. Eigentümer ist die Stiftung Thüringer Schlösser und Gärten, Hauptnutzer ist die Friedenstein Stiftung Gotha.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Friedenstein",
+        "revision": "272667449",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Friedenstein Castle",
+      "description": "Castle in Gotha",
+      "summary": "Friedenstein Palace is an early Baroque palace in the city of Gotha, built in the mid-17th century by Ernest I, Duke of Saxe-Gotha at Gotha, Thuringia, Germany. In Germany, Friedenstein was one of the largest palaces of its time and one of the first Baroque palaces ever built. Friedenstein served as the main seat of the Dukes of Saxe-Gotha and later as one of the residences of the Dukes of Saxe-Coburg and Gotha, closely linked with the royal family of Great Britain through the marriage of Queen Victoria and Prince Albert. The final two ruling Dukes were both princes of the United Kingdom.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Friedenstein_Palace",
+        "revision": "1380623767",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Gotha-schloss-friedenstein-westen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Gotha-schloss-friedenstein-westen.jpg/1280px-Gotha-schloss-friedenstein-westen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1067,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Gotha-schloss-friedenstein-westen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gotha-schloss-friedenstein-westen.jpg",
+      "author": "Stefan C. Hoja",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Etielle",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gotha, Friedenstein Palace, view from the south",
+      "alt": {
+        "de": "Gotha, Schloss Friedenstein, Blick vom Süden",
+        "en": "Gotha, Friedenstein Palace, view from the south"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Friedenstein_Castle_in_Gotha_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Friedenstein_Castle_in_Gotha_25.jpg/1280px-Friedenstein_Castle_in_Gotha_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6197,
+      "height": 2347,
+      "thumbWidth": 1280,
+      "thumbHeight": 485,
+      "commonsTitle": "File:Friedenstein Castle in Gotha 25.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Friedenstein_Castle_in_Gotha_25.jpg",
+      "author": "Krzysztof Golik",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tournasol7",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Friedenstein Castle in Gotha, Thuringia, Germany",
+      "alt": {
+        "de": "Schloss Friedenstein in Gotha, Thüringen, Deutschland",
+        "en": "Friedenstein Castle in Gotha, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Friedenstein_Castle_in_Gotha_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Friedenstein_Castle_in_Gotha_13.jpg/1280px-Friedenstein_Castle_in_Gotha_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5468,
+      "height": 2527,
+      "thumbWidth": 1280,
+      "thumbHeight": 592,
+      "commonsTitle": "File:Friedenstein Castle in Gotha 13.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Friedenstein_Castle_in_Gotha_13.jpg",
+      "author": "Krzysztof Golik",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tournasol7",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Friedenstein Castle in Gotha, Thuringia, Germany",
+      "alt": {
+        "de": "Schloss Friedenstein in Gotha, Thüringen, Deutschland",
+        "en": "Friedenstein Castle in Gotha, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Friedenstein_Castle_in_Gotha_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Friedenstein_Castle_in_Gotha_06.jpg/1280px-Friedenstein_Castle_in_Gotha_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5253,
+      "height": 3237,
+      "thumbWidth": 1280,
+      "thumbHeight": 789,
+      "commonsTitle": "File:Friedenstein Castle in Gotha 06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Friedenstein_Castle_in_Gotha_06.jpg",
+      "author": "Krzysztof Golik",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tournasol7",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Friedenstein Castle in Gotha, Thuringia, Germany",
+      "alt": {
+        "de": "Schloss Friedenstein in Gotha, Thüringen, Deutschland",
+        "en": "Friedenstein Castle in Gotha, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Friedenstein_Castle_in_Gotha_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Friedenstein_Castle_in_Gotha_11.jpg/1280px-Friedenstein_Castle_in_Gotha_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5018,
+      "height": 3392,
+      "thumbWidth": 1280,
+      "thumbHeight": 865,
+      "commonsTitle": "File:Friedenstein Castle in Gotha 11.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Friedenstein_Castle_in_Gotha_11.jpg",
+      "author": "Krzysztof Golik",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tournasol7",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gate of the Friedenstein Castle in Gotha, Thuringia, Germany",
+      "alt": {
+        "de": "Tor von Schloss Friedenstein in Gotha, Thüringen, Deutschland",
+        "en": "Gate of the Friedenstein Castle in Gotha, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Friedenstein_Castle_in_Gotha_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Friedenstein_Castle_in_Gotha_15.jpg/1280px-Friedenstein_Castle_in_Gotha_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4916,
+      "height": 3082,
+      "thumbWidth": 1280,
+      "thumbHeight": 802,
+      "commonsTitle": "File:Friedenstein Castle in Gotha 15.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Friedenstein_Castle_in_Gotha_15.jpg",
+      "author": "Krzysztof Golik",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tournasol7",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Friedenstein Castle in Gotha, Thuringia, Germany",
+      "alt": {
+        "de": "Schloss Friedenstein in Gotha, Thüringen, Deutschland",
+        "en": "Friedenstein Castle in Gotha, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Friedenstein_Castle_in_Gotha_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Friedenstein_Castle_in_Gotha_26.jpg/1280px-Friedenstein_Castle_in_Gotha_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4884,
+      "height": 3482,
+      "thumbWidth": 1280,
+      "thumbHeight": 913,
+      "commonsTitle": "File:Friedenstein Castle in Gotha 26.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Friedenstein_Castle_in_Gotha_26.jpg",
+      "author": "Krzysztof Golik",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tournasol7",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Roof of the Friedenstein Castle in Gotha, Thuringia, Germany",
+      "alt": {
+        "de": "Dach von Schloss Friedenstein in Gotha, Thüringen, Deutschland",
+        "en": "Roof of the Friedenstein Castle in Gotha, Thuringia, Germany"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1656,
+    "location": {
+      "de": "Gotha",
+      "en": "Gotha"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.stiftung-friedenstein.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Friedenstein",
+      "en": "https://en.wikipedia.org/wiki/Friedenstein_Palace"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q875568",
+    "osm": "https://www.openstreetmap.org/relation/27111",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Friedenstein_(Gotha)"
+  },
+  "meta": {
+    "key": "Q875568",
+    "osmIds": [
+      "relation/27111"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

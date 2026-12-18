@@ -1,0 +1,217 @@
+{
+  "slug": "burg-schkoelen",
+  "osmId": "way/204358044",
+  "wikidataId": "Q1013884",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.041845,
+  "lng": 11.819456,
+  "translations": {
+    "de": {
+      "name": "Burg Schkölen",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burg Schkölen ist eine teilweise erhaltene Wasserburg bei 210 m ü. NHN im Zentrum der Stadt Schkölen im Saale-Holzland-Kreis in Thüringen. Bis 1977 lag die Ruine der Wasserburg fast vergessen und mit Gestrüpp überwachsen inmitten der kleinen Stadt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Schk%C3%B6len",
+        "revision": "253219672",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schkölen Castle",
+      "description": "castle",
+      "summary": "Schkölen Castle is a partially preserved water castle stand at a height of 210 metres above sea level (NN) in the centre of the town of Schkölen in the county of Saale-Holzland-Kreis in the German state of Thuringia. Until 1977 the ruins of the water castle lay almost forgotten and overgrown with briars in the middle of the little town.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Schk%C3%B6len_Castle",
+        "revision": "1365003206",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Wasserburg_Schk%C3%B6len2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wasserburg_Schk%C3%B6len2.JPG/1280px-Wasserburg_Schk%C3%B6len2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wasserburg Schkölen2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserburg_Schk%C3%B6len2.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Wasserburg in Schkölen (Thüringen).",
+      "alt": {
+        "de": "Die Wasserburg in Schkölen (Thüringen)",
+        "en": "The moated castle in Schkölen (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Schk%C3%B6len_2015-04_3507_Wasserburg_mit_Gedenkstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Schk%C3%B6len_2015-04_3507_Wasserburg_mit_Gedenkstein.jpg/1280px-Schk%C3%B6len_2015-04_3507_Wasserburg_mit_Gedenkstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Schkölen 2015-04 3507 Wasserburg mit Gedenkstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schk%C3%B6len_2015-04_3507_Wasserburg_mit_Gedenkstein.jpg",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schkölen, Saale-Holzland district, Thuringia, Germany, in April 2015: Water castle with commemorative stone of the VVN",
+      "alt": {
+        "de": "Schkölen, Saale-Holzland-Kreis, Thüringen, Deutschland, im April 2015: Wasserburg mit Gedenkstein des VVN",
+        "en": "Schkölen, Saale-Holzland district, Thuringia, Germany, in April 2015: Water castle with commemorative stone of the VVN"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Schk%C3%B6len_2015-04_3510_Wasserburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Schk%C3%B6len_2015-04_3510_Wasserburg.jpg/1280px-Schk%C3%B6len_2015-04_3510_Wasserburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Schkölen 2015-04 3510 Wasserburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schk%C3%B6len_2015-04_3510_Wasserburg.jpg",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schkölen, Saale-Holzland district, Thuringia, Germany, in April 2015: Water castle",
+      "alt": {
+        "de": "Schkölen, Saale-Holzland-Kreis, Thüringen, Deutschland, im April 2015: Wasserburg",
+        "en": "Schkölen, Saale-Holzland district, Thuringia, Germany, in April 2015: Water castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Schk%C3%B6len_2015-04_3509_Wasserburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Schk%C3%B6len_2015-04_3509_Wasserburg.jpg/1280px-Schk%C3%B6len_2015-04_3509_Wasserburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Schkölen 2015-04 3509 Wasserburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schk%C3%B6len_2015-04_3509_Wasserburg.jpg",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schkölen, Saale-Holzland district, Thuringia, Germany, in April 2015: Water castle",
+      "alt": {
+        "de": "Schkölen, Saale-Holzland-Kreis, Thüringen, Deutschland, im April 2015: Wasserburg",
+        "en": "Schkölen, Saale-Holzland district, Thuringia, Germany, in April 2015: Water castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Schk%C3%B6len_2015-04_3508_Wasserburg_mit_Gedenkstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Schk%C3%B6len_2015-04_3508_Wasserburg_mit_Gedenkstein.jpg/1280px-Schk%C3%B6len_2015-04_3508_Wasserburg_mit_Gedenkstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Schkölen 2015-04 3508 Wasserburg mit Gedenkstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schk%C3%B6len_2015-04_3508_Wasserburg_mit_Gedenkstein.jpg",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schkölen, Saale-Holzland district, Thuringia, Germany, in April 2015: Water castle with commemorative stone of the VVN",
+      "alt": {
+        "de": "Schkölen, Saale-Holzland-Kreis, Thüringen, Deutschland, im April 2015: Wasserburg mit Gedenkstein des VVN",
+        "en": "Schkölen, Saale-Holzland district, Thuringia, Germany, in April 2015: Water castle with commemorative stone of the VVN"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Schk%C3%B6len_2015-04_3512_Wasserburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Schk%C3%B6len_2015-04_3512_Wasserburg.jpg/1280px-Schk%C3%B6len_2015-04_3512_Wasserburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Schkölen 2015-04 3512 Wasserburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schk%C3%B6len_2015-04_3512_Wasserburg.jpg",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schkölen, Saale-Holzland district, Thuringia, Germany, in April 2015: Water castle",
+      "alt": {
+        "de": "Schkölen, Saale-Holzland-Kreis, Thüringen, Deutschland, im April 2015: Wasserburg",
+        "en": "Schkölen, Saale-Holzland district, Thuringia, Germany, in April 2015: Water castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Schk%C3%B6len_2015-04_3514_Wasserburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Schk%C3%B6len_2015-04_3514_Wasserburg.jpg/1280px-Schk%C3%B6len_2015-04_3514_Wasserburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Schkölen 2015-04 3514 Wasserburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schk%C3%B6len_2015-04_3514_Wasserburg.jpg",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schkölen, Saale-Holzland district, Thuringia, Germany, in April 2015: Water castle",
+      "alt": {
+        "de": "Schkölen, Saale-Holzland-Kreis, Thüringen, Deutschland, im April 2015: Wasserburg",
+        "en": "Schkölen, Saale-Holzland district, Thuringia, Germany, in April 2015: Water castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 900,
+    "location": {
+      "de": "Schkölen",
+      "en": "Schkölen"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": "http://www.wasserburg-schkoelen.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Schk%C3%B6len",
+      "en": "https://en.wikipedia.org/wiki/Schk%C3%B6len_Castle"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1013884",
+    "osm": "https://www.openstreetmap.org/way/204358044",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wasserburg_Schk%C3%B6len"
+  },
+  "meta": {
+    "key": "Q1013884",
+    "osmIds": [
+      "way/204358044"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

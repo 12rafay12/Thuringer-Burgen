@@ -1,0 +1,222 @@
+{
+  "slug": "runneburg",
+  "osmId": "way/279812156",
+  "wikidataId": "Q2176421",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.200506,
+  "lng": 11.062458,
+  "translations": {
+    "de": {
+      "name": "Runneburg",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Runneburg befindet sich in der Stadt Weißensee im Landkreis Sömmerda in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Runneburg",
+        "revision": "272573759",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Runneburg",
+      "description": "castle in Weißensee, Germany",
+      "summary": "The Runneburg is located in the town of Weißensee in the Sömmerda district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Runneburg",
+        "revision": "272573759",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Runneburg_%28143565867%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Runneburg_%28143565867%29.jpeg/1280px-Runneburg_%28143565867%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Runneburg (143565867).jpeg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Runneburg_(143565867).jpeg",
+      "author": "Frank Leue",
+      "authorUrl": "https://500px.com/CanonBall",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "500px provided description: OLYMPUS DIGITAL CAMERA [#Castle ,#Germany ,#Olympus ,#Weissensee]",
+      "alt": {
+        "de": "Ansicht von Runneburg",
+        "en": "View of Runneburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_Marktplatz%2C_Blick_zur_Runneburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_Marktplatz%2C_Blick_zur_Runneburg.jpg/1280px-Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_Marktplatz%2C_Blick_zur_Runneburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Weißensee (Thüringen), Marktplatz, Blick zur Runneburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fensee_(Th%C3%BCringen),_Marktplatz,_Blick_zur_Runneburg.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Weißensee (Thüringen), Marktplatz, view to the castle \"Runneburg\"",
+      "alt": {
+        "de": "Weißensee (Thüringen), Marktplatz, Blick zur Runneburg, Telefoto",
+        "en": "Weißensee (Thüringen), Marktplatz, view to the castle \"Runneburg\""
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_die_Runneburg%2C_Teilansicht%2C_Bild_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_die_Runneburg%2C_Teilansicht%2C_Bild_4.jpg/1280px-Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_die_Runneburg%2C_Teilansicht%2C_Bild_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Weißensee (Thüringen), die Runneburg, Teilansicht, Bild 4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fensee_(Th%C3%BCringen),_die_Runneburg,_Teilansicht,_Bild_4.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Weißensee (Thüringen),the castle Runneburg, partly view",
+      "alt": {
+        "de": "Weißensee (Thüringen), die Runneburg, Teilansicht",
+        "en": "Weißensee (Thüringen),the castle Runneburg, partly view"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_die_Runneburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_die_Runneburg.jpg/1280px-Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_die_Runneburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5148,
+      "height": 3368,
+      "thumbWidth": 1280,
+      "thumbHeight": 837,
+      "commonsTitle": "File:Weißensee (Thüringen), die Runneburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fensee_(Th%C3%BCringen),_die_Runneburg.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Weißensee (Thüringen), the castle Runneburg",
+      "alt": {
+        "de": "Weißensee (Thüringen), die Runneburg",
+        "en": "Weißensee (Thüringen), the castle Runneburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_die_Runneburg%2C_romanisches_Kapitell-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_die_Runneburg%2C_romanisches_Kapitell-2.jpg/1280px-Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_die_Runneburg%2C_romanisches_Kapitell-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4929,
+      "height": 3331,
+      "thumbWidth": 1280,
+      "thumbHeight": 865,
+      "commonsTitle": "File:Weißensee (Thüringen), die Runneburg, romanisches Kapitell-2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fensee_(Th%C3%BCringen),_die_Runneburg,_romanisches_Kapitell-2.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Weißensee (Thüringen),the castle Runneburg, Romanesque capital",
+      "alt": {
+        "de": "Weißensee (Thüringen), die Runneburg, romanisches Kapitell",
+        "en": "Weißensee (Thüringen),the castle Runneburg, Romanesque capital"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_die_Runneburg%2C_Teilansicht%2C_Bild_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_die_Runneburg%2C_Teilansicht%2C_Bild_2.jpg/1280px-Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_die_Runneburg%2C_Teilansicht%2C_Bild_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4796,
+      "height": 3432,
+      "thumbWidth": 1280,
+      "thumbHeight": 916,
+      "commonsTitle": "File:Weißensee (Thüringen), die Runneburg, Teilansicht, Bild 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fensee_(Th%C3%BCringen),_die_Runneburg,_Teilansicht,_Bild_2.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Weißensee (Thüringen),the castle Runneburg, partly view",
+      "alt": {
+        "de": "Weißensee (Thüringen), die Runneburg, Teilansicht",
+        "en": "Weißensee (Thüringen),the castle Runneburg, partly view"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_die_Runneburg%2C_Teilansicht%2C_Bild_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_die_Runneburg%2C_Teilansicht%2C_Bild_3.jpg/1280px-Wei%C3%9Fensee_%28Th%C3%BCringen%29%2C_die_Runneburg%2C_Teilansicht%2C_Bild_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4445,
+      "height": 3447,
+      "thumbWidth": 1280,
+      "thumbHeight": 993,
+      "commonsTitle": "File:Weißensee (Thüringen), die Runneburg, Teilansicht, Bild 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fensee_(Th%C3%BCringen),_die_Runneburg,_Teilansicht,_Bild_3.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Weißensee (Thüringen),the castle Runneburg, partly view",
+      "alt": {
+        "de": "Weißensee (Thüringen), die Runneburg, Teilansicht",
+        "en": "Weißensee (Thüringen),the castle Runneburg, partly view"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1168,
+    "location": {
+      "de": "Weißensee",
+      "en": "Weißensee"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": "http://www.runneburg.de",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Runneburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2176421",
+    "osm": "https://www.openstreetmap.org/way/279812156",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Runneburg"
+  },
+  "meta": {
+    "key": "Q2176421",
+    "osmIds": [
+      "way/279812156"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

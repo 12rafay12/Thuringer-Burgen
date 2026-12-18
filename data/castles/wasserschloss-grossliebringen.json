@@ -1,0 +1,185 @@
+{
+  "slug": "wasserschloss-grossliebringen",
+  "osmId": "way/264641082",
+  "wikidataId": "Q124437035",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.752781,
+  "lng": 11.119387,
+  "translations": {
+    "de": {
+      "name": "Wasserschloss Großliebringen",
+      "description": "Wasserburg in Stadtilm, Thüringen",
+      "summary": "Das Wasserschloss Großliebringen, auch Edelhof genannt, liegt am westlichen Ortsrand von Großliebringen, heute ein Ortsteil von Stadtilm im Ilm-Kreis. Es ist in Privatbesitz. Die Anlage entstand auf älteren Befestigungen, wahrscheinlich einer Wasserburg. Erhalten sind der Wassergraben, verbaute Grundmauern und zwei Tonnengewölbe im Keller. Der Fachwerkbau mit einem Teil des Wassergrabens dient heute als Burghotel. 1298 wird die Burg erstmals in Verbindung mit Hermann von Liebringen erwähnt. 1540 kam sie an Heinrich von Roßla und später an die Herren von Witzleben. 1757 verkaufte Johann Ludwig von Witzleben sie an das Fürstentum Schwarzburg-Rudolstadt. Später erwarb die Gemeinde die Anlage. 1992/93 wurde sie saniert.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Burgenwelt: Burg Großliebringen; Stadtilm: Großliebringen.",
+        "url": "https://www.burgenwelt.org/deutschland/grossliebringen/object.php",
+        "references": [
+          "https://www.burgenwelt.org/deutschland/grossliebringen/object.php",
+          "https://stadtilm.com/grossliebringen"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Water castle Großliebringen",
+      "description": "Moated castle in Stadtilm, Thuringia",
+      "summary": "Wasserschloss Großliebringen, also called the Edelhof, lies on the western edge of Großliebringen, now a district of Stadtilm in the Ilm-Kreis. It is privately owned. The complex was built on older fortifications, probably a moated castle. The moat, built-over foundation walls and two barrel vaults in the cellar survive. The half-timbered building with part of the moat now serves as a castle hotel. In 1298 the castle is first mentioned in connection with Hermann von Liebringen. In 1540 it passed to Heinrich von Roßla and later to the Lords of Witzleben. In 1757 Johann Ludwig von Witzleben sold it to the Principality of Schwarzburg-Rudolstadt. The municipality later bought the complex. It was renovated in 1992/93.",
+      "source": {
+        "label": "Researched by Claude from: Burgenwelt: Burg Großliebringen; Stadtilm: Großliebringen.",
+        "url": "https://www.burgenwelt.org/deutschland/grossliebringen/object.php",
+        "references": [
+          "https://www.burgenwelt.org/deutschland/grossliebringen/object.php",
+          "https://stadtilm.com/grossliebringen"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Gro%C3%9Fliebringen_2003-05-30_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Gro%C3%9Fliebringen_2003-05-30_07.jpg/1280px-Gro%C3%9Fliebringen_2003-05-30_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Großliebringen 2003-05-30 07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fliebringen_2003-05-30_07.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2003 in Großliebringen",
+      "alt": {
+        "de": "Ansicht von Wasserschloss Großliebringen",
+        "en": "View of Water castle Großliebringen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Gro%C3%9Fliebringen_2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Gro%C3%9Fliebringen_2000.jpg/1280px-Gro%C3%9Fliebringen_2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2840,
+      "height": 4240,
+      "thumbWidth": 1280,
+      "thumbHeight": 1911,
+      "commonsTitle": "File:Großliebringen 2000.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fliebringen_2000.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wasserschloss Großliebringen, 2000",
+      "alt": {
+        "de": "Wasserschloss Großliebringen, 2000",
+        "en": "Wasserschloss Großliebringen, 2000"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Gro%C3%9Fliebringen_2003-05-30_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Gro%C3%9Fliebringen_2003-05-30_06.jpg/1280px-Gro%C3%9Fliebringen_2003-05-30_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Großliebringen 2003-05-30 06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fliebringen_2003-05-30_06.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2003 in Großliebringen",
+      "alt": {
+        "de": "Bild von Wasserschloss Großliebringen",
+        "en": "Picture of Water castle Großliebringen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Gro%C3%9Fliebringen_2003-05-30_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Gro%C3%9Fliebringen_2003-05-30_08.jpg/1280px-Gro%C3%9Fliebringen_2003-05-30_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Großliebringen 2003-05-30 08.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fliebringen_2003-05-30_08.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2003 in Großliebringen",
+      "alt": {
+        "de": "Bild von Wasserschloss Großliebringen",
+        "en": "Picture of Water castle Großliebringen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Wasserschloss_Gro%C3%9Fliebringen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Wasserschloss_Gro%C3%9Fliebringen.JPG/1280px-Wasserschloss_Gro%C3%9Fliebringen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wasserschloss Großliebringen.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserschloss_Gro%C3%9Fliebringen.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Wasserschloss in Großliebringen (Thüringen).",
+      "alt": {
+        "de": "Das Wasserschloss in Großliebringen (Thüringen)",
+        "en": "The moated palace in Großliebringen (Thuringia)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Stadtilm",
+      "en": "Stadtilm"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "hotel",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q124437035",
+    "osm": "https://www.openstreetmap.org/way/264641082",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wasserschloss_Gro%C3%9Fliebringen"
+  },
+  "meta": {
+    "key": "Q124437035",
+    "osmIds": [
+      "way/264641082"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

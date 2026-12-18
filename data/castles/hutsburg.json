@@ -1,0 +1,200 @@
+{
+  "slug": "hutsburg",
+  "osmId": "way/98602020",
+  "wikidataId": "Q1241322",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.550076,
+  "lng": 10.243144,
+  "translations": {
+    "de": {
+      "name": "Hutsburg",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Hutsburg ist eine hochmittelalterliche Höhenburganlage im Landkreis Schmalkalden-Meiningen. Sie befindet sich auf dem 639,3 m ü. NHN hohen Hutsberg, einem markanten Basaltkegel über dem rechten Herpfufer bei Helmershausen in der Rhön.\nWegen der Grenznähe (DDR/BRD) war die Burg über Jahrzehnte unzugänglich und geriet in Vergessenheit.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Hutsburg",
+        "revision": "252932088",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Hutsburg",
+      "description": "castle ruin",
+      "summary": "The Hutsburg is a High Medieval hilltop castle complex in the Schmalkalden-Meiningen district. It stands on the 639.3-metre-high (NHN) Hutsberg, a striking basalt cone above the right bank of the Herpf near Helmershausen in the Rhön. Because of its proximity to the border (GDR/FRG), the castle was inaccessible for decades and fell into oblivion.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Hutsburg",
+        "revision": "252932088",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Hutsburg4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Hutsburg4.jpg/1280px-Hutsburg4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1417,
+      "height": 1890,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Hutsburg4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hutsburg4.jpg",
+      "author": "Antar2",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Hutsburg near the village Helmershausen/Rhönblick",
+      "alt": {
+        "de": "Hutsburg beim Dorf Helmershausen/Rhönblick",
+        "en": "Hutsburg near the village Helmershausen/Rhönblick"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Binder-hutsburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Binder-hutsburg.jpg/1280px-Binder-hutsburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2479,
+      "height": 1597,
+      "thumbWidth": 1280,
+      "thumbHeight": 825,
+      "commonsTitle": "File:Binder-hutsburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Binder-hutsburg.jpg",
+      "author": "Thomas Künzl",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thomas_K%C3%BCnzl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Carl Binder, Hutsberg, in: Das ehemalige Amt Lichtenberg vor der Rhön, Jena 1896, Seite 458 f.",
+      "alt": {
+        "de": "Carl Binder, Hutsberg, in: Das ehemalige Amt Lichtenberg vor der Rhön, Jena 1896, Seite 458 f, Hutsburg",
+        "en": "Carl Binder, Hutsberg, in: Das ehemalige Amt Lichtenberg vor der Rhön, Jena 1896, p. 458 f, Hutsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Hutsburg1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hutsburg1.jpg/1280px-Hutsburg1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1890,
+      "height": 1417,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Hutsburg1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hutsburg1.jpg",
+      "author": "Antar2",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Hutsburg near the village Helmershausen/Rhönblick",
+      "alt": {
+        "de": "Hutsburg beim Dorf Helmershausen/Rhönblick",
+        "en": "Hutsburg near the village Helmershausen/Rhönblick"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Hutsburg2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Hutsburg2.jpg/1280px-Hutsburg2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1890,
+      "height": 1417,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Hutsburg2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hutsburg2.jpg",
+      "author": "Antar2",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Hutsburg near the village Helmershausen/Rhönblick",
+      "alt": {
+        "de": "Hutsburg beim Dorf Helmershausen/Rhönblick",
+        "en": "Hutsburg near the village Helmershausen/Rhönblick"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Hutsburg3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Hutsburg3.jpg/1280px-Hutsburg3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1890,
+      "height": 1417,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Hutsburg3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hutsburg3.jpg",
+      "author": "Antar2",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Hutsburg near the village Helmershausen/Rhönblick",
+      "alt": {
+        "de": "Hutsburg beim Dorf Helmershausen/Rhönblick",
+        "en": "Hutsburg near the village Helmershausen/Rhönblick"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/BergHutsburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/BergHutsburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1181,
+      "height": 664,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:BergHutsburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BergHutsburg.jpg",
+      "author": "Togodumnus",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Togodumnus",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Hutsburg mountain",
+      "alt": {
+        "de": "Berg der Hutsburg",
+        "en": "Hutsburg mountain"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Rhönblick",
+      "en": "Rhönblick"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Hutsburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1241322",
+    "osm": "https://www.openstreetmap.org/way/98602020",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Hutsburg"
+  },
+  "meta": {
+    "key": "Q1241322",
+    "osmIds": [
+      "way/98602020"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

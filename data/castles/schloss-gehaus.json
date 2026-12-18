@@ -1,0 +1,195 @@
+{
+  "slug": "schloss-gehaus",
+  "osmId": "way/146504078",
+  "wikidataId": "Q18630540",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.756074,
+  "lng": 10.073073,
+  "translations": {
+    "de": {
+      "name": "Schloss Gehaus",
+      "description": "Schloß in Gehaus",
+      "summary": "Das Schloss Gehaus befindet sich oberhalb der Dorfkirche im Ortsteil Gehaus der Gemeinde Dermbach im Wartburgkreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Gehaus",
+        "revision": "269062955",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Oberes Schloss",
+      "description": "palace in Gehaus",
+      "summary": "Schloss Gehaus is located above the village church in the district of Gehaus of the municipality of Dermbach in the Wartburgkreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Gehaus",
+        "revision": "269062955",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Gehaus%2C_Oberes_Schloss_Dermbach_20250406_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Gehaus%2C_Oberes_Schloss_Dermbach_20250406_0004.jpg/1280px-Gehaus%2C_Oberes_Schloss_Dermbach_20250406_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7505,
+      "height": 4890,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Gehaus, Oberes Schloss Dermbach 20250406 0004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gehaus,_Oberes_Schloss_Dermbach_20250406_0004.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dermbach: Gehaus, Oberes Schloss",
+      "alt": {
+        "de": "Dermbach: Gehaus, Oberes Schloss",
+        "en": "Dermbach: Gehaus, Upper Palace, Oberes Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/WAK_Gehaus_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/WAK_Gehaus_009.jpg/1280px-WAK_Gehaus_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1717,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Gehaus 009.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Gehaus_009.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Oberen Schloss in Gehaus.",
+      "alt": {
+        "de": "Ansichten und Details zum Oberen Schloss in Gehaus",
+        "en": "Views and details of the Upper Palace in Gehaus, Oberes Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/WAK_Gehaus_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/WAK_Gehaus_011.jpg/1280px-WAK_Gehaus_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1717,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Gehaus 011.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Gehaus_011.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Oberen Schloss in Gehaus.",
+      "alt": {
+        "de": "Ansichten und Details zum Oberen Schloss in Gehaus",
+        "en": "Views and details of the Upper Palace in Gehaus, Oberes Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/WAK_Gehaus_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/WAK_Gehaus_012.jpg/1280px-WAK_Gehaus_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1717,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Gehaus 012.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Gehaus_012.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Oberen Schloss in Gehaus - boineburgisches Alianzwappen von 1716 am Schloss.",
+      "alt": {
+        "de": "Ansichten und Details zum Oberen Schloss in Gehaus - boineburgisches Alianzwappen von 1716 am Schloss",
+        "en": "Views and details of the Upper Palace in Gehaus: Boyneburg alliance coat of arms of 1716 on the palace, Oberes Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/WAK_Gehaus_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/WAK_Gehaus_006.jpg/1280px-WAK_Gehaus_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2575,
+      "height": 1717,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Gehaus 006.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Gehaus_006.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Oberen Schloss in Gehaus.",
+      "alt": {
+        "de": "Ansichten und Details zum Oberen Schloss in Gehaus",
+        "en": "Views and details of the Upper Palace in Gehaus, Oberes Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/WAK_Gehaus_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/WAK_Gehaus_007.jpg/1280px-WAK_Gehaus_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2575,
+      "height": 1717,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Gehaus 007.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Gehaus_007.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Oberen Schloss in Gehaus.",
+      "alt": {
+        "de": "Ansichten und Details zum Oberen Schloss in Gehaus",
+        "en": "Views and details of the Upper Palace in Gehaus, Oberes Schloss"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Dermbach",
+      "en": "Dermbach"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": "http://hehl-rhoen.de/dorfguide/oberes_schloss.html",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Gehaus",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18630540",
+    "osm": "https://www.openstreetmap.org/way/146504078",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Oberes_Schloss_(Gehaus)"
+  },
+  "meta": {
+    "key": "Q18630540",
+    "osmIds": [
+      "way/146504078"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

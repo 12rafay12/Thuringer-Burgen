@@ -1,0 +1,68 @@
+{
+  "slug": "schloss-harra",
+  "osmId": "way/1341305526",
+  "wikidataId": null,
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.419562,
+  "lng": 11.685459,
+  "translations": {
+    "de": {
+      "name": "Schloss Harra",
+      "description": "Schloss in Rosenthal am Rennsteig, Thüringen",
+      "summary": "Das Schloss Harra liegt am Kirchberg in Harra, einem Ortsteil von Rosenthal am Rennsteig im Saale-Orla-Kreis. Es gehört zum denkmalgeschützten Ensemble Schloßberg mit Scheunen, dem ehemaligen Rittergut. Das Rittergut des Albert von Harra wird 1232 erstmals erwähnt. Um 1550 wurde es in mehrere kleinere Güter geteilt und an verschiedene Besitzer verkauft. Nach dem Dreißigjährigen Krieg lagen alle Güter wieder bei der Familie von Reitzenstein. 1848 fielen sie an das Fürstenhaus Reuß in Schleiz und wurden verpachtet.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Gemeinde Rosenthal am Rennsteig: Gemeindliches Entwicklungskonzept 2022 (Harra); Wikipedia: Liste der Kulturdenkmale in Rosenthal am Rennsteig.",
+        "url": "https://www.rosenthal-am-rennsteig.de/images/Bauen_und_Wirtschaft/Entwicklung_und_Sanierung/GEK/GEK-komprimiert.pdf",
+        "references": [
+          "https://www.rosenthal-am-rennsteig.de/images/Bauen_und_Wirtschaft/Entwicklung_und_Sanierung/GEK/GEK-komprimiert.pdf",
+          "https://de.wikipedia.org/wiki/Liste_der_Kulturdenkmale_in_Rosenthal_am_Rennsteig"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Schloss Harra",
+      "description": "Palace in Rosenthal am Rennsteig, Thuringia",
+      "summary": "Schloss Harra stands on the Kirchberg in Harra, a district of Rosenthal am Rennsteig in the Saale-Orla district. It belongs to the listed Schloßberg ensemble with barns, the former manorial estate. The manor of Albert von Harra is first mentioned in 1232. Around 1550 it was split into several smaller estates and sold to different owners. After the Thirty Years' War all the estates were again held by the von Reitzenstein family. In 1848 they passed to the princely House of Reuss in Schleiz and were leased out.",
+      "source": {
+        "label": "Researched by Claude from: Gemeinde Rosenthal am Rennsteig: Gemeindliches Entwicklungskonzept 2022 (Harra); Wikipedia: Liste der Kulturdenkmale in Rosenthal am Rennsteig.",
+        "url": "https://www.rosenthal-am-rennsteig.de/images/Bauen_und_Wirtschaft/Entwicklung_und_Sanierung/GEK/GEK-komprimiert.pdf",
+        "references": [
+          "https://www.rosenthal-am-rennsteig.de/images/Bauen_und_Wirtschaft/Entwicklung_und_Sanierung/GEK/GEK-komprimiert.pdf",
+          "https://de.wikipedia.org/wiki/Liste_der_Kulturdenkmale_in_Rosenthal_am_Rennsteig"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Rosenthal am Rennsteig",
+      "en": "Rosenthal am Rennsteig"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/way/1341305526",
+    "commons": null
+  },
+  "meta": {
+    "key": "way/1341305526",
+    "osmIds": [
+      "way/1341305526"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

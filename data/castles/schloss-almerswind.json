@@ -1,0 +1,156 @@
+{
+  "slug": "schloss-almerswind",
+  "osmId": "way/413101807",
+  "wikidataId": "Q19308616",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.370639,
+  "lng": 11.007559,
+  "translations": {
+    "de": {
+      "name": "Schloss Almerswind",
+      "description": "Schloss in Thüringen, Deutschland",
+      "summary": "Das Schloss Almerswind steht im Ortsteil Almerswind der Gemeinde Schalkau im Landkreis Sonneberg in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Almerswind",
+        "revision": "203303008",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Almerswind",
+      "description": "palace in Thuringia, Germany",
+      "summary": "Schloss Almerswind stands in the district of Almerswind of the municipality of Schalkau in the Sonneberg district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Almerswind",
+        "revision": "203303008",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Schloss_Almerswind_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Schloss_Almerswind_3.jpg/1280px-Schloss_Almerswind_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Almerswind 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Almerswind_3.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Almerswind in Thüringen",
+      "alt": {
+        "de": "Schloss Almerswind in Thüringen",
+        "en": "Schloss Almerswind in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Almerswind-Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Almerswind-Schloss.jpg/1280px-Almerswind-Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5616,
+      "height": 3744,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Almerswind-Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Almerswind-Schloss.jpg",
+      "author": "Störfix",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:St%C3%B6rfix",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss im Alleeweg 2, Almerswind, OT von Schalkau, im Landkreis Sonneberg",
+      "alt": {
+        "de": "Schloss im Alleeweg 2, Almerswind, OT von Schalkau, im Landkreis Sonneberg",
+        "en": "Palace at Alleeweg 2, Almerswind, district of Schalkau, Sonneberg district"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Schloss_Almerswind_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Schloss_Almerswind_2.jpg/1280px-Schloss_Almerswind_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Almerswind 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Almerswind_2.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Almerswind in Thüringen",
+      "alt": {
+        "de": "Schloss Almerswind in Thüringen",
+        "en": "Schloss Almerswind in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Schloss_Almerswind_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Schloss_Almerswind_1.jpg/1280px-Schloss_Almerswind_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Almerswind 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Almerswind_1.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Almerswind in Thüringen",
+      "alt": {
+        "de": "Schloss Almerswind in Thüringen",
+        "en": "Schloss Almerswind in Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Schalkau",
+      "en": "Schalkau"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Almerswind",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q19308616",
+    "osm": "https://www.openstreetmap.org/way/413101807",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Almerswind"
+  },
+  "meta": {
+    "key": "Q19308616",
+    "osmIds": [
+      "way/413101807"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

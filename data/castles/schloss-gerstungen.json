@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-gerstungen",
+  "osmId": "way/238550006",
+  "wikidataId": "Q18119184",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.967932,
+  "lng": 10.078512,
+  "translations": {
+    "de": {
+      "name": "Schloss Gerstungen",
+      "description": "Schloss in Gerstungen im Wartburgkreis, Thüringen",
+      "summary": "Das Schloss Gerstungen wurde im 17./18. Jahrhundert auf den Grundmauern der dort befindlichen Wasserburg errichtet. Es steht im Ort Gerstungen im Wartburgkreis, Thüringen, Deutschland.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Gerstungen",
+        "revision": "264369408",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Gerstungen",
+      "description": "building in Gerstungen, Germany",
+      "summary": "Schloss Gerstungen was built in the 17th/18th century on the foundation walls of the moated castle that stood there. It stands in the village of Gerstungen in the Wartburgkreis, Thuringia, Germany.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Gerstungen",
+        "revision": "264369408",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/WAK_GERSTUNGEN4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/WAK_GERSTUNGEN4.jpg/1280px-WAK_GERSTUNGEN4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 985,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WAK GERSTUNGEN4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_GERSTUNGEN4.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The church and castle in Gerstungen, place of the regional museum.",
+      "alt": {
+        "de": "Die Kirche und das Gerstunger Schloss, mit Heimatmuseum",
+        "en": "The church and castle in Gerstungen, place of the regional museum"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Schloss%2C_Nebengeb%C3%A4ude%2C_von_Norden_Gerstungen_20250223_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Schloss%2C_Nebengeb%C3%A4ude%2C_von_Norden_Gerstungen_20250223_0001.jpg/1280px-Schloss%2C_Nebengeb%C3%A4ude%2C_von_Norden_Gerstungen_20250223_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Schloss, Nebengebäude, von Norden Gerstungen 20250223 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_Nebengeb%C3%A4ude,_von_Norden_Gerstungen_20250223_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gerstungen: Schloss, Nebengebäude, von Norden",
+      "alt": {
+        "de": "Gerstungen: Schloss, Nebengebäude, von Norden",
+        "en": "Gerstungen: palace, outbuilding, from the north"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Schloss%2C_von_Norden_Gerstungen_20250223_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Schloss%2C_von_Norden_Gerstungen_20250223_0001.jpg/1280px-Schloss%2C_von_Norden_Gerstungen_20250223_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8428,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 836,
+      "commonsTitle": "File:Schloss, von Norden Gerstungen 20250223 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_von_Norden_Gerstungen_20250223_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gerstungen: Schloss, von Norden",
+      "alt": {
+        "de": "Gerstungen: Schloss, von Norden",
+        "en": "Gerstungen: palace, from the north"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Schloss%2C_von_Nordosten_Gerstungen_20250223_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Schloss%2C_von_Nordosten_Gerstungen_20250223_0001.jpg/1280px-Schloss%2C_von_Nordosten_Gerstungen_20250223_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8428,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 836,
+      "commonsTitle": "File:Schloss, von Nordosten Gerstungen 20250223 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_von_Nordosten_Gerstungen_20250223_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gerstungen: Schloss, von Nordosten",
+      "alt": {
+        "de": "Gerstungen: Schloss, von Nordosten",
+        "en": "Gerstungen: palace, from the northeast"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Schloss%2C_von_Osten_Gerstungen_20250223_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Schloss%2C_von_Osten_Gerstungen_20250223_0002.jpg/1280px-Schloss%2C_von_Osten_Gerstungen_20250223_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8418,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 837,
+      "commonsTitle": "File:Schloss, von Osten Gerstungen 20250223 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_von_Osten_Gerstungen_20250223_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gerstungen: Schloss, von Osten",
+      "alt": {
+        "de": "Gerstungen: Schloss, von Osten",
+        "en": "Gerstungen: palace, from the east"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Schloss%2C_von_S%C3%BCdosten_Gerstungen_20250223_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Schloss%2C_von_S%C3%BCdosten_Gerstungen_20250223_0002.jpg/1280px-Schloss%2C_von_S%C3%BCdosten_Gerstungen_20250223_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8257,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss, von Südosten Gerstungen 20250223 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_von_S%C3%BCdosten_Gerstungen_20250223_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gerstungen: Schloss, von Südosten",
+      "alt": {
+        "de": "Gerstungen: Schloss, von Südosten",
+        "en": "Gerstungen: palace, from the southeast"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Schloss%2C_Nebengeb%C3%A4ude%2C_von_Westen_Gerstungen_20250223_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Schloss%2C_Nebengeb%C3%A4ude%2C_von_Westen_Gerstungen_20250223_0001.jpg/1280px-Schloss%2C_Nebengeb%C3%A4ude%2C_von_Westen_Gerstungen_20250223_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss, Nebengebäude, von Westen Gerstungen 20250223 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_Nebengeb%C3%A4ude,_von_Westen_Gerstungen_20250223_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gerstungen: Schloss, Nebengebäude, von Westen",
+      "alt": {
+        "de": "Gerstungen: Schloss, Nebengebäude, von Westen",
+        "en": "Gerstungen: palace, outbuilding, from the west"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Gerstungen",
+      "en": "Gerstungen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Gerstungen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18119184",
+    "osm": "https://www.openstreetmap.org/way/238550006",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Gerstungen"
+  },
+  "meta": {
+    "key": "Q18119184",
+    "osmIds": [
+      "way/238550006"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

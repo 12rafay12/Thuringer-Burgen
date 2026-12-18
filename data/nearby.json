@@ -1,0 +1,7336 @@
+{
+  "attribution": {
+    "source": "OpenStreetMap road network, routed with the public OSRM demo server (car profile)",
+    "license": "ODbL 1.0",
+    "text": "© OpenStreetMap contributors",
+    "url": "https://www.openstreetmap.org/copyright"
+  },
+  "nearby": {
+    "alte-burg-berka-vor-dem-hainich": [
+      {
+        "slug": "schloss-bischofroda",
+        "km": 3
+      },
+      {
+        "slug": "schloss-berka",
+        "km": 4.9
+      },
+      {
+        "slug": "graues-schloss",
+        "km": 6.3
+      },
+      {
+        "slug": "rotes-schloss-mihla",
+        "km": 6.4
+      }
+    ],
+    "alte-burg-ettersburg": [
+      {
+        "slug": "schloss-und-park-ettersburg",
+        "km": 0.5
+      },
+      {
+        "slug": "schloss-schwerstedt",
+        "km": 5.4
+      },
+      {
+        "slug": "das-wahl-am-ettersberg",
+        "km": 6.4
+      },
+      {
+        "slug": "wasserburg-ollendorf",
+        "km": 8.7
+      }
+    ],
+    "alte-burg-neidhartshausen": [
+      {
+        "slug": "taufstein",
+        "km": 0.9
+      },
+      {
+        "slug": "burgruine-fischberg",
+        "km": 4.7
+      },
+      {
+        "slug": "schloss-dermbach",
+        "km": 6.1
+      },
+      {
+        "slug": "wallanlage-baier",
+        "km": 8.9
+      }
+    ],
+    "alte-burg-niederorschel": [
+      {
+        "slug": "kleine-alteburg",
+        "km": 2.3
+      },
+      {
+        "slug": "burgruine-birkenstein",
+        "km": 5.5
+      },
+      {
+        "slug": "oberwall-ruedigershagen",
+        "km": 9
+      },
+      {
+        "slug": "wasserburg-deuna",
+        "km": 11.6
+      }
+    ],
+    "altenburg-nazza": [
+      {
+        "slug": "burgruine-haineck",
+        "km": 3.2
+      },
+      {
+        "slug": "graues-schloss",
+        "km": 6.5
+      },
+      {
+        "slug": "rotes-schloss-mihla",
+        "km": 6.6
+      },
+      {
+        "slug": "schloss-bischofroda",
+        "km": 9.5
+      }
+    ],
+    "alter-ringelstein": [
+      {
+        "slug": "marienthaler-schloesschen",
+        "km": 7.5
+      },
+      {
+        "slug": "markgrafenstein",
+        "km": 9
+      },
+      {
+        "slug": "burg-altenstein-bad-liebenstein",
+        "km": 9
+      },
+      {
+        "slug": "schloss-altenstein",
+        "km": 9
+      }
+    ],
+    "alter-schlossberg-teichwolframsdorf": [
+      {
+        "slug": "unteres-schloss",
+        "km": 12.7
+      },
+      {
+        "slug": "oberes-schloss-greiz",
+        "km": 13.4
+      },
+      {
+        "slug": "staatliche-buecher-und-kupferstichsammlung-greiz-stiftung-der-aelteren-linie-des-hauses-reuss-bibliothek",
+        "km": 13.5
+      },
+      {
+        "slug": "burg-doelau",
+        "km": 16.5
+      }
+    ],
+    "altes-schloss-dornburg": [
+      {
+        "slug": "rokokoschloss-dornburg",
+        "km": 0.2
+      },
+      {
+        "slug": "renaissanceschloss-dornburg",
+        "km": 0.3
+      },
+      {
+        "slug": "burgruine-tautenburg",
+        "km": 7.6
+      },
+      {
+        "slug": "burg-camburg",
+        "km": 8.8
+      }
+    ],
+    "altes-schloss-hummelshain": [
+      {
+        "slug": "neues-jagdschloss-hummelshain",
+        "km": 0.6
+      },
+      {
+        "slug": "jagdschloss-froehliche-wiederkunft",
+        "km": 7
+      },
+      {
+        "slug": "kemenate-orlamuende",
+        "km": 9.3
+      },
+      {
+        "slug": "leuchtenburg-seitenroda",
+        "km": 9.7
+      }
+    ],
+    "arnsburg-seega": [
+      {
+        "slug": "falkenburg",
+        "km": 10
+      },
+      {
+        "slug": "uckermannsches-schloss",
+        "km": 10.8
+      },
+      {
+        "slug": "neues-schloss-bendeleben",
+        "km": 11.3
+      },
+      {
+        "slug": "schloss-kannawurf",
+        "km": 13.1
+      }
+    ],
+    "blankenhainer-schloss": [
+      {
+        "slug": "burg-tannroda",
+        "km": 8
+      },
+      {
+        "slug": "felsenburg-buchfart",
+        "km": 11.7
+      },
+      {
+        "slug": "niederburg-kranichfeld",
+        "km": 12.1
+      },
+      {
+        "slug": "oberschloss-kranichfeld",
+        "km": 12.6
+      }
+    ],
+    "brandenburg-lauchroeden": [
+      {
+        "slug": "schwarzes-schloss-way-792805253",
+        "km": 1.7
+      },
+      {
+        "slug": "schloss-neuenhof-eisenach",
+        "km": 4.6
+      },
+      {
+        "slug": "schloss-oberellen",
+        "km": 8.1
+      },
+      {
+        "slug": "schloss-gerstungen",
+        "km": 10.9
+      }
+    ],
+    "burg-allerburg": [
+      {
+        "slug": "ruine-wildungen",
+        "km": 17.3
+      },
+      {
+        "slug": "burg-grossbodungen",
+        "km": 19.3
+      },
+      {
+        "slug": "hasenburg",
+        "km": 22.6
+      },
+      {
+        "slug": "burg-bodenstein",
+        "km": 23.2
+      }
+    ],
+    "burg-altenstein-bad-liebenstein": [
+      {
+        "slug": "schloss-altenstein",
+        "km": 0
+      },
+      {
+        "slug": "markgrafenstein",
+        "km": 0
+      },
+      {
+        "slug": "marienthaler-schloesschen",
+        "km": 3.5
+      },
+      {
+        "slug": "burg-liebenstein-wartburgkreis",
+        "km": 6.1
+      }
+    ],
+    "burg-am-berg": [
+      {
+        "slug": "schloss-eisfeld",
+        "km": 9.5
+      },
+      {
+        "slug": "burg-schaumberg",
+        "km": 15.6
+      },
+      {
+        "slug": "museum-neues-schloss-rauenstein",
+        "km": 16
+      },
+      {
+        "slug": "burg-rauenstein",
+        "km": 16.3
+      }
+    ],
+    "burg-arnshaugk": [
+      {
+        "slug": "schloss-kospoda",
+        "km": 2.2
+      },
+      {
+        "slug": "schloss-oppurg",
+        "km": 8.9
+      },
+      {
+        "slug": "jagdschloss-froehliche-wiederkunft",
+        "km": 9.3
+      },
+      {
+        "slug": "burg-triptis",
+        "km": 10.4
+      }
+    ],
+    "burg-auma": [
+      {
+        "slug": "burg-braunsdorf",
+        "km": 5.1
+      },
+      {
+        "slug": "burg-triptis",
+        "km": 5.5
+      },
+      {
+        "slug": "rundschloss-oberpoellnitz-triptis",
+        "km": 9.2
+      },
+      {
+        "slug": "burg-poellnitz",
+        "km": 9.3
+      }
+    ],
+    "burg-bibra": [
+      {
+        "slug": "schloss-rentwertshausen",
+        "km": 1.9
+      },
+      {
+        "slug": "wasserschloss-schwickershausen",
+        "km": 7.1
+      },
+      {
+        "slug": "kirche-einhausen",
+        "km": 9.4
+      },
+      {
+        "slug": "schloss-untermassfeld",
+        "km": 9.5
+      }
+    ],
+    "burg-blankenberg": [
+      {
+        "slug": "schloss-harra",
+        "km": 5
+      },
+      {
+        "slug": "burg-sparnberg",
+        "km": 6.3
+      },
+      {
+        "slug": "burgruine-lobenstein",
+        "km": 10.7
+      },
+      {
+        "slug": "jagdschloss-waidmannsheil",
+        "km": 12
+      }
+    ],
+    "burg-bodenstein": [
+      {
+        "slug": "ruine-wildungen",
+        "km": 9.1
+      },
+      {
+        "slug": "harburg-eichsfeld",
+        "km": 12.1
+      },
+      {
+        "slug": "schloss-buhla",
+        "km": 12.3
+      },
+      {
+        "slug": "burg-grossbodungen",
+        "km": 13.7
+      }
+    ],
+    "burg-braunsdorf": [
+      {
+        "slug": "burg-poellnitz",
+        "km": 4.5
+      },
+      {
+        "slug": "rundschloss-oberpoellnitz-triptis",
+        "km": 4.8
+      },
+      {
+        "slug": "burg-auma",
+        "km": 5.1
+      },
+      {
+        "slug": "burg-triptis",
+        "km": 6
+      }
+    ],
+    "burg-breitenbach-hausbreitenbach": [
+      {
+        "slug": "schloss-gerstungen",
+        "km": 4.2
+      },
+      {
+        "slug": "schloss-dippach",
+        "km": 5.9
+      },
+      {
+        "slug": "schloss-oberellen",
+        "km": 7.4
+      },
+      {
+        "slug": "schloss-marksuhl",
+        "km": 9.1
+      }
+    ],
+    "burg-brotterode": [
+      {
+        "slug": "burg-wallenburg",
+        "km": 7.5
+      },
+      {
+        "slug": "burg-torstein",
+        "km": 7.7
+      },
+      {
+        "slug": "leuchtenburg-bad-tabarz",
+        "km": 8.1
+      },
+      {
+        "slug": "stolzenburg-tabarz",
+        "km": 9.1
+      }
+    ],
+    "burg-camburg": [
+      {
+        "slug": "schloss-tuempling",
+        "km": 2.1
+      },
+      {
+        "slug": "schloss-frauenpriessnitz",
+        "km": 4.9
+      },
+      {
+        "slug": "rokokoschloss-dornburg",
+        "km": 8.7
+      },
+      {
+        "slug": "renaissanceschloss-dornburg",
+        "km": 8.8
+      }
+    ],
+    "burg-creuzburg": [
+      {
+        "slug": "rotes-schloss-mihla",
+        "km": 9.4
+      },
+      {
+        "slug": "graues-schloss",
+        "km": 9.8
+      },
+      {
+        "slug": "hueneburg-schnellmannshausen",
+        "km": 10.9
+      },
+      {
+        "slug": "schloss-neuenhof-eisenach",
+        "km": 12.5
+      }
+    ],
+    "burg-denstedt": [
+      {
+        "slug": "schloss-kromsdorf-kromsdorf",
+        "km": 1.4
+      },
+      {
+        "slug": "schloss-tiefurt",
+        "km": 4.5
+      },
+      {
+        "slug": "weimarer-stadtschloss",
+        "km": 5.1
+      },
+      {
+        "slug": "wittumspalais",
+        "km": 5.5
+      }
+    ],
+    "burg-doelau": [
+      {
+        "slug": "staatliche-buecher-und-kupferstichsammlung-greiz-stiftung-der-aelteren-linie-des-hauses-reuss-bibliothek",
+        "km": 4.1
+      },
+      {
+        "slug": "unteres-schloss",
+        "km": 4.1
+      },
+      {
+        "slug": "oberes-schloss-greiz",
+        "km": 4.9
+      },
+      {
+        "slug": "alter-schlossberg-teichwolframsdorf",
+        "km": 16.2
+      }
+    ],
+    "burg-ehrenstein-thueringen": [
+      {
+        "slug": "wasserschloss-grossliebringen",
+        "km": 4.7
+      },
+      {
+        "slug": "jagdschloss-paulinzella",
+        "km": 15.7
+      },
+      {
+        "slug": "schloss-ludwigsburg-rudolstadt",
+        "km": 15.9
+      },
+      {
+        "slug": "niederburg-kranichfeld",
+        "km": 16.5
+      }
+    ],
+    "burg-frankenberg-helmers": [
+      {
+        "slug": "burgruine-todenwarth",
+        "km": 7.4
+      },
+      {
+        "slug": "geysosche-schloss",
+        "km": 8.4
+      },
+      {
+        "slug": "schloss-herrenbreitungen",
+        "km": 10.3
+      },
+      {
+        "slug": "jagdschloss-zillbach",
+        "km": 11.6
+      }
+    ],
+    "burg-frankenstein-bad-salzungen": [
+      {
+        "slug": "schloss-wildprechtroda",
+        "km": 3.4
+      },
+      {
+        "slug": "schnepfenburg-bad-salzungen",
+        "km": 3.9
+      },
+      {
+        "slug": "burgstelle-schloesschen-bad-salzungen",
+        "km": 4.1
+      },
+      {
+        "slug": "burgstelle-schloesschen-unterrohn",
+        "km": 7.4
+      }
+    ],
+    "burg-friedenland": [
+      {
+        "slug": "ebersburg",
+        "km": 1.6
+      },
+      {
+        "slug": "westliche-allzunah",
+        "km": 2.4
+      },
+      {
+        "slug": "burg-schadewald",
+        "km": 2.4
+      },
+      {
+        "slug": "niedere-allzunah",
+        "km": 2.4
+      }
+    ],
+    "burg-furra": [
+      {
+        "slug": "schloss-hue-de-grais",
+        "km": 5.7
+      },
+      {
+        "slug": "burgruine-zengenberg-an-der-hainleite",
+        "km": 7.1
+      },
+      {
+        "slug": "schloss-sondershausen",
+        "km": 7.3
+      },
+      {
+        "slug": "burg-straussberg",
+        "km": 8
+      }
+    ],
+    "burg-gleichen": [
+      {
+        "slug": "muehlburg",
+        "km": 2.2
+      },
+      {
+        "slug": "veste-wachsenburg",
+        "km": 8
+      },
+      {
+        "slug": "schlossmuseum-arnstadt",
+        "km": 12.8
+      },
+      {
+        "slug": "schloss-neideck",
+        "km": 13
+      }
+    ],
+    "burg-gleichenstein": [
+      {
+        "slug": "schloss-martinfeld",
+        "km": 10
+      },
+      {
+        "slug": "mainzer-schloss",
+        "km": 17.3
+      },
+      {
+        "slug": "burg-scharfenstein",
+        "km": 17.5
+      },
+      {
+        "slug": "schloss-bischofstein",
+        "km": 18
+      }
+    ],
+    "burg-goermar": [
+      {
+        "slug": "burg-muehlhausen-thueringen",
+        "km": 2.8
+      },
+      {
+        "slug": "sommerstein-vogtei",
+        "km": 9.6
+      },
+      {
+        "slug": "burg-seebach",
+        "km": 9.7
+      },
+      {
+        "slug": "burg-oppershausen",
+        "km": 11.7
+      }
+    ],
+    "burg-greifenstein": [
+      {
+        "slug": "heidecksburg",
+        "km": 12.5
+      },
+      {
+        "slug": "schloss-saalfeld",
+        "km": 12.5
+      },
+      {
+        "slug": "schloss-ludwigsburg-rudolstadt",
+        "km": 12.8
+      },
+      {
+        "slug": "schloesschen-kitzerstein",
+        "km": 13.3
+      }
+    ],
+    "burg-grimmenstein": [
+      {
+        "slug": "schloss-friedenstein",
+        "km": 0
+      },
+      {
+        "slug": "schloss-friedrichsthal",
+        "km": 1
+      },
+      {
+        "slug": "winterpalais-gotha",
+        "km": 1.2
+      },
+      {
+        "slug": "wasserschloss-guenthersleben",
+        "km": 7.8
+      }
+    ],
+    "burg-grossbodungen": [
+      {
+        "slug": "hasenburg",
+        "km": 3.2
+      },
+      {
+        "slug": "harburg-eichsfeld",
+        "km": 6.8
+      },
+      {
+        "slug": "schloss-buhla",
+        "km": 7.1
+      },
+      {
+        "slug": "ruine-wildungen",
+        "km": 11.2
+      }
+    ],
+    "burg-grossvargula": [
+      {
+        "slug": "schlossruine-herbsleben",
+        "km": 5.9
+      },
+      {
+        "slug": "schloss-tonna",
+        "km": 6.4
+      },
+      {
+        "slug": "fronveste-bad-tennstedt",
+        "km": 9.4
+      },
+      {
+        "slug": "burg-tennstedt",
+        "km": 9.7
+      }
+    ],
+    "burg-hanstein": [
+      {
+        "slug": "burgruine-rusteberg",
+        "km": 10.5
+      },
+      {
+        "slug": "schloss-rusteberg",
+        "km": 10.9
+      },
+      {
+        "slug": "burgruine-altenstein-eichsfeld",
+        "km": 18.1
+      },
+      {
+        "slug": "mainzer-schloss",
+        "km": 24.1
+      }
+    ],
+    "burg-hermannstein-waltershausen": [
+      {
+        "slug": "schloss-reinhardsbrunn-friedrichroda",
+        "km": 4
+      },
+      {
+        "slug": "schloss-tenneberg",
+        "km": 4.7
+      },
+      {
+        "slug": "tannenburg-schoenau-vor-dem-walde",
+        "km": 7.5
+      },
+      {
+        "slug": "stolzenburg-tabarz",
+        "km": 11
+      }
+    ],
+    "burg-hessberg": [
+      {
+        "slug": "schloss-weitersroda",
+        "km": 2.1
+      },
+      {
+        "slug": "burg-reurieth",
+        "km": 10.8
+      },
+      {
+        "slug": "schloss-bedheim",
+        "km": 11.4
+      },
+      {
+        "slug": "schloss-eisfeld",
+        "km": 11.7
+      }
+    ],
+    "burg-hohnstein-harz": [
+      {
+        "slug": "heinrichsburg",
+        "km": 4
+      },
+      {
+        "slug": "ilburg",
+        "km": 6
+      },
+      {
+        "slug": "ebersburg",
+        "km": 8.8
+      },
+      {
+        "slug": "westliche-allzunah",
+        "km": 9.6
+      }
+    ],
+    "burg-koenitz": [
+      {
+        "slug": "schloss-kaulsdorf-saale",
+        "km": 6.2
+      },
+      {
+        "slug": "burg-ranis",
+        "km": 7
+      },
+      {
+        "slug": "schloss-brandenstein",
+        "km": 8
+      },
+      {
+        "slug": "schloss-eichicht",
+        "km": 8.3
+      }
+    ],
+    "burg-landeswehre": [
+      {
+        "slug": "schloss-landsberg-meiningen",
+        "km": 0.1
+      },
+      {
+        "slug": "habichtsburg",
+        "km": 1.9
+      },
+      {
+        "slug": "kirchenburg-walldorf",
+        "km": 3
+      },
+      {
+        "slug": "burg-meiningen",
+        "km": 4.2
+      }
+    ],
+    "burg-langenberg": [
+      {
+        "slug": "fuerstentum-reuss-juengerer-linie",
+        "km": 4.5
+      },
+      {
+        "slug": "orangerie-gera",
+        "km": 6.7
+      },
+      {
+        "slug": "schloss-crossen",
+        "km": 10.7
+      },
+      {
+        "slug": "schloss-ronneburg",
+        "km": 14.6
+      }
+    ],
+    "burg-lehnberg": [
+      {
+        "slug": "niedere-allzunah",
+        "km": 0.2
+      },
+      {
+        "slug": "burg-schadewald",
+        "km": 0.2
+      },
+      {
+        "slug": "westliche-allzunah",
+        "km": 0.2
+      },
+      {
+        "slug": "ebersburg",
+        "km": 1
+      }
+    ],
+    "burg-lengsfeld": [
+      {
+        "slug": "schloss-gehaus",
+        "km": 5.7
+      },
+      {
+        "slug": "schloss-feldeck",
+        "km": 6.1
+      },
+      {
+        "slug": "schoeneburg",
+        "km": 8.6
+      },
+      {
+        "slug": "schloss-dermbach",
+        "km": 9.4
+      }
+    ],
+    "burg-liebenstein": [
+      {
+        "slug": "roederschloesschen",
+        "km": 0.6
+      },
+      {
+        "slug": "ehrenburg-plaue",
+        "km": 4.1
+      },
+      {
+        "slug": "st-remigius-siegelbach",
+        "km": 8.9
+      },
+      {
+        "slug": "st-crucis-espenfeld",
+        "km": 10.4
+      }
+    ],
+    "burg-liebenstein-wartburgkreis": [
+      {
+        "slug": "marienthaler-schloesschen",
+        "km": 4.2
+      },
+      {
+        "slug": "markgrafenstein",
+        "km": 6.1
+      },
+      {
+        "slug": "schloss-altenstein",
+        "km": 6.1
+      },
+      {
+        "slug": "burg-altenstein-bad-liebenstein",
+        "km": 6.1
+      }
+    ],
+    "burg-lohra": [
+      {
+        "slug": "schloss-niedergebra",
+        "km": 5.7
+      },
+      {
+        "slug": "schloss-hue-de-grais",
+        "km": 15.3
+      },
+      {
+        "slug": "wasserburg-keula",
+        "km": 15.3
+      },
+      {
+        "slug": "das-wahl-node-7737993251",
+        "km": 15.3
+      }
+    ],
+    "burg-meiningen": [
+      {
+        "slug": "schloss-elisabethenburg",
+        "km": 0.1
+      },
+      {
+        "slug": "burg-landeswehre",
+        "km": 4.5
+      },
+      {
+        "slug": "schloss-landsberg-meiningen",
+        "km": 4.5
+      },
+      {
+        "slug": "schloss-untermassfeld",
+        "km": 4.7
+      }
+    ],
+    "burg-metilstein": [
+      {
+        "slug": "wartburg",
+        "km": 0.9
+      },
+      {
+        "slug": "eisenacher-burg",
+        "km": 1.1
+      },
+      {
+        "slug": "frauenburg-bei-eisenach",
+        "km": 3.3
+      },
+      {
+        "slug": "burgstelle-rudolfstein",
+        "km": 3.5
+      }
+    ],
+    "burg-muehlhausen-thueringen": [
+      {
+        "slug": "burg-goermar",
+        "km": 2.8
+      },
+      {
+        "slug": "sommerstein-vogtei",
+        "km": 8.4
+      },
+      {
+        "slug": "burg-seebach",
+        "km": 8.5
+      },
+      {
+        "slug": "burg-oppershausen",
+        "km": 10.5
+      }
+    ],
+    "burg-muench": [
+      {
+        "slug": "burg-poellnitz",
+        "km": 11.2
+      },
+      {
+        "slug": "rundschloss-oberpoellnitz-triptis",
+        "km": 13.7
+      },
+      {
+        "slug": "osterburg-weida",
+        "km": 14.7
+      },
+      {
+        "slug": "orangerie-gera",
+        "km": 14.8
+      }
+    ],
+    "burg-neuhaus-neuhaus-schierschnitz": [
+      {
+        "slug": "burg-sonneberg",
+        "km": 11.4
+      },
+      {
+        "slug": "museum-neues-schloss-rauenstein",
+        "km": 25.5
+      },
+      {
+        "slug": "burg-rauenstein",
+        "km": 25.7
+      },
+      {
+        "slug": "schloss-almerswind",
+        "km": 27.9
+      }
+    ],
+    "burg-niederrossla": [
+      {
+        "slug": "schloss-apolda",
+        "km": 3.8
+      },
+      {
+        "slug": "ordensburg-liebstedt",
+        "km": 8.2
+      },
+      {
+        "slug": "wasserburg-kapellendorf",
+        "km": 9.6
+      },
+      {
+        "slug": "wasserburg-isserstedt",
+        "km": 10.4
+      }
+    ],
+    "burg-normannstein": [
+      {
+        "slug": "hueneburg-schnellmannshausen",
+        "km": 8.9
+      },
+      {
+        "slug": "altenburg-nazza",
+        "km": 12
+      },
+      {
+        "slug": "burgruine-haineck",
+        "km": 12.8
+      },
+      {
+        "slug": "burg-creuzburg",
+        "km": 15.5
+      }
+    ],
+    "burg-oppershausen": [
+      {
+        "slug": "sommerstein-vogtei",
+        "km": 3.3
+      },
+      {
+        "slug": "schloss-goldacker",
+        "km": 7.5
+      },
+      {
+        "slug": "burg-muehlhausen-thueringen",
+        "km": 10.5
+      },
+      {
+        "slug": "burg-goermar",
+        "km": 11.6
+      }
+    ],
+    "burg-poellnitz": [
+      {
+        "slug": "burg-braunsdorf",
+        "km": 4.5
+      },
+      {
+        "slug": "rundschloss-oberpoellnitz-triptis",
+        "km": 6.5
+      },
+      {
+        "slug": "burg-auma",
+        "km": 9.2
+      },
+      {
+        "slug": "burg-triptis",
+        "km": 9.4
+      }
+    ],
+    "burg-posterstein": [
+      {
+        "slug": "schloss-tannenfeld",
+        "km": 4.2
+      },
+      {
+        "slug": "schloss-ronneburg",
+        "km": 7.3
+      },
+      {
+        "slug": "naulitzer-schanze",
+        "km": 10.3
+      },
+      {
+        "slug": "orangerie-gera",
+        "km": 16.6
+      }
+    ],
+    "burg-rabenswalde": [
+      {
+        "slug": "schloss-wiehe",
+        "km": 3.3
+      },
+      {
+        "slug": "schloss-nausitz",
+        "km": 9.7
+      },
+      {
+        "slug": "ritteburg",
+        "km": 13.9
+      },
+      {
+        "slug": "schloss-kalbsrieth",
+        "km": 14.4
+      }
+    ],
+    "burg-ranis": [
+      {
+        "slug": "schloss-brandenstein",
+        "km": 1.4
+      },
+      {
+        "slug": "ruine-burg-stein",
+        "km": 2.9
+      },
+      {
+        "slug": "burg-koenitz",
+        "km": 7
+      },
+      {
+        "slug": "schloss-nimritz",
+        "km": 8.9
+      }
+    ],
+    "burg-rauenstein": [
+      {
+        "slug": "museum-neues-schloss-rauenstein",
+        "km": 0.5
+      },
+      {
+        "slug": "schloss-almerswind",
+        "km": 7.2
+      },
+      {
+        "slug": "burg-schaumberg",
+        "km": 8.2
+      },
+      {
+        "slug": "burg-sonneberg",
+        "km": 15.6
+      }
+    ],
+    "burg-reurieth": [
+      {
+        "slug": "schloss-bedheim",
+        "km": 10.4
+      },
+      {
+        "slug": "hinteres-schloss-henfstaedt",
+        "km": 10.4
+      },
+      {
+        "slug": "burg-hessberg",
+        "km": 11.2
+      },
+      {
+        "slug": "burgruine-osterburg",
+        "km": 11.5
+      }
+    ],
+    "burg-rockenstuhl": [
+      {
+        "slug": "schloss-geisa",
+        "km": 6.8
+      },
+      {
+        "slug": "burgstelle-bocksberg",
+        "km": 7.7
+      },
+      {
+        "slug": "wallanlage",
+        "km": 11.7
+      },
+      {
+        "slug": "schloss-buttlar",
+        "km": 13.2
+      }
+    ],
+    "burg-saalburg": [
+      {
+        "slug": "schloss-ebersdorf",
+        "km": 7.7
+      },
+      {
+        "slug": "schloss-bellevue",
+        "km": 8.7
+      },
+      {
+        "slug": "schloss-burgk",
+        "km": 12
+      },
+      {
+        "slug": "schloss-schleiz",
+        "km": 13
+      }
+    ],
+    "burg-schadewald": [
+      {
+        "slug": "niedere-allzunah",
+        "km": 0
+      },
+      {
+        "slug": "westliche-allzunah",
+        "km": 0
+      },
+      {
+        "slug": "burg-lehnberg",
+        "km": 0.2
+      },
+      {
+        "slug": "ebersburg",
+        "km": 0.8
+      }
+    ],
+    "burg-scharfenstein": [
+      {
+        "slug": "burgruine-birkenstein",
+        "km": 10
+      },
+      {
+        "slug": "kleine-alteburg",
+        "km": 11.6
+      },
+      {
+        "slug": "alte-burg-niederorschel",
+        "km": 12.4
+      },
+      {
+        "slug": "schloss-martinfeld",
+        "km": 13.4
+      }
+    ],
+    "burg-schaumberg": [
+      {
+        "slug": "schloss-almerswind",
+        "km": 5.2
+      },
+      {
+        "slug": "museum-neues-schloss-rauenstein",
+        "km": 7.9
+      },
+      {
+        "slug": "burg-rauenstein",
+        "km": 8.2
+      },
+      {
+        "slug": "schloss-eisfeld",
+        "km": 11.1
+      }
+    ],
+    "burg-schkoelen": [
+      {
+        "slug": "schloss-frauenpriessnitz",
+        "km": 10.4
+      },
+      {
+        "slug": "schloss-tuempling",
+        "km": 10.9
+      },
+      {
+        "slug": "burg-camburg",
+        "km": 11.1
+      },
+      {
+        "slug": "schloss-christiansburg-eisenberg",
+        "km": 11.2
+      }
+    ],
+    "burg-schwarzwald": [
+      {
+        "slug": "burgstelle-schloesschen-ohrdruf",
+        "km": 5.3
+      },
+      {
+        "slug": "schloss-ehrenstein",
+        "km": 8.2
+      },
+      {
+        "slug": "hueneburg-wechmar",
+        "km": 15.9
+      },
+      {
+        "slug": "tannenburg-schoenau-vor-dem-walde",
+        "km": 17.3
+      }
+    ],
+    "burg-seebach": [
+      {
+        "slug": "schloss-altengottern",
+        "km": 7.8
+      },
+      {
+        "slug": "schloss-goldacker",
+        "km": 7.9
+      },
+      {
+        "slug": "burg-muehlhausen-thueringen",
+        "km": 8.5
+      },
+      {
+        "slug": "burg-goermar",
+        "km": 9.7
+      }
+    ],
+    "burg-sonneberg": [
+      {
+        "slug": "burg-neuhaus-neuhaus-schierschnitz",
+        "km": 11.4
+      },
+      {
+        "slug": "museum-neues-schloss-rauenstein",
+        "km": 15.4
+      },
+      {
+        "slug": "burg-rauenstein",
+        "km": 15.6
+      },
+      {
+        "slug": "schloss-almerswind",
+        "km": 17.7
+      }
+    ],
+    "burg-sparnberg": [
+      {
+        "slug": "burg-blankenberg",
+        "km": 6.3
+      },
+      {
+        "slug": "schloss-hirschberg-saale",
+        "km": 7.5
+      },
+      {
+        "slug": "schloss-harra",
+        "km": 10.4
+      },
+      {
+        "slug": "jagdschloss-waidmannsheil",
+        "km": 11.1
+      }
+    ],
+    "burg-stein-thueringen": [
+      {
+        "slug": "schloss-bischofstein",
+        "km": 2.9
+      },
+      {
+        "slug": "schloss-martinfeld",
+        "km": 11.9
+      },
+      {
+        "slug": "burganlage-volkerode",
+        "km": 12.9
+      },
+      {
+        "slug": "burgruine-greifenstein-eichsfeld",
+        "km": 17.5
+      }
+    ],
+    "burg-straussberg": [
+      {
+        "slug": "rauchenberg-an-der-hainleite",
+        "km": 2.7
+      },
+      {
+        "slug": "burgruine-zengenberg-an-der-hainleite",
+        "km": 3.9
+      },
+      {
+        "slug": "schloss-hue-de-grais",
+        "km": 5.2
+      },
+      {
+        "slug": "burg-furra",
+        "km": 8
+      }
+    ],
+    "burg-tannroda": [
+      {
+        "slug": "niederburg-kranichfeld",
+        "km": 4.5
+      },
+      {
+        "slug": "oberschloss-kranichfeld",
+        "km": 5
+      },
+      {
+        "slug": "enzenburg",
+        "km": 5.2
+      },
+      {
+        "slug": "schloss-tonndorf-tonndorf",
+        "km": 6.7
+      }
+    ],
+    "burg-tennstedt": [
+      {
+        "slug": "fronveste-bad-tennstedt",
+        "km": 0.9
+      },
+      {
+        "slug": "schloss-kleinballhausen",
+        "km": 3.6
+      },
+      {
+        "slug": "schlossruine-herbsleben",
+        "km": 5.2
+      },
+      {
+        "slug": "burg-grossvargula",
+        "km": 9.7
+      }
+    ],
+    "burg-thamsbrueck": [
+      {
+        "slug": "schloss-dryburg",
+        "km": 4.2
+      },
+      {
+        "slug": "friederikenschloesschen",
+        "km": 5
+      },
+      {
+        "slug": "wasserburg-ufhoven",
+        "km": 5.7
+      },
+      {
+        "slug": "schloss-altengottern",
+        "km": 8.1
+      }
+    ],
+    "burg-torstein": [
+      {
+        "slug": "leuchtenburg-bad-tabarz",
+        "km": 0.4
+      },
+      {
+        "slug": "stolzenburg-tabarz",
+        "km": 1.4
+      },
+      {
+        "slug": "burg-winterstein",
+        "km": 7.3
+      },
+      {
+        "slug": "burg-brotterode",
+        "km": 7.7
+      }
+    ],
+    "burg-triptis": [
+      {
+        "slug": "rundschloss-oberpoellnitz-triptis",
+        "km": 2.7
+      },
+      {
+        "slug": "burg-auma",
+        "km": 5.5
+      },
+      {
+        "slug": "burg-braunsdorf",
+        "km": 6
+      },
+      {
+        "slug": "burg-poellnitz",
+        "km": 9.4
+      }
+    ],
+    "burg-veitsberg": [
+      {
+        "slug": "praemonstratenserstift-mildenfurth",
+        "km": 1.1
+      },
+      {
+        "slug": "osterburg-weida",
+        "km": 6.9
+      },
+      {
+        "slug": "burg-poellnitz",
+        "km": 12
+      },
+      {
+        "slug": "ehem-turmhuegelburg-der-tempel",
+        "km": 12
+      }
+    ],
+    "burg-wallenburg": [
+      {
+        "slug": "burg-brotterode",
+        "km": 7.5
+      },
+      {
+        "slug": "burg-liebenstein-wartburgkreis",
+        "km": 9.5
+      },
+      {
+        "slug": "schloss-herrenbreitungen",
+        "km": 10.4
+      },
+      {
+        "slug": "marienthaler-schloesschen",
+        "km": 10.6
+      }
+    ],
+    "burg-walsburg": [
+      {
+        "slug": "kemenate-ziegenrueck",
+        "km": 8.9
+      },
+      {
+        "slug": "schloss-burgk",
+        "km": 13.6
+      },
+      {
+        "slug": "schloss-schleiz",
+        "km": 14.2
+      },
+      {
+        "slug": "burg-ranis",
+        "km": 18.9
+      }
+    ],
+    "burg-weissenburg": [
+      {
+        "slug": "schloss-ludwigsburg-rudolstadt",
+        "km": 9.7
+      },
+      {
+        "slug": "kemenate-orlamuende",
+        "km": 9.9
+      },
+      {
+        "slug": "heidecksburg",
+        "km": 12
+      },
+      {
+        "slug": "burgruine-schauenforst",
+        "km": 14.5
+      }
+    ],
+    "burg-wendelstein": [
+      {
+        "slug": "schloss-feldeck",
+        "km": 7.4
+      },
+      {
+        "slug": "schloss-buttlar",
+        "km": 10.6
+      },
+      {
+        "slug": "schloss-gehaus",
+        "km": 10.7
+      },
+      {
+        "slug": "burg-lengsfeld",
+        "km": 12.8
+      }
+    ],
+    "burg-westernhagen": [
+      {
+        "slug": "mainzer-schloss",
+        "km": 17.5
+      },
+      {
+        "slug": "burg-bodenstein",
+        "km": 18.7
+      },
+      {
+        "slug": "ruine-wildungen",
+        "km": 19.7
+      },
+      {
+        "slug": "burg-scharfenstein",
+        "km": 21.9
+      }
+    ],
+    "burg-winterstein": [
+      {
+        "slug": "sommerstein-waltershausen",
+        "km": 1.2
+      },
+      {
+        "slug": "stolzenburg-tabarz",
+        "km": 5.9
+      },
+      {
+        "slug": "leuchtenburg-bad-tabarz",
+        "km": 6.9
+      },
+      {
+        "slug": "burg-torstein",
+        "km": 7.3
+      }
+    ],
+    "burganlage-volkerode": [
+      {
+        "slug": "burgruine-greifenstein-eichsfeld",
+        "km": 7.3
+      },
+      {
+        "slug": "schloss-bischofstein",
+        "km": 12.8
+      },
+      {
+        "slug": "burg-stein-thueringen",
+        "km": 12.9
+      },
+      {
+        "slug": "schloss-martinfeld",
+        "km": 13.8
+      }
+    ],
+    "burgruine-altenstein-eichsfeld": [
+      {
+        "slug": "burg-hanstein",
+        "km": 18.1
+      },
+      {
+        "slug": "mainzer-schloss",
+        "km": 22
+      },
+      {
+        "slug": "burgruine-rusteberg",
+        "km": 23.6
+      },
+      {
+        "slug": "schloss-rusteberg",
+        "km": 24
+      }
+    ],
+    "burgruine-birkenstein": [
+      {
+        "slug": "kleine-alteburg",
+        "km": 4.7
+      },
+      {
+        "slug": "alte-burg-niederorschel",
+        "km": 5.5
+      },
+      {
+        "slug": "burg-scharfenstein",
+        "km": 10.2
+      },
+      {
+        "slug": "oberwall-ruedigershagen",
+        "km": 11.9
+      }
+    ],
+    "burgruine-burgau": [
+      {
+        "slug": "gut-lobeda",
+        "km": 2.6
+      },
+      {
+        "slug": "schloss-lobeda",
+        "km": 2.7
+      },
+      {
+        "slug": "lobdeburg",
+        "km": 3.8
+      },
+      {
+        "slug": "stadtschloss-jena",
+        "km": 6.4
+      }
+    ],
+    "burgruine-fischberg": [
+      {
+        "slug": "taufstein",
+        "km": 4.1
+      },
+      {
+        "slug": "alte-burg-neidhartshausen",
+        "km": 4.6
+      },
+      {
+        "slug": "merlinsburg",
+        "km": 6.4
+      },
+      {
+        "slug": "schloss-dermbach",
+        "km": 8.1
+      }
+    ],
+    "burgruine-greifenstein-eichsfeld": [
+      {
+        "slug": "burganlage-volkerode",
+        "km": 7.3
+      },
+      {
+        "slug": "schloss-bischofstein",
+        "km": 17.4
+      },
+      {
+        "slug": "burg-stein-thueringen",
+        "km": 17.5
+      },
+      {
+        "slug": "schloss-martinfeld",
+        "km": 18.4
+      }
+    ],
+    "burgruine-haineck": [
+      {
+        "slug": "altenburg-nazza",
+        "km": 3.2
+      },
+      {
+        "slug": "graues-schloss",
+        "km": 6.6
+      },
+      {
+        "slug": "rotes-schloss-mihla",
+        "km": 6.7
+      },
+      {
+        "slug": "schloss-bischofroda",
+        "km": 9.6
+      }
+    ],
+    "burgruine-henneberg": [
+      {
+        "slug": "schloss-fasanerie",
+        "km": 5.8
+      },
+      {
+        "slug": "wasserschloss-schwickershausen",
+        "km": 6.4
+      },
+      {
+        "slug": "schloss-untermassfeld",
+        "km": 10.8
+      },
+      {
+        "slug": "schloss-rentwertshausen",
+        "km": 11.7
+      }
+    ],
+    "burgruine-klettenberg": [
+      {
+        "slug": "kleine-herrenburg",
+        "km": 10.1
+      },
+      {
+        "slug": "das-wahl-node-7737993251",
+        "km": 15.8
+      },
+      {
+        "slug": "burg-grossbodungen",
+        "km": 18.3
+      },
+      {
+        "slug": "schnabelsburg",
+        "km": 19.1
+      }
+    ],
+    "burgruine-lobenstein": [
+      {
+        "slug": "schloss-bellevue",
+        "km": 4.2
+      },
+      {
+        "slug": "schloss-ebersdorf",
+        "km": 5.2
+      },
+      {
+        "slug": "jagdschloss-waidmannsheil",
+        "km": 5.9
+      },
+      {
+        "slug": "schloss-harra",
+        "km": 6.1
+      }
+    ],
+    "burgruine-maienluft": [
+      {
+        "slug": "damenstift-wasungen",
+        "km": 1.3
+      },
+      {
+        "slug": "kirchenburg-walldorf",
+        "km": 7.8
+      },
+      {
+        "slug": "burgruine-todenwarth",
+        "km": 8.8
+      },
+      {
+        "slug": "jagdschloss-zillbach",
+        "km": 10.4
+      }
+    ],
+    "burgruine-osterburg": [
+      {
+        "slug": "hinteres-schloss-henfstaedt",
+        "km": 1.6
+      },
+      {
+        "slug": "dorfkirche-vachdorf",
+        "km": 5.2
+      },
+      {
+        "slug": "schloss-marisfeld",
+        "km": 8.2
+      },
+      {
+        "slug": "wasserschloss-oberstadt",
+        "km": 10.6
+      }
+    ],
+    "burgruine-reichenfels": [
+      {
+        "slug": "herrenhaus-weissendorf-altes-schloss",
+        "km": 8.5
+      },
+      {
+        "slug": "ehem-turmhuegelburg-der-tempel",
+        "km": 9.2
+      },
+      {
+        "slug": "burg-veitsberg",
+        "km": 12
+      },
+      {
+        "slug": "osterburg-weida",
+        "km": 12.3
+      }
+    ],
+    "burgruine-rusteberg": [
+      {
+        "slug": "schloss-rusteberg",
+        "km": 0.4
+      },
+      {
+        "slug": "burg-hanstein",
+        "km": 10.5
+      },
+      {
+        "slug": "mainzer-schloss",
+        "km": 13.2
+      },
+      {
+        "slug": "burgruine-altenstein-eichsfeld",
+        "km": 23.6
+      }
+    ],
+    "burgruine-schauenforst": [
+      {
+        "slug": "schloss-kochberg",
+        "km": 7.4
+      },
+      {
+        "slug": "kemenate-orlamuende",
+        "km": 13.3
+      },
+      {
+        "slug": "burg-weissenburg",
+        "km": 14.5
+      },
+      {
+        "slug": "schloss-ludwigsburg-rudolstadt",
+        "km": 17.1
+      }
+    ],
+    "burgruine-straufhain": [
+      {
+        "slug": "veste-heldburg",
+        "km": 9.7
+      },
+      {
+        "slug": "schloss-bedheim",
+        "km": 11.3
+      },
+      {
+        "slug": "schloss-hellingen-heldburg",
+        "km": 14
+      },
+      {
+        "slug": "burg-hessberg",
+        "km": 18.2
+      }
+    ],
+    "burgruine-tautenburg": [
+      {
+        "slug": "rokokoschloss-dornburg",
+        "km": 7.6
+      },
+      {
+        "slug": "renaissanceschloss-dornburg",
+        "km": 7.6
+      },
+      {
+        "slug": "altes-schloss-dornburg",
+        "km": 7.6
+      },
+      {
+        "slug": "schloss-frauenpriessnitz",
+        "km": 8.5
+      }
+    ],
+    "burgruine-teutleben": [
+      {
+        "slug": "schloss-hardisleben",
+        "km": 6.8
+      },
+      {
+        "slug": "raspenburg",
+        "km": 10
+      },
+      {
+        "slug": "ordensburg-liebstedt",
+        "km": 14.8
+      },
+      {
+        "slug": "schloss-bachra-rastenberg",
+        "km": 15.6
+      }
+    ],
+    "burgruine-todenwarth": [
+      {
+        "slug": "schloss-herrenbreitungen",
+        "km": 4.9
+      },
+      {
+        "slug": "damenstift-wasungen",
+        "km": 7.1
+      },
+      {
+        "slug": "burg-frankenberg-helmers",
+        "km": 7.4
+      },
+      {
+        "slug": "schloss-wilhelmsburg-schmalkalden",
+        "km": 8.5
+      }
+    ],
+    "burgruine-zengenberg-an-der-hainleite": [
+      {
+        "slug": "schloss-hue-de-grais",
+        "km": 2.8
+      },
+      {
+        "slug": "burg-straussberg",
+        "km": 3.9
+      },
+      {
+        "slug": "rauchenberg-an-der-hainleite",
+        "km": 6.2
+      },
+      {
+        "slug": "burg-furra",
+        "km": 7.1
+      }
+    ],
+    "burgstelle-bocksberg": [
+      {
+        "slug": "schloss-geisa",
+        "km": 2.2
+      },
+      {
+        "slug": "wallanlage",
+        "km": 7.1
+      },
+      {
+        "slug": "burg-rockenstuhl",
+        "km": 7.7
+      },
+      {
+        "slug": "schloss-buttlar",
+        "km": 8.7
+      }
+    ],
+    "burgstelle-engenstein": [
+      {
+        "slug": "schloss-schwarzbach",
+        "km": 5.3
+      },
+      {
+        "slug": "schloss-bertholdsburg",
+        "km": 9.8
+      },
+      {
+        "slug": "schloss-eisfeld",
+        "km": 15.4
+      },
+      {
+        "slug": "schloss-weitersroda",
+        "km": 16.3
+      }
+    ],
+    "burgstelle-herrenhof": [
+      {
+        "slug": "schloss-friedensburg",
+        "km": 11.2
+      },
+      {
+        "slug": "schloss-wespenstein",
+        "km": 14.3
+      },
+      {
+        "slug": "schloss-eichicht",
+        "km": 16.9
+      },
+      {
+        "slug": "schloss-kaulsdorf-saale",
+        "km": 17.1
+      }
+    ],
+    "burgstelle-horn": [
+      {
+        "slug": "geysosche-schloss",
+        "km": 5.1
+      },
+      {
+        "slug": "schloss-dermbach",
+        "km": 7.3
+      },
+      {
+        "slug": "wallanlage-baier",
+        "km": 10
+      },
+      {
+        "slug": "burg-lengsfeld",
+        "km": 10.1
+      }
+    ],
+    "burgstelle-rudolfstein": [
+      {
+        "slug": "eisenacher-burg",
+        "km": 2.4
+      },
+      {
+        "slug": "frauenburg-bei-eisenach",
+        "km": 2.6
+      },
+      {
+        "slug": "wasserburg-klemme",
+        "km": 2.9
+      },
+      {
+        "slug": "hellgrevenhof",
+        "km": 3.1
+      }
+    ],
+    "burgstelle-schloesschen-bad-salzungen": [
+      {
+        "slug": "schnepfenburg-bad-salzungen",
+        "km": 1.8
+      },
+      {
+        "slug": "burgstelle-schloesschen-unterrohn",
+        "km": 3.6
+      },
+      {
+        "slug": "schloss-wildprechtroda",
+        "km": 3.9
+      },
+      {
+        "slug": "schloss-leimbach",
+        "km": 3.9
+      }
+    ],
+    "burgstelle-schloesschen-ohrdruf": [
+      {
+        "slug": "burg-schwarzwald",
+        "km": 5.3
+      },
+      {
+        "slug": "schloss-ehrenstein",
+        "km": 6.8
+      },
+      {
+        "slug": "hueneburg-wechmar",
+        "km": 14.5
+      },
+      {
+        "slug": "tannenburg-schoenau-vor-dem-walde",
+        "km": 15.9
+      }
+    ],
+    "burgstelle-schloesschen-tiefenort": [
+      {
+        "slug": "krayenburg",
+        "km": 0.8
+      },
+      {
+        "slug": "burgstelle-schloesschen-unterrohn",
+        "km": 4.1
+      },
+      {
+        "slug": "schloss-leimbach",
+        "km": 7.3
+      },
+      {
+        "slug": "burgstelle-schloesschen-bad-salzungen",
+        "km": 7.6
+      }
+    ],
+    "burgstelle-schloesschen-unterrohn": [
+      {
+        "slug": "burgstelle-schloesschen-bad-salzungen",
+        "km": 3.6
+      },
+      {
+        "slug": "burgstelle-schloesschen-tiefenort",
+        "km": 4.2
+      },
+      {
+        "slug": "krayenburg",
+        "km": 5
+      },
+      {
+        "slug": "schnepfenburg-bad-salzungen",
+        "km": 5.1
+      }
+    ],
+    "burgstelle-tafelberg": [
+      {
+        "slug": "wasserburg-markvippach",
+        "km": 5.9
+      },
+      {
+        "slug": "wasserburg-ollendorf",
+        "km": 8.1
+      },
+      {
+        "slug": "schloss-vippach",
+        "km": 8.2
+      },
+      {
+        "slug": "wartturm-hopfgarten",
+        "km": 13.2
+      }
+    ],
+    "burgstelle-wittgenstein": [
+      {
+        "slug": "wasserburg-farnroda",
+        "km": 1.9
+      },
+      {
+        "slug": "scharfenburg",
+        "km": 2.3
+      },
+      {
+        "slug": "malittenburg",
+        "km": 7.2
+      },
+      {
+        "slug": "wasserburg-klemme",
+        "km": 10
+      }
+    ],
+    "damenstift-wasungen": [
+      {
+        "slug": "burgruine-maienluft",
+        "km": 1.3
+      },
+      {
+        "slug": "kirchenburg-walldorf",
+        "km": 7.3
+      },
+      {
+        "slug": "burgruine-todenwarth",
+        "km": 7.5
+      },
+      {
+        "slug": "jagdschloss-zillbach",
+        "km": 9.1
+      }
+    ],
+    "das-wahl-am-ettersberg": [
+      {
+        "slug": "schloss-schwerstedt",
+        "km": 3.6
+      },
+      {
+        "slug": "wasserburg-ollendorf",
+        "km": 5.7
+      },
+      {
+        "slug": "alte-burg-ettersburg",
+        "km": 6.4
+      },
+      {
+        "slug": "schloss-und-park-ettersburg",
+        "km": 6.4
+      }
+    ],
+    "das-wahl-node-7737993251": [
+      {
+        "slug": "kleine-herrenburg",
+        "km": 8.7
+      },
+      {
+        "slug": "schnabelsburg",
+        "km": 12.1
+      },
+      {
+        "slug": "schloss-niedergebra",
+        "km": 13.2
+      },
+      {
+        "slug": "schloss-hue-de-grais",
+        "km": 13.3
+      }
+    ],
+    "dorfkirche-vachdorf": [
+      {
+        "slug": "burgruine-osterburg",
+        "km": 5.3
+      },
+      {
+        "slug": "hinteres-schloss-henfstaedt",
+        "km": 5.5
+      },
+      {
+        "slug": "schloss-marisfeld",
+        "km": 5.8
+      },
+      {
+        "slug": "kirche-einhausen",
+        "km": 6.5
+      }
+    ],
+    "ebersburg": [
+      {
+        "slug": "westliche-allzunah",
+        "km": 0.8
+      },
+      {
+        "slug": "burg-schadewald",
+        "km": 0.8
+      },
+      {
+        "slug": "niedere-allzunah",
+        "km": 0.8
+      },
+      {
+        "slug": "burg-lehnberg",
+        "km": 1
+      }
+    ],
+    "ehem-turmhuegelburg-der-tempel": [
+      {
+        "slug": "burgruine-reichenfels",
+        "km": 9.2
+      },
+      {
+        "slug": "herrenhaus-weissendorf-altes-schloss",
+        "km": 11.2
+      },
+      {
+        "slug": "burg-veitsberg",
+        "km": 12
+      },
+      {
+        "slug": "osterburg-weida",
+        "km": 12.3
+      }
+    ],
+    "ehrenburg-plaue": [
+      {
+        "slug": "roederschloesschen",
+        "km": 3.5
+      },
+      {
+        "slug": "burg-liebenstein",
+        "km": 4.1
+      },
+      {
+        "slug": "st-remigius-siegelbach",
+        "km": 5.1
+      },
+      {
+        "slug": "st-crucis-espenfeld",
+        "km": 6.6
+      }
+    ],
+    "eisenacher-burg": [
+      {
+        "slug": "burg-metilstein",
+        "km": 1.1
+      },
+      {
+        "slug": "wartburg",
+        "km": 1.5
+      },
+      {
+        "slug": "frauenburg-bei-eisenach",
+        "km": 2.1
+      },
+      {
+        "slug": "burgstelle-rudolfstein",
+        "km": 2.4
+      }
+    ],
+    "eisenacher-stadtschloss": [
+      {
+        "slug": "wasserburg-klemme",
+        "km": 0.4
+      },
+      {
+        "slug": "hellgrevenhof",
+        "km": 1
+      },
+      {
+        "slug": "villa-pflugensberg",
+        "km": 1.7
+      },
+      {
+        "slug": "frauenburg-bei-eisenach",
+        "km": 2
+      }
+    ],
+    "enzenburg": [
+      {
+        "slug": "niederburg-kranichfeld",
+        "km": 3.3
+      },
+      {
+        "slug": "schloss-tonndorf-tonndorf",
+        "km": 3.6
+      },
+      {
+        "slug": "oberschloss-kranichfeld",
+        "km": 3.8
+      },
+      {
+        "slug": "burg-tannroda",
+        "km": 5.2
+      }
+    ],
+    "falkenburg": [
+      {
+        "slug": "uckermannsches-schloss",
+        "km": 4.9
+      },
+      {
+        "slug": "neues-schloss-bendeleben",
+        "km": 5.4
+      },
+      {
+        "slug": "jagdschloss-rathsfeld",
+        "km": 5.5
+      },
+      {
+        "slug": "hausmannsturm",
+        "km": 7
+      }
+    ],
+    "felsenburg-buchfart": [
+      {
+        "slug": "schloss-belvedere",
+        "km": 5
+      },
+      {
+        "slug": "weimarer-stadtschloss",
+        "km": 9.1
+      },
+      {
+        "slug": "wittumspalais",
+        "km": 9.6
+      },
+      {
+        "slug": "burg-tannroda",
+        "km": 11.1
+      }
+    ],
+    "festung-heldrungen": [
+      {
+        "slug": "untere-sachsenburg",
+        "km": 5.3
+      },
+      {
+        "slug": "obere-sachsenburg",
+        "km": 8
+      },
+      {
+        "slug": "schloss-kannawurf",
+        "km": 8.5
+      },
+      {
+        "slug": "schloss-nausitz",
+        "km": 11.6
+      }
+    ],
+    "forsthaus-willroda": [
+      {
+        "slug": "wasserburg-rockhausen",
+        "km": 5.9
+      },
+      {
+        "slug": "wallanlage-kirchberg-in-moebisburg",
+        "km": 8.7
+      },
+      {
+        "slug": "enzenburg",
+        "km": 11.1
+      },
+      {
+        "slug": "zitadelle-cyriaksburg",
+        "km": 11.4
+      }
+    ],
+    "frauenburg-bei-eisenach": [
+      {
+        "slug": "hellgrevenhof",
+        "km": 1.7
+      },
+      {
+        "slug": "wasserburg-klemme",
+        "km": 2
+      },
+      {
+        "slug": "eisenacher-burg",
+        "km": 2.1
+      },
+      {
+        "slug": "villa-pflugensberg",
+        "km": 2.3
+      }
+    ],
+    "friederikenschloesschen": [
+      {
+        "slug": "schloss-dryburg",
+        "km": 1.8
+      },
+      {
+        "slug": "wasserburg-ufhoven",
+        "km": 2.2
+      },
+      {
+        "slug": "burg-thamsbrueck",
+        "km": 5.3
+      },
+      {
+        "slug": "schloss-tonna",
+        "km": 6.1
+      }
+    ],
+    "fronveste-bad-tennstedt": [
+      {
+        "slug": "burg-tennstedt",
+        "km": 0.9
+      },
+      {
+        "slug": "schloss-kleinballhausen",
+        "km": 4.4
+      },
+      {
+        "slug": "schlossruine-herbsleben",
+        "km": 4.8
+      },
+      {
+        "slug": "burg-grossvargula",
+        "km": 9.4
+      }
+    ],
+    "fuerstentum-reuss-juengerer-linie": [
+      {
+        "slug": "burg-langenberg",
+        "km": 4.5
+      },
+      {
+        "slug": "schloss-crossen",
+        "km": 6.4
+      },
+      {
+        "slug": "orangerie-gera",
+        "km": 8.8
+      },
+      {
+        "slug": "schloss-christiansburg-eisenberg",
+        "km": 12.1
+      }
+    ],
+    "gelbes-schloss": [
+      {
+        "slug": "schwarzes-schloss-helmershausen",
+        "km": 0.3
+      },
+      {
+        "slug": "hutsburg",
+        "km": 8.5
+      },
+      {
+        "slug": "schloss-fasanerie",
+        "km": 12.5
+      },
+      {
+        "slug": "st-albanus-kaltensundheim",
+        "km": 13.8
+      }
+    ],
+    "geysosche-schloss": [
+      {
+        "slug": "burgstelle-horn",
+        "km": 5.1
+      },
+      {
+        "slug": "jagdschloss-zillbach",
+        "km": 6.9
+      },
+      {
+        "slug": "burg-frankenberg-helmers",
+        "km": 8.4
+      },
+      {
+        "slug": "schloss-dermbach",
+        "km": 8.9
+      }
+    ],
+    "graues-schloss": [
+      {
+        "slug": "rotes-schloss-mihla",
+        "km": 0.5
+      },
+      {
+        "slug": "schloss-bischofroda",
+        "km": 3.9
+      },
+      {
+        "slug": "schloss-berka",
+        "km": 5.9
+      },
+      {
+        "slug": "alte-burg-berka-vor-dem-hainich",
+        "km": 6.3
+      }
+    ],
+    "gut-lobeda": [
+      {
+        "slug": "schloss-lobeda",
+        "km": 0.3
+      },
+      {
+        "slug": "lobdeburg",
+        "km": 1.3
+      },
+      {
+        "slug": "burgruine-burgau",
+        "km": 2.7
+      },
+      {
+        "slug": "stadtschloss-jena",
+        "km": 5
+      }
+    ],
+    "habichtsburg": [
+      {
+        "slug": "burg-landeswehre",
+        "km": 1.9
+      },
+      {
+        "slug": "schloss-landsberg-meiningen",
+        "km": 2
+      },
+      {
+        "slug": "kirchenburg-walldorf",
+        "km": 3.6
+      },
+      {
+        "slug": "burg-meiningen",
+        "km": 4.9
+      }
+    ],
+    "halbes-schloss": [
+      {
+        "slug": "schloss-ehrenberg",
+        "km": 11.2
+      },
+      {
+        "slug": "schloss-poschwitz",
+        "km": 13.1
+      },
+      {
+        "slug": "schloss-altenburg-thueringen",
+        "km": 13.4
+      },
+      {
+        "slug": "schloss-windischleuba",
+        "km": 14.6
+      }
+    ],
+    "hallenburg": [
+      {
+        "slug": "moosburg",
+        "km": 4
+      },
+      {
+        "slug": "wasserburg-schwarza",
+        "km": 12
+      },
+      {
+        "slug": "schloss-stolberg-schwarza",
+        "km": 12.1
+      },
+      {
+        "slug": "schloss-wilhelmsburg-schmalkalden",
+        "km": 13.6
+      }
+    ],
+    "harburg-eichsfeld": [
+      {
+        "slug": "schloss-buhla",
+        "km": 5.2
+      },
+      {
+        "slug": "burg-grossbodungen",
+        "km": 6.8
+      },
+      {
+        "slug": "hasenburg",
+        "km": 7
+      },
+      {
+        "slug": "burg-bodenstein",
+        "km": 12.2
+      }
+    ],
+    "hasenburg": [
+      {
+        "slug": "burg-grossbodungen",
+        "km": 3.2
+      },
+      {
+        "slug": "harburg-eichsfeld",
+        "km": 7
+      },
+      {
+        "slug": "schloss-buhla",
+        "km": 7.2
+      },
+      {
+        "slug": "schloss-niedergebra",
+        "km": 13.1
+      }
+    ],
+    "hausberg": [
+      {
+        "slug": "stadtschloss-jena",
+        "km": 3
+      },
+      {
+        "slug": "schloss-thalstein",
+        "km": 4.8
+      },
+      {
+        "slug": "gut-lobeda",
+        "km": 6.9
+      },
+      {
+        "slug": "schloss-lobeda",
+        "km": 7.1
+      }
+    ],
+    "hausmannsturm": [
+      {
+        "slug": "stadtschloss",
+        "km": 2.1
+      },
+      {
+        "slug": "jagdschloss-rathsfeld",
+        "km": 6.4
+      },
+      {
+        "slug": "falkenburg",
+        "km": 7
+      },
+      {
+        "slug": "uckermannsches-schloss",
+        "km": 8.5
+      }
+    ],
+    "heidecksburg": [
+      {
+        "slug": "schloss-ludwigsburg-rudolstadt",
+        "km": 3.1
+      },
+      {
+        "slug": "schloss-saalfeld",
+        "km": 11.5
+      },
+      {
+        "slug": "burg-weissenburg",
+        "km": 12.1
+      },
+      {
+        "slug": "schloesschen-kitzerstein",
+        "km": 12.2
+      }
+    ],
+    "heinrichsburg": [
+      {
+        "slug": "burg-hohnstein-harz",
+        "km": 4
+      },
+      {
+        "slug": "ilburg",
+        "km": 6.9
+      },
+      {
+        "slug": "ebersburg",
+        "km": 7.2
+      },
+      {
+        "slug": "westliche-allzunah",
+        "km": 7.9
+      }
+    ],
+    "hellgrevenhof": [
+      {
+        "slug": "wasserburg-klemme",
+        "km": 1.4
+      },
+      {
+        "slug": "frauenburg-bei-eisenach",
+        "km": 1.7
+      },
+      {
+        "slug": "eisenacher-stadtschloss",
+        "km": 2
+      },
+      {
+        "slug": "eisenacher-burg",
+        "km": 2.6
+      }
+    ],
+    "herrenhaus-weissendorf-altes-schloss": [
+      {
+        "slug": "burgruine-reichenfels",
+        "km": 8.5
+      },
+      {
+        "slug": "ehem-turmhuegelburg-der-tempel",
+        "km": 11.2
+      },
+      {
+        "slug": "burg-auma",
+        "km": 13.2
+      },
+      {
+        "slug": "burg-braunsdorf",
+        "km": 18
+      }
+    ],
+    "hessenkuppe": [
+      {
+        "slug": "schoeneburg",
+        "km": 4.1
+      },
+      {
+        "slug": "schloss-dermbach",
+        "km": 4.7
+      },
+      {
+        "slug": "wallanlage-baier",
+        "km": 5.5
+      },
+      {
+        "slug": "schloss-gehaus",
+        "km": 6.2
+      }
+    ],
+    "hinteres-schloss-henfstaedt": [
+      {
+        "slug": "burgruine-osterburg",
+        "km": 1.6
+      },
+      {
+        "slug": "dorfkirche-vachdorf",
+        "km": 5.3
+      },
+      {
+        "slug": "schloss-marisfeld",
+        "km": 7.1
+      },
+      {
+        "slug": "wasserschloss-oberstadt",
+        "km": 9.5
+      }
+    ],
+    "hoher-schwarm": [
+      {
+        "slug": "schloesschen-kitzerstein",
+        "km": 0.8
+      },
+      {
+        "slug": "schloss-saalfeld",
+        "km": 1.2
+      },
+      {
+        "slug": "wetzelstein",
+        "km": 2.9
+      },
+      {
+        "slug": "schloss-obernitz",
+        "km": 3.7
+      }
+    ],
+    "hueneburg-schnellmannshausen": [
+      {
+        "slug": "burg-normannstein",
+        "km": 8.8
+      },
+      {
+        "slug": "burg-creuzburg",
+        "km": 10.9
+      },
+      {
+        "slug": "altenburg-nazza",
+        "km": 16.2
+      },
+      {
+        "slug": "burgruine-haineck",
+        "km": 17.1
+      }
+    ],
+    "hueneburg-wechmar": [
+      {
+        "slug": "wasserschloss-guenthersleben",
+        "km": 9.1
+      },
+      {
+        "slug": "schloss-ehrenstein",
+        "km": 9.2
+      },
+      {
+        "slug": "schloss-friedrichsthal",
+        "km": 11.4
+      },
+      {
+        "slug": "winterpalais-gotha",
+        "km": 11.6
+      }
+    ],
+    "humboldtsches-schloss-auleben": [
+      {
+        "slug": "schloss-heringen",
+        "km": 5.2
+      },
+      {
+        "slug": "karlsburg",
+        "km": 10.6
+      },
+      {
+        "slug": "rothenburg",
+        "km": 15.6
+      },
+      {
+        "slug": "weissenburg-node-503321810",
+        "km": 18
+      }
+    ],
+    "hutsburg": [
+      {
+        "slug": "schwarzes-schloss-helmershausen",
+        "km": 8.2
+      },
+      {
+        "slug": "gelbes-schloss",
+        "km": 8.5
+      },
+      {
+        "slug": "schloss-fasanerie",
+        "km": 11
+      },
+      {
+        "slug": "kirchenburg-walldorf",
+        "km": 14.7
+      }
+    ],
+    "ilburg": [
+      {
+        "slug": "burg-hohnstein-harz",
+        "km": 6.2
+      },
+      {
+        "slug": "heinrichsburg",
+        "km": 6.9
+      },
+      {
+        "slug": "schnabelsburg",
+        "km": 8.4
+      },
+      {
+        "slug": "kleine-herrenburg",
+        "km": 11.4
+      }
+    ],
+    "jagdschloss-froehliche-wiederkunft": [
+      {
+        "slug": "neues-jagdschloss-hummelshain",
+        "km": 6.9
+      },
+      {
+        "slug": "altes-schloss-hummelshain",
+        "km": 7
+      },
+      {
+        "slug": "leuchtenburg-seitenroda",
+        "km": 8.6
+      },
+      {
+        "slug": "burg-arnshaugk",
+        "km": 8.7
+      }
+    ],
+    "jagdschloss-paulinzella": [
+      {
+        "slug": "wasserschloss-grossliebringen",
+        "km": 11.1
+      },
+      {
+        "slug": "burg-greifenstein",
+        "km": 13.4
+      },
+      {
+        "slug": "schloss-schwarzburg",
+        "km": 14.8
+      },
+      {
+        "slug": "burg-ehrenstein-thueringen",
+        "km": 15.7
+      }
+    ],
+    "jagdschloss-rathsfeld": [
+      {
+        "slug": "weissenburg-node-503321810",
+        "km": 3.6
+      },
+      {
+        "slug": "falkenburg",
+        "km": 5.5
+      },
+      {
+        "slug": "reichsburg-kyffhausen",
+        "km": 5.8
+      },
+      {
+        "slug": "rothenburg",
+        "km": 5.9
+      }
+    ],
+    "jagdschloss-waidmannsheil": [
+      {
+        "slug": "burgruine-lobenstein",
+        "km": 6.6
+      },
+      {
+        "slug": "schloss-bellevue",
+        "km": 7.3
+      },
+      {
+        "slug": "schloss-ebersdorf",
+        "km": 8.3
+      },
+      {
+        "slug": "burg-sparnberg",
+        "km": 11.2
+      }
+    ],
+    "jagdschloss-zillbach": [
+      {
+        "slug": "geysosche-schloss",
+        "km": 6.9
+      },
+      {
+        "slug": "damenstift-wasungen",
+        "km": 9.1
+      },
+      {
+        "slug": "burgruine-todenwarth",
+        "km": 9.6
+      },
+      {
+        "slug": "burgruine-maienluft",
+        "km": 10.5
+      }
+    ],
+    "johanniterburg-kuehndorf": [
+      {
+        "slug": "schloss-stolberg-schwarza",
+        "km": 5.4
+      },
+      {
+        "slug": "wasserburg-schwarza",
+        "km": 5.5
+      },
+      {
+        "slug": "burg-meiningen",
+        "km": 9.5
+      },
+      {
+        "slug": "schloss-elisabethenburg",
+        "km": 9.6
+      }
+    ],
+    "kaefernburg": [
+      {
+        "slug": "st-bartholomaei-dornheim",
+        "km": 3.5
+      },
+      {
+        "slug": "schlossmuseum-arnstadt",
+        "km": 3.9
+      },
+      {
+        "slug": "schloss-neideck",
+        "km": 4
+      },
+      {
+        "slug": "st-remigius-siegelbach",
+        "km": 7.7
+      }
+    ],
+    "kaeseburg": [
+      {
+        "slug": "schieferschloss",
+        "km": 1.4
+      },
+      {
+        "slug": "wasserburg-erffa",
+        "km": 3.6
+      },
+      {
+        "slug": "schloss-friedrichswerth",
+        "km": 3.6
+      },
+      {
+        "slug": "koenigshof-haina",
+        "km": 6.3
+      }
+    ],
+    "karlsburg": [
+      {
+        "slug": "schloss-heringen",
+        "km": 5.7
+      },
+      {
+        "slug": "schnabelsburg",
+        "km": 9.6
+      },
+      {
+        "slug": "humboldtsches-schloss-auleben",
+        "km": 10.6
+      },
+      {
+        "slug": "schloss-hue-de-grais",
+        "km": 12.4
+      }
+    ],
+    "kemenate-orlamuende": [
+      {
+        "slug": "altes-schloss-hummelshain",
+        "km": 9.3
+      },
+      {
+        "slug": "burg-weissenburg",
+        "km": 9.9
+      },
+      {
+        "slug": "neues-jagdschloss-hummelshain",
+        "km": 9.9
+      },
+      {
+        "slug": "leuchtenburg-seitenroda",
+        "km": 10.3
+      }
+    ],
+    "kemenate-reinstaedt": [
+      {
+        "slug": "leuchtenburg-seitenroda",
+        "km": 12.5
+      },
+      {
+        "slug": "blankenhainer-schloss",
+        "km": 13.2
+      },
+      {
+        "slug": "kemenate-orlamuende",
+        "km": 14.3
+      },
+      {
+        "slug": "altes-schloss-hummelshain",
+        "km": 15.3
+      }
+    ],
+    "kemenate-ziegenrueck": [
+      {
+        "slug": "burg-walsburg",
+        "km": 8.9
+      },
+      {
+        "slug": "burg-ranis",
+        "km": 10.3
+      },
+      {
+        "slug": "schloss-brandenstein",
+        "km": 11.3
+      },
+      {
+        "slug": "ruine-burg-stein",
+        "km": 12.4
+      }
+    ],
+    "kirche-einhausen": [
+      {
+        "slug": "schloss-ellingshausen",
+        "km": 3.3
+      },
+      {
+        "slug": "schloss-untermassfeld",
+        "km": 4.2
+      },
+      {
+        "slug": "dorfkirche-vachdorf",
+        "km": 6.8
+      },
+      {
+        "slug": "burg-bibra",
+        "km": 9.4
+      }
+    ],
+    "kirchenburg-walldorf": [
+      {
+        "slug": "burg-landeswehre",
+        "km": 3.7
+      },
+      {
+        "slug": "schloss-landsberg-meiningen",
+        "km": 3.7
+      },
+      {
+        "slug": "habichtsburg",
+        "km": 4.3
+      },
+      {
+        "slug": "burg-meiningen",
+        "km": 6.7
+      }
+    ],
+    "kleine-alteburg": [
+      {
+        "slug": "alte-burg-niederorschel",
+        "km": 2.3
+      },
+      {
+        "slug": "burgruine-birkenstein",
+        "km": 4.7
+      },
+      {
+        "slug": "oberwall-ruedigershagen",
+        "km": 8.7
+      },
+      {
+        "slug": "wasserburg-deuna",
+        "km": 11.3
+      }
+    ],
+    "kleine-herrenburg": [
+      {
+        "slug": "das-wahl-node-7737993251",
+        "km": 8.7
+      },
+      {
+        "slug": "schnabelsburg",
+        "km": 10
+      },
+      {
+        "slug": "burgruine-klettenberg",
+        "km": 10.1
+      },
+      {
+        "slug": "ilburg",
+        "km": 11.3
+      }
+    ],
+    "koenigshof-haina": [
+      {
+        "slug": "wasserburg-erffa",
+        "km": 3
+      },
+      {
+        "slug": "schloss-friedrichswerth",
+        "km": 3.1
+      },
+      {
+        "slug": "kaeseburg",
+        "km": 6.3
+      },
+      {
+        "slug": "schieferschloss",
+        "km": 7.5
+      }
+    ],
+    "krayenburg": [
+      {
+        "slug": "burgstelle-schloesschen-tiefenort",
+        "km": 0.8
+      },
+      {
+        "slug": "burgstelle-schloesschen-unterrohn",
+        "km": 4.9
+      },
+      {
+        "slug": "schloss-leimbach",
+        "km": 8.1
+      },
+      {
+        "slug": "burgstelle-schloesschen-bad-salzungen",
+        "km": 8.5
+      }
+    ],
+    "kunitzburg": [
+      {
+        "slug": "stadtschloss-jena",
+        "km": 5.7
+      },
+      {
+        "slug": "schloss-thalstein",
+        "km": 6.9
+      },
+      {
+        "slug": "wasserburg-lehesten",
+        "km": 8.4
+      },
+      {
+        "slug": "hausberg",
+        "km": 8.4
+      }
+    ],
+    "kurmainzische-statthalterei": [
+      {
+        "slug": "zitadelle-cyriaksburg",
+        "km": 2.5
+      },
+      {
+        "slug": "zitadelle-petersberg",
+        "km": 2.7
+      },
+      {
+        "slug": "wallanlage-kirchberg-in-moebisburg",
+        "km": 8.3
+      },
+      {
+        "slug": "schloss-molsdorf",
+        "km": 11.9
+      }
+    ],
+    "leuchtenburg-bad-tabarz": [
+      {
+        "slug": "burg-torstein",
+        "km": 0.4
+      },
+      {
+        "slug": "stolzenburg-tabarz",
+        "km": 1
+      },
+      {
+        "slug": "burg-winterstein",
+        "km": 6.9
+      },
+      {
+        "slug": "sommerstein-waltershausen",
+        "km": 7.4
+      }
+    ],
+    "leuchtenburg-seitenroda": [
+      {
+        "slug": "jagdschloss-froehliche-wiederkunft",
+        "km": 8.4
+      },
+      {
+        "slug": "altes-schloss-hummelshain",
+        "km": 9.7
+      },
+      {
+        "slug": "kemenate-orlamuende",
+        "km": 10.4
+      },
+      {
+        "slug": "neues-jagdschloss-hummelshain",
+        "km": 10.4
+      }
+    ],
+    "lobdeburg": [
+      {
+        "slug": "gut-lobeda",
+        "km": 1.3
+      },
+      {
+        "slug": "schloss-lobeda",
+        "km": 1.5
+      },
+      {
+        "slug": "burgruine-burgau",
+        "km": 3.9
+      },
+      {
+        "slug": "stadtschloss-jena",
+        "km": 6.2
+      }
+    ],
+    "mainzer-schloss": [
+      {
+        "slug": "schloss-rusteberg",
+        "km": 13.6
+      },
+      {
+        "slug": "burgruine-rusteberg",
+        "km": 13.7
+      },
+      {
+        "slug": "burg-scharfenstein",
+        "km": 13.8
+      },
+      {
+        "slug": "schloss-martinfeld",
+        "km": 14.7
+      }
+    ],
+    "malittenburg": [
+      {
+        "slug": "wasserburg-klemme",
+        "km": 3.1
+      },
+      {
+        "slug": "eisenacher-stadtschloss",
+        "km": 3.5
+      },
+      {
+        "slug": "villa-pflugensberg",
+        "km": 3.5
+      },
+      {
+        "slug": "hellgrevenhof",
+        "km": 4
+      }
+    ],
+    "marienthaler-schloesschen": [
+      {
+        "slug": "steinsches-schloss",
+        "km": 3.8
+      },
+      {
+        "slug": "schloss-wilhelmsburg-barchfeld-immelborn",
+        "km": 3.8
+      },
+      {
+        "slug": "burg-liebenstein-wartburgkreis",
+        "km": 4.2
+      },
+      {
+        "slug": "markgrafenstein",
+        "km": 5.5
+      }
+    ],
+    "markgrafenstein": [
+      {
+        "slug": "schloss-altenstein",
+        "km": 0
+      },
+      {
+        "slug": "burg-altenstein-bad-liebenstein",
+        "km": 0
+      },
+      {
+        "slug": "marienthaler-schloesschen",
+        "km": 3.5
+      },
+      {
+        "slug": "burg-liebenstein-wartburgkreis",
+        "km": 6.1
+      }
+    ],
+    "merlinsburg": [
+      {
+        "slug": "st-albanus-kaltensundheim",
+        "km": 3.2
+      },
+      {
+        "slug": "burgruine-fischberg",
+        "km": 6.4
+      },
+      {
+        "slug": "taufstein",
+        "km": 8.4
+      },
+      {
+        "slug": "alte-burg-neidhartshausen",
+        "km": 8.9
+      }
+    ],
+    "moosburg": [
+      {
+        "slug": "hallenburg",
+        "km": 4.7
+      },
+      {
+        "slug": "schloss-wilhelmsburg-schmalkalden",
+        "km": 11.6
+      },
+      {
+        "slug": "wasserburg-schwarza",
+        "km": 12.7
+      },
+      {
+        "slug": "schloss-stolberg-schwarza",
+        "km": 12.7
+      }
+    ],
+    "muehlburg": [
+      {
+        "slug": "burg-gleichen",
+        "km": 2.2
+      },
+      {
+        "slug": "veste-wachsenburg",
+        "km": 6.7
+      },
+      {
+        "slug": "wasserschloss-guenthersleben",
+        "km": 7.3
+      },
+      {
+        "slug": "schlossmuseum-arnstadt",
+        "km": 11.4
+      }
+    ],
+    "museum-neues-schloss-rauenstein": [
+      {
+        "slug": "burg-rauenstein",
+        "km": 0.5
+      },
+      {
+        "slug": "schloss-almerswind",
+        "km": 6.9
+      },
+      {
+        "slug": "burg-schaumberg",
+        "km": 7.9
+      },
+      {
+        "slug": "burg-sonneberg",
+        "km": 15.4
+      }
+    ],
+    "naulitzer-schanze": [
+      {
+        "slug": "schloss-ronneburg",
+        "km": 3
+      },
+      {
+        "slug": "orangerie-gera",
+        "km": 8.1
+      },
+      {
+        "slug": "schloss-tannenfeld",
+        "km": 9.8
+      },
+      {
+        "slug": "burg-posterstein",
+        "km": 10.6
+      }
+    ],
+    "neuer-ringelstein": [
+      {
+        "slug": "schloss-wilhelmsthal",
+        "km": 5.4
+      },
+      {
+        "slug": "wehrkirche-ettenhausen-a-d-suhl",
+        "km": 8
+      },
+      {
+        "slug": "burg-frankenstein-bad-salzungen",
+        "km": 8.9
+      },
+      {
+        "slug": "steinsches-schloss",
+        "km": 9.8
+      }
+    ],
+    "neues-jagdschloss-hummelshain": [
+      {
+        "slug": "altes-schloss-hummelshain",
+        "km": 0.6
+      },
+      {
+        "slug": "jagdschloss-froehliche-wiederkunft",
+        "km": 6.9
+      },
+      {
+        "slug": "kemenate-orlamuende",
+        "km": 9.9
+      },
+      {
+        "slug": "leuchtenburg-seitenroda",
+        "km": 10.4
+      }
+    ],
+    "neues-schloss-bendeleben": [
+      {
+        "slug": "uckermannsches-schloss",
+        "km": 0.4
+      },
+      {
+        "slug": "falkenburg",
+        "km": 5.4
+      },
+      {
+        "slug": "jagdschloss-rathsfeld",
+        "km": 8.2
+      },
+      {
+        "slug": "hausmannsturm",
+        "km": 9
+      }
+    ],
+    "niederburg-kranichfeld": [
+      {
+        "slug": "oberschloss-kranichfeld",
+        "km": 1.7
+      },
+      {
+        "slug": "enzenburg",
+        "km": 3.3
+      },
+      {
+        "slug": "burg-tannroda",
+        "km": 4.5
+      },
+      {
+        "slug": "schloss-tonndorf-tonndorf",
+        "km": 6.9
+      }
+    ],
+    "niedere-allzunah": [
+      {
+        "slug": "burg-schadewald",
+        "km": 0
+      },
+      {
+        "slug": "westliche-allzunah",
+        "km": 0
+      },
+      {
+        "slug": "burg-lehnberg",
+        "km": 0.2
+      },
+      {
+        "slug": "ebersburg",
+        "km": 0.8
+      }
+    ],
+    "numburg": [
+      {
+        "slug": "rothenburg",
+        "km": 7.8
+      },
+      {
+        "slug": "weissenburg-node-503321810",
+        "km": 10.1
+      },
+      {
+        "slug": "falkenburg",
+        "km": 10.6
+      },
+      {
+        "slug": "uckermannsches-schloss",
+        "km": 11.2
+      }
+    ],
+    "obere-sachsenburg": [
+      {
+        "slug": "untere-sachsenburg",
+        "km": 4.9
+      },
+      {
+        "slug": "festung-heldrungen",
+        "km": 8
+      },
+      {
+        "slug": "schloss-kannawurf",
+        "km": 8.6
+      },
+      {
+        "slug": "stadtschloss",
+        "km": 9.7
+      }
+    ],
+    "oberes-schloss-greiz": [
+      {
+        "slug": "unteres-schloss",
+        "km": 1
+      },
+      {
+        "slug": "staatliche-buecher-und-kupferstichsammlung-greiz-stiftung-der-aelteren-linie-des-hauses-reuss-bibliothek",
+        "km": 1.7
+      },
+      {
+        "slug": "burg-doelau",
+        "km": 4.7
+      },
+      {
+        "slug": "alter-schlossberg-teichwolframsdorf",
+        "km": 12.8
+      }
+    ],
+    "oberschloss-kranichfeld": [
+      {
+        "slug": "niederburg-kranichfeld",
+        "km": 1.7
+      },
+      {
+        "slug": "enzenburg",
+        "km": 3.8
+      },
+      {
+        "slug": "burg-tannroda",
+        "km": 5
+      },
+      {
+        "slug": "schloss-tonndorf-tonndorf",
+        "km": 7.4
+      }
+    ],
+    "oberwall-ruedigershagen": [
+      {
+        "slug": "wasserburg-deuna",
+        "km": 3.3
+      },
+      {
+        "slug": "kleine-alteburg",
+        "km": 8.7
+      },
+      {
+        "slug": "alte-burg-niederorschel",
+        "km": 9
+      },
+      {
+        "slug": "wasserburg-keula",
+        "km": 11.8
+      }
+    ],
+    "orangerie-gera": [
+      {
+        "slug": "burg-langenberg",
+        "km": 6.8
+      },
+      {
+        "slug": "naulitzer-schanze",
+        "km": 8.4
+      },
+      {
+        "slug": "fuerstentum-reuss-juengerer-linie",
+        "km": 8.8
+      },
+      {
+        "slug": "schloss-ronneburg",
+        "km": 9.7
+      }
+    ],
+    "orangerie-meuselwitz": [
+      {
+        "slug": "rittergut-treben",
+        "km": 13.6
+      },
+      {
+        "slug": "schloss-altenburg-thueringen",
+        "km": 13.6
+      },
+      {
+        "slug": "schloss-windischleuba",
+        "km": 14.9
+      },
+      {
+        "slug": "schloss-poschwitz",
+        "km": 16.9
+      }
+    ],
+    "ordensburg-liebstedt": [
+      {
+        "slug": "burg-niederrossla",
+        "km": 8.2
+      },
+      {
+        "slug": "burg-denstedt",
+        "km": 8.3
+      },
+      {
+        "slug": "schloss-kromsdorf-kromsdorf",
+        "km": 9.7
+      },
+      {
+        "slug": "alte-burg-ettersburg",
+        "km": 10.7
+      }
+    ],
+    "osterburg-weida": [
+      {
+        "slug": "praemonstratenserstift-mildenfurth",
+        "km": 4.2
+      },
+      {
+        "slug": "burg-veitsberg",
+        "km": 5.1
+      },
+      {
+        "slug": "burg-poellnitz",
+        "km": 10
+      },
+      {
+        "slug": "ehem-turmhuegelburg-der-tempel",
+        "km": 12.3
+      }
+    ],
+    "praemonstratenserstift-mildenfurth": [
+      {
+        "slug": "burg-veitsberg",
+        "km": 1.1
+      },
+      {
+        "slug": "osterburg-weida",
+        "km": 4.4
+      },
+      {
+        "slug": "burg-poellnitz",
+        "km": 11.1
+      },
+      {
+        "slug": "ehem-turmhuegelburg-der-tempel",
+        "km": 13
+      }
+    ],
+    "raspenburg": [
+      {
+        "slug": "schloss-hardisleben",
+        "km": 3.8
+      },
+      {
+        "slug": "schloss-bachra-rastenberg",
+        "km": 7.1
+      },
+      {
+        "slug": "schloss-ostramondra",
+        "km": 9.4
+      },
+      {
+        "slug": "burgruine-teutleben",
+        "km": 10.1
+      }
+    ],
+    "raubschloss-graefenroda": [
+      {
+        "slug": "schloss-elgersburg",
+        "km": 8.3
+      },
+      {
+        "slug": "roederschloesschen",
+        "km": 13.5
+      },
+      {
+        "slug": "burg-liebenstein",
+        "km": 13.5
+      },
+      {
+        "slug": "wasserburg-ilmenau",
+        "km": 14.3
+      }
+    ],
+    "rauchenberg-an-der-hainleite": [
+      {
+        "slug": "burg-straussberg",
+        "km": 2.7
+      },
+      {
+        "slug": "burgruine-zengenberg-an-der-hainleite",
+        "km": 6.2
+      },
+      {
+        "slug": "schloss-hue-de-grais",
+        "km": 7.5
+      },
+      {
+        "slug": "burg-furra",
+        "km": 10.3
+      }
+    ],
+    "reichsburg-kyffhausen": [
+      {
+        "slug": "weissenburg-node-503321810",
+        "km": 2.9
+      },
+      {
+        "slug": "rothenburg",
+        "km": 5.2
+      },
+      {
+        "slug": "jagdschloss-rathsfeld",
+        "km": 5.8
+      },
+      {
+        "slug": "falkenburg",
+        "km": 11.2
+      }
+    ],
+    "reinsburg": [
+      {
+        "slug": "kaefernburg",
+        "km": 9.7
+      },
+      {
+        "slug": "schlossmuseum-arnstadt",
+        "km": 11.9
+      },
+      {
+        "slug": "schloss-neideck",
+        "km": 11.9
+      },
+      {
+        "slug": "wasserburg-ilmenau",
+        "km": 13.3
+      }
+    ],
+    "renaissanceschloss-dornburg": [
+      {
+        "slug": "rokokoschloss-dornburg",
+        "km": 0.1
+      },
+      {
+        "slug": "altes-schloss-dornburg",
+        "km": 0.3
+      },
+      {
+        "slug": "burgruine-tautenburg",
+        "km": 7.6
+      },
+      {
+        "slug": "burg-camburg",
+        "km": 8.8
+      }
+    ],
+    "ritteburg": [
+      {
+        "slug": "schloss-kalbsrieth",
+        "km": 1.2
+      },
+      {
+        "slug": "schloss-nausitz",
+        "km": 4.7
+      },
+      {
+        "slug": "festung-heldrungen",
+        "km": 12.3
+      },
+      {
+        "slug": "schloss-wiehe",
+        "km": 12.7
+      }
+    ],
+    "rittergut-treben": [
+      {
+        "slug": "schloss-windischleuba",
+        "km": 5.6
+      },
+      {
+        "slug": "schloss-poschwitz",
+        "km": 7.4
+      },
+      {
+        "slug": "schloss-altenburg-thueringen",
+        "km": 8.3
+      },
+      {
+        "slug": "orangerie-meuselwitz",
+        "km": 13.6
+      }
+    ],
+    "roederschloesschen": [
+      {
+        "slug": "burg-liebenstein",
+        "km": 0.6
+      },
+      {
+        "slug": "ehrenburg-plaue",
+        "km": 3.5
+      },
+      {
+        "slug": "st-remigius-siegelbach",
+        "km": 8.3
+      },
+      {
+        "slug": "st-crucis-espenfeld",
+        "km": 9.8
+      }
+    ],
+    "rokokoschloss-dornburg": [
+      {
+        "slug": "renaissanceschloss-dornburg",
+        "km": 0.1
+      },
+      {
+        "slug": "altes-schloss-dornburg",
+        "km": 0.2
+      },
+      {
+        "slug": "burgruine-tautenburg",
+        "km": 7.6
+      },
+      {
+        "slug": "burg-camburg",
+        "km": 8.7
+      }
+    ],
+    "rotes-schloss-mihla": [
+      {
+        "slug": "graues-schloss",
+        "km": 0.5
+      },
+      {
+        "slug": "schloss-bischofroda",
+        "km": 4
+      },
+      {
+        "slug": "schloss-berka",
+        "km": 6
+      },
+      {
+        "slug": "alte-burg-berka-vor-dem-hainich",
+        "km": 6.4
+      }
+    ],
+    "rothenburg": [
+      {
+        "slug": "weissenburg-node-503321810",
+        "km": 2.3
+      },
+      {
+        "slug": "reichsburg-kyffhausen",
+        "km": 5.3
+      },
+      {
+        "slug": "jagdschloss-rathsfeld",
+        "km": 5.9
+      },
+      {
+        "slug": "numburg",
+        "km": 7.8
+      }
+    ],
+    "ruine-burg-stein": [
+      {
+        "slug": "burg-ranis",
+        "km": 2.9
+      },
+      {
+        "slug": "schloss-brandenstein",
+        "km": 3.8
+      },
+      {
+        "slug": "schloss-nimritz",
+        "km": 6.8
+      },
+      {
+        "slug": "schloss-oppurg",
+        "km": 7.5
+      }
+    ],
+    "ruine-wildungen": [
+      {
+        "slug": "burg-bodenstein",
+        "km": 9.1
+      },
+      {
+        "slug": "burg-grossbodungen",
+        "km": 11.2
+      },
+      {
+        "slug": "hasenburg",
+        "km": 14.5
+      },
+      {
+        "slug": "harburg-eichsfeld",
+        "km": 15.8
+      }
+    ],
+    "rundschloss-oberpoellnitz-triptis": [
+      {
+        "slug": "burg-triptis",
+        "km": 2.7
+      },
+      {
+        "slug": "burg-braunsdorf",
+        "km": 4.7
+      },
+      {
+        "slug": "burg-poellnitz",
+        "km": 6.4
+      },
+      {
+        "slug": "burg-auma",
+        "km": 9
+      }
+    ],
+    "runneburg": [
+      {
+        "slug": "weissenburg-soemmerda",
+        "km": 5.5
+      },
+      {
+        "slug": "schloss-grueningen-thueringen",
+        "km": 9.2
+      },
+      {
+        "slug": "schloss-kannawurf",
+        "km": 11.7
+      },
+      {
+        "slug": "untere-sachsenburg",
+        "km": 14.8
+      }
+    ],
+    "scharfenburg": [
+      {
+        "slug": "burgstelle-wittgenstein",
+        "km": 2.3
+      },
+      {
+        "slug": "wasserburg-farnroda",
+        "km": 3.9
+      },
+      {
+        "slug": "malittenburg",
+        "km": 9.2
+      },
+      {
+        "slug": "burg-winterstein",
+        "km": 9.7
+      }
+    ],
+    "schauenburg-friedrichroda": [
+      {
+        "slug": "schloss-reinhardsbrunn-friedrichroda",
+        "km": 9.4
+      },
+      {
+        "slug": "burg-hermannstein-waltershausen",
+        "km": 13.2
+      },
+      {
+        "slug": "tannenburg-schoenau-vor-dem-walde",
+        "km": 13.6
+      },
+      {
+        "slug": "stolzenburg-tabarz",
+        "km": 15.5
+      }
+    ],
+    "schieferschloss": [
+      {
+        "slug": "kaeseburg",
+        "km": 1.4
+      },
+      {
+        "slug": "wasserburg-erffa",
+        "km": 4.7
+      },
+      {
+        "slug": "schloss-friedrichswerth",
+        "km": 4.8
+      },
+      {
+        "slug": "koenigshof-haina",
+        "km": 7.5
+      }
+    ],
+    "schloesschen-kitzerstein": [
+      {
+        "slug": "hoher-schwarm",
+        "km": 0.2
+      },
+      {
+        "slug": "schloss-saalfeld",
+        "km": 1.2
+      },
+      {
+        "slug": "wetzelstein",
+        "km": 2.9
+      },
+      {
+        "slug": "schloss-obernitz",
+        "km": 3.6
+      }
+    ],
+    "schloss-almerswind": [
+      {
+        "slug": "burg-schaumberg",
+        "km": 5.3
+      },
+      {
+        "slug": "museum-neues-schloss-rauenstein",
+        "km": 6.9
+      },
+      {
+        "slug": "burg-rauenstein",
+        "km": 7.2
+      },
+      {
+        "slug": "schloss-eisfeld",
+        "km": 12.9
+      }
+    ],
+    "schloss-altenburg-thueringen": [
+      {
+        "slug": "schloss-poschwitz",
+        "km": 3.8
+      },
+      {
+        "slug": "schloss-ehrenberg",
+        "km": 4.7
+      },
+      {
+        "slug": "schloss-windischleuba",
+        "km": 6.3
+      },
+      {
+        "slug": "rittergut-treben",
+        "km": 8.6
+      }
+    ],
+    "schloss-altengottern": [
+      {
+        "slug": "burg-seebach",
+        "km": 7.8
+      },
+      {
+        "slug": "burg-thamsbrueck",
+        "km": 8.7
+      },
+      {
+        "slug": "schloss-goldacker",
+        "km": 10.5
+      },
+      {
+        "slug": "schloss-dryburg",
+        "km": 12.1
+      }
+    ],
+    "schloss-altenstein": [
+      {
+        "slug": "burg-altenstein-bad-liebenstein",
+        "km": 0
+      },
+      {
+        "slug": "markgrafenstein",
+        "km": 0
+      },
+      {
+        "slug": "marienthaler-schloesschen",
+        "km": 3.5
+      },
+      {
+        "slug": "burg-liebenstein-wartburgkreis",
+        "km": 6.1
+      }
+    ],
+    "schloss-apolda": [
+      {
+        "slug": "burg-niederrossla",
+        "km": 3.6
+      },
+      {
+        "slug": "wasserburg-kapellendorf",
+        "km": 7.8
+      },
+      {
+        "slug": "wasserburg-isserstedt",
+        "km": 7.9
+      },
+      {
+        "slug": "wasserburg-lehesten",
+        "km": 10.8
+      }
+    ],
+    "schloss-bachra-rastenberg": [
+      {
+        "slug": "schloss-ostramondra",
+        "km": 3.1
+      },
+      {
+        "slug": "raspenburg",
+        "km": 7.1
+      },
+      {
+        "slug": "schloss-hardisleben",
+        "km": 9.3
+      },
+      {
+        "slug": "schloss-wiehe",
+        "km": 13.4
+      }
+    ],
+    "schloss-bedheim": [
+      {
+        "slug": "burg-reurieth",
+        "km": 10.4
+      },
+      {
+        "slug": "burgruine-straufhain",
+        "km": 11.3
+      },
+      {
+        "slug": "burg-hessberg",
+        "km": 11.3
+      },
+      {
+        "slug": "schloss-weitersroda",
+        "km": 11.9
+      }
+    ],
+    "schloss-behringen": [
+      {
+        "slug": "wasserburg-erffa",
+        "km": 4.9
+      },
+      {
+        "slug": "schloss-friedrichswerth",
+        "km": 4.9
+      },
+      {
+        "slug": "kaeseburg",
+        "km": 7.1
+      },
+      {
+        "slug": "koenigshof-haina",
+        "km": 7.6
+      }
+    ],
+    "schloss-beichlingen": [
+      {
+        "slug": "wendenburg",
+        "km": 2.5
+      },
+      {
+        "slug": "schloss-ostramondra",
+        "km": 11.6
+      },
+      {
+        "slug": "untere-sachsenburg",
+        "km": 13.3
+      },
+      {
+        "slug": "schloss-bachra-rastenberg",
+        "km": 14.1
+      }
+    ],
+    "schloss-bellevue": [
+      {
+        "slug": "schloss-ebersdorf",
+        "km": 1.1
+      },
+      {
+        "slug": "burgruine-lobenstein",
+        "km": 4.1
+      },
+      {
+        "slug": "jagdschloss-waidmannsheil",
+        "km": 7.2
+      },
+      {
+        "slug": "burg-saalburg",
+        "km": 8.7
+      }
+    ],
+    "schloss-belvedere": [
+      {
+        "slug": "weimarer-stadtschloss",
+        "km": 4.6
+      },
+      {
+        "slug": "felsenburg-buchfart",
+        "km": 5
+      },
+      {
+        "slug": "wittumspalais",
+        "km": 5.1
+      },
+      {
+        "slug": "schloss-tiefurt",
+        "km": 8.3
+      }
+    ],
+    "schloss-berka": [
+      {
+        "slug": "schloss-bischofroda",
+        "km": 2.6
+      },
+      {
+        "slug": "schloss-berteroda",
+        "km": 3.8
+      },
+      {
+        "slug": "alte-burg-berka-vor-dem-hainich",
+        "km": 4.9
+      },
+      {
+        "slug": "graues-schloss",
+        "km": 5.9
+      }
+    ],
+    "schloss-berteroda": [
+      {
+        "slug": "schloss-berka",
+        "km": 3.8
+      },
+      {
+        "slug": "schloss-bischofroda",
+        "km": 6.1
+      },
+      {
+        "slug": "rotes-schloss-mihla",
+        "km": 7.8
+      },
+      {
+        "slug": "hellgrevenhof",
+        "km": 8
+      }
+    ],
+    "schloss-bertholdsburg": [
+      {
+        "slug": "burgstelle-engenstein",
+        "km": 9.7
+      },
+      {
+        "slug": "schloss-schwarzbach",
+        "km": 10.7
+      },
+      {
+        "slug": "burg-reurieth",
+        "km": 14.3
+      },
+      {
+        "slug": "hinteres-schloss-henfstaedt",
+        "km": 16
+      }
+    ],
+    "schloss-bischofroda": [
+      {
+        "slug": "schloss-berka",
+        "km": 2.6
+      },
+      {
+        "slug": "alte-burg-berka-vor-dem-hainich",
+        "km": 3
+      },
+      {
+        "slug": "graues-schloss",
+        "km": 3.9
+      },
+      {
+        "slug": "rotes-schloss-mihla",
+        "km": 4
+      }
+    ],
+    "schloss-bischofstein": [
+      {
+        "slug": "burg-stein-thueringen",
+        "km": 2.9
+      },
+      {
+        "slug": "schloss-martinfeld",
+        "km": 11.8
+      },
+      {
+        "slug": "burganlage-volkerode",
+        "km": 12.8
+      },
+      {
+        "slug": "altenburg-nazza",
+        "km": 17.4
+      }
+    ],
+    "schloss-brandenstein": [
+      {
+        "slug": "burg-ranis",
+        "km": 1.4
+      },
+      {
+        "slug": "ruine-burg-stein",
+        "km": 3.9
+      },
+      {
+        "slug": "burg-koenitz",
+        "km": 7.9
+      },
+      {
+        "slug": "schloss-nimritz",
+        "km": 9.8
+      }
+    ],
+    "schloss-buhla": [
+      {
+        "slug": "harburg-eichsfeld",
+        "km": 5.3
+      },
+      {
+        "slug": "burg-grossbodungen",
+        "km": 7
+      },
+      {
+        "slug": "hasenburg",
+        "km": 7.1
+      },
+      {
+        "slug": "schloss-niedergebra",
+        "km": 11.5
+      }
+    ],
+    "schloss-burgk": [
+      {
+        "slug": "schloss-schleiz",
+        "km": 8.8
+      },
+      {
+        "slug": "burg-saalburg",
+        "km": 11.9
+      },
+      {
+        "slug": "burg-walsburg",
+        "km": 13.6
+      },
+      {
+        "slug": "schloss-ebersdorf",
+        "km": 14.3
+      }
+    ],
+    "schloss-buttlar": [
+      {
+        "slug": "schloss-geisa",
+        "km": 5.8
+      },
+      {
+        "slug": "burgstelle-bocksberg",
+        "km": 8.6
+      },
+      {
+        "slug": "schloss-gehaus",
+        "km": 9.7
+      },
+      {
+        "slug": "wallanlage",
+        "km": 10.8
+      }
+    ],
+    "schloss-christiansburg-eisenberg": [
+      {
+        "slug": "schloss-crossen",
+        "km": 7
+      },
+      {
+        "slug": "burg-schkoelen",
+        "km": 11.4
+      },
+      {
+        "slug": "fuerstentum-reuss-juengerer-linie",
+        "km": 13.1
+      },
+      {
+        "slug": "schloss-frauenpriessnitz",
+        "km": 16.6
+      }
+    ],
+    "schloss-crossen": [
+      {
+        "slug": "fuerstentum-reuss-juengerer-linie",
+        "km": 6.5
+      },
+      {
+        "slug": "schloss-christiansburg-eisenberg",
+        "km": 7.2
+      },
+      {
+        "slug": "burg-langenberg",
+        "km": 10.7
+      },
+      {
+        "slug": "orangerie-gera",
+        "km": 15.7
+      }
+    ],
+    "schloss-dermbach": [
+      {
+        "slug": "wallanlage-baier",
+        "km": 3
+      },
+      {
+        "slug": "hessenkuppe",
+        "km": 4.7
+      },
+      {
+        "slug": "taufstein",
+        "km": 5.7
+      },
+      {
+        "slug": "schoeneburg",
+        "km": 5.9
+      }
+    ],
+    "schloss-dippach": [
+      {
+        "slug": "burg-breitenbach-hausbreitenbach",
+        "km": 5.9
+      },
+      {
+        "slug": "schloss-gerstungen",
+        "km": 7.8
+      },
+      {
+        "slug": "schloss-marksuhl",
+        "km": 15
+      },
+      {
+        "slug": "schloss-oberellen",
+        "km": 16.8
+      }
+    ],
+    "schloss-dryburg": [
+      {
+        "slug": "friederikenschloesschen",
+        "km": 1.5
+      },
+      {
+        "slug": "wasserburg-ufhoven",
+        "km": 2.2
+      },
+      {
+        "slug": "burg-thamsbrueck",
+        "km": 4.1
+      },
+      {
+        "slug": "schloss-tonna",
+        "km": 7.1
+      }
+    ],
+    "schloss-ebersdorf": [
+      {
+        "slug": "schloss-bellevue",
+        "km": 1.1
+      },
+      {
+        "slug": "burgruine-lobenstein",
+        "km": 5.2
+      },
+      {
+        "slug": "burg-saalburg",
+        "km": 7.6
+      },
+      {
+        "slug": "jagdschloss-waidmannsheil",
+        "km": 8.3
+      }
+    ],
+    "schloss-ehrenberg": [
+      {
+        "slug": "schloss-altenburg-thueringen",
+        "km": 5.3
+      },
+      {
+        "slug": "schloss-poschwitz",
+        "km": 8.6
+      },
+      {
+        "slug": "halbes-schloss",
+        "km": 11.1
+      },
+      {
+        "slug": "schloss-windischleuba",
+        "km": 12.3
+      }
+    ],
+    "schloss-ehrenstein": [
+      {
+        "slug": "burgstelle-schloesschen-ohrdruf",
+        "km": 6.6
+      },
+      {
+        "slug": "burg-schwarzwald",
+        "km": 8
+      },
+      {
+        "slug": "hueneburg-wechmar",
+        "km": 9.5
+      },
+      {
+        "slug": "tannenburg-schoenau-vor-dem-walde",
+        "km": 11.4
+      }
+    ],
+    "schloss-eichicht": [
+      {
+        "slug": "schloss-kaulsdorf-saale",
+        "km": 2.2
+      },
+      {
+        "slug": "burg-koenitz",
+        "km": 8.2
+      },
+      {
+        "slug": "schloss-obernitz",
+        "km": 8.4
+      },
+      {
+        "slug": "schloss-friedensburg",
+        "km": 9.4
+      }
+    ],
+    "schloss-eisfeld": [
+      {
+        "slug": "burg-am-berg",
+        "km": 9.4
+      },
+      {
+        "slug": "schloss-schwarzbach",
+        "km": 10
+      },
+      {
+        "slug": "burg-schaumberg",
+        "km": 11.1
+      },
+      {
+        "slug": "burg-hessberg",
+        "km": 11.7
+      }
+    ],
+    "schloss-elgersburg": [
+      {
+        "slug": "wasserburg-ilmenau",
+        "km": 5.6
+      },
+      {
+        "slug": "raubschloss-graefenroda",
+        "km": 8.3
+      },
+      {
+        "slug": "ehrenburg-plaue",
+        "km": 10.5
+      },
+      {
+        "slug": "roederschloesschen",
+        "km": 13.2
+      }
+    ],
+    "schloss-elisabethenburg": [
+      {
+        "slug": "burg-meiningen",
+        "km": 0.1
+      },
+      {
+        "slug": "burg-landeswehre",
+        "km": 4.5
+      },
+      {
+        "slug": "schloss-landsberg-meiningen",
+        "km": 4.6
+      },
+      {
+        "slug": "schloss-untermassfeld",
+        "km": 4.7
+      }
+    ],
+    "schloss-ellingshausen": [
+      {
+        "slug": "kirche-einhausen",
+        "km": 3.3
+      },
+      {
+        "slug": "schloss-untermassfeld",
+        "km": 5.7
+      },
+      {
+        "slug": "schloss-stolberg-schwarza",
+        "km": 10.2
+      },
+      {
+        "slug": "johanniterburg-kuehndorf",
+        "km": 10.4
+      }
+    ],
+    "schloss-fasanerie": [
+      {
+        "slug": "burgruine-henneberg",
+        "km": 5.8
+      },
+      {
+        "slug": "schloss-untermassfeld",
+        "km": 9.9
+      },
+      {
+        "slug": "wasserschloss-schwickershausen",
+        "km": 10.5
+      },
+      {
+        "slug": "hutsburg",
+        "km": 11
+      }
+    ],
+    "schloss-feldeck": [
+      {
+        "slug": "burg-lengsfeld",
+        "km": 5.9
+      },
+      {
+        "slug": "burg-wendelstein",
+        "km": 7.4
+      },
+      {
+        "slug": "schloss-gehaus",
+        "km": 11.3
+      },
+      {
+        "slug": "burgstelle-schloesschen-unterrohn",
+        "km": 11.3
+      }
+    ],
+    "schloss-frauenpriessnitz": [
+      {
+        "slug": "burg-camburg",
+        "km": 4.9
+      },
+      {
+        "slug": "schloss-tuempling",
+        "km": 6.8
+      },
+      {
+        "slug": "burgruine-tautenburg",
+        "km": 8.5
+      },
+      {
+        "slug": "burg-schkoelen",
+        "km": 10.5
+      }
+    ],
+    "schloss-friedensburg": [
+      {
+        "slug": "schloss-eichicht",
+        "km": 9.4
+      },
+      {
+        "slug": "schloss-kaulsdorf-saale",
+        "km": 9.6
+      },
+      {
+        "slug": "burgstelle-herrenhof",
+        "km": 10.9
+      },
+      {
+        "slug": "burg-koenitz",
+        "km": 15.6
+      }
+    ],
+    "schloss-friedenstein": [
+      {
+        "slug": "burg-grimmenstein",
+        "km": 0
+      },
+      {
+        "slug": "schloss-friedrichsthal",
+        "km": 1
+      },
+      {
+        "slug": "winterpalais-gotha",
+        "km": 1.2
+      },
+      {
+        "slug": "wasserschloss-guenthersleben",
+        "km": 7.8
+      }
+    ],
+    "schloss-friedrichsthal": [
+      {
+        "slug": "winterpalais-gotha",
+        "km": 0.4
+      },
+      {
+        "slug": "schloss-friedenstein",
+        "km": 1
+      },
+      {
+        "slug": "burg-grimmenstein",
+        "km": 1
+      },
+      {
+        "slug": "wasserschloss-guenthersleben",
+        "km": 7.4
+      }
+    ],
+    "schloss-friedrichswerth": [
+      {
+        "slug": "wasserburg-erffa",
+        "km": 0
+      },
+      {
+        "slug": "koenigshof-haina",
+        "km": 3.1
+      },
+      {
+        "slug": "kaeseburg",
+        "km": 3.6
+      },
+      {
+        "slug": "schieferschloss",
+        "km": 4.8
+      }
+    ],
+    "schloss-gebesee": [
+      {
+        "slug": "schloss-kleinballhausen",
+        "km": 8.7
+      },
+      {
+        "slug": "burg-tennstedt",
+        "km": 11.5
+      },
+      {
+        "slug": "fronveste-bad-tennstedt",
+        "km": 12.3
+      },
+      {
+        "slug": "runneburg",
+        "km": 15.5
+      }
+    ],
+    "schloss-gehaus": [
+      {
+        "slug": "schoeneburg",
+        "km": 3.1
+      },
+      {
+        "slug": "burg-lengsfeld",
+        "km": 5.9
+      },
+      {
+        "slug": "hessenkuppe",
+        "km": 6.2
+      },
+      {
+        "slug": "schloss-dermbach",
+        "km": 7.9
+      }
+    ],
+    "schloss-geisa": [
+      {
+        "slug": "burgstelle-bocksberg",
+        "km": 2.2
+      },
+      {
+        "slug": "schloss-buttlar",
+        "km": 5.8
+      },
+      {
+        "slug": "wallanlage",
+        "km": 6.1
+      },
+      {
+        "slug": "burg-rockenstuhl",
+        "km": 6.8
+      }
+    ],
+    "schloss-gerstungen": [
+      {
+        "slug": "burg-breitenbach-hausbreitenbach",
+        "km": 4.2
+      },
+      {
+        "slug": "schloss-dippach",
+        "km": 7.8
+      },
+      {
+        "slug": "schloss-oberellen",
+        "km": 9.2
+      },
+      {
+        "slug": "schwarzes-schloss-way-792805253",
+        "km": 9.4
+      }
+    ],
+    "schloss-gluecksburg": [
+      {
+        "slug": "schloss-bedheim",
+        "km": 11.9
+      },
+      {
+        "slug": "schloss-rentwertshausen",
+        "km": 12.3
+      },
+      {
+        "slug": "burg-reurieth",
+        "km": 13.8
+      },
+      {
+        "slug": "burg-bibra",
+        "km": 14.2
+      }
+    ],
+    "schloss-goldacker": [
+      {
+        "slug": "burg-oppershausen",
+        "km": 7.5
+      },
+      {
+        "slug": "burg-seebach",
+        "km": 7.9
+      },
+      {
+        "slug": "thiemsburg",
+        "km": 8.8
+      },
+      {
+        "slug": "wasserburg-ufhoven",
+        "km": 10
+      }
+    ],
+    "schloss-grueningen-thueringen": [
+      {
+        "slug": "runneburg",
+        "km": 9.2
+      },
+      {
+        "slug": "weissenburg-soemmerda",
+        "km": 14.5
+      },
+      {
+        "slug": "schloss-kannawurf",
+        "km": 16.2
+      },
+      {
+        "slug": "schloss-gebesee",
+        "km": 18.3
+      }
+    ],
+    "schloss-hardisleben": [
+      {
+        "slug": "raspenburg",
+        "km": 3.8
+      },
+      {
+        "slug": "burgruine-teutleben",
+        "km": 6.8
+      },
+      {
+        "slug": "schloss-bachra-rastenberg",
+        "km": 9.3
+      },
+      {
+        "slug": "schloss-ostramondra",
+        "km": 11.6
+      }
+    ],
+    "schloss-harra": [
+      {
+        "slug": "burg-blankenberg",
+        "km": 5
+      },
+      {
+        "slug": "burgruine-lobenstein",
+        "km": 6.2
+      },
+      {
+        "slug": "schloss-bellevue",
+        "km": 9.6
+      },
+      {
+        "slug": "burg-sparnberg",
+        "km": 10.3
+      }
+    ],
+    "schloss-hellingen-heldburg": [
+      {
+        "slug": "veste-heldburg",
+        "km": 7.7
+      },
+      {
+        "slug": "burgruine-straufhain",
+        "km": 14
+      },
+      {
+        "slug": "schloss-bedheim",
+        "km": 21.9
+      },
+      {
+        "slug": "schloss-gluecksburg",
+        "km": 26
+      }
+    ],
+    "schloss-heringen": [
+      {
+        "slug": "humboldtsches-schloss-auleben",
+        "km": 5.2
+      },
+      {
+        "slug": "karlsburg",
+        "km": 5.7
+      },
+      {
+        "slug": "schloss-hue-de-grais",
+        "km": 15.3
+      },
+      {
+        "slug": "burg-furra",
+        "km": 15.9
+      }
+    ],
+    "schloss-herrenbreitungen": [
+      {
+        "slug": "burgruine-todenwarth",
+        "km": 4.9
+      },
+      {
+        "slug": "steinsches-schloss",
+        "km": 6
+      },
+      {
+        "slug": "schloss-wilhelmsburg-barchfeld-immelborn",
+        "km": 6
+      },
+      {
+        "slug": "marienthaler-schloesschen",
+        "km": 8.5
+      }
+    ],
+    "schloss-hirschberg-saale": [
+      {
+        "slug": "burg-sparnberg",
+        "km": 7.5
+      },
+      {
+        "slug": "jagdschloss-waidmannsheil",
+        "km": 13.7
+      },
+      {
+        "slug": "burg-blankenberg",
+        "km": 14.6
+      },
+      {
+        "slug": "schloss-harra",
+        "km": 18.7
+      }
+    ],
+    "schloss-hue-de-grais": [
+      {
+        "slug": "burgruine-zengenberg-an-der-hainleite",
+        "km": 2.8
+      },
+      {
+        "slug": "burg-straussberg",
+        "km": 5.2
+      },
+      {
+        "slug": "burg-furra",
+        "km": 5.7
+      },
+      {
+        "slug": "rauchenberg-an-der-hainleite",
+        "km": 7.5
+      }
+    ],
+    "schloss-ichstedt": [
+      {
+        "slug": "wehrkirche-ichstedt",
+        "km": 0.6
+      },
+      {
+        "slug": "stadtschloss",
+        "km": 11.2
+      },
+      {
+        "slug": "hausmannsturm",
+        "km": 11.8
+      },
+      {
+        "slug": "untere-sachsenburg",
+        "km": 12
+      }
+    ],
+    "schloss-kalbsrieth": [
+      {
+        "slug": "ritteburg",
+        "km": 1.2
+      },
+      {
+        "slug": "schloss-nausitz",
+        "km": 5.9
+      },
+      {
+        "slug": "schloss-ichstedt",
+        "km": 13
+      },
+      {
+        "slug": "schloss-wiehe",
+        "km": 13.1
+      }
+    ],
+    "schloss-kannawurf": [
+      {
+        "slug": "untere-sachsenburg",
+        "km": 3.7
+      },
+      {
+        "slug": "festung-heldrungen",
+        "km": 8.5
+      },
+      {
+        "slug": "obere-sachsenburg",
+        "km": 8.6
+      },
+      {
+        "slug": "runneburg",
+        "km": 11.7
+      }
+    ],
+    "schloss-kaulsdorf-saale": [
+      {
+        "slug": "schloss-eichicht",
+        "km": 2.3
+      },
+      {
+        "slug": "burg-koenitz",
+        "km": 6.2
+      },
+      {
+        "slug": "schloss-obernitz",
+        "km": 6.3
+      },
+      {
+        "slug": "wetzelstein",
+        "km": 9.1
+      }
+    ],
+    "schloss-kleinballhausen": [
+      {
+        "slug": "burg-tennstedt",
+        "km": 3.6
+      },
+      {
+        "slug": "fronveste-bad-tennstedt",
+        "km": 4.4
+      },
+      {
+        "slug": "schlossruine-herbsleben",
+        "km": 7.9
+      },
+      {
+        "slug": "schloss-gebesee",
+        "km": 8.7
+      }
+    ],
+    "schloss-kochberg": [
+      {
+        "slug": "burgruine-schauenforst",
+        "km": 7.4
+      },
+      {
+        "slug": "schloss-ludwigsburg-rudolstadt",
+        "km": 11.7
+      },
+      {
+        "slug": "heidecksburg",
+        "km": 14.6
+      },
+      {
+        "slug": "burg-weissenburg",
+        "km": 14.7
+      }
+    ],
+    "schloss-kospoda": [
+      {
+        "slug": "burg-arnshaugk",
+        "km": 2.2
+      },
+      {
+        "slug": "schloss-oppurg",
+        "km": 8.6
+      },
+      {
+        "slug": "schloss-nimritz",
+        "km": 10.1
+      },
+      {
+        "slug": "jagdschloss-froehliche-wiederkunft",
+        "km": 10.8
+      }
+    ],
+    "schloss-kromsdorf-kromsdorf": [
+      {
+        "slug": "burg-denstedt",
+        "km": 1.4
+      },
+      {
+        "slug": "schloss-tiefurt",
+        "km": 3.2
+      },
+      {
+        "slug": "weimarer-stadtschloss",
+        "km": 5
+      },
+      {
+        "slug": "wittumspalais",
+        "km": 5.4
+      }
+    ],
+    "schloss-landsberg-meiningen": [
+      {
+        "slug": "burg-landeswehre",
+        "km": 0.1
+      },
+      {
+        "slug": "habichtsburg",
+        "km": 2
+      },
+      {
+        "slug": "kirchenburg-walldorf",
+        "km": 3.1
+      },
+      {
+        "slug": "burg-meiningen",
+        "km": 4.3
+      }
+    ],
+    "schloss-leimbach": [
+      {
+        "slug": "schnepfenburg-bad-salzungen",
+        "km": 2.6
+      },
+      {
+        "slug": "burgstelle-schloesschen-bad-salzungen",
+        "km": 3.9
+      },
+      {
+        "slug": "schloss-wildprechtroda",
+        "km": 5.1
+      },
+      {
+        "slug": "burgstelle-schloesschen-unterrohn",
+        "km": 5.5
+      }
+    ],
+    "schloss-lobeda": [
+      {
+        "slug": "gut-lobeda",
+        "km": 0.3
+      },
+      {
+        "slug": "lobdeburg",
+        "km": 1.5
+      },
+      {
+        "slug": "burgruine-burgau",
+        "km": 2.9
+      },
+      {
+        "slug": "stadtschloss-jena",
+        "km": 5.2
+      }
+    ],
+    "schloss-ludwigsburg-rudolstadt": [
+      {
+        "slug": "heidecksburg",
+        "km": 2.9
+      },
+      {
+        "slug": "burg-weissenburg",
+        "km": 9.8
+      },
+      {
+        "slug": "schloss-saalfeld",
+        "km": 11.7
+      },
+      {
+        "slug": "schloss-kochberg",
+        "km": 11.7
+      }
+    ],
+    "schloss-marisfeld": [
+      {
+        "slug": "wasserschloss-oberstadt",
+        "km": 2.5
+      },
+      {
+        "slug": "dorfkirche-vachdorf",
+        "km": 5.6
+      },
+      {
+        "slug": "hinteres-schloss-henfstaedt",
+        "km": 7.1
+      },
+      {
+        "slug": "burgruine-osterburg",
+        "km": 8.2
+      }
+    ],
+    "schloss-marksuhl": [
+      {
+        "slug": "wehrkirche-ettenhausen-a-d-suhl",
+        "km": 5.6
+      },
+      {
+        "slug": "schloss-oberellen",
+        "km": 8.3
+      },
+      {
+        "slug": "burg-breitenbach-hausbreitenbach",
+        "km": 9.1
+      },
+      {
+        "slug": "schloss-wilhelmsthal",
+        "km": 10.9
+      }
+    ],
+    "schloss-martinfeld": [
+      {
+        "slug": "burg-gleichenstein",
+        "km": 10.1
+      },
+      {
+        "slug": "schloss-bischofstein",
+        "km": 11.8
+      },
+      {
+        "slug": "burg-stein-thueringen",
+        "km": 11.9
+      },
+      {
+        "slug": "burg-scharfenstein",
+        "km": 13.5
+      }
+    ],
+    "schloss-molsdorf": [
+      {
+        "slug": "wallanlage-kirchberg-in-moebisburg",
+        "km": 6.5
+      },
+      {
+        "slug": "schlossmuseum-arnstadt",
+        "km": 8.6
+      },
+      {
+        "slug": "schloss-neideck",
+        "km": 8.8
+      },
+      {
+        "slug": "wasserburg-rockhausen",
+        "km": 10.9
+      }
+    ],
+    "schloss-nausitz": [
+      {
+        "slug": "ritteburg",
+        "km": 4.7
+      },
+      {
+        "slug": "schloss-kalbsrieth",
+        "km": 5.9
+      },
+      {
+        "slug": "schloss-wiehe",
+        "km": 8.5
+      },
+      {
+        "slug": "burg-rabenswalde",
+        "km": 9.7
+      }
+    ],
+    "schloss-neideck": [
+      {
+        "slug": "schlossmuseum-arnstadt",
+        "km": 0.3
+      },
+      {
+        "slug": "kaefernburg",
+        "km": 4
+      },
+      {
+        "slug": "st-bartholomaei-dornheim",
+        "km": 4
+      },
+      {
+        "slug": "st-remigius-siegelbach",
+        "km": 4.9
+      }
+    ],
+    "schloss-neuenheiligen": [
+      {
+        "slug": "burg-thamsbrueck",
+        "km": 8.3
+      },
+      {
+        "slug": "schloss-schlotheim",
+        "km": 10
+      },
+      {
+        "slug": "schloss-dryburg",
+        "km": 12.4
+      },
+      {
+        "slug": "friederikenschloesschen",
+        "km": 13.8
+      }
+    ],
+    "schloss-neuenhof-eisenach": [
+      {
+        "slug": "schwarzes-schloss-way-792805253",
+        "km": 4.4
+      },
+      {
+        "slug": "brandenburg-lauchroeden",
+        "km": 4.6
+      },
+      {
+        "slug": "steinstock",
+        "km": 5.4
+      },
+      {
+        "slug": "hellgrevenhof",
+        "km": 9.9
+      }
+    ],
+    "schloss-neuscharfenberg": [
+      {
+        "slug": "wasserburg-klemme",
+        "km": 10.7
+      },
+      {
+        "slug": "eisenacher-stadtschloss",
+        "km": 11
+      },
+      {
+        "slug": "villa-pflugensberg",
+        "km": 11.2
+      },
+      {
+        "slug": "schloss-behringen",
+        "km": 11.5
+      }
+    ],
+    "schloss-niedergebra": [
+      {
+        "slug": "burg-lohra",
+        "km": 5.7
+      },
+      {
+        "slug": "schloss-buhla",
+        "km": 11.6
+      },
+      {
+        "slug": "burg-grossbodungen",
+        "km": 12.9
+      },
+      {
+        "slug": "schloss-hue-de-grais",
+        "km": 13.2
+      }
+    ],
+    "schloss-nimritz": [
+      {
+        "slug": "schloss-oppurg",
+        "km": 2.6
+      },
+      {
+        "slug": "ruine-burg-stein",
+        "km": 6.9
+      },
+      {
+        "slug": "burg-ranis",
+        "km": 8.9
+      },
+      {
+        "slug": "schloss-brandenstein",
+        "km": 9.8
+      }
+    ],
+    "schloss-oberellen": [
+      {
+        "slug": "schwarzes-schloss-way-792805253",
+        "km": 6.4
+      },
+      {
+        "slug": "burg-breitenbach-hausbreitenbach",
+        "km": 7.4
+      },
+      {
+        "slug": "brandenburg-lauchroeden",
+        "km": 8
+      },
+      {
+        "slug": "schloss-marksuhl",
+        "km": 8.3
+      }
+    ],
+    "schloss-obernitz": [
+      {
+        "slug": "wetzelstein",
+        "km": 3.1
+      },
+      {
+        "slug": "schloesschen-kitzerstein",
+        "km": 4.2
+      },
+      {
+        "slug": "hoher-schwarm",
+        "km": 4.3
+      },
+      {
+        "slug": "schloss-saalfeld",
+        "km": 4.4
+      }
+    ],
+    "schloss-oppurg": [
+      {
+        "slug": "schloss-nimritz",
+        "km": 3
+      },
+      {
+        "slug": "ruine-burg-stein",
+        "km": 8
+      },
+      {
+        "slug": "schloss-kospoda",
+        "km": 8.6
+      },
+      {
+        "slug": "burg-arnshaugk",
+        "km": 9.3
+      }
+    ],
+    "schloss-ostramondra": [
+      {
+        "slug": "schloss-bachra-rastenberg",
+        "km": 3.1
+      },
+      {
+        "slug": "raspenburg",
+        "km": 9.4
+      },
+      {
+        "slug": "schloss-beichlingen",
+        "km": 11.6
+      },
+      {
+        "slug": "schloss-hardisleben",
+        "km": 11.6
+      }
+    ],
+    "schloss-ponitz": [
+      {
+        "slug": "schloss-ehrenberg",
+        "km": 15.5
+      },
+      {
+        "slug": "schloss-tannenfeld",
+        "km": 18.7
+      },
+      {
+        "slug": "schloss-altenburg-thueringen",
+        "km": 18.9
+      },
+      {
+        "slug": "schloss-ronneburg",
+        "km": 20.6
+      }
+    ],
+    "schloss-poschwitz": [
+      {
+        "slug": "schloss-windischleuba",
+        "km": 2.8
+      },
+      {
+        "slug": "schloss-altenburg-thueringen",
+        "km": 3.4
+      },
+      {
+        "slug": "rittergut-treben",
+        "km": 7.4
+      },
+      {
+        "slug": "schloss-ehrenberg",
+        "km": 8.6
+      }
+    ],
+    "schloss-reinhardsbrunn-friedrichroda": [
+      {
+        "slug": "burg-hermannstein-waltershausen",
+        "km": 4
+      },
+      {
+        "slug": "schloss-tenneberg",
+        "km": 5.7
+      },
+      {
+        "slug": "tannenburg-schoenau-vor-dem-walde",
+        "km": 6.3
+      },
+      {
+        "slug": "stolzenburg-tabarz",
+        "km": 7.1
+      }
+    ],
+    "schloss-rentwertshausen": [
+      {
+        "slug": "burg-bibra",
+        "km": 2
+      },
+      {
+        "slug": "wasserschloss-schwickershausen",
+        "km": 5.5
+      },
+      {
+        "slug": "schloss-untermassfeld",
+        "km": 11.2
+      },
+      {
+        "slug": "burgruine-henneberg",
+        "km": 11.8
+      }
+    ],
+    "schloss-ronneburg": [
+      {
+        "slug": "naulitzer-schanze",
+        "km": 3
+      },
+      {
+        "slug": "schloss-tannenfeld",
+        "km": 6.6
+      },
+      {
+        "slug": "burg-posterstein",
+        "km": 7.4
+      },
+      {
+        "slug": "orangerie-gera",
+        "km": 9.9
+      }
+    ],
+    "schloss-rusteberg": [
+      {
+        "slug": "burgruine-rusteberg",
+        "km": 0.4
+      },
+      {
+        "slug": "burg-hanstein",
+        "km": 10.9
+      },
+      {
+        "slug": "mainzer-schloss",
+        "km": 13.1
+      },
+      {
+        "slug": "burgruine-altenstein-eichsfeld",
+        "km": 24
+      }
+    ],
+    "schloss-saalfeld": [
+      {
+        "slug": "schloesschen-kitzerstein",
+        "km": 1.2
+      },
+      {
+        "slug": "hoher-schwarm",
+        "km": 1.3
+      },
+      {
+        "slug": "wetzelstein",
+        "km": 3.6
+      },
+      {
+        "slug": "schloss-obernitz",
+        "km": 4.3
+      }
+    ],
+    "schloss-schleiz": [
+      {
+        "slug": "schloss-burgk",
+        "km": 8.8
+      },
+      {
+        "slug": "burg-saalburg",
+        "km": 13
+      },
+      {
+        "slug": "burg-walsburg",
+        "km": 14.2
+      },
+      {
+        "slug": "burg-auma",
+        "km": 17.2
+      }
+    ],
+    "schloss-schlotheim": [
+      {
+        "slug": "schloss-neuenheiligen",
+        "km": 10.6
+      },
+      {
+        "slug": "burg-thamsbrueck",
+        "km": 15.8
+      },
+      {
+        "slug": "burg-goermar",
+        "km": 15.9
+      },
+      {
+        "slug": "wasserburg-keula",
+        "km": 16.7
+      }
+    ],
+    "schloss-schwarzbach": [
+      {
+        "slug": "burgstelle-engenstein",
+        "km": 5.3
+      },
+      {
+        "slug": "schloss-bertholdsburg",
+        "km": 9.5
+      },
+      {
+        "slug": "schloss-eisfeld",
+        "km": 10
+      },
+      {
+        "slug": "schloss-weitersroda",
+        "km": 12.1
+      }
+    ],
+    "schloss-schwarzburg": [
+      {
+        "slug": "jagdschloss-paulinzella",
+        "km": 14.9
+      },
+      {
+        "slug": "burg-greifenstein",
+        "km": 15
+      },
+      {
+        "slug": "schlossruine-gehren",
+        "km": 18.7
+      },
+      {
+        "slug": "schloss-saalfeld",
+        "km": 19.5
+      }
+    ],
+    "schloss-schwerstedt": [
+      {
+        "slug": "das-wahl-am-ettersberg",
+        "km": 3.6
+      },
+      {
+        "slug": "alte-burg-ettersburg",
+        "km": 5.4
+      },
+      {
+        "slug": "schloss-und-park-ettersburg",
+        "km": 5.5
+      },
+      {
+        "slug": "wasserburg-ollendorf",
+        "km": 8.7
+      }
+    ],
+    "schloss-sondershausen": [
+      {
+        "slug": "burg-furra",
+        "km": 6.6
+      },
+      {
+        "slug": "numburg",
+        "km": 11.5
+      },
+      {
+        "slug": "schloss-hue-de-grais",
+        "km": 11.8
+      },
+      {
+        "slug": "burgruine-zengenberg-an-der-hainleite",
+        "km": 13.2
+      }
+    ],
+    "schloss-stolberg-schwarza": [
+      {
+        "slug": "wasserburg-schwarza",
+        "km": 0
+      },
+      {
+        "slug": "johanniterburg-kuehndorf",
+        "km": 5.4
+      },
+      {
+        "slug": "schloss-ellingshausen",
+        "km": 10.2
+      },
+      {
+        "slug": "hallenburg",
+        "km": 12
+      }
+    ],
+    "schloss-tannenfeld": [
+      {
+        "slug": "burg-posterstein",
+        "km": 4.2
+      },
+      {
+        "slug": "schloss-ronneburg",
+        "km": 6.4
+      },
+      {
+        "slug": "naulitzer-schanze",
+        "km": 9.5
+      },
+      {
+        "slug": "orangerie-gera",
+        "km": 15.3
+      }
+    ],
+    "schloss-tenneberg": [
+      {
+        "slug": "burg-hermannstein-waltershausen",
+        "km": 4.7
+      },
+      {
+        "slug": "schloss-reinhardsbrunn-friedrichroda",
+        "km": 5.7
+      },
+      {
+        "slug": "stolzenburg-tabarz",
+        "km": 8.7
+      },
+      {
+        "slug": "leuchtenburg-bad-tabarz",
+        "km": 9.7
+      }
+    ],
+    "schloss-thalstein": [
+      {
+        "slug": "stadtschloss-jena",
+        "km": 3.4
+      },
+      {
+        "slug": "hausberg",
+        "km": 4.8
+      },
+      {
+        "slug": "kunitzburg",
+        "km": 6.9
+      },
+      {
+        "slug": "gut-lobeda",
+        "km": 7.7
+      }
+    ],
+    "schloss-tiefurt": [
+      {
+        "slug": "schloss-kromsdorf-kromsdorf",
+        "km": 3.2
+      },
+      {
+        "slug": "wittumspalais",
+        "km": 4.1
+      },
+      {
+        "slug": "weimarer-stadtschloss",
+        "km": 4.2
+      },
+      {
+        "slug": "burg-denstedt",
+        "km": 4.4
+      }
+    ],
+    "schloss-tonna": [
+      {
+        "slug": "friederikenschloesschen",
+        "km": 6
+      },
+      {
+        "slug": "burg-grossvargula",
+        "km": 6.4
+      },
+      {
+        "slug": "schloss-dryburg",
+        "km": 7.4
+      },
+      {
+        "slug": "wasserburg-ufhoven",
+        "km": 9
+      }
+    ],
+    "schloss-tonndorf-tonndorf": [
+      {
+        "slug": "enzenburg",
+        "km": 3.6
+      },
+      {
+        "slug": "burg-tannroda",
+        "km": 6.7
+      },
+      {
+        "slug": "niederburg-kranichfeld",
+        "km": 6.9
+      },
+      {
+        "slug": "oberschloss-kranichfeld",
+        "km": 7.3
+      }
+    ],
+    "schloss-tuempling": [
+      {
+        "slug": "burg-camburg",
+        "km": 2.1
+      },
+      {
+        "slug": "schloss-frauenpriessnitz",
+        "km": 6.8
+      },
+      {
+        "slug": "rokokoschloss-dornburg",
+        "km": 10.6
+      },
+      {
+        "slug": "renaissanceschloss-dornburg",
+        "km": 10.7
+      }
+    ],
+    "schloss-und-park-ettersburg": [
+      {
+        "slug": "alte-burg-ettersburg",
+        "km": 0.8
+      },
+      {
+        "slug": "schloss-schwerstedt",
+        "km": 5.4
+      },
+      {
+        "slug": "das-wahl-am-ettersberg",
+        "km": 6.3
+      },
+      {
+        "slug": "wasserburg-ollendorf",
+        "km": 8.1
+      }
+    ],
+    "schloss-untermassfeld": [
+      {
+        "slug": "kirche-einhausen",
+        "km": 4.2
+      },
+      {
+        "slug": "schloss-ellingshausen",
+        "km": 5.7
+      },
+      {
+        "slug": "burg-meiningen",
+        "km": 7.7
+      },
+      {
+        "slug": "schloss-elisabethenburg",
+        "km": 7.7
+      }
+    ],
+    "schloss-vippach": [
+      {
+        "slug": "wasserburg-markvippach",
+        "km": 4.7
+      },
+      {
+        "slug": "burgstelle-tafelberg",
+        "km": 8.2
+      },
+      {
+        "slug": "das-wahl-am-ettersberg",
+        "km": 10.4
+      },
+      {
+        "slug": "weissenburg-soemmerda",
+        "km": 10.6
+      }
+    ],
+    "schloss-weitersroda": [
+      {
+        "slug": "burg-hessberg",
+        "km": 2.1
+      },
+      {
+        "slug": "burg-reurieth",
+        "km": 11
+      },
+      {
+        "slug": "schloss-bedheim",
+        "km": 11.5
+      },
+      {
+        "slug": "schloss-schwarzbach",
+        "km": 12.1
+      }
+    ],
+    "schloss-wespenstein": [
+      {
+        "slug": "burgstelle-herrenhof",
+        "km": 14.3
+      },
+      {
+        "slug": "schloss-saalfeld",
+        "km": 19.8
+      },
+      {
+        "slug": "schloesschen-kitzerstein",
+        "km": 20.4
+      },
+      {
+        "slug": "hoher-schwarm",
+        "km": 20.6
+      }
+    ],
+    "schloss-wiehe": [
+      {
+        "slug": "burg-rabenswalde",
+        "km": 3.7
+      },
+      {
+        "slug": "schloss-nausitz",
+        "km": 8.8
+      },
+      {
+        "slug": "ritteburg",
+        "km": 13.1
+      },
+      {
+        "slug": "schloss-kalbsrieth",
+        "km": 13.5
+      }
+    ],
+    "schloss-wildprechtroda": [
+      {
+        "slug": "schnepfenburg-bad-salzungen",
+        "km": 3
+      },
+      {
+        "slug": "burg-frankenstein-bad-salzungen",
+        "km": 3.4
+      },
+      {
+        "slug": "burgstelle-schloesschen-bad-salzungen",
+        "km": 4.5
+      },
+      {
+        "slug": "schloss-leimbach",
+        "km": 5.1
+      }
+    ],
+    "schloss-wilhelmsburg-barchfeld-immelborn": [
+      {
+        "slug": "steinsches-schloss",
+        "km": 0.1
+      },
+      {
+        "slug": "marienthaler-schloesschen",
+        "km": 3.9
+      },
+      {
+        "slug": "schloss-wildprechtroda",
+        "km": 5.3
+      },
+      {
+        "slug": "burg-frankenstein-bad-salzungen",
+        "km": 6
+      }
+    ],
+    "schloss-wilhelmsburg-schmalkalden": [
+      {
+        "slug": "burgruine-todenwarth",
+        "km": 8.5
+      },
+      {
+        "slug": "burg-wallenburg",
+        "km": 9.5
+      },
+      {
+        "slug": "moosburg",
+        "km": 11.6
+      },
+      {
+        "slug": "schloss-herrenbreitungen",
+        "km": 13.6
+      }
+    ],
+    "schloss-wilhelmsthal": [
+      {
+        "slug": "neuer-ringelstein",
+        "km": 5.4
+      },
+      {
+        "slug": "burgstelle-rudolfstein",
+        "km": 6
+      },
+      {
+        "slug": "eisenacher-burg",
+        "km": 8.1
+      },
+      {
+        "slug": "frauenburg-bei-eisenach",
+        "km": 8.4
+      }
+    ],
+    "schloss-windischleuba": [
+      {
+        "slug": "schloss-poschwitz",
+        "km": 2.8
+      },
+      {
+        "slug": "rittergut-treben",
+        "km": 5.5
+      },
+      {
+        "slug": "schloss-altenburg-thueringen",
+        "km": 6.5
+      },
+      {
+        "slug": "schloss-ehrenberg",
+        "km": 10.1
+      }
+    ],
+    "schlossmuseum-arnstadt": [
+      {
+        "slug": "schloss-neideck",
+        "km": 0.3
+      },
+      {
+        "slug": "kaefernburg",
+        "km": 3.9
+      },
+      {
+        "slug": "st-bartholomaei-dornheim",
+        "km": 3.9
+      },
+      {
+        "slug": "st-remigius-siegelbach",
+        "km": 4.9
+      }
+    ],
+    "schlossruine-gehren": [
+      {
+        "slug": "wasserburg-ilmenau",
+        "km": 9.4
+      },
+      {
+        "slug": "schloss-schwarzburg",
+        "km": 18.4
+      },
+      {
+        "slug": "schloss-elgersburg",
+        "km": 20.5
+      },
+      {
+        "slug": "burg-greifenstein",
+        "km": 22.6
+      }
+    ],
+    "schlossruine-herbsleben": [
+      {
+        "slug": "fronveste-bad-tennstedt",
+        "km": 4.8
+      },
+      {
+        "slug": "burg-tennstedt",
+        "km": 5.2
+      },
+      {
+        "slug": "burg-grossvargula",
+        "km": 5.9
+      },
+      {
+        "slug": "schloss-kleinballhausen",
+        "km": 7.9
+      }
+    ],
+    "schnabelsburg": [
+      {
+        "slug": "ilburg",
+        "km": 8.6
+      },
+      {
+        "slug": "karlsburg",
+        "km": 9.7
+      },
+      {
+        "slug": "kleine-herrenburg",
+        "km": 10
+      },
+      {
+        "slug": "heinrichsburg",
+        "km": 10.7
+      }
+    ],
+    "schnepfenburg-bad-salzungen": [
+      {
+        "slug": "burgstelle-schloesschen-bad-salzungen",
+        "km": 1.8
+      },
+      {
+        "slug": "schloss-wildprechtroda",
+        "km": 2.8
+      },
+      {
+        "slug": "schloss-leimbach",
+        "km": 2.9
+      },
+      {
+        "slug": "burg-frankenstein-bad-salzungen",
+        "km": 3.3
+      }
+    ],
+    "schoeneburg": [
+      {
+        "slug": "schloss-gehaus",
+        "km": 3.1
+      },
+      {
+        "slug": "hessenkuppe",
+        "km": 4.1
+      },
+      {
+        "slug": "schloss-dermbach",
+        "km": 5.9
+      },
+      {
+        "slug": "wallanlage-baier",
+        "km": 6.6
+      }
+    ],
+    "schwarzes-schloss-helmershausen": [
+      {
+        "slug": "gelbes-schloss",
+        "km": 0.3
+      },
+      {
+        "slug": "hutsburg",
+        "km": 8.2
+      },
+      {
+        "slug": "schloss-fasanerie",
+        "km": 12.1
+      },
+      {
+        "slug": "st-albanus-kaltensundheim",
+        "km": 13.5
+      }
+    ],
+    "schwarzes-schloss-way-792805253": [
+      {
+        "slug": "brandenburg-lauchroeden",
+        "km": 1.7
+      },
+      {
+        "slug": "schloss-neuenhof-eisenach",
+        "km": 4.4
+      },
+      {
+        "slug": "schloss-oberellen",
+        "km": 6.4
+      },
+      {
+        "slug": "schloss-gerstungen",
+        "km": 9.4
+      }
+    ],
+    "sommerstein-vogtei": [
+      {
+        "slug": "burg-oppershausen",
+        "km": 3
+      },
+      {
+        "slug": "burg-muehlhausen-thueringen",
+        "km": 8.4
+      },
+      {
+        "slug": "burg-goermar",
+        "km": 9.6
+      },
+      {
+        "slug": "schloss-goldacker",
+        "km": 10.3
+      }
+    ],
+    "sommerstein-waltershausen": [
+      {
+        "slug": "burg-winterstein",
+        "km": 1.2
+      },
+      {
+        "slug": "stolzenburg-tabarz",
+        "km": 6.4
+      },
+      {
+        "slug": "leuchtenburg-bad-tabarz",
+        "km": 7.4
+      },
+      {
+        "slug": "burg-torstein",
+        "km": 7.8
+      }
+    ],
+    "st-albanus-kaltensundheim": [
+      {
+        "slug": "merlinsburg",
+        "km": 2.9
+      },
+      {
+        "slug": "burgruine-fischberg",
+        "km": 8.8
+      },
+      {
+        "slug": "taufstein",
+        "km": 10.8
+      },
+      {
+        "slug": "alte-burg-neidhartshausen",
+        "km": 11.3
+      }
+    ],
+    "st-bartholomaei-dornheim": [
+      {
+        "slug": "kaefernburg",
+        "km": 3.5
+      },
+      {
+        "slug": "schlossmuseum-arnstadt",
+        "km": 3.9
+      },
+      {
+        "slug": "schloss-neideck",
+        "km": 4
+      },
+      {
+        "slug": "st-remigius-siegelbach",
+        "km": 7.7
+      }
+    ],
+    "st-crucis-espenfeld": [
+      {
+        "slug": "st-remigius-siegelbach",
+        "km": 3.7
+      },
+      {
+        "slug": "ehrenburg-plaue",
+        "km": 6.6
+      },
+      {
+        "slug": "schlossmuseum-arnstadt",
+        "km": 6.9
+      },
+      {
+        "slug": "schloss-neideck",
+        "km": 7
+      }
+    ],
+    "st-remigius-siegelbach": [
+      {
+        "slug": "st-crucis-espenfeld",
+        "km": 3.7
+      },
+      {
+        "slug": "schlossmuseum-arnstadt",
+        "km": 4.8
+      },
+      {
+        "slug": "schloss-neideck",
+        "km": 4.9
+      },
+      {
+        "slug": "ehrenburg-plaue",
+        "km": 5.1
+      }
+    ],
+    "staatliche-buecher-und-kupferstichsammlung-greiz-stiftung-der-aelteren-linie-des-hauses-reuss-bibliothek": [
+      {
+        "slug": "unteres-schloss",
+        "km": 1.2
+      },
+      {
+        "slug": "oberes-schloss-greiz",
+        "km": 1.9
+      },
+      {
+        "slug": "burg-doelau",
+        "km": 4
+      },
+      {
+        "slug": "ehem-turmhuegelburg-der-tempel",
+        "km": 12.7
+      }
+    ],
+    "stadtschloss": [
+      {
+        "slug": "hausmannsturm",
+        "km": 2.1
+      },
+      {
+        "slug": "jagdschloss-rathsfeld",
+        "km": 7
+      },
+      {
+        "slug": "falkenburg",
+        "km": 7.3
+      },
+      {
+        "slug": "uckermannsches-schloss",
+        "km": 8.8
+      }
+    ],
+    "stadtschloss-jena": [
+      {
+        "slug": "hausberg",
+        "km": 3.2
+      },
+      {
+        "slug": "schloss-thalstein",
+        "km": 4.1
+      },
+      {
+        "slug": "gut-lobeda",
+        "km": 5
+      },
+      {
+        "slug": "schloss-lobeda",
+        "km": 5.1
+      }
+    ],
+    "steinsches-schloss": [
+      {
+        "slug": "schloss-wilhelmsburg-barchfeld-immelborn",
+        "km": 0.1
+      },
+      {
+        "slug": "marienthaler-schloesschen",
+        "km": 3.8
+      },
+      {
+        "slug": "schloss-wildprechtroda",
+        "km": 5.2
+      },
+      {
+        "slug": "burg-frankenstein-bad-salzungen",
+        "km": 5.9
+      }
+    ],
+    "steinstock": [
+      {
+        "slug": "hellgrevenhof",
+        "km": 4.8
+      },
+      {
+        "slug": "wasserburg-klemme",
+        "km": 5.4
+      },
+      {
+        "slug": "schloss-neuenhof-eisenach",
+        "km": 5.4
+      },
+      {
+        "slug": "eisenacher-stadtschloss",
+        "km": 5.9
+      }
+    ],
+    "stolzenburg-tabarz": [
+      {
+        "slug": "leuchtenburg-bad-tabarz",
+        "km": 1
+      },
+      {
+        "slug": "burg-torstein",
+        "km": 1.4
+      },
+      {
+        "slug": "burg-winterstein",
+        "km": 5.9
+      },
+      {
+        "slug": "sommerstein-waltershausen",
+        "km": 6.4
+      }
+    ],
+    "tannenburg-schoenau-vor-dem-walde": [
+      {
+        "slug": "schloss-reinhardsbrunn-friedrichroda",
+        "km": 6.3
+      },
+      {
+        "slug": "burg-hermannstein-waltershausen",
+        "km": 7.5
+      },
+      {
+        "slug": "schloss-tenneberg",
+        "km": 10.6
+      },
+      {
+        "slug": "schloss-ehrenstein",
+        "km": 11.5
+      }
+    ],
+    "taufstein": [
+      {
+        "slug": "alte-burg-neidhartshausen",
+        "km": 0.9
+      },
+      {
+        "slug": "burgruine-fischberg",
+        "km": 4.1
+      },
+      {
+        "slug": "schloss-dermbach",
+        "km": 5.5
+      },
+      {
+        "slug": "wallanlage-baier",
+        "km": 8.3
+      }
+    ],
+    "thiemsburg": [
+      {
+        "slug": "wasserburg-ufhoven",
+        "km": 8.6
+      },
+      {
+        "slug": "schloss-goldacker",
+        "km": 8.8
+      },
+      {
+        "slug": "friederikenschloesschen",
+        "km": 10.7
+      },
+      {
+        "slug": "schloss-dryburg",
+        "km": 10.7
+      }
+    ],
+    "uckermannsches-schloss": [
+      {
+        "slug": "neues-schloss-bendeleben",
+        "km": 0.4
+      },
+      {
+        "slug": "falkenburg",
+        "km": 4.9
+      },
+      {
+        "slug": "jagdschloss-rathsfeld",
+        "km": 7.8
+      },
+      {
+        "slug": "hausmannsturm",
+        "km": 8.5
+      }
+    ],
+    "untere-sachsenburg": [
+      {
+        "slug": "schloss-kannawurf",
+        "km": 3.7
+      },
+      {
+        "slug": "obere-sachsenburg",
+        "km": 4.9
+      },
+      {
+        "slug": "festung-heldrungen",
+        "km": 5.3
+      },
+      {
+        "slug": "stadtschloss",
+        "km": 9.5
+      }
+    ],
+    "unteres-schloss": [
+      {
+        "slug": "staatliche-buecher-und-kupferstichsammlung-greiz-stiftung-der-aelteren-linie-des-hauses-reuss-bibliothek",
+        "km": 1
+      },
+      {
+        "slug": "oberes-schloss-greiz",
+        "km": 1.6
+      },
+      {
+        "slug": "burg-doelau",
+        "km": 4
+      },
+      {
+        "slug": "alter-schlossberg-teichwolframsdorf",
+        "km": 13.2
+      }
+    ],
+    "veste-heldburg": [
+      {
+        "slug": "schloss-hellingen-heldburg",
+        "km": 7.7
+      },
+      {
+        "slug": "burgruine-straufhain",
+        "km": 9.7
+      },
+      {
+        "slug": "schloss-bedheim",
+        "km": 17.6
+      },
+      {
+        "slug": "schloss-gluecksburg",
+        "km": 24.1
+      }
+    ],
+    "veste-wachsenburg": [
+      {
+        "slug": "muehlburg",
+        "km": 6.8
+      },
+      {
+        "slug": "schlossmuseum-arnstadt",
+        "km": 7.2
+      },
+      {
+        "slug": "schloss-neideck",
+        "km": 7.4
+      },
+      {
+        "slug": "burg-gleichen",
+        "km": 8
+      }
+    ],
+    "villa-pflugensberg": [
+      {
+        "slug": "wasserburg-klemme",
+        "km": 1.7
+      },
+      {
+        "slug": "eisenacher-stadtschloss",
+        "km": 2.1
+      },
+      {
+        "slug": "frauenburg-bei-eisenach",
+        "km": 2.3
+      },
+      {
+        "slug": "hellgrevenhof",
+        "km": 2.4
+      }
+    ],
+    "wallanlage": [
+      {
+        "slug": "schloss-geisa",
+        "km": 6.1
+      },
+      {
+        "slug": "burgstelle-bocksberg",
+        "km": 7.1
+      },
+      {
+        "slug": "schloss-buttlar",
+        "km": 10.8
+      },
+      {
+        "slug": "burg-rockenstuhl",
+        "km": 11.7
+      }
+    ],
+    "wallanlage-baier": [
+      {
+        "slug": "schloss-dermbach",
+        "km": 3
+      },
+      {
+        "slug": "hessenkuppe",
+        "km": 5.5
+      },
+      {
+        "slug": "schoeneburg",
+        "km": 6.6
+      },
+      {
+        "slug": "taufstein",
+        "km": 8.5
+      }
+    ],
+    "wallanlage-kirchberg-in-moebisburg": [
+      {
+        "slug": "wasserburg-rockhausen",
+        "km": 5.6
+      },
+      {
+        "slug": "schloss-molsdorf",
+        "km": 6.5
+      },
+      {
+        "slug": "zitadelle-cyriaksburg",
+        "km": 8.2
+      },
+      {
+        "slug": "kurmainzische-statthalterei",
+        "km": 8.3
+      }
+    ],
+    "wartburg": [
+      {
+        "slug": "burg-metilstein",
+        "km": 0.9
+      },
+      {
+        "slug": "eisenacher-burg",
+        "km": 1.5
+      },
+      {
+        "slug": "frauenburg-bei-eisenach",
+        "km": 3.7
+      },
+      {
+        "slug": "burgstelle-rudolfstein",
+        "km": 3.9
+      }
+    ],
+    "wartturm-hopfgarten": [
+      {
+        "slug": "wittumspalais",
+        "km": 10.8
+      },
+      {
+        "slug": "alte-burg-ettersburg",
+        "km": 11.6
+      },
+      {
+        "slug": "schloss-und-park-ettersburg",
+        "km": 11.7
+      },
+      {
+        "slug": "weimarer-stadtschloss",
+        "km": 11.7
+      }
+    ],
+    "wasserburg-deuna": [
+      {
+        "slug": "oberwall-ruedigershagen",
+        "km": 3.3
+      },
+      {
+        "slug": "kleine-alteburg",
+        "km": 11.3
+      },
+      {
+        "slug": "alte-burg-niederorschel",
+        "km": 11.6
+      },
+      {
+        "slug": "harburg-eichsfeld",
+        "km": 13.3
+      }
+    ],
+    "wasserburg-erffa": [
+      {
+        "slug": "schloss-friedrichswerth",
+        "km": 0
+      },
+      {
+        "slug": "koenigshof-haina",
+        "km": 3
+      },
+      {
+        "slug": "kaeseburg",
+        "km": 3.6
+      },
+      {
+        "slug": "schieferschloss",
+        "km": 4.7
+      }
+    ],
+    "wasserburg-farnroda": [
+      {
+        "slug": "burgstelle-wittgenstein",
+        "km": 1.9
+      },
+      {
+        "slug": "scharfenburg",
+        "km": 3.9
+      },
+      {
+        "slug": "malittenburg",
+        "km": 5.4
+      },
+      {
+        "slug": "wasserburg-klemme",
+        "km": 8.2
+      }
+    ],
+    "wasserburg-ilmenau": [
+      {
+        "slug": "schloss-elgersburg",
+        "km": 5.8
+      },
+      {
+        "slug": "schlossruine-gehren",
+        "km": 10.1
+      },
+      {
+        "slug": "ehrenburg-plaue",
+        "km": 12.9
+      },
+      {
+        "slug": "raubschloss-graefenroda",
+        "km": 13.1
+      }
+    ],
+    "wasserburg-isserstedt": [
+      {
+        "slug": "wasserburg-lehesten",
+        "km": 5.6
+      },
+      {
+        "slug": "wasserburg-kapellendorf",
+        "km": 7.1
+      },
+      {
+        "slug": "stadtschloss-jena",
+        "km": 7.9
+      },
+      {
+        "slug": "schloss-apolda",
+        "km": 7.9
+      }
+    ],
+    "wasserburg-kapellendorf": [
+      {
+        "slug": "wasserburg-isserstedt",
+        "km": 7.1
+      },
+      {
+        "slug": "schloss-apolda",
+        "km": 7.9
+      },
+      {
+        "slug": "burg-niederrossla",
+        "km": 9.7
+      },
+      {
+        "slug": "wasserburg-lehesten",
+        "km": 9.7
+      }
+    ],
+    "wasserburg-keula": [
+      {
+        "slug": "oberwall-ruedigershagen",
+        "km": 11.6
+      },
+      {
+        "slug": "kleine-alteburg",
+        "km": 13.3
+      },
+      {
+        "slug": "wasserburg-deuna",
+        "km": 14.1
+      },
+      {
+        "slug": "burg-lohra",
+        "km": 15.3
+      }
+    ],
+    "wasserburg-klemme": [
+      {
+        "slug": "eisenacher-stadtschloss",
+        "km": 0.6
+      },
+      {
+        "slug": "hellgrevenhof",
+        "km": 0.9
+      },
+      {
+        "slug": "villa-pflugensberg",
+        "km": 1.6
+      },
+      {
+        "slug": "frauenburg-bei-eisenach",
+        "km": 2
+      }
+    ],
+    "wasserburg-lehesten": [
+      {
+        "slug": "wasserburg-isserstedt",
+        "km": 5.6
+      },
+      {
+        "slug": "rokokoschloss-dornburg",
+        "km": 8
+      },
+      {
+        "slug": "renaissanceschloss-dornburg",
+        "km": 8.1
+      },
+      {
+        "slug": "altes-schloss-dornburg",
+        "km": 8.1
+      }
+    ],
+    "wasserburg-markvippach": [
+      {
+        "slug": "schloss-vippach",
+        "km": 4.7
+      },
+      {
+        "slug": "burgstelle-tafelberg",
+        "km": 6
+      },
+      {
+        "slug": "wasserburg-ollendorf",
+        "km": 6.7
+      },
+      {
+        "slug": "das-wahl-am-ettersberg",
+        "km": 7.9
+      }
+    ],
+    "wasserburg-ollendorf": [
+      {
+        "slug": "das-wahl-am-ettersberg",
+        "km": 5.8
+      },
+      {
+        "slug": "wasserburg-markvippach",
+        "km": 6.7
+      },
+      {
+        "slug": "burgstelle-tafelberg",
+        "km": 8.1
+      },
+      {
+        "slug": "alte-burg-ettersburg",
+        "km": 8.7
+      }
+    ],
+    "wasserburg-rockhausen": [
+      {
+        "slug": "wallanlage-kirchberg-in-moebisburg",
+        "km": 5.6
+      },
+      {
+        "slug": "forsthaus-willroda",
+        "km": 6.6
+      },
+      {
+        "slug": "schloss-molsdorf",
+        "km": 10.9
+      },
+      {
+        "slug": "kurmainzische-statthalterei",
+        "km": 11.8
+      }
+    ],
+    "wasserburg-schwarza": [
+      {
+        "slug": "schloss-stolberg-schwarza",
+        "km": 0
+      },
+      {
+        "slug": "johanniterburg-kuehndorf",
+        "km": 5.5
+      },
+      {
+        "slug": "schloss-ellingshausen",
+        "km": 10.2
+      },
+      {
+        "slug": "hallenburg",
+        "km": 12
+      }
+    ],
+    "wasserburg-ufhoven": [
+      {
+        "slug": "friederikenschloesschen",
+        "km": 2.2
+      },
+      {
+        "slug": "schloss-dryburg",
+        "km": 2.2
+      },
+      {
+        "slug": "burg-thamsbrueck",
+        "km": 5.7
+      },
+      {
+        "slug": "thiemsburg",
+        "km": 8.6
+      }
+    ],
+    "wasserschloss-grossliebringen": [
+      {
+        "slug": "burg-ehrenstein-thueringen",
+        "km": 4.7
+      },
+      {
+        "slug": "jagdschloss-paulinzella",
+        "km": 11.1
+      },
+      {
+        "slug": "niederburg-kranichfeld",
+        "km": 15
+      },
+      {
+        "slug": "oberschloss-kranichfeld",
+        "km": 16
+      }
+    ],
+    "wasserschloss-guenthersleben": [
+      {
+        "slug": "muehlburg",
+        "km": 7.4
+      },
+      {
+        "slug": "schloss-friedrichsthal",
+        "km": 7.5
+      },
+      {
+        "slug": "winterpalais-gotha",
+        "km": 7.7
+      },
+      {
+        "slug": "schloss-friedenstein",
+        "km": 7.8
+      }
+    ],
+    "wasserschloss-oberstadt": [
+      {
+        "slug": "schloss-marisfeld",
+        "km": 2.5
+      },
+      {
+        "slug": "dorfkirche-vachdorf",
+        "km": 7.9
+      },
+      {
+        "slug": "hinteres-schloss-henfstaedt",
+        "km": 9.5
+      },
+      {
+        "slug": "burgruine-osterburg",
+        "km": 10.6
+      }
+    ],
+    "wasserschloss-schwickershausen": [
+      {
+        "slug": "schloss-rentwertshausen",
+        "km": 5.4
+      },
+      {
+        "slug": "burgruine-henneberg",
+        "km": 6.4
+      },
+      {
+        "slug": "burg-bibra",
+        "km": 7.1
+      },
+      {
+        "slug": "schloss-fasanerie",
+        "km": 10.5
+      }
+    ],
+    "wehrkirche-ettenhausen-a-d-suhl": [
+      {
+        "slug": "schloss-marksuhl",
+        "km": 5.6
+      },
+      {
+        "slug": "neuer-ringelstein",
+        "km": 8
+      },
+      {
+        "slug": "burgstelle-schloesschen-unterrohn",
+        "km": 9.3
+      },
+      {
+        "slug": "burgstelle-schloesschen-bad-salzungen",
+        "km": 9.3
+      }
+    ],
+    "wehrkirche-ichstedt": [
+      {
+        "slug": "schloss-ichstedt",
+        "km": 0.6
+      },
+      {
+        "slug": "stadtschloss",
+        "km": 11.3
+      },
+      {
+        "slug": "hausmannsturm",
+        "km": 11.9
+      },
+      {
+        "slug": "untere-sachsenburg",
+        "km": 12
+      }
+    ],
+    "weimarer-stadtschloss": [
+      {
+        "slug": "wittumspalais",
+        "km": 0.8
+      },
+      {
+        "slug": "schloss-tiefurt",
+        "km": 4
+      },
+      {
+        "slug": "schloss-belvedere",
+        "km": 4.5
+      },
+      {
+        "slug": "schloss-kromsdorf-kromsdorf",
+        "km": 5
+      }
+    ],
+    "weissenburg-node-503321810": [
+      {
+        "slug": "rothenburg",
+        "km": 2.3
+      },
+      {
+        "slug": "reichsburg-kyffhausen",
+        "km": 2.9
+      },
+      {
+        "slug": "jagdschloss-rathsfeld",
+        "km": 3.6
+      },
+      {
+        "slug": "falkenburg",
+        "km": 9
+      }
+    ],
+    "weissenburg-soemmerda": [
+      {
+        "slug": "runneburg",
+        "km": 5.4
+      },
+      {
+        "slug": "schloss-vippach",
+        "km": 10.6
+      },
+      {
+        "slug": "wasserburg-markvippach",
+        "km": 14.4
+      },
+      {
+        "slug": "schloss-grueningen-thueringen",
+        "km": 14.4
+      }
+    ],
+    "wendenburg": [
+      {
+        "slug": "schloss-beichlingen",
+        "km": 2.5
+      },
+      {
+        "slug": "schloss-ostramondra",
+        "km": 13.6
+      },
+      {
+        "slug": "untere-sachsenburg",
+        "km": 15.3
+      },
+      {
+        "slug": "schloss-bachra-rastenberg",
+        "km": 16.1
+      }
+    ],
+    "westliche-allzunah": [
+      {
+        "slug": "burg-schadewald",
+        "km": 0
+      },
+      {
+        "slug": "niedere-allzunah",
+        "km": 0
+      },
+      {
+        "slug": "burg-lehnberg",
+        "km": 0.2
+      },
+      {
+        "slug": "ebersburg",
+        "km": 0.8
+      }
+    ],
+    "wetzelstein": [
+      {
+        "slug": "schloss-obernitz",
+        "km": 3.1
+      },
+      {
+        "slug": "schloesschen-kitzerstein",
+        "km": 3.3
+      },
+      {
+        "slug": "hoher-schwarm",
+        "km": 3.5
+      },
+      {
+        "slug": "schloss-saalfeld",
+        "km": 3.8
+      }
+    ],
+    "winterpalais-gotha": [
+      {
+        "slug": "schloss-friedrichsthal",
+        "km": 0.4
+      },
+      {
+        "slug": "schloss-friedenstein",
+        "km": 1.2
+      },
+      {
+        "slug": "burg-grimmenstein",
+        "km": 1.2
+      },
+      {
+        "slug": "wasserschloss-guenthersleben",
+        "km": 7.6
+      }
+    ],
+    "wittumspalais": [
+      {
+        "slug": "weimarer-stadtschloss",
+        "km": 0.7
+      },
+      {
+        "slug": "schloss-tiefurt",
+        "km": 4.1
+      },
+      {
+        "slug": "schloss-belvedere",
+        "km": 4.9
+      },
+      {
+        "slug": "schloss-kromsdorf-kromsdorf",
+        "km": 5.1
+      }
+    ],
+    "wysburg": [
+      {
+        "slug": "schloss-ebersdorf",
+        "km": 15.6
+      },
+      {
+        "slug": "schloss-bellevue",
+        "km": 16.7
+      },
+      {
+        "slug": "schloss-friedensburg",
+        "km": 17.3
+      },
+      {
+        "slug": "kemenate-ziegenrueck",
+        "km": 19.1
+      }
+    ],
+    "zimmerburg": [
+      {
+        "slug": "eisenacher-burg",
+        "km": 3.8
+      },
+      {
+        "slug": "burgstelle-rudolfstein",
+        "km": 3.9
+      },
+      {
+        "slug": "frauenburg-bei-eisenach",
+        "km": 4.1
+      },
+      {
+        "slug": "wasserburg-klemme",
+        "km": 4.3
+      }
+    ],
+    "zitadelle-cyriaksburg": [
+      {
+        "slug": "zitadelle-petersberg",
+        "km": 2.3
+      },
+      {
+        "slug": "kurmainzische-statthalterei",
+        "km": 2.5
+      },
+      {
+        "slug": "wallanlage-kirchberg-in-moebisburg",
+        "km": 8
+      },
+      {
+        "slug": "wasserburg-rockhausen",
+        "km": 11.1
+      }
+    ],
+    "zitadelle-petersberg": [
+      {
+        "slug": "zitadelle-cyriaksburg",
+        "km": 2.3
+      },
+      {
+        "slug": "kurmainzische-statthalterei",
+        "km": 2.9
+      },
+      {
+        "slug": "wallanlage-kirchberg-in-moebisburg",
+        "km": 8.7
+      },
+      {
+        "slug": "wasserburg-rockhausen",
+        "km": 11.7
+      }
+    ]
+  }
+}

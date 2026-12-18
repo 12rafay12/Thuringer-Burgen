@@ -1,0 +1,66 @@
+{
+  "slug": "das-wahl-node-7737993251",
+  "osmId": "node/7737993251",
+  "wikidataId": null,
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.491442,
+  "lng": 10.68916,
+  "translations": {
+    "de": {
+      "name": "Das Wahl",
+      "description": "Burg in Werther, Thüringen",
+      "summary": "Das Wahl bei Werther ist nach der Beschreibung in OpenStreetMap der Rest eines hochmittelalterlichen Herrensitzes. Die Fläche ist Privatgelände und nicht frei zugänglich. Weitere gesicherte Angaben zur Geschichte liegen hier nicht vor.",
+      "source": {
+        "label": "Recherchiert von Claude aus: OpenStreetMap: node 7737993251.",
+        "url": "https://www.openstreetmap.org/node/7737993251",
+        "references": [
+          "https://www.openstreetmap.org/node/7737993251"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Das Wahl",
+      "description": "Castle in Werther, Thuringia",
+      "summary": "According to its OpenStreetMap description, Das Wahl near Werther is the remnant of a high medieval manor seat. The site is private property and not freely accessible. No further confirmed details of its history are available here.",
+      "source": {
+        "label": "Researched by Claude from: OpenStreetMap: node 7737993251.",
+        "url": "https://www.openstreetmap.org/node/7737993251",
+        "references": [
+          "https://www.openstreetmap.org/node/7737993251"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Werther",
+      "en": "Werther"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/node/7737993251",
+    "commons": null
+  },
+  "meta": {
+    "key": "node/7737993251",
+    "osmIds": [
+      "node/7737993251"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "slug": "hausmannsturm",
+  "osmId": "way/203795874",
+  "wikidataId": "Q1514189",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.360862,
+  "lng": 11.104298,
+  "translations": {
+    "de": {
+      "name": "Hausmannsturm",
+      "description": "Burgruine in Bad Frankenhausen",
+      "summary": "Der Hausmannsturm ist eine hochmittelalterliche Befestigung auf einem winzigen Bergsporn oberhalb der Stadt Bad Frankenhausen am Südrand des Kyffhäuser im Thüringer Kyffhäuserkreis. Die Burg ist ein geschütztes Baudenkmal, dessen Gelände touristisch genutzt wird.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Hausmannsturm_(Bad_Frankenhausen)",
+        "revision": "249695374",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Hausmannsturm",
+      "description": "castle ruin in Bad Frankenhausen",
+      "summary": "The Hausmannsturm is a High Medieval fortification on a tiny rocky spur above the town of Bad Frankenhausen on the southern edge of the Kyffhäuser in the Thuringian Kyffhäuserkreis. The castle is a protected monument whose grounds are used for tourism.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Hausmannsturm_(Bad_Frankenhausen)",
+        "revision": "249695374",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Bad_Frankenhausen-Hausmannsturm.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Bad_Frankenhausen-Hausmannsturm.JPG/1280px-Bad_Frankenhausen-Hausmannsturm.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3192,
+      "height": 3729,
+      "thumbWidth": 1280,
+      "thumbHeight": 1495,
+      "commonsTitle": "File:Bad Frankenhausen-Hausmannsturm.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Frankenhausen-Hausmannsturm.JPG",
+      "author": "Kvikk",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Kvikk&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Teil der alten Stadtmauer von Bad Frankenhausen, 998 erstmals urkundlich erwähnt, im 13. Jahrhundert weiter ausgebaut",
+      "alt": {
+        "de": "Teil der alten Stadtmauer von Bad Frankenhausen, 998 erstmals urkundlich erwähnt, im 13. Jahrhundert weiter ausgebaut, Hausmannsturm",
+        "en": "Part of the old town wall of Bad Frankenhausen, first mentioned in 998 and extended further in the 13th century, Hausmannsturm"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/2020_Kyffh%C3%A4user_003_Bad_Frankenhausen_Oberburg_Hausmannsturm.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2020_Kyffh%C3%A4user_003_Bad_Frankenhausen_Oberburg_Hausmannsturm.JPG/1280px-2020_Kyffh%C3%A4user_003_Bad_Frankenhausen_Oberburg_Hausmannsturm.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:2020 Kyffhäuser 003 Bad Frankenhausen Oberburg Hausmannsturm.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Kyffh%C3%A4user_003_Bad_Frankenhausen_Oberburg_Hausmannsturm.JPG",
+      "author": "Steffen 962",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_962",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bad Frankenhausen Oberburg Hausmannsturm",
+      "alt": {
+        "de": "Bad Frankenhausen Oberburg Hausmannsturm",
+        "en": "Bad Frankenhausen, upper castle, Hausmannsturm"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/2020_Kyffh%C3%A4user_002_Bad_Frankenhausen_Oberburg_Hausmannsturm_ji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2020_Kyffh%C3%A4user_002_Bad_Frankenhausen_Oberburg_Hausmannsturm_ji.jpg/1280px-2020_Kyffh%C3%A4user_002_Bad_Frankenhausen_Oberburg_Hausmannsturm_ji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4924,
+      "height": 3692,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:2020 Kyffhäuser 002 Bad Frankenhausen Oberburg Hausmannsturm ji.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Kyffh%C3%A4user_002_Bad_Frankenhausen_Oberburg_Hausmannsturm_ji.jpg",
+      "author": "Steffen 962",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_962",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bad Frankenhausen Oberburg Hausmannsturm",
+      "alt": {
+        "de": "Bad Frankenhausen Oberburg Hausmannsturm",
+        "en": "Bad Frankenhausen, upper castle, Hausmannsturm"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bad_Frankenhausen_-_Hausmannsturm_-_20130723094920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bad_Frankenhausen_-_Hausmannsturm_-_20130723094920.jpg/1280px-Bad_Frankenhausen_-_Hausmannsturm_-_20130723094920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Bad Frankenhausen - Hausmannsturm - 20130723094920.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Frankenhausen_-_Hausmannsturm_-_20130723094920.jpg",
+      "author": "Zerozille",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Zerozille&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "This image was uploaded as part of Wiki Loves Monuments 2019 .",
+      "alt": {
+        "de": "Dieses Bild wurde im Rahmen des Wettbewerbs Wiki Loves Monuments 2019 hochgeladen, Hausmannsturm",
+        "en": "This image was uploaded as part of Wiki Loves Monuments 2019, Hausmannsturm"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/2020_Kyffh%C3%A4user_006_Bad_Frankenhausen_Oberburg_Hausmannsturm.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/2020_Kyffh%C3%A4user_006_Bad_Frankenhausen_Oberburg_Hausmannsturm.JPG/1280px-2020_Kyffh%C3%A4user_006_Bad_Frankenhausen_Oberburg_Hausmannsturm.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3888,
+      "height": 5184,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:2020 Kyffhäuser 006 Bad Frankenhausen Oberburg Hausmannsturm.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Kyffh%C3%A4user_006_Bad_Frankenhausen_Oberburg_Hausmannsturm.JPG",
+      "author": "Steffen 962",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_962",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bad Frankenhausen Oberburg Hausmannsturm",
+      "alt": {
+        "de": "Bad Frankenhausen Oberburg Hausmannsturm",
+        "en": "Bad Frankenhausen, upper castle, Hausmannsturm"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Fotothek_df_hauptkatalog_0009589_Bad_Frankenhausen%2C_Hausmannsturm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Fotothek_df_hauptkatalog_0009589_Bad_Frankenhausen%2C_Hausmannsturm.jpg/1280px-Fotothek_df_hauptkatalog_0009589_Bad_Frankenhausen%2C_Hausmannsturm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1153,
+      "thumbWidth": 1280,
+      "thumbHeight": 922,
+      "commonsTitle": "File:Fotothek df hauptkatalog 0009589 Bad Frankenhausen, Hausmannsturm.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fotothek_df_hauptkatalog_0009589_Bad_Frankenhausen,_Hausmannsturm.jpg",
+      "author": "Paul Wolff",
+      "authorUrl": "https://www.wikidata.org/wiki/Q2063196",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Bad Frankenhausen. Hausmannsturm, Spornburg an der Nordostecke der Stadtbefestigung, und Blick auf die Stadt",
+      "alt": {
+        "de": "Bad Frankenhausen, Hausmannsturm",
+        "en": "Bad Frankenhausen, Hausmannsturm"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Turm-Frankenhausen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Turm-Frankenhausen.jpg/1280px-Turm-Frankenhausen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1440,
+      "height": 1080,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Turm-Frankenhausen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turm-Frankenhausen.jpg",
+      "author": "Tnemtsoni",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Tnemtsoni&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hausmannsturm",
+      "alt": {
+        "de": "Hausmannsturm",
+        "en": "Hausmannsturm"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Frankenhausen/Kyffhäuser",
+      "en": "Bad Frankenhausen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Hausmannsturm_(Bad_Frankenhausen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1514189",
+    "osm": "https://www.openstreetmap.org/way/203795874",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Hausmannsturm_(Bad_Frankenhausen)"
+  },
+  "meta": {
+    "key": "Q1514189",
+    "osmIds": [
+      "way/203795874"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

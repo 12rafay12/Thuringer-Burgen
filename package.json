@@ -1,0 +1,35 @@
+{
+  "name": "thueringer-burgen",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "data:fetch": "node scripts/01-fetch-osm.mjs && node scripts/02-fetch-wikidata.mjs && node scripts/03-fetch-wikipedia.mjs && node scripts/04-fetch-commons.mjs",
+    "data:import": "node scripts/05-import.mjs",
+    "data:index": "node scripts/06-index.mjs",
+    "data:all": "npm run data:fetch && npm run data:import",
+    "data:boundary": "node scripts/07-fetch-boundary.mjs",
+    "data:nearby": "node scripts/08-road-distances.mjs"
+  },
+  "dependencies": {
+    "@react-leaflet/core": "^3.0.0",
+    "@tabler/icons-react": "^3.59.0",
+    "leaflet": "^1.9.4",
+    "motion": "^15.0.2",
+    "next": "16.5.1",
+    "next-intl": "^4.16.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-leaflet": "^5.0.0",
+    "supercluster": "^9.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "^4.3.5",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "tailwindcss": "^4.3.5"
+  }
+}

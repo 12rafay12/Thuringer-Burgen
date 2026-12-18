@@ -1,0 +1,171 @@
+{
+  "slug": "schloss-vippach",
+  "osmId": null,
+  "wikidataId": "Q2243870",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.1056,
+  "lng": 11.1522,
+  "translations": {
+    "de": {
+      "name": "Schloss Vippach",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Vippach, das dem Ort Schloßvippach in Thüringen seinen Namen gab, entstand aus einer mittelalterlichen Wasserburg. Es wurde 1948 auf der Grundlage des Befehls 209 der Sowjetischen Militäradministration abgerissen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Vippach",
+        "revision": "263008374",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloßvippach Schloss",
+      "description": "palace in Germany",
+      "summary": "Schloss Vippach, which gave the village of Schloßvippach in Thuringia its name, developed from a medieval moated castle. It was demolished in 1948 on the basis of Order 209 of the Soviet Military Administration.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Vippach",
+        "revision": "263008374",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Schloss_Vippach_1815.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Schloss_Vippach_1815.png/1280px-Schloss_Vippach_1815.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2000,
+      "height": 1296,
+      "thumbWidth": 1280,
+      "thumbHeight": 829,
+      "commonsTitle": "File:Schloss Vippach 1815.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Vippach_1815.png",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle Schloss Vippach in Schlossvippach (Thuringia) in 1815",
+      "alt": {
+        "de": "Schloss Vippach in Thüringen 1815, Hofseite",
+        "en": "Castle Schloss Vippach in Schlossvippach (Thuringia) in 1815, Schloßvippach Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Schlo%C3%9Fvippach_Renaturierung.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Schlo%C3%9Fvippach_Renaturierung.JPG/1280px-Schlo%C3%9Fvippach_Renaturierung.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloßvippach Renaturierung.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlo%C3%9Fvippach_Renaturierung.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Former Castle in Schloßvippach (Thuringia)",
+      "alt": {
+        "de": "Renaturierung Umgebung früheres Schloss in Schloßvippach (Thüringen)",
+        "en": "Former Castle in Schloßvippach (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Schlo%C3%9Fvippach_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Schlo%C3%9Fvippach_Schloss.JPG/1280px-Schlo%C3%9Fvippach_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloßvippach Schloss.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlo%C3%9Fvippach_Schloss.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Former Castle in Schloßvippach (Thuringia)",
+      "alt": {
+        "de": "Früheres Schloss in Schloßvippach (Thüringen)",
+        "en": "Former Castle in Schloßvippach (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Schlo%C3%9Fvippach_Schlossgraben.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Schlo%C3%9Fvippach_Schlossgraben.JPG/1280px-Schlo%C3%9Fvippach_Schlossgraben.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloßvippach Schlossgraben.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlo%C3%9Fvippach_Schlossgraben.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Moat of the destroyed Castle in Schloßvippach (Thuringia)",
+      "alt": {
+        "de": "Schlossgraben in Schloßvippach (Thüringen)",
+        "en": "Moat of the destroyed Castle in Schloßvippach (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Schloss_Vippach_Renaturierung.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Schloss_Vippach_Renaturierung.JPG/1280px-Schloss_Vippach_Renaturierung.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Vippach Renaturierung.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Vippach_Renaturierung.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Info Table Castle Schloss Vippach (Thuringia)",
+      "alt": {
+        "de": "Renaturierung des Schlossgrabens in Schloßvippach (Thüringen)",
+        "en": "Info Table Castle Schloss Vippach (Thuringia), Schloßvippach Schloss"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Landkreis Sömmerda",
+      "en": "Sömmerda"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Vippach",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2243870",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Vippach"
+  },
+  "meta": {
+    "key": "Q2243870",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

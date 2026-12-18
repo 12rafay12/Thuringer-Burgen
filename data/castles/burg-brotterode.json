@@ -1,0 +1,83 @@
+{
+  "slug": "burg-brotterode",
+  "osmId": null,
+  "wikidataId": "Q1011199",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.8247,
+  "lng": 10.4366,
+  "translations": {
+    "de": {
+      "name": "Burg Brotterode",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Brotterode ist eine abgegangene hochmittelalterliche Befestigung auf einem nach Süden in das Tal vorspringenden Bergsporn bei Brotterode im Landkreis Schmalkalden-Meiningen im Thüringer Wald.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Brotterode",
+        "revision": "216541965",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Brotterode",
+      "description": "castle",
+      "summary": "Burg Brotterode is a lost High Medieval fortification on a rocky spur projecting south into the valley near Brotterode in the Schmalkalden-Meiningen district in the Thuringian Forest.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Brotterode",
+        "revision": "216541965",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/SM_BROTTERODE_BURG1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/SM_BROTTERODE_BURG1.jpg/1280px-SM_BROTTERODE_BURG1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1853,
+      "height": 941,
+      "thumbWidth": 1280,
+      "thumbHeight": 650,
+      "commonsTitle": "File:SM BROTTERODE BURG1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SM_BROTTERODE_BURG1.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The castle hill in Brotterode.",
+      "alt": {
+        "de": "Der Burgberg in Brotterode",
+        "en": "The castle hill in Brotterode"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Brotterode-Trusetal",
+      "en": "Brotterode-Trusetal"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Brotterode",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1011199",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Brotterode"
+  },
+  "meta": {
+    "key": "Q1011199",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

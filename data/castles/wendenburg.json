@@ -1,0 +1,105 @@
+{
+  "slug": "wendenburg",
+  "osmId": null,
+  "wikidataId": "Q15853981",
+  "type": "burg",
+  "condition": "site",
+  "lat": 51.23595,
+  "lng": 11.28849,
+  "translations": {
+    "de": {
+      "name": "Wendenburg",
+      "description": "Burg in Deutschland",
+      "summary": "Die Wendenburg ist eine abgegangene Höhenburg auf der Schmücke 1000 Meter südlich der Monraburg, nördlich von Burgwenden, einem Ortsteil der Stadt Kölleda im Landkreis Sömmerda in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wendenburg",
+        "revision": "270555249",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wendenburg",
+      "description": "German fortified position",
+      "summary": "The Wendenburg is a lost hilltop castle on the Schmücke, 1,000 metres south of the Monraburg, north of Burgwenden, a district of the town of Kölleda in the Sömmerda district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wendenburg",
+        "revision": "270555249",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Zschiesche_1906_Monraburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Zschiesche_1906_Monraburg.jpg/1280px-Zschiesche_1906_Monraburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1775,
+      "height": 2274,
+      "thumbWidth": 1280,
+      "thumbHeight": 1640,
+      "commonsTitle": "File:Zschiesche 1906 Monraburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zschiesche_1906_Monraburg.jpg",
+      "author": "Paul Zschiesche",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Plan der Monraburg und Wendenburg bei Burgwenden. (Maßstab 1:5000)",
+      "alt": {
+        "de": "Plan der Monraburg und Wendenburg bei Burgwenden. (Maßstab 1:5000)",
+        "en": "Plan of the Monraburg and Wendenburg near Burgwenden (scale 1:5000)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Wendenburg_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Wendenburg_Gel%C3%A4ndemodell.jpg/1280px-Wendenburg_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 1080,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Wendenburg Geländemodell.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wendenburg_Gel%C3%A4ndemodell.jpg",
+      "author": "GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0",
+      "authorUrl": null,
+      "license": "dl-de/by-2-0",
+      "licenseUrl": "https://www.govdata.de/dl-de/by-2-0",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Digitales Geländemodell, Auflösung 0,5 m, 3D Ansicht, Rohdaten: © GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0, https://www.geoportal-th.de/de-de/Downloadbereiche/Download-Offene-Geodaten-Thüringen/Download-Höhendaten",
+      "alt": {
+        "de": "Bild von Wendenburg",
+        "en": "Picture of Wendenburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kölleda",
+      "en": "Kölleda"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wendenburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15853981",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wendenburg"
+  },
+  "meta": {
+    "key": "Q15853981",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "burg-gleichenstein",
+  "osmId": "way/207799845",
+  "wikidataId": "Q1011973",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.292357,
+  "lng": 10.205947,
+  "translations": {
+    "de": {
+      "name": "Burg Gleichenstein",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Gleichenstein, früher auch Velseck oder Felseck genannt, ist eine Höhenburg auf dem Schloßberg zwischen der Gemeinde Wachstedt und dem Ortsteil Martinfeld der Gemeinde Schimberg im Landkreis Eichsfeld in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Gleichenstein_(Th%C3%BCringen)",
+        "revision": "271839855",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Castle Gleichenstein",
+      "description": "castle",
+      "summary": "Burg Gleichenstein, formerly also called Velseck or Felseck, is a hilltop castle on the Schloßberg between the municipality of Wachstedt and the district of Martinfeld of the municipality of Schimberg in the Eichsfeld district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Gleichenstein_(Th%C3%BCringen)",
+        "revision": "271839855",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Burg_Gleichenstein_-_Tor_zur_Kernburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Burg_Gleichenstein_-_Tor_zur_Kernburg.JPG/1280px-Burg_Gleichenstein_-_Tor_zur_Kernburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2480,
+      "height": 1654,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Burg Gleichenstein - Tor zur Kernburg.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Gleichenstein_-_Tor_zur_Kernburg.JPG",
+      "author": "MacElch (Rainer Kunze)",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:MacElch",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Gleichenstein - Tor zur Kernburg",
+      "alt": {
+        "de": "Burg Gleichenstein - Tor zur Kernburg",
+        "en": "Burg Gleichenstein: gate to the main castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/S%C3%BCdeichsfeld-Radweg_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/S%C3%BCdeichsfeld-Radweg_20.jpg/1280px-S%C3%BCdeichsfeld-Radweg_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5000,
+      "height": 1924,
+      "thumbWidth": 1280,
+      "thumbHeight": 493,
+      "commonsTitle": "File:Südeichsfeld-Radweg 20.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%BCdeichsfeld-Radweg_20.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Gleichenstein (Thüringen) über Martinfeld, vom Südeichsfeld-Radweg gesehen",
+      "alt": {
+        "de": "Burg Gleichenstein (Thüringen) über Martinfeld, vom Südeichsfeld-Radweg gesehen",
+        "en": "Burg Gleichenstein (Thuringia) above Martinfeld, seen from the Südeichsfeld cycle path"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/397_Gleichenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/397_Gleichenstein.jpg/1280px-397_Gleichenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:397 Gleichenstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:397_Gleichenstein.jpg",
+      "author": "Kartenlaser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Kartenlaser&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Płycina z napisem w j. niem. Philipp Carl von gottes gnaden erzbischof churfürst zu Mainz 1740 (Philipp Carl, z łaski Bożej arcybiskup i elektor Moguncji, 1740)",
+      "alt": {
+        "de": "Torbogen zur Burg Gleichenstein mit Inschrift aus dem Jahr 1740",
+        "en": "Płycina z napisem w j. niem, Castle Gleichenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Tour_Gleichenstein_%2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tour_Gleichenstein_%2827%29.jpg/1280px-Tour_Gleichenstein_%2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Tour Gleichenstein (27).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tour_Gleichenstein_(27).jpg",
+      "author": "Wilkosense",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wilkosense&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick zur Burg Gleichenstein von der Zufahrtsstraße",
+      "alt": {
+        "de": "Blick zur Burg Gleichenstein von der Zufahrtsstraße",
+        "en": "View of Burg Gleichenstein from the access road"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Tour_Gleichenstein_%2828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Tour_Gleichenstein_%2828%29.jpg/1280px-Tour_Gleichenstein_%2828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Tour Gleichenstein (28).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tour_Gleichenstein_(28).jpg",
+      "author": "Wilkosense",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wilkosense&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick zur Burg Gleichenstein von der Zufahrtsstraße, Teil der Umfassungsmauer",
+      "alt": {
+        "de": "Blick zur Burg Gleichenstein von der Zufahrtsstraße, Teil der Umfassungsmauer",
+        "en": "View of Burg Gleichenstein from the access road, part of the surrounding wall"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Tour_Gleichenstein_%2829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tour_Gleichenstein_%2829%29.jpg/1280px-Tour_Gleichenstein_%2829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Tour Gleichenstein (29).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tour_Gleichenstein_(29).jpg",
+      "author": "Wilkosense",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wilkosense&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick zur Burg Gleichenstein von der Zufahrtsstraße, Teil der Umfassungsmauer , davor der Halsgraben",
+      "alt": {
+        "de": "Blick zur Burg Gleichenstein von der Zufahrtsstraße, Teil der Umfassungsmauer , davor der Halsgraben",
+        "en": "View of Burg Gleichenstein from the access road, part of the surrounding wall with the neck ditch in front"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/S%C3%BCdeichsfeld-Radweg_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/S%C3%BCdeichsfeld-Radweg_21.jpg/1280px-S%C3%BCdeichsfeld-Radweg_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2536,
+      "thumbWidth": 1280,
+      "thumbHeight": 890,
+      "commonsTitle": "File:Südeichsfeld-Radweg 21.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%BCdeichsfeld-Radweg_21.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Gleichenstein (Thüringen) von Südwesten, vom Südeichsfeld-Radweg gesehen",
+      "alt": {
+        "de": "Burg Gleichenstein (Thüringen) von Südwesten, vom Südeichsfeld-Radweg gesehen",
+        "en": "Burg Gleichenstein (Thuringia) from the southwest, seen from the Südeichsfeld cycle path"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1100,
+    "location": {
+      "de": "Wachstedt",
+      "en": "Wachstedt"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Gleichenstein_(Th%C3%BCringen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1011973",
+    "osm": "https://www.openstreetmap.org/way/207799845",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Gleichenstein_(Th%C3%BCringen)"
+  },
+  "meta": {
+    "key": "Q1011973",
+    "osmIds": [
+      "way/207799845"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

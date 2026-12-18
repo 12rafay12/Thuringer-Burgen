@@ -1,0 +1,222 @@
+{
+  "slug": "festung-heldrungen",
+  "osmId": "way/159297242",
+  "wikidataId": "Q1408892",
+  "type": "festung",
+  "condition": "unknown",
+  "lat": 51.298858,
+  "lng": 11.218953,
+  "translations": {
+    "de": {
+      "name": "Festung Heldrungen",
+      "description": "Festungsanlage in der thüringischen Stadt Heldrungen",
+      "summary": "Die Festung Heldrungen ist eine bis 1712 genutzte Festung mit zwei Wassergräben, vier Vaubanschen Bastionen und fünf Rondellen und befindet sich im thüringischen Heldrungen, Ortsteil von An der Schmücke am Südrand der Goldenen Aue südöstlich von Bad Frankenhausen. Der Kern der Festung zeigt sich als bastioniertes Schloss von 1519, während die umgebenden Wälle und Bastionen von 1668 stammen. Das Haupttor der Festung wird wiederum von zwei mächtigen Rundtürmen flankiert.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Festung_Heldrungen",
+        "revision": "271887744",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Festung Heldrungen",
+      "description": "fortress in Thuringia, Germany",
+      "summary": "The Festung Heldrungen is a fortress used until 1712, with two moats, four Vauban-style bastions and five rondels, located in Heldrungen, a district of An der Schmücke, on the southern edge of the Goldene Aue southeast of Bad Frankenhausen in Thuringia. The core of the fortress is a bastioned palace of 1519, while the surrounding ramparts and bastions date from 1668. The main gate of the fortress is in turn flanked by two mighty round towers.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Festung_Heldrungen",
+        "revision": "271887744",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Burg_Heldrungen_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Burg_Heldrungen_2006.jpg/1280px-Burg_Heldrungen_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3008,
+      "height": 2000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Burg Heldrungen 2006.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Heldrungen_2006.jpg",
+      "author": "Varus111",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Varus111",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Wasserschloss Heldrungen, Thüringen",
+      "alt": {
+        "de": "Wasserschloss Heldrungen, Thüringen",
+        "en": "Wasserschloss Heldrungen, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Burg_Heldrungen_P4080476.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Burg_Heldrungen_P4080476.jpg/1280px-Burg_Heldrungen_P4080476.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burg Heldrungen P4080476.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Heldrungen_P4080476.jpg",
+      "author": "Worldfootage",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Worldfootage",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansicht von Westen",
+      "alt": {
+        "de": "Ansicht von Westen, Festung Heldrungen",
+        "en": "View from the west, Festung Heldrungen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Burg_Heldrungen_P4080478.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Burg_Heldrungen_P4080478.jpg/1280px-Burg_Heldrungen_P4080478.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burg Heldrungen P4080478.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Heldrungen_P4080478.jpg",
+      "author": "Worldfootage",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Worldfootage",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansicht von Südwesten",
+      "alt": {
+        "de": "Ansicht von Südwesten, Festung Heldrungen",
+        "en": "View from the southwest, Festung Heldrungen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Aerial_image_of_Festung_Heldrungen_%28view_from_the_southwest%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Aerial_image_of_Festung_Heldrungen_%28view_from_the_southwest%29.jpg/1280px-Aerial_image_of_Festung_Heldrungen_%28view_from_the_southwest%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5100,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 753,
+      "commonsTitle": "File:Aerial image of Festung Heldrungen (view from the southwest).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Festung_Heldrungen_(view_from_the_southwest).jpg",
+      "author": "Carsten Steger",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Carsten_Steger",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Aerial image of Festung Heldrungen (view from the southwest)",
+      "alt": {
+        "de": "Luftbild der Festung Heldrungen (Ansicht von Südwesten)",
+        "en": "Aerial image of Festung Heldrungen (view from the southwest)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Festung_Heldrungen_2011-04-22_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Festung_Heldrungen_2011-04-22_03.jpg/1280px-Festung_Heldrungen_2011-04-22_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4912,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Festung Heldrungen 2011-04-22 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Festung_Heldrungen_2011-04-22_03.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2011 in der Festung Heldrungen",
+      "alt": {
+        "de": "Bild von Festung Heldrungen",
+        "en": "Picture of Festung Heldrungen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Festung_Heldrungen_2011-04-22_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Festung_Heldrungen_2011-04-22_01.jpg/1280px-Festung_Heldrungen_2011-04-22_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4912,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Festung Heldrungen 2011-04-22 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Festung_Heldrungen_2011-04-22_01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2011 in der Festung Heldrungen",
+      "alt": {
+        "de": "Bild von Festung Heldrungen",
+        "en": "Picture of Festung Heldrungen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Festung_Heldrungen_2011-04-22_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Festung_Heldrungen_2011-04-22_04.jpg/1280px-Festung_Heldrungen_2011-04-22_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4912,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Festung Heldrungen 2011-04-22 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Festung_Heldrungen_2011-04-22_04.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2011 in der Festung Heldrungen",
+      "alt": {
+        "de": "Bild von Festung Heldrungen",
+        "en": "Picture of Festung Heldrungen"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Heldrungen",
+      "en": "Heldrungen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": "http://www.wasserburg-heldrungen.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Festung_Heldrungen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1408892",
+    "osm": "https://www.openstreetmap.org/way/159297242",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Festung_Heldrungen"
+  },
+  "meta": {
+    "key": "Q1408892",
+    "osmIds": [
+      "way/159297242"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "slug": "unteres-schloss",
+  "osmId": "relation/2363176",
+  "wikidataId": "Q1689101",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.655978,
+  "lng": 12.20003,
+  "translations": {
+    "de": {
+      "name": "Unteres Schloss",
+      "description": "Schloss in Greiz",
+      "summary": "Das Untere Schloss ist eine der Sehenswürdigkeiten der thüringischen Stadt Greiz.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Unteres_Schloss_(Greiz)",
+        "revision": "264217112",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Unteres Schloss",
+      "description": "building in Greiz, Germany",
+      "summary": "The Untere Schloss is one of the sights of the Thuringian town of Greiz.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Unteres_Schloss_(Greiz)",
+        "revision": "264217112",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Greiz_Schl%C3%B6sser_Unteres_und_Oberes_Schloss_oberhalb_der_Wei%C3%9Fen_Elster_Foto_2009_Wolfgang_Pehlemann_Wiesbaden_IMG_0796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Greiz_Schl%C3%B6sser_Unteres_und_Oberes_Schloss_oberhalb_der_Wei%C3%9Fen_Elster_Foto_2009_Wolfgang_Pehlemann_Wiesbaden_IMG_0796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 800,
+      "height": 600,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Greiz Schlösser Unteres und Oberes Schloss oberhalb der Weißen Elster Foto 2009 Wolfgang Pehlemann Wiesbaden IMG 0796.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greiz_Schl%C3%B6sser_Unteres_und_Oberes_Schloss_oberhalb_der_Wei%C3%9Fen_Elster_Foto_2009_Wolfgang_Pehlemann_Wiesbaden_IMG_0796.jpg",
+      "author": "Wolfgang Pehlemann Wiesbaden Germany",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Greiz Schlösser Unteres und Oberes Schloss oberhalb der Weißen Elster Foto 2009 Wolfgang Pehlemann Wiesbaden IMG_0796",
+      "alt": {
+        "de": "Ansicht von Unteres Schloss",
+        "en": "View of Unteres Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Greiz%2C_Unteres_Schloss-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Greiz%2C_Unteres_Schloss-001.jpg/1280px-Greiz%2C_Unteres_Schloss-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Greiz, Unteres Schloss-001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greiz,_Unteres_Schloss-001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Greiz, Unteres Schloss",
+      "alt": {
+        "de": "Greiz, Unteres Schloss",
+        "en": "Greiz, Lower Palace, Unteres Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Greiz%2C_Unteres_Schloss-004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Greiz%2C_Unteres_Schloss-004.jpg/1280px-Greiz%2C_Unteres_Schloss-004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Greiz, Unteres Schloss-004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greiz,_Unteres_Schloss-004.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Greiz, Unteres Schloss",
+      "alt": {
+        "de": "Greiz, Unteres Schloss",
+        "en": "Greiz, Lower Palace, Unteres Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Greiz%2C_Unteres_Schloss-005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Greiz%2C_Unteres_Schloss-005.jpg/1280px-Greiz%2C_Unteres_Schloss-005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Greiz, Unteres Schloss-005.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greiz,_Unteres_Schloss-005.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Greiz, Unteres Schloss",
+      "alt": {
+        "de": "Greiz, Unteres Schloss",
+        "en": "Greiz, Lower Palace, Unteres Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Greiz%2C_Unteres_Schloss-007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Greiz%2C_Unteres_Schloss-007.jpg/1280px-Greiz%2C_Unteres_Schloss-007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Greiz, Unteres Schloss-007.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greiz,_Unteres_Schloss-007.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Greiz, Unteres Schloss",
+      "alt": {
+        "de": "Greiz, Unteres Schloss",
+        "en": "Greiz, Lower Palace, Unteres Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Greiz%2C_Unteres_Schloss-008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Greiz%2C_Unteres_Schloss-008.jpg/1280px-Greiz%2C_Unteres_Schloss-008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Greiz, Unteres Schloss-008.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greiz,_Unteres_Schloss-008.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Greiz, Unteres Schloss",
+      "alt": {
+        "de": "Greiz, Unteres Schloss",
+        "en": "Greiz, Lower Palace, Unteres Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Greiz%2C_Unteres_Schloss-009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Greiz%2C_Unteres_Schloss-009.jpg/1280px-Greiz%2C_Unteres_Schloss-009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Greiz, Unteres Schloss-009.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greiz,_Unteres_Schloss-009.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Greiz, Unteres Schloss",
+      "alt": {
+        "de": "Greiz, Unteres Schloss",
+        "en": "Greiz, Lower Palace, Unteres Schloss"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Greiz",
+      "en": "Greiz"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Unteres_Schloss_(Greiz)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1689101",
+    "osm": "https://www.openstreetmap.org/relation/2363176",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Unteres_Schloss_(Greiz)"
+  },
+  "meta": {
+    "key": "Q1689101",
+    "osmIds": [
+      "relation/2363176"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

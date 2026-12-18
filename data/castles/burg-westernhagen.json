@@ -1,0 +1,215 @@
+{
+  "slug": "burg-westernhagen",
+  "osmId": null,
+  "wikidataId": "Q1014567",
+  "type": "burg",
+  "condition": "site",
+  "lat": 51.4417,
+  "lng": 10.2578,
+  "translations": {
+    "de": {
+      "name": "Burg Westernhagen",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Westernhagen ist eine abgegangene Niederungsburg südöstlich der Gemeinde Berlingerode im Landkreis Eichsfeld in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Westernhagen",
+        "revision": "271378489",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Westernhagen",
+      "description": "castle",
+      "summary": "Burg Westernhagen is a lost lowland castle southeast of the municipality of Berlingerode in the Eichsfeld district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Westernhagen",
+        "revision": "271378489",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Burg_Westernhagen_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Burg_Westernhagen_Gel%C3%A4ndemodell.jpg/1280px-Burg_Westernhagen_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 1080,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Burg Westernhagen Geländemodell.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Westernhagen_Gel%C3%A4ndemodell.jpg",
+      "author": "GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0",
+      "authorUrl": null,
+      "license": "dl-de/by-2-0",
+      "licenseUrl": "https://www.govdata.de/dl-de/by-2-0",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Digitales Geländemodell, Auflösung 0,5 m, 3D Ansicht, Rohdaten: © GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0, https://www.geoportal-th.de/de-de/Downloadbereiche/Download-Offene-Geodaten-Thüringen/Download-Höhendaten",
+      "alt": {
+        "de": "Ansicht von Burg Westernhagen",
+        "en": "View of Burg Westernhagen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Burg_Westernhagen_2000-05-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Burg_Westernhagen_2000-05-12.jpg/1280px-Burg_Westernhagen_2000-05-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4338,
+      "height": 2820,
+      "thumbWidth": 1280,
+      "thumbHeight": 832,
+      "commonsTitle": "File:Burg Westernhagen 2000-05-12.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Westernhagen_2000-05-12.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Westernhagen, 2000",
+      "alt": {
+        "de": "Burg Westernhagen, 2000",
+        "en": "Burg Westernhagen, 2000"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Berlingerode_AlteBurg_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Berlingerode_AlteBurg_%282%29.jpg/1280px-Berlingerode_AlteBurg_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Berlingerode AlteBurg (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlingerode_AlteBurg_(2).jpg",
+      "author": "Memoseal",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Memoseal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Standort der ehemaligen Burg Westernhagen (Alte Burg) am Eichbach im Rangental bei Berlingerode",
+      "alt": {
+        "de": "Standort der ehemaligen Burg Westernhagen (Alte Burg) am Eichbach im Rangental bei Berlingerode",
+        "en": "Site of the former Burg Westernhagen (Alte Burg) on the Eichbach in the Rangental near Berlingerode"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Berlingerode_AlteBurg_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Berlingerode_AlteBurg_%284%29.jpg/1280px-Berlingerode_AlteBurg_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Berlingerode AlteBurg (4).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlingerode_AlteBurg_(4).jpg",
+      "author": "Memoseal",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Memoseal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Standort der ehemaligen Burg Westernhagen (Alte Burg) am Eichbach bei Berlingerode",
+      "alt": {
+        "de": "Standort der ehemaligen Burg Westernhagen (Alte Burg) am Eichbach bei Berlingerode",
+        "en": "Site of the former Burg Westernhagen (Alte Burg) on the Eichbach near Berlingerode"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Berlingerode_AlteBurg_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Berlingerode_AlteBurg_%283%29.jpg/1280px-Berlingerode_AlteBurg_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Berlingerode AlteBurg (3).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlingerode_AlteBurg_(3).jpg",
+      "author": "Memoseal",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Memoseal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Standort der ehemaligen Burg Westernhagen (Alte Burg) am Eichbach bei Berlingerode",
+      "alt": {
+        "de": "Standort der ehemaligen Burg Westernhagen (Alte Burg) am Eichbach bei Berlingerode",
+        "en": "Site of the former Burg Westernhagen (Alte Burg) on the Eichbach near Berlingerode"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Berlingerode_AlteBurg_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Berlingerode_AlteBurg_%285%29.jpg/1280px-Berlingerode_AlteBurg_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Berlingerode AlteBurg (5).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlingerode_AlteBurg_(5).jpg",
+      "author": "Memoseal",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Memoseal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Beim Standort der ehemaligen Burg Westernhagen (Alte Burg) am Eichbach bei Berlingerode",
+      "alt": {
+        "de": "Beim Standort der ehemaligen Burg Westernhagen (Alte Burg) am Eichbach bei Berlingerode",
+        "en": "At the site of the former Burg Westernhagen (Alte Burg) on the Eichbach near Berlingerode"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Berlingerode_AlteBurg_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Berlingerode_AlteBurg_%286%29.jpg/1280px-Berlingerode_AlteBurg_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Berlingerode AlteBurg (6).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlingerode_AlteBurg_(6).jpg",
+      "author": "Memoseal",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Memoseal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schutzhütte beim Standort der ehemaligen Burg Westernhagen (Alte Burg) am Eichbach bei Berlingerode",
+      "alt": {
+        "de": "Schutzhütte beim Standort der ehemaligen Burg Westernhagen (Alte Burg) am Eichbach bei Berlingerode",
+        "en": "Shelter at the site of the former Burg Westernhagen (Alte Burg) on the Eichbach near Berlingerode"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Berlingerode",
+      "en": "Berlingerode"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Westernhagen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1014567",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Westernhagen"
+  },
+  "meta": {
+    "key": "Q1014567",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "burg-rockenstuhl",
+  "osmId": "node/10226073870",
+  "wikidataId": "Q1013694",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.682449,
+  "lng": 9.949528,
+  "translations": {
+    "de": {
+      "name": "Burg Rockenstuhl",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Rockenstuhl ist die Ruine einer Gipfelburg.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Rockenstuhl",
+        "revision": "266043426",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Rockenstuhl",
+      "description": "castle",
+      "summary": "Burg Rockenstuhl is the ruin of a summit castle.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Rockenstuhl",
+        "revision": "266043426",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/WAK_Motzlar_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/WAK_Motzlar_04.jpg/1280px-WAK_Motzlar_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1717,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Motzlar 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Motzlar_04.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Motzlar",
+      "alt": {
+        "de": "Motzlar, Burg Rockenstuhl",
+        "en": "Motzlar, Burg Rockenstuhl"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Blick_von_der_S%C3%BCdflanke_des_Gehilfersbergs_s%C3%BCdostw%C3%A4rts_zum_Rockenstuhl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Blick_von_der_S%C3%BCdflanke_des_Gehilfersbergs_s%C3%BCdostw%C3%A4rts_zum_Rockenstuhl.jpg/1280px-Blick_von_der_S%C3%BCdflanke_des_Gehilfersbergs_s%C3%BCdostw%C3%A4rts_zum_Rockenstuhl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Blick von der Südflanke des Gehilfersbergs südostwärts zum Rockenstuhl.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_von_der_S%C3%BCdflanke_des_Gehilfersbergs_s%C3%BCdostw%C3%A4rts_zum_Rockenstuhl.jpg",
+      "author": "GerritR",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GerritR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick von der Südflanke des Gehilfersbergs südostwärts über Rasdorf hinweg zum Rockenstuhl. Rechts der Habelberg bei Tann",
+      "alt": {
+        "de": "Blick von der Südflanke des Gehilfersbergs südostwärts über Rasdorf hinweg zum Rockenstuhl",
+        "en": "View from the south flank of the Gehilfersberg southeast over Rasdorf to the Rockenstuhl"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Blick_von_der_Tanner_Hute_nordwestw%C3%A4rts_zum_Rockenstuhl_und_zum_Hessischen_Kegelspiel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Blick_von_der_Tanner_Hute_nordwestw%C3%A4rts_zum_Rockenstuhl_und_zum_Hessischen_Kegelspiel.jpg/1280px-Blick_von_der_Tanner_Hute_nordwestw%C3%A4rts_zum_Rockenstuhl_und_zum_Hessischen_Kegelspiel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Blick von der Tanner Hute nordwestwärts zum Rockenstuhl und zum Hessischen Kegelspiel.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_von_der_Tanner_Hute_nordwestw%C3%A4rts_zum_Rockenstuhl_und_zum_Hessischen_Kegelspiel.jpg",
+      "author": "GerritR",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GerritR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick von der Tanner Hute nordwestwärts zum Rockenstuhl und zum Hessischen Kegelspiel",
+      "alt": {
+        "de": "Blick von der Tanner Hute nordwestwärts zum Rockenstuhl und zum Hessischen Kegelspiel",
+        "en": "View from the Tanner Hute northwest to the Rockenstuhl and the Hessisches Kegelspiel"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Blick_vom_Gebiet_nordwestlich_von_Geisa_s%C3%BCdw%C3%A4rts_auf_den_Rockenstuhl%2C_den_Bocksberg_und_den_Abendsberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Blick_vom_Gebiet_nordwestlich_von_Geisa_s%C3%BCdw%C3%A4rts_auf_den_Rockenstuhl%2C_den_Bocksberg_und_den_Abendsberg.jpg/1280px-Blick_vom_Gebiet_nordwestlich_von_Geisa_s%C3%BCdw%C3%A4rts_auf_den_Rockenstuhl%2C_den_Bocksberg_und_den_Abendsberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3888,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Blick vom Gebiet nordwestlich von Geisa südwärts auf den Rockenstuhl, den Bocksberg und den Abendsberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_vom_Gebiet_nordwestlich_von_Geisa_s%C3%BCdw%C3%A4rts_auf_den_Rockenstuhl,_den_Bocksberg_und_den_Abendsberg.jpg",
+      "author": "GerritR",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GerritR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick vom Gebiet nordwestlich von Geisa südwärts auf den Rockenstuhl, den Bocksberg und den Abendsberg, Soisberger Kuppenrhön, Thüringen",
+      "alt": {
+        "de": "Blick vom Gebiet nordwestlich von Geisa südwärts auf den Rockenstuhl, den Bocksberg und den Abendsberg, Soisberger",
+        "en": "View from the area northwest of Geisa south towards the Rockenstuhl, Bocksberg and Abendsberg hills"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Rockenstuhl%2C_Nordseite_des_Gipfels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Rockenstuhl%2C_Nordseite_des_Gipfels.jpg/1280px-Rockenstuhl%2C_Nordseite_des_Gipfels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3888,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Rockenstuhl, Nordseite des Gipfels.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rockenstuhl,_Nordseite_des_Gipfels.jpg",
+      "author": "GerritR",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GerritR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Rockenstuhl, Nordseite des Gipfels. Soisberger Kuppenrhön, Thüringen",
+      "alt": {
+        "de": "Rockenstuhl, Nordseite des Gipfels",
+        "en": "Rockenstuhl, north side of the summit"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Blick_aus_nordwestlicher_Richtung_auf_Wiesenfeld%2C_den_Rockenstuhl_und_seine_n%C3%B6rdlichen_Nebenkuppen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Blick_aus_nordwestlicher_Richtung_auf_Wiesenfeld%2C_den_Rockenstuhl_und_seine_n%C3%B6rdlichen_Nebenkuppen.jpg/1280px-Blick_aus_nordwestlicher_Richtung_auf_Wiesenfeld%2C_den_Rockenstuhl_und_seine_n%C3%B6rdlichen_Nebenkuppen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3888,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Blick aus nordwestlicher Richtung auf Wiesenfeld, den Rockenstuhl und seine nördlichen Nebenkuppen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_aus_nordwestlicher_Richtung_auf_Wiesenfeld,_den_Rockenstuhl_und_seine_n%C3%B6rdlichen_Nebenkuppen.jpg",
+      "author": "GerritR",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GerritR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick aus nordwestlicher Richtung auf Wiesenfeld, den Rockenstuhl und seine nördlichen Nebenkuppen",
+      "alt": {
+        "de": "Blick aus nordwestlicher Richtung auf Wiesenfeld, den Rockenstuhl und seine nördlichen Nebenkuppen",
+        "en": "View from the northwest of Wiesenfeld, the Rockenstuhl and its northern subsidiary peaks"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Blick_vom_Grenzgebiet_zwischen_Rasdorf_und_Wiesenfeld_s%C3%BCds%C3%BCdostw%C3%A4rts_auf_den_Rockenstuhl%2C_dahinter_der_Habelberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Blick_vom_Grenzgebiet_zwischen_Rasdorf_und_Wiesenfeld_s%C3%BCds%C3%BCdostw%C3%A4rts_auf_den_Rockenstuhl%2C_dahinter_der_Habelberg.jpg/1280px-Blick_vom_Grenzgebiet_zwischen_Rasdorf_und_Wiesenfeld_s%C3%BCds%C3%BCdostw%C3%A4rts_auf_den_Rockenstuhl%2C_dahinter_der_Habelberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3888,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Blick vom Grenzgebiet zwischen Rasdorf und Wiesenfeld südsüdostwärts auf den Rockenstuhl, dahinter der Habelberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_vom_Grenzgebiet_zwischen_Rasdorf_und_Wiesenfeld_s%C3%BCds%C3%BCdostw%C3%A4rts_auf_den_Rockenstuhl,_dahinter_der_Habelberg.jpg",
+      "author": "GerritR",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GerritR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick vom Grenzgebiet zwischen Rasdorf (Hessen) und Wiesenfeld (Thüringen) südsüdostwärts auf den Rockenstuhl, dahinter der Habelberg. Vor dem Rockenstuhl seine nördlichen Nebenkuppen (Abendsberg und Bocksberg). Im linken Bild nördliche Ausläufer der Langen Rhön",
+      "alt": {
+        "de": "Blick vom Grenzgebiet zwischen Rasdorf (Hessen) und Wiesenfeld (Thüringen) südsüdostwärts auf den Rockenstuhl, dahinter",
+        "en": "View from the border area between Rasdorf (Hesse) and Wiesenfeld (Thuringia) south-southeast to the Rockenstuhl"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Schleid",
+      "en": "Schleid"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Rockenstuhl",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1013694",
+    "osm": "https://www.openstreetmap.org/node/10226073870",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Rockenstuhl_(Rh%C3%B6n)"
+  },
+  "meta": {
+    "key": "Q1013694",
+    "osmIds": [
+      "node/10226073870"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "slug": "burg-schaumberg",
+  "osmId": "way/158649578",
+  "wikidataId": "Q1013861",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.393838,
+  "lng": 10.989306,
+  "translations": {
+    "de": {
+      "name": "Burg Schaumberg",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die  Burg Schaumberg, auch Schaumburg genannt, ist die Ruine einer Höhenburg auf 492 m ü. NN westlich von Schalkau in Thüringen. Sie war Stammsitz des Adelsgeschlechts der Schaumberger, die die umliegenden Ländereien vom 12. bis zum 14. Jahrhundert beherrschten.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Schaumberg_(Th%C3%BCringen)",
+        "revision": "271433331",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Schaumberg",
+      "description": "German castle",
+      "summary": "Burg Schaumberg, also called Schaumburg, is the ruin of a hilltop castle at 492 m above sea level west of Schalkau in Thuringia. It was the ancestral seat of the noble family of the Schaumberger, who ruled the surrounding lands from the 12th to the 14th century.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Schaumberg_(Th%C3%BCringen)",
+        "revision": "271433331",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Burg-Schaumberg1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Burg-Schaumberg1.jpg/1280px-Burg-Schaumberg1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5169,
+      "height": 2908,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Burg-Schaumberg1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg-Schaumberg1.jpg",
+      "author": "Störfix",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:St%C3%B6rfix",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Schaumberg in Schalkau",
+      "alt": {
+        "de": "Burg Schaumberg in Schalkau",
+        "en": "Burg Schaumberg in Schalkau"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Panorama_schaumberg_thueringen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Panorama_schaumberg_thueringen.jpg/1280px-Panorama_schaumberg_thueringen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 30000,
+      "height": 1655,
+      "thumbWidth": 1280,
+      "thumbHeight": 71,
+      "commonsTitle": "File:Panorama schaumberg thueringen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_schaumberg_thueringen.jpg",
+      "author": "Mike aus dem Bayerwald",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Mike_aus_dem_Bayerwald",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick von der Schaumburg (Schaumberg) in Thüringen. Zu sehen ist Schalkau (linkes Bilddrittel). Die linke Brücke ist die Grümpentalbrücke, die an der rechten Bildseite die Talbrücke Froschgrundsee. Nicht im Bild zu sehen ist die Talbrücken Truckenthal, diese befindet sich noch weiter links.",
+      "alt": {
+        "de": "Blick von der Schaumburg (Schaumberg) in Thüringen",
+        "en": "View from the Schaumburg (Schaumberg) in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Burg-Schaumberg2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Burg-Schaumberg2.jpg/1280px-Burg-Schaumberg2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5616,
+      "height": 3744,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burg-Schaumberg2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg-Schaumberg2.jpg",
+      "author": "Störfix",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:St%C3%B6rfix",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Schaumberg in Schalkau",
+      "alt": {
+        "de": "Burg Schaumberg in Schalkau",
+        "en": "Burg Schaumberg in Schalkau"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Burg-Schaumberg3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Burg-Schaumberg3.jpg/1280px-Burg-Schaumberg3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5616,
+      "height": 3744,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burg-Schaumberg3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg-Schaumberg3.jpg",
+      "author": "Störfix",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:St%C3%B6rfix",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Schaumberg in Schalkau",
+      "alt": {
+        "de": "Burg Schaumberg in Schalkau",
+        "en": "Burg Schaumberg in Schalkau"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Burg_Schaumberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Burg_Schaumberg.jpg/1280px-Burg_Schaumberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Schaumberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Schaumberg.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgo Schaumberg",
+      "alt": {
+        "de": "Burg Schaumberg",
+        "en": "Burg Schaumberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Burg_Schaumberg_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Burg_Schaumberg_2.jpg/1280px-Burg_Schaumberg_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Schaumberg 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Schaumberg_2.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgo Schaumberg",
+      "alt": {
+        "de": "Burg Schaumberg",
+        "en": "Burg Schaumberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Burg_Schaumberg_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Burg_Schaumberg_1.jpg/1280px-Burg_Schaumberg_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Schaumberg 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Schaumberg_1.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgo Schaumberg",
+      "alt": {
+        "de": "Burg Schaumberg",
+        "en": "Burg Schaumberg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Schalkau",
+      "en": "Schalkau"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.von-schaumberg.net/schaumburg.html",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Schaumberg_(Th%C3%BCringen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1013861",
+    "osm": "https://www.openstreetmap.org/way/158649578",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Schaumberg"
+  },
+  "meta": {
+    "key": "Q1013861",
+    "osmIds": [
+      "way/158649578"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

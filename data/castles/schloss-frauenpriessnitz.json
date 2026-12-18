@@ -1,0 +1,217 @@
+{
+  "slug": "schloss-frauenpriessnitz",
+  "osmId": "way/1375856581",
+  "wikidataId": "Q18630537",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.015596,
+  "lng": 11.73275,
+  "translations": {
+    "de": {
+      "name": "Schloss Frauenprießnitz",
+      "description": "Schloss in Frauenprießnitz im Saale-Holzland-Kreis",
+      "summary": "Das Schloss Frauenprießnitz steht in der Gemeinde Frauenprießnitz im Saale-Holzland-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Frauenprie%C3%9Fnitz",
+        "revision": "264044233",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Frauenprießnitz",
+      "description": "palace in Frauenprießnitz in the Saale-Holzland-Kreis",
+      "summary": "Schloss Frauenprießnitz stands in the municipality of Frauenprießnitz in the Saale-Holzland-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Frauenprie%C3%9Fnitz",
+        "revision": "264044233",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Frauenprie%C3%9FnitzSchlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Frauenprie%C3%9FnitzSchlo%C3%9F.jpg/1280px-Frauenprie%C3%9FnitzSchlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2864,
+      "height": 2144,
+      "thumbWidth": 1280,
+      "thumbHeight": 958,
+      "commonsTitle": "File:FrauenprießnitzSchloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frauenprie%C3%9FnitzSchlo%C3%9F.jpg",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Frauenpriessnitz Castle (district of Saale-Holzland-Kreis, Thuringia)",
+      "alt": {
+        "de": "Schloß Frauenprießnitz",
+        "en": "Frauenpriessnitz Castle (district of Saale-Holzland-Kreis, Thuringia), Schloss Frauenprießnitz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Frauenprie%C3%9Fnitz_2014-01-12_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Frauenprie%C3%9Fnitz_2014-01-12_03.jpg/1280px-Frauenprie%C3%9Fnitz_2014-01-12_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4912,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Frauenprießnitz 2014-01-12 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frauenprie%C3%9Fnitz_2014-01-12_03.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2014 in Frauenprießnitz",
+      "alt": {
+        "de": "Bild von Schloss Frauenprießnitz",
+        "en": "Picture of Schloss Frauenprießnitz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Frauenprie%C3%9Fnitz_2015-04-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Frauenprie%C3%9Fnitz_2015-04-20.jpg/1280px-Frauenprie%C3%9Fnitz_2015-04-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4912,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Frauenprießnitz 2015-04-20.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frauenprie%C3%9Fnitz_2015-04-20.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Frauenprießnitz 2015",
+      "alt": {
+        "de": "Frauenprießnitz 2015",
+        "en": "Frauenprießnitz 2015"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Frauenprie%C3%9Fnitz_2014-01-12_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Frauenprie%C3%9Fnitz_2014-01-12_01.jpg/1280px-Frauenprie%C3%9Fnitz_2014-01-12_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 4912,
+      "thumbWidth": 1280,
+      "thumbHeight": 1926,
+      "commonsTitle": "File:Frauenprießnitz 2014-01-12 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frauenprie%C3%9Fnitz_2014-01-12_01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2014 in Frauenprießnitz",
+      "alt": {
+        "de": "Bild von Schloss Frauenprießnitz",
+        "en": "Picture of Schloss Frauenprießnitz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Frauenprie%C3%9FnitzSchlM%C3%BCntzer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Frauenprie%C3%9FnitzSchlM%C3%BCntzer.JPG/1280px-Frauenprie%C3%9FnitzSchlM%C3%BCntzer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2758,
+      "height": 2113,
+      "thumbWidth": 1280,
+      "thumbHeight": 981,
+      "commonsTitle": "File:FrauenprießnitzSchlMüntzer.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frauenprie%C3%9FnitzSchlM%C3%BCntzer.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Frauenpriessnitz Castle (district of Saale-Holzland-Kreis, Thuringia) with monument to Thomas Müntzer",
+      "alt": {
+        "de": "Schloß Frauenprießnitz mit Thomas-Müntzer-Denkmal",
+        "en": "Frauenpriessnitz Castle (district of Saale-Holzland-Kreis, Thuringia) with monument to Thomas Müntzer, Schloss Frauenprießnitz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Frauenprie%C3%9Fnitz%2C_das_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Frauenprie%C3%9Fnitz%2C_das_Schloss.jpg/1280px-Frauenprie%C3%9Fnitz%2C_das_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2551,
+      "height": 1701,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Frauenprießnitz, das Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frauenprie%C3%9Fnitz,_das_Schloss.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Frauenprießnitz, the castle",
+      "alt": {
+        "de": "Frauenprießnitz, das Schloss",
+        "en": "Frauenprießnitz, the castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Schloss_Frauenprie%C3%9Fnitz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Schloss_Frauenprie%C3%9Fnitz.JPG/1280px-Schloss_Frauenprie%C3%9Fnitz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Frauenprießnitz.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Frauenprie%C3%9Fnitz.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das ehemalige Rentamt von Frauenprießnitz (Thüringen).",
+      "alt": {
+        "de": "Das ehemalige Rentamt von Frauenprießnitz (Thüringen)",
+        "en": "The former tax office of Frauenprießnitz (Thuringia)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Thüringen",
+      "en": "Thuringia"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Frauenprie%C3%9Fnitz",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18630537",
+    "osm": "https://www.openstreetmap.org/way/1375856581",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Frauenprie%C3%9Fnitz"
+  },
+  "meta": {
+    "key": "Q18630537",
+    "osmIds": [
+      "way/1375856581"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

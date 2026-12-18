@@ -1,0 +1,222 @@
+{
+  "slug": "burg-liebenstein",
+  "osmId": "way/34626135",
+  "wikidataId": "Q116652",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.769578,
+  "lng": 10.852546,
+  "translations": {
+    "de": {
+      "name": "Burg Liebenstein",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burg Liebenstein ist die Ruine einer Spornburg auf 385 m ü. NN oberhalb des thüringischen Dorfes Liebenstein im Ilm-Kreis. Der heute erhaltene Bau geht hauptsächlich auf das 13. und 14. Jahrhundert unter den Grafen von Schwarzburg zurück und gehört zum Bestand der Stiftung Thüringer Schlösser und Gärten.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Liebenstein_(Ilm-Kreis)",
+        "revision": "261410793",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Liebenstein Castle",
+      "description": "castle in Germany",
+      "summary": "Liebenstein Castle is a castle in Liebenstein in the Ilm-Kreis, Thuringia, Germany. It was originally built in the 12th century by the counts of Käfernburg; the castellans were the counts' ministeriales, the lords of Liebenstein.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liebenstein_Castle_(Thuringia)",
+        "revision": "1364999272",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Burg_Liebenstein.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Burg_Liebenstein.JPG/1280px-Burg_Liebenstein.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Liebenstein.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Liebenstein.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Burg Liebenstein in Liebenstein (Thüringen).",
+      "alt": {
+        "de": "Die Burg Liebenstein in Liebenstein (Thüringen)",
+        "en": "The Burg Liebenstein in Liebenstein (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Liebenstein_Ilm_Sept2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Liebenstein_Ilm_Sept2004.jpg/1280px-Liebenstein_Ilm_Sept2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 17522,
+      "height": 12246,
+      "thumbWidth": 1280,
+      "thumbHeight": 895,
+      "commonsTitle": "File:Liebenstein Ilm Sept2004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liebenstein_Ilm_Sept2004.jpg",
+      "author": "Thüringerschlösser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Th%C3%BCringerschl%C3%B6sser&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Foto: Stiftung Thüringer Schlösser und Gärten",
+      "alt": {
+        "de": "Bild von Burg Liebenstein",
+        "en": "Picture of Liebenstein Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Liebenstein%2C_IK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Liebenstein%2C_IK.jpg/1280px-Liebenstein%2C_IK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Liebenstein, IK.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liebenstein,_IK.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Liebenstein mit Blick auf das Dorf",
+      "alt": {
+        "de": "Burg Liebenstein mit Blick auf das Dorf",
+        "en": "Burg Liebenstein with a view of the village"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Burg_Liebenstein_%28Gera%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Burg_Liebenstein_%28Gera%29.jpg/1280px-Burg_Liebenstein_%28Gera%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burg Liebenstein (Gera).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Liebenstein_(Gera).jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hauptburg vom Vorburggelände fotografiert",
+      "alt": {
+        "de": "Hauptburg vom Vorburggelände fotografiert, Burg Liebenstein",
+        "en": "Main castle photographed from the outer bailey, Liebenstein Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/S_016_014_LIK_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/S_016_014_LIK_A.jpg/1280px-S_016_014_LIK_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:S 016 014 LIK A.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S_016_014_LIK_A.jpg",
+      "author": "Thüringerschlösser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Th%C3%BCringerschl%C3%B6sser&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Foto:STSG",
+      "alt": {
+        "de": "Bild von Burg Liebenstein",
+        "en": "Picture of Liebenstein Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Lange_SachsenTh%C3%BCringenAnhalt_Heft24_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Lange_SachsenTh%C3%BCringenAnhalt_Heft24_3.jpg/1280px-Lange_SachsenTh%C3%BCringenAnhalt_Heft24_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4954,
+      "height": 3581,
+      "thumbWidth": 1280,
+      "thumbHeight": 925,
+      "commonsTitle": "File:Lange SachsenThüringenAnhalt Heft24 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lange_SachsenTh%C3%BCringenAnhalt_Heft24_3.jpg",
+      "author": "Ludwig Rohbock",
+      "authorUrl": "https://www.wikidata.org/wiki/Q1159677",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Bildbeschreibung: Ruine Liebenstein. Sachsen Meiningen",
+      "alt": {
+        "de": "Bildbeschreibung: Ruine Liebenstein",
+        "en": "Liebenstein ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/C_016_013_LIK_L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/C_016_013_LIK_L.jpg/1280px-C_016_013_LIK_L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4856,
+      "height": 3640,
+      "thumbWidth": 1280,
+      "thumbHeight": 959,
+      "commonsTitle": "File:C 016 013 LIK L.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C_016_013_LIK_L.jpg",
+      "author": "Thüringerschlösser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Th%C3%BCringerschl%C3%B6sser&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Foto:STSG",
+      "alt": {
+        "de": "Bild von Burg Liebenstein",
+        "en": "Picture of Liebenstein Castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Liebenstein",
+      "en": "Liebenstein"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Liebenstein_(Ilm-Kreis)",
+      "en": "https://en.wikipedia.org/wiki/Liebenstein_Castle_(Thuringia)"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q116652",
+    "osm": "https://www.openstreetmap.org/way/34626135",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Liebenstein_(Th%C3%BCringen)"
+  },
+  "meta": {
+    "key": "Q116652",
+    "osmIds": [
+      "way/34626135"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

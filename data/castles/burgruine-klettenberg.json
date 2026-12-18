@@ -1,0 +1,85 @@
+{
+  "slug": "burgruine-klettenberg",
+  "osmId": "node/1257846825",
+  "wikidataId": "Q99519737",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.557361,
+  "lng": 10.601181,
+  "translations": {
+    "de": {
+      "name": "Burgruine Klettenberg",
+      "description": "Ruine in Klettenberg in der Gemeinde Hohenstein im Landkreis Nordhausen in Thüringen am Südrand des Harzes",
+      "summary": "Die Burgruine Klettenberg, auch als Burg Clettenberg bekannt, ist die Ruine einer Höhenburg in der Ortschaft Klettenberg, einem Ortsteil der Gemeinde Hohenstein im Landkreis Nordhausen in Thüringen am Südrand des Harzes.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Klettenberg",
+        "revision": "265710725",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgruine Klettenberg",
+      "description": "ruin in Klettenberg in the municipality of Hohenstein in the Nordhausen district in Thuringia on the southern edge of the Harz",
+      "summary": "The Burgruine Klettenberg, also known as Burg Clettenberg, is the ruin of a hilltop castle in the village of Klettenberg, a district of the municipality of Hohenstein in the Nordhausen district in Thuringia, on the southern edge of the Harz.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Klettenberg",
+        "revision": "265710725",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Klettenberg_%28Hohenstein%29_Burgruine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Klettenberg_%28Hohenstein%29_Burgruine.JPG/1280px-Klettenberg_%28Hohenstein%29_Burgruine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Klettenberg (Hohenstein) Burgruine.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Klettenberg_(Hohenstein)_Burgruine.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle Ruins in Klettenberg (Hohenstein) in Thuringia",
+      "alt": {
+        "de": "Burgruine in Klettenberg (Hohenstein) in Thüringen",
+        "en": "Castle Ruins in Klettenberg (Hohenstein) in Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Hohenstein",
+      "en": "Hohenstein"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Klettenberg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q99519737",
+    "osm": "https://www.openstreetmap.org/node/1257846825",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burgruine_Klettenberg"
+  },
+  "meta": {
+    "key": "Q99519737",
+    "osmIds": [
+      "node/1257846825"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

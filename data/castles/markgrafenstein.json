@@ -1,0 +1,83 @@
+{
+  "slug": "markgrafenstein",
+  "osmId": null,
+  "wikidataId": "Q1294508",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.8346,
+  "lng": 10.3515,
+  "translations": {
+    "de": {
+      "name": "Markgrafenstein",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": " Burg Markgrafenstein war eine mittelalterliche Spornburg auf 450 m ü. NN bei Schweina und Bad Liebenstein im Thüringer Wald.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Markgrafenstein_(Bad_Liebenstein)",
+        "revision": "251437015",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Markgrafenstein",
+      "description": "castle",
+      "summary": "Burg Markgrafenstein was a medieval spur castle at 450 m above sea level near Schweina and Bad Liebenstein in the Thuringian Forest.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Markgrafenstein_(Bad_Liebenstein)",
+        "revision": "251437015",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Burg_Altenstein_um_1500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Burg_Altenstein_um_1500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1125,
+      "height": 1027,
+      "thumbWidth": 1280,
+      "thumbHeight": 1168,
+      "commonsTitle": "File:Burg Altenstein um 1500.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Altenstein_um_1500.jpg",
+      "author": "Pfarramt Schweina im Auftrag der Sachs.-Meinigischen Kulturkommission",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Kopie einer Ansicht von Schloss Altenstein auf einem Gemälde in der Dorfkirche von Schweina.",
+      "alt": {
+        "de": "Kopie einer Ansicht von Schloss Altenstein auf einem Gemälde in der Dorfkirche von Schweina, Markgrafenstein",
+        "en": "Copy of a view of Schloss Altenstein from a painting in the village church of Schweina, Markgrafenstein"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1225,
+    "location": {
+      "de": "Bad Liebenstein",
+      "en": "Bad Liebenstein"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Markgrafenstein_(Bad_Liebenstein)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1294508",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q1294508",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

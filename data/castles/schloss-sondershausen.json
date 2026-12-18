@@ -1,0 +1,217 @@
+{
+  "slug": "schloss-sondershausen",
+  "osmId": "relation/15713448",
+  "wikidataId": "Q466372",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.37174,
+  "lng": 10.867505,
+  "translations": {
+    "de": {
+      "name": "Schloss Sondershausen",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Sondershausen in der gleichnamigen Stadt in Thüringen war bis 1918 die Residenz der Fürsten zu Schwarzburg-Sondershausen. Die umfangreiche Anlage weist eine annähernd 800-jährige Baugeschichte mit bedeutenden Raumfassungen vor.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Sondershausen",
+        "revision": "271973250",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Sondershausen Palace",
+      "description": "château",
+      "summary": "From an architectural and art historical point of view Sondershausen Palace can be considered one of the most important palace complexes in Thuringia. It is an irregular four-wing complex. With its imposing silhouette the former Schwarzburg residence dominates today's district town of Sondershausen in the Kyffhäuserkreis district.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Sondershausen_Palace",
+        "revision": "1302750683",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Aerial_image_of_Schloss_Sondershausen_%28view_from_the_southwest%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Aerial_image_of_Schloss_Sondershausen_%28view_from_the_southwest%29.jpg/1280px-Aerial_image_of_Schloss_Sondershausen_%28view_from_the_southwest%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3900,
+      "height": 3300,
+      "thumbWidth": 1280,
+      "thumbHeight": 1083,
+      "commonsTitle": "File:Aerial image of Schloss Sondershausen (view from the southwest).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Schloss_Sondershausen_(view_from_the_southwest).jpg",
+      "author": "Carsten Steger",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Carsten_Steger",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Aerial image of Schloss Sondershausen (view from the southwest)",
+      "alt": {
+        "de": "Luftbild des Schlosses Sondershausen (Ansicht von Südwesten)",
+        "en": "Aerial image of Schloss Sondershausen (view from the southwest)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Schloss_Sondershausen_-_Flickr_-_Tobi_NDH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Schloss_Sondershausen_-_Flickr_-_Tobi_NDH.jpg/1280px-Schloss_Sondershausen_-_Flickr_-_Tobi_NDH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5593,
+      "height": 2405,
+      "thumbWidth": 1280,
+      "thumbHeight": 550,
+      "commonsTitle": "File:Schloss Sondershausen - Flickr - Tobi NDH.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Sondershausen_-_Flickr_-_Tobi_NDH.jpg",
+      "author": "Tobias Nordhausen from Sondershausen, Deutschland",
+      "authorUrl": "https://www.flickr.com/people/93243867@N00",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Lustgarten, Westflügel und Turm vom Schloss Sondershausen. Das Schloss Sondershausen war bis 1918 die Residenz der Fürsten zu Schwarzburg-Sondershausen. Die umfangreiche Anlage kann eine annähernd 800jährige Baugeschichte mit bedeutenden Raumfassungen vorweisen. Die derzeitige Optik des Schlosses rührt weitestgehend von der klassizistischen Umformung des Komplexes durch den Berliner Architekten Carl Scheppig. Der einstige Fürstensitz mit dem Schloss- und Stadtmuseum bildet einer des wichtigsten Sehenswürdigkeiten der Stadt Sondershausen und ist für Besucher zugänglich. From an architectural and art historical point of view Sondershausen Palace can be considered as one of the most important palace complexes in Thuringia. It is an irregular four-wing complex. With its imposing silhouette the former Schwarzburg residence dominates today's district town of Sondershausen in the Kyffhäuserkreis district. Since 1994, the former residence of the princes of Schwarzburg-Sondershausen is the property of the Palace, Castle and Gardens Trust of Thuringia. Today it houses the Palace Museum of Sondershausen and the districet school of music, called Carl-Schroeder-Konservatorium.",
+      "alt": {
+        "de": "Lustgarten, Westflügel und Turm vom Schloss Sondershausen",
+        "en": "Pleasure garden, west wing and tower of Schloss Sondershausen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Schloss_Sondershausen_von_Westen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Schloss_Sondershausen_von_Westen.jpg/1280px-Schloss_Sondershausen_von_Westen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss Sondershausen von Westen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Sondershausen_von_Westen.jpg",
+      "author": "Martin Reichel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Martin_Reichel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Schloss Sondershausen von Westen aus gesehen.",
+      "alt": {
+        "de": "Das Schloss Sondershausen von Westen aus gesehen",
+        "en": "Schloss Sondershausen seen from the west"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Sondershausen%2C_Schloss%2C_Nordwestecke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Sondershausen%2C_Schloss%2C_Nordwestecke.jpg/1280px-Sondershausen%2C_Schloss%2C_Nordwestecke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4559,
+      "height": 3405,
+      "thumbWidth": 1280,
+      "thumbHeight": 956,
+      "commonsTitle": "File:Sondershausen, Schloss, Nordwestecke.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sondershausen,_Schloss,_Nordwestecke.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Sondershausen, castle, northwestern corner",
+      "alt": {
+        "de": "Sondershausen, Schloss, Nordwestecke",
+        "en": "Sondershausen, castle, northwestern corner"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Frauenberg_SDH3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Frauenberg_SDH3.JPG/1280px-Frauenberg_SDH3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 2248,
+      "thumbWidth": 1280,
+      "thumbHeight": 719,
+      "commonsTitle": "File:Frauenberg SDH3.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frauenberg_SDH3.JPG",
+      "author": "HieRo GlyPhe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:HieRo_GlyPhe",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Sondershausen : Schlosspark, Schloss und Frauenberg; hinten links: Jechaburg, rechts: Stockhausen",
+      "alt": {
+        "de": "Sondershausen: Schlosspark, Schloss und Frauenberg; hinten links: Jechaburg, rechts: Stockhausen",
+        "en": "Sondershausen: palace park, palace and Frauenberg; behind left: Jechaburg, right: Stockhausen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Eugen_Mantu_und_das_Ensemble_Majore_mit_dem_Forellenquintett_im_Schloss_Sondershausen_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Eugen_Mantu_und_das_Ensemble_Majore_mit_dem_Forellenquintett_im_Schloss_Sondershausen_2021.jpg/1280px-Eugen_Mantu_und_das_Ensemble_Majore_mit_dem_Forellenquintett_im_Schloss_Sondershausen_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Eugen Mantu und das Ensemble Majore mit dem Forellenquintett im Schloss Sondershausen 2021.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eugen_Mantu_und_das_Ensemble_Majore_mit_dem_Forellenquintett_im_Schloss_Sondershausen_2021.jpg",
+      "author": "Kettenburger007",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Kettenburger007&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eugen Mantu und das Ensemble Majore im Schloss Sondershausen 2021",
+      "alt": {
+        "de": "Eugen Mantu und das Ensemble Majore im Schloss Sondershausen 2021",
+        "en": "Eugen Mantu and the Ensemble Majore in Schloss Sondershausen 2021"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Sondershausen_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Sondershausen_10.JPG/1280px-Sondershausen_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3696,
+      "height": 1024,
+      "thumbWidth": 1280,
+      "thumbHeight": 355,
+      "commonsTitle": "File:Sondershausen 10.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sondershausen_10.JPG",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Sondershausen, hier residierten die Schwarzburger",
+      "alt": {
+        "de": "Schloss Sondershausen, hier residierten die Schwarzburger",
+        "en": "Schloss Sondershausen, residence of the Schwarzburg counts"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Sondershausen",
+      "en": "Sondershausen"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": "http://www.sondershausen.de/schlossmuseum/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Sondershausen",
+      "en": "https://en.wikipedia.org/wiki/Sondershausen_Palace"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q466372",
+    "osm": "https://www.openstreetmap.org/relation/15713448",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Sondershausen"
+  },
+  "meta": {
+    "key": "Q466372",
+    "osmIds": [
+      "relation/15713448"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

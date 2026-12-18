@@ -1,0 +1,66 @@
+{
+  "slug": "schwarzes-schloss-helmershausen",
+  "osmId": "way/990149685",
+  "wikidataId": null,
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.563007,
+  "lng": 10.237596,
+  "translations": {
+    "de": {
+      "name": "Schwarzes Schloss",
+      "description": "Schloss in Rhönblick, Thüringen",
+      "summary": "Das Schwarze Schloss war einer von fünf Rittersitzen in Helmershausen, einem Ortsteil von Rhönblick. Es lag „vor dem Kirchhof“. Es gehörte zuerst den Herren von Erffa, dann den von Heldritt, dann den von Auerochs und ab 1711 den von Wechmar.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Helmershausen.",
+        "url": "https://de.wikipedia.org/wiki/Helmershausen",
+        "references": [
+          "https://de.wikipedia.org/wiki/Helmershausen"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Schwarzes Schloss",
+      "description": "Palace in Rhönblick, Thuringia",
+      "summary": "The Black Palace was one of five knightly seats in Helmershausen, a district of Rhönblick. It stood “in front of the churchyard”. It belonged first to the Lords of Erffa, then to the von Heldritt family, then to the von Auerochs family and, from 1711, to the von Wechmar family.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Helmershausen.",
+        "url": "https://de.wikipedia.org/wiki/Helmershausen",
+        "references": [
+          "https://de.wikipedia.org/wiki/Helmershausen"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Rhönblick",
+      "en": "Rhönblick"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/way/990149685",
+    "commons": null
+  },
+  "meta": {
+    "key": "way/990149685",
+    "osmIds": [
+      "way/990149685"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

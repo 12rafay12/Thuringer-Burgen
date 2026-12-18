@@ -1,0 +1,129 @@
+{
+  "slug": "schloss-leimbach",
+  "osmId": "way/204368818",
+  "wikidataId": "Q1450965",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.813106,
+  "lng": 10.200255,
+  "translations": {
+    "de": {
+      "name": "Schloss Leimbach",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Leimbacher Schloss ist ein Baudenkmal in der Gemeinde Leimbach im Wartburgkreis und befindet sich im östlichen Teil der Ortslage. Das heute als Wohn- und Geschäftshaus genutzte Hauptgebäude war das Herrenhaus des einstigen Leimbacher Gutshofes, dessen weitläufige Gesamtanlage mit modernen Gebäuden überbaut wurde.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Leimbach",
+        "revision": "269964663",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Leimbach",
+      "description": "château",
+      "summary": "The Leimbacher Schloss is a listed building in the municipality of Leimbach in the Wartburgkreis and is located in the eastern part of the village. The main building, today used as a residential and commercial building, was the manor house of the former Leimbach estate, whose extensive overall complex has been built over with modern buildings.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Leimbach",
+        "revision": "269964663",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Schloss_Leimbach_Treppenturm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Schloss_Leimbach_Treppenturm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 875,
+      "height": 1314,
+      "thumbWidth": 1280,
+      "thumbHeight": 1922,
+      "commonsTitle": "File:Schloss Leimbach Treppenturm.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Leimbach_Treppenturm.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "At Leimbach Castle in Wartburgkreis, Thuringia.",
+      "alt": {
+        "de": "An Schloss Leimbach im Wartburgkreis, Thüringen",
+        "en": "At Leimbach Castle in Wartburgkreis, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Schloss_Leimbach_1986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Schloss_Leimbach_1986.jpg/1280px-Schloss_Leimbach_1986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1772,
+      "height": 1193,
+      "thumbWidth": 1280,
+      "thumbHeight": 862,
+      "commonsTitle": "File:Schloss Leimbach 1986.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Leimbach_1986.jpg",
+      "author": "Lutz Mauersberger",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Lm-berlin&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Leimbach, leerstehend, im Jahre 1986",
+      "alt": {
+        "de": "Schloss Leimbach, leerstehend, im Jahre 1986",
+        "en": "Schloss Leimbach, empty, in 1986"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Schloss_Leimbach_S%C3%BCdansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Schloss_Leimbach_S%C3%BCdansicht.jpg/1280px-Schloss_Leimbach_S%C3%BCdansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Schloss Leimbach Südansicht.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Leimbach_S%C3%BCdansicht.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "At Leimbach Castle in Thuringia.",
+      "alt": {
+        "de": "An Schloss Leimbach in Thüringen",
+        "en": "At Leimbach Castle in Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Leimbach",
+      "en": "Leimbach"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Leimbach",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1450965",
+    "osm": "https://www.openstreetmap.org/way/204368818",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Leimbach"
+  },
+  "meta": {
+    "key": "Q1450965",
+    "osmIds": [
+      "way/204368818"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

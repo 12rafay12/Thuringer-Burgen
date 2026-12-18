@@ -1,0 +1,217 @@
+{
+  "slug": "burg-triptis",
+  "osmId": "way/204536473",
+  "wikidataId": "Q1014284",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.735388,
+  "lng": 11.861421,
+  "translations": {
+    "de": {
+      "name": "Burg Triptis",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burg Triptis befindet sich nahe dem Zentrum der Stadt Triptis im Saale-Orla-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Triptis",
+        "revision": "267508786",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Triptis",
+      "description": "castle",
+      "summary": "Burg Triptis is located near the centre of the town of Triptis in the Saale-Orla-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Triptis",
+        "revision": "267508786",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Triptis_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Triptis_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 990,
+      "height": 942,
+      "thumbWidth": 1280,
+      "thumbHeight": 1218,
+      "commonsTitle": "File:Triptis 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triptis_01.jpg",
+      "author": "MacElch (Rainer Kunze),",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Triptis, Bergfried vom Stadtzentrum aus,",
+      "alt": {
+        "de": "Burg Triptis, Bergfried vom Stadtzentrum aus",
+        "en": "Burg Triptis, keep seen from the town centre"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Triptis_Burg_Triptis_880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Triptis_Burg_Triptis_880.jpg/1280px-Triptis_Burg_Triptis_880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Triptis Burg Triptis 880.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triptis_Burg_Triptis_880.jpg",
+      "author": "GFreihalter",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GFreihalter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Triptis in Tiptis im Saale-Orla-Kreis (Thüringen/Deutschland), im Hintergrund Stadtkirche St. Marien",
+      "alt": {
+        "de": "Burg Triptis in Tiptis im Saale-Orla-Kreis (Thüringen/Deutschland), im Hintergrund Stadtkirche St. Marien",
+        "en": "Burg Triptis in Triptis, Saale-Orla district (Thuringia), with the town church of St. Marien in the background"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Triptis_Burg_Triptis_881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Triptis_Burg_Triptis_881.jpg/1280px-Triptis_Burg_Triptis_881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Triptis Burg Triptis 881.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triptis_Burg_Triptis_881.jpg",
+      "author": "GFreihalter",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GFreihalter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Triptis in Tiptis im Saale-Orla-Kreis (Thüringen/Deutschland), im Hintergrund Stadtkirche St. Marien",
+      "alt": {
+        "de": "Burg Triptis in Tiptis im Saale-Orla-Kreis (Thüringen/Deutschland), im Hintergrund Stadtkirche St. Marien",
+        "en": "Burg Triptis in Triptis, Saale-Orla district (Thuringia), with the town church of St. Marien in the background"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Triptis_Burg_Triptis_879.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Triptis_Burg_Triptis_879.jpg/1280px-Triptis_Burg_Triptis_879.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 4896,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:Triptis Burg Triptis 879.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triptis_Burg_Triptis_879.jpg",
+      "author": "GFreihalter",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GFreihalter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Triptis in Tiptis im Saale-Orla-Kreis (Thüringen/Deutschland), im Hintergrund Stadtkirche St. Marien",
+      "alt": {
+        "de": "Burg Triptis in Tiptis im Saale-Orla-Kreis (Thüringen/Deutschland), im Hintergrund Stadtkirche St. Marien",
+        "en": "Burg Triptis in Triptis, Saale-Orla district (Thuringia), with the town church of St. Marien in the background"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Triptis_Burg_Triptis_878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Triptis_Burg_Triptis_878.jpg/1280px-Triptis_Burg_Triptis_878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 4896,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:Triptis Burg Triptis 878.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triptis_Burg_Triptis_878.jpg",
+      "author": "GFreihalter",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GFreihalter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Triptis in Tiptis im Saale-Orla-Kreis (Thüringen/Deutschland)",
+      "alt": {
+        "de": "Burg Triptis in Tiptis im Saale-Orla-Kreis (Thüringen/Deutschland)",
+        "en": "Burg Triptis in Triptis, Saale-Orla district (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Burg_Triptis%2C_Bergfried.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Burg_Triptis%2C_Bergfried.jpg/1280px-Burg_Triptis%2C_Bergfried.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3000,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Burg Triptis, Bergfried.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Triptis,_Bergfried.jpg",
+      "author": "Aagnverglaser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aagnverglaser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Triptis, Bergfried",
+      "alt": {
+        "de": "Burg Triptis, Bergfried",
+        "en": "Burg Triptis, keep"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Burg_Triptis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Burg_Triptis.jpg/1280px-Burg_Triptis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2304,
+      "height": 3072,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Burg Triptis.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Triptis.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Triptis",
+      "alt": {
+        "de": "Burg Triptis",
+        "en": "Burg Triptis"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1212,
+    "location": {
+      "de": "Triptis",
+      "en": "Triptis"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Triptis",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1014284",
+    "osm": "https://www.openstreetmap.org/way/204536473",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Triptis"
+  },
+  "meta": {
+    "key": "Q1014284",
+    "osmIds": [
+      "way/204536473"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

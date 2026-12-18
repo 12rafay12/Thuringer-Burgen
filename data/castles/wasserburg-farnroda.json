@@ -1,0 +1,171 @@
+{
+  "slug": "wasserburg-farnroda",
+  "osmId": null,
+  "wikidataId": "Q2550808",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.9411,
+  "lng": 10.3907,
+  "translations": {
+    "de": {
+      "name": "Wasserburg Farnroda",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Wasserburg Farnroda ist eine im 13. Jahrhundert erbaute Burganlage und Baudenkmal in der Gemeinde Wutha-Farnroda im Wartburgkreis. Ihre Reste – ein etwa 25 Meter hoher Turm und der Teich befinden sich im nördlichen Teil der historischen Ortslage von Farnroda. Bereits Jahrzehnte vor ihrer Entstehung befand sich bei Farnroda eine als Spornburg errichtete Burg Wittgenstein, wohl ein kleiner militärischer Straßenposten der Thüringer Landgrafen an einer Furtstelle am Erbstrom.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Farnroda",
+        "revision": "229131339",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wasserburg Farnroda",
+      "description": "castle in Thuringia, Germany",
+      "summary": "The Wasserburg Farnroda is a castle complex and listed building, built in the 13th century, in the municipality of Wutha-Farnroda in the Wartburgkreis. Its remains, a tower about 25 metres high and the pond, are located in the northern part of the historic village area of Farnroda. Decades before it was built, there was already a spur castle, Burg Wittgenstein, near Farnroda, probably a small military road post of the Thuringian landgraves at a ford on the Erbstrom.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Farnroda",
+        "revision": "229131339",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/WAK_FARNRODA_TURM1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/WAK_FARNRODA_TURM1.jpg/1280px-WAK_FARNRODA_TURM1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1716,
+      "height": 2576,
+      "thumbWidth": 1280,
+      "thumbHeight": 1921,
+      "commonsTitle": "File:WAK FARNRODA TURM1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_FARNRODA_TURM1.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The tower ruins of the castle in Farnroda.",
+      "alt": {
+        "de": "Die Turmruine der Farnrodaer Burg",
+        "en": "The tower ruins of the castle in Farnroda"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Farnroda23_Schlosspark_Bild01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Farnroda23_Schlosspark_Bild01.JPG/1280px-Farnroda23_Schlosspark_Bild01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Farnroda23 Schlosspark Bild01.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Farnroda23_Schlosspark_Bild01.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bilderserie zu Parkanlagen und Spielplätzen in der Kerngemeinde Wutha-Farnroda. Bildmotiv: Spielplatz am Schlosspark in Farnroda.",
+      "alt": {
+        "de": "Bild von Wasserburg Farnroda",
+        "en": "Picture of Wasserburg Farnroda"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Schlosspark_%28Wutha-Farnroda%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Schlosspark_%28Wutha-Farnroda%29_1.jpg/1280px-Schlosspark_%28Wutha-Farnroda%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2304,
+      "height": 3072,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Schlosspark (Wutha-Farnroda) 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlosspark_(Wutha-Farnroda)_1.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlosspark (Wutha-Farnroda)",
+      "alt": {
+        "de": "Schlosspark (Wutha-Farnroda)",
+        "en": "Palace park (Wutha-Farnroda)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Schlosspark_%28Wutha-Farnroda%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Schlosspark_%28Wutha-Farnroda%29_3.jpg/1280px-Schlosspark_%28Wutha-Farnroda%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2304,
+      "height": 3072,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Schlosspark (Wutha-Farnroda) 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlosspark_(Wutha-Farnroda)_3.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlosspark (Wutha-Farnroda)",
+      "alt": {
+        "de": "Schlosspark (Wutha-Farnroda)",
+        "en": "Palace park (Wutha-Farnroda)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Wutha_Farnroda_Turm_der_Wasserburg_Wasserturm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Wutha_Farnroda_Turm_der_Wasserburg_Wasserturm.jpg/1280px-Wutha_Farnroda_Turm_der_Wasserburg_Wasserturm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1854,
+      "height": 2472,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Wutha Farnroda Turm der Wasserburg Wasserturm.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wutha_Farnroda_Turm_der_Wasserburg_Wasserturm.jpg",
+      "author": "Oberlausitzerin64",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Oberlausitzerin64",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wehrturm der einstigen Wasserburg im Schlosspark in Wutha-Farnroda - die Herren von Kirchberg nutzten den Turm zur Versorgung mit Wasser. Quelle: thueringer-wald.com",
+      "alt": {
+        "de": "Wehrturm der einstigen Wasserburg im Schlosspark in Wutha-Farnroda - die Herren von Kirchberg nutzten den Turm zur",
+        "en": "Defensive tower of the former moated castle in the palace park in Wutha-Farnroda, used by the Lords of Kirchberg as a"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1225,
+    "location": {
+      "de": "Wutha-Farnroda",
+      "en": "Wutha-Farnroda"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wasserburg_Farnroda",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2550808",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wasserburg_Farnroda"
+  },
+  "meta": {
+    "key": "Q2550808",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

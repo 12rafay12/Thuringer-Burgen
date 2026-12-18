@@ -1,0 +1,222 @@
+{
+  "slug": "hoher-schwarm",
+  "osmId": "way/97113628",
+  "wikidataId": "Q1623931",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.647315,
+  "lng": 11.366274,
+  "translations": {
+    "de": {
+      "name": "Hoher Schwarm",
+      "description": "Burgruine in Saalfeld/Saale, Thüringen",
+      "summary": "Der Hohe Schwarm ist die Ruine einer Burg in der thüringischen Stadt Saalfeld oberhalb der Saale. Von der Burg ist heute noch eine imposante Fassade am Ostrand der Altstadt erhalten.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Hoher_Schwarm",
+        "revision": "271397263",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgruine Hoher Schwarm",
+      "description": "castle ruin in Thuringia, Germany",
+      "summary": "The Hohe Schwarm is the ruin of a castle in the Thuringian town of Saalfeld above the Saale. Of the castle, an imposing façade still survives today on the eastern edge of the old town.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Hoher_Schwarm",
+        "revision": "271397263",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/TH_Th%C3%BCringerWald_Saalfeld_HoherSchwarm02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/TH_Th%C3%BCringerWald_Saalfeld_HoherSchwarm02.JPG/1280px-TH_Th%C3%BCringerWald_Saalfeld_HoherSchwarm02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1536,
+      "height": 2048,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:TH ThüringerWald Saalfeld HoherSchwarm02.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TH_Th%C3%BCringerWald_Saalfeld_HoherSchwarm02.JPG",
+      "author": "Steffen 962",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_962",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Castle Hoher Schwarm in Saalfeld (Germany)",
+      "alt": {
+        "de": "Burg Hoher Schwarm in Saalfeld",
+        "en": "Castle Hoher Schwarm in Saalfeld (Germany)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Burg_Hoher_Schwarm%2C_Ruine._Saalfeld%2C_Th%C3%BCringen_2H1A5510WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Burg_Hoher_Schwarm%2C_Ruine._Saalfeld%2C_Th%C3%BCringen_2H1A5510WI.jpg/1280px-Burg_Hoher_Schwarm%2C_Ruine._Saalfeld%2C_Th%C3%BCringen_2H1A5510WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burg Hoher Schwarm, Ruine. Saalfeld, Thüringen 2H1A5510WI.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Hoher_Schwarm,_Ruine._Saalfeld,_Th%C3%BCringen_2H1A5510WI.jpg",
+      "author": "Kora27",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Kora27",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Hoher Schwarm, Ruine. Saalfeld, Thüringen",
+      "alt": {
+        "de": "Burg Hoher Schwarm, Ruine",
+        "en": "Burg Hoher Schwarm, ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Burg_Hoher_Schwarm%2C_Ruine._Saalfeld%2C_Th%C3%BCringen_2H1A5485WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Burg_Hoher_Schwarm%2C_Ruine._Saalfeld%2C_Th%C3%BCringen_2H1A5485WI.jpg/1280px-Burg_Hoher_Schwarm%2C_Ruine._Saalfeld%2C_Th%C3%BCringen_2H1A5485WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5426,
+      "height": 3616,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burg Hoher Schwarm, Ruine. Saalfeld, Thüringen 2H1A5485WI.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Hoher_Schwarm,_Ruine._Saalfeld,_Th%C3%BCringen_2H1A5485WI.jpg",
+      "author": "Kora27",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Kora27",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Hoher Schwarm, Ruine. Saalfeld, Thüringen",
+      "alt": {
+        "de": "Burg Hoher Schwarm, Ruine",
+        "en": "Burg Hoher Schwarm, ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Burg_Hoher_Schwarm%2C_Ruine._Saalfeld%2C_Th%C3%BCringen_2H1A5513WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Burg_Hoher_Schwarm%2C_Ruine._Saalfeld%2C_Th%C3%BCringen_2H1A5513WI.jpg/1280px-Burg_Hoher_Schwarm%2C_Ruine._Saalfeld%2C_Th%C3%BCringen_2H1A5513WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5356,
+      "height": 3570,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burg Hoher Schwarm, Ruine. Saalfeld, Thüringen 2H1A5513WI.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Hoher_Schwarm,_Ruine._Saalfeld,_Th%C3%BCringen_2H1A5513WI.jpg",
+      "author": "Kora27",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Kora27",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Hoher Schwarm, Ruine. Saalfeld, Thüringen",
+      "alt": {
+        "de": "Burg Hoher Schwarm, Ruine",
+        "en": "Burg Hoher Schwarm, ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Burg_Hoher_Schwarm%2C_Ruine._Saalfeld%2C_Th%C3%BCringen_2H1A5512WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Burg_Hoher_Schwarm%2C_Ruine._Saalfeld%2C_Th%C3%BCringen_2H1A5512WI.jpg/1280px-Burg_Hoher_Schwarm%2C_Ruine._Saalfeld%2C_Th%C3%BCringen_2H1A5512WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5250,
+      "height": 3498,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burg Hoher Schwarm, Ruine. Saalfeld, Thüringen 2H1A5512WI.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Hoher_Schwarm,_Ruine._Saalfeld,_Th%C3%BCringen_2H1A5512WI.jpg",
+      "author": "Kora27",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Kora27",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Hoher Schwarm, Ruine. Saalfeld, Thüringen",
+      "alt": {
+        "de": "Burg Hoher Schwarm, Ruine",
+        "en": "Burg Hoher Schwarm, ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Burg_Hoher_Schwarm%2C_Ruine._Saalfeld%2C_Th%C3%BCringen_2H1A5501WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Burg_Hoher_Schwarm%2C_Ruine._Saalfeld%2C_Th%C3%BCringen_2H1A5501WI.jpg/1280px-Burg_Hoher_Schwarm%2C_Ruine._Saalfeld%2C_Th%C3%BCringen_2H1A5501WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5180,
+      "height": 3371,
+      "thumbWidth": 1280,
+      "thumbHeight": 833,
+      "commonsTitle": "File:Burg Hoher Schwarm, Ruine. Saalfeld, Thüringen 2H1A5501WI.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Hoher_Schwarm,_Ruine._Saalfeld,_Th%C3%BCringen_2H1A5501WI.jpg",
+      "author": "Kora27",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Kora27",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Hoher Schwarm, Ruine. Saalfeld, Thüringen",
+      "alt": {
+        "de": "Burg Hoher Schwarm, Ruine",
+        "en": "Burg Hoher Schwarm, ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Saalfeld_Denkmalensemble_%22Stadtkern_Saalfeld-Saale%22_in_der_Umgrenzung_des_Verlaufs_der_ehem._Stadtbefestigung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Saalfeld_Denkmalensemble_%22Stadtkern_Saalfeld-Saale%22_in_der_Umgrenzung_des_Verlaufs_der_ehem._Stadtbefestigung.jpg/1280px-Saalfeld_Denkmalensemble_%22Stadtkern_Saalfeld-Saale%22_in_der_Umgrenzung_des_Verlaufs_der_ehem._Stadtbefestigung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4500,
+      "height": 2532,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Saalfeld Denkmalensemble \"Stadtkern Saalfeld-Saale\" in der Umgrenzung des Verlaufs der ehem. Stadtbefestigung.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saalfeld_Denkmalensemble_%22Stadtkern_Saalfeld-Saale%22_in_der_Umgrenzung_des_Verlaufs_der_ehem._Stadtbefestigung.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Saalfeld Denkmalensemble \"Stadtkern Saalfeld-Saale\" in der Umgrenzung des Verlaufs der ehem. Stadtbefestigung",
+      "alt": {
+        "de": "Saalfeld Denkmalensemble \"Stadtkern Saalfeld-Saale\" in der Umgrenzung des Verlaufs der ehem, Hoher Schwarm",
+        "en": "Saalfeld listed ensemble “Stadtkern Saalfeld-Saale”, within the line of the former, Burgruine Hoher Schwarm"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Saalfeld/Saale",
+      "en": "Saalfeld"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.saalfeld.de/leben_in_saalfeld/kultur_freizeit/kultur-veranstaltungsorte/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Hoher_Schwarm",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1623931",
+    "osm": "https://www.openstreetmap.org/way/97113628",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burgruine_Hoher_Schwarm"
+  },
+  "meta": {
+    "key": "Q1623931",
+    "osmIds": [
+      "way/97113628"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

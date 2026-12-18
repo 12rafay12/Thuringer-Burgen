@@ -1,0 +1,156 @@
+{
+  "slug": "burg-straussberg",
+  "osmId": "way/152181606",
+  "wikidataId": "Q1014150",
+  "type": "schloss",
+  "condition": "ruin",
+  "lat": 51.388547,
+  "lng": 10.745122,
+  "translations": {
+    "de": {
+      "name": "Burg Straußberg",
+      "description": "Burgruine in Deutschland",
+      "summary": "Burg Straußberg ist eine Spornburganlage in Sondershausener Ortsteil Straußberg im Kyffhäuserkreis in Thüringen. Der Bergfried ist besteigbar, die Gebäude sind offensichtlich erst in den letzten 50 Jahren – zur DDR-Zeit – wieder zur Ruine geworden. Ein engagierter Verein bemüht sich unter fachkundiger Anleitung um die Restaurierung der Burg. Eine Besichtigung der Gebäude ist über den örtlichen Burgverein möglich.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Strau%C3%9Fberg",
+        "revision": "269037122",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Castle ruin Straußberg",
+      "description": "castle",
+      "summary": "Burg Straußberg is a spur castle complex in the Sondershausen district of Straußberg in the Kyffhäuserkreis in Thuringia. The keep can be climbed; the buildings apparently became a ruin again only in the last 50 years, in the GDR era. A dedicated association is working on restoring the castle under expert guidance. The buildings can be visited through the local castle association.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Strau%C3%9Fberg",
+        "revision": "269037122",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Plan_BurgStraussberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Plan_BurgStraussberg.jpg/1280px-Plan_BurgStraussberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1306,
+      "height": 1246,
+      "thumbWidth": 1280,
+      "thumbHeight": 1221,
+      "commonsTitle": "File:Plan BurgStraussberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plan_BurgStraussberg.jpg",
+      "author": "(unbekannt)",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Plan der Burgruine Straussberg im Fürstentum Schwarzburg-Rudolstadt, Amtsgerichtsbezirk Schlotheim.",
+      "alt": {
+        "de": "Plan der Burgruine Straussberg im Fürstentum Schwarzburg-Rudolstadt, Amtsgerichtsbezirk Schlotheim, Burg Straußberg",
+        "en": "Plan of the Straussberg castle ruin in the Principality of Schwarzburg-Rudolstadt, Schlotheim court district, Castle ruin Straußberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Burg_Strau%C3%9Fberg_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Burg_Strau%C3%9Fberg_1.JPG/1280px-Burg_Strau%C3%9Fberg_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2976,
+      "height": 3968,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Burg Straußberg 1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Strau%C3%9Fberg_1.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle in Straußberg (Sondershausen) in Thuringia",
+      "alt": {
+        "de": "Burg Straußberg (Sondershausen) in Thüringen",
+        "en": "Castle in Straußberg (Sondershausen) in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Burg_Strau%C3%9Fberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Burg_Strau%C3%9Fberg.jpg/1280px-Burg_Strau%C3%9Fberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2758,
+      "height": 3606,
+      "thumbWidth": 1280,
+      "thumbHeight": 1674,
+      "commonsTitle": "File:Burg Straußberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Strau%C3%9Fberg.jpg",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Burg in Straußberg bei Sondershausen (Thüringen).",
+      "alt": {
+        "de": "Die Burg in Straußberg bei Sondershausen (Thüringen)",
+        "en": "The castle in Straußberg near Sondershausen (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/V1_pg163_Straussberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/V1_pg163_Straussberg.jpg/1280px-V1_pg163_Straussberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2245,
+      "height": 1409,
+      "thumbWidth": 1280,
+      "thumbHeight": 803,
+      "commonsTitle": "File:V1 pg163 Straussberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:V1_pg163_Straussberg.jpg",
+      "author": null,
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": null,
+      "alt": {
+        "de": "Bild von Burg Straußberg",
+        "en": "Picture of Castle ruin Straußberg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Sondershausen",
+      "en": "Sondershausen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Strau%C3%9Fberg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1014150",
+    "osm": "https://www.openstreetmap.org/way/152181606",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Strau%C3%9Fberg"
+  },
+  "meta": {
+    "key": "Q1014150",
+    "osmIds": [
+      "way/152181606"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

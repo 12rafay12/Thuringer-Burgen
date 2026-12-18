@@ -1,0 +1,222 @@
+{
+  "slug": "schloesschen-kitzerstein",
+  "osmId": "way/196075775",
+  "wikidataId": "Q18630573",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.648226,
+  "lng": 11.366691,
+  "translations": {
+    "de": {
+      "name": "Schlösschen Kitzerstein",
+      "description": "Schloss in Saalfeld/Saale, Thüringen",
+      "summary": "Das Schlösschen Kitzerstein befindet sich in der Nähe des Hohen Schwarms in Saalfeld/Saale an der Stadtmauer im Landkreis Saalfeld-Rudolstadt in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schl%C3%B6sschen_Kitzerstein",
+        "revision": "226499483",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schlösschen Kitzerstein",
+      "description": "Palace in Saalfeld/Saale, Thuringia",
+      "summary": "The Schlösschen Kitzerstein is located near the Hoher Schwarm in Saalfeld/Saale at the town wall in the Saalfeld-Rudolstadt district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schl%C3%B6sschen_Kitzerstein",
+        "revision": "226499483",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Schl%C3%B6%C3%9Fchen_Kitzerstein._Saalfeld%2C_Th%C3%BCringen_2H1A5430WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Schl%C3%B6%C3%9Fchen_Kitzerstein._Saalfeld%2C_Th%C3%BCringen_2H1A5430WI.jpg/1280px-Schl%C3%B6%C3%9Fchen_Kitzerstein._Saalfeld%2C_Th%C3%BCringen_2H1A5430WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2881,
+      "height": 3368,
+      "thumbWidth": 1280,
+      "thumbHeight": 1496,
+      "commonsTitle": "File:Schlößchen Kitzerstein. Saalfeld, Thüringen 2H1A5430WI.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schl%C3%B6%C3%9Fchen_Kitzerstein._Saalfeld,_Th%C3%BCringen_2H1A5430WI.jpg",
+      "author": "Kora27",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Kora27",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlößchen Kitzerstein. Saalfeld, Thüringen",
+      "alt": {
+        "de": "Schlößchen Kitzerstein",
+        "en": "Schlößchen Kitzerstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Saalfeld_Schwarmgasse_24_Schl%C3%B6sschen_Kitzerstein_mit_Nebengeb%C3%A4ude_und_Einfriedung_Bestandteil_Denkmalensemble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Saalfeld_Schwarmgasse_24_Schl%C3%B6sschen_Kitzerstein_mit_Nebengeb%C3%A4ude_und_Einfriedung_Bestandteil_Denkmalensemble.jpg/1280px-Saalfeld_Schwarmgasse_24_Schl%C3%B6sschen_Kitzerstein_mit_Nebengeb%C3%A4ude_und_Einfriedung_Bestandteil_Denkmalensemble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3855,
+      "height": 2171,
+      "thumbWidth": 1280,
+      "thumbHeight": 721,
+      "commonsTitle": "File:Saalfeld Schwarmgasse 24 Schlösschen Kitzerstein mit Nebengebäude und Einfriedung Bestandteil Denkmalensemble.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saalfeld_Schwarmgasse_24_Schl%C3%B6sschen_Kitzerstein_mit_Nebengeb%C3%A4ude_und_Einfriedung_Bestandteil_Denkmalensemble.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Saalfeld Schwarmgasse 24 Schlösschen Kitzerstein mit Nebengebäude und Einfriedung Bestandteil Denkmalensemble \"Stadtkern Saalfeld-Saale\"",
+      "alt": {
+        "de": "Saalfeld Schwarmgasse 24 Schlösschen Kitzerstein mit Nebengebäude und Einfriedung Bestandteil Denkmalensemble",
+        "en": "Saalfeld, Schwarmgasse 24: Schlösschen Kitzerstein with outbuilding and enclosure, part of the listed ensemble"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Infotafel_am_Schl%C3%B6%C3%9Fchen_Kitzerstein._Saalfeld%2C_Th%C3%BCringen_2H1A5453WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Infotafel_am_Schl%C3%B6%C3%9Fchen_Kitzerstein._Saalfeld%2C_Th%C3%BCringen_2H1A5453WI.jpg/1280px-Infotafel_am_Schl%C3%B6%C3%9Fchen_Kitzerstein._Saalfeld%2C_Th%C3%BCringen_2H1A5453WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5304,
+      "height": 3536,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Infotafel am Schlößchen Kitzerstein. Saalfeld, Thüringen 2H1A5453WI.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Infotafel_am_Schl%C3%B6%C3%9Fchen_Kitzerstein._Saalfeld,_Th%C3%BCringen_2H1A5453WI.jpg",
+      "author": "Kora27",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Kora27",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Infotafel am Schlößchen Kitzerstein. Saalfeld, Thüringen",
+      "alt": {
+        "de": "Infotafel am Schlößchen Kitzerstein",
+        "en": "Information board at Schlößchen Kitzerstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Schl%C3%B6%C3%9Fchen_Kitzerstein._Saalfeld%2C_Th%C3%BCringen_2H1A5428WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Schl%C3%B6%C3%9Fchen_Kitzerstein._Saalfeld%2C_Th%C3%BCringen_2H1A5428WI.jpg/1280px-Schl%C3%B6%C3%9Fchen_Kitzerstein._Saalfeld%2C_Th%C3%BCringen_2H1A5428WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5174,
+      "height": 3261,
+      "thumbWidth": 1280,
+      "thumbHeight": 807,
+      "commonsTitle": "File:Schlößchen Kitzerstein. Saalfeld, Thüringen 2H1A5428WI.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schl%C3%B6%C3%9Fchen_Kitzerstein._Saalfeld,_Th%C3%BCringen_2H1A5428WI.jpg",
+      "author": "Kora27",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Kora27",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlößchen Kitzerstein. Saalfeld, Thüringen",
+      "alt": {
+        "de": "Schlößchen Kitzerstein",
+        "en": "Schlößchen Kitzerstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Schwarmgasse_24_Saalfeld_%28Saale%29_20180509_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Schwarmgasse_24_Saalfeld_%28Saale%29_20180509_002.jpg/1280px-Schwarmgasse_24_Saalfeld_%28Saale%29_20180509_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5160,
+      "height": 3445,
+      "thumbWidth": 1280,
+      "thumbHeight": 855,
+      "commonsTitle": "File:Schwarmgasse 24 Saalfeld (Saale) 20180509 002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schwarmgasse_24_Saalfeld_(Saale)_20180509_002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Saalfeld (Saale), Schwarmgasse 24",
+      "alt": {
+        "de": "Saalfeld (Saale), Schwarmgasse 24, Schlösschen Kitzerstein",
+        "en": "Saalfeld (Saale), Schwarmgasse 24, Schlösschen Kitzerstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Schl%C3%B6%C3%9Fchen_Kitzerstein._Saalfeld%2C_Th%C3%BCringen_2H1A5427WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Schl%C3%B6%C3%9Fchen_Kitzerstein._Saalfeld%2C_Th%C3%BCringen_2H1A5427WI.jpg/1280px-Schl%C3%B6%C3%9Fchen_Kitzerstein._Saalfeld%2C_Th%C3%BCringen_2H1A5427WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4330,
+      "height": 2415,
+      "thumbWidth": 1280,
+      "thumbHeight": 714,
+      "commonsTitle": "File:Schlößchen Kitzerstein. Saalfeld, Thüringen 2H1A5427WI.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schl%C3%B6%C3%9Fchen_Kitzerstein._Saalfeld,_Th%C3%BCringen_2H1A5427WI.jpg",
+      "author": "Kora27",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Kora27",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlößchen Kitzerstein. Saalfeld, Thüringen",
+      "alt": {
+        "de": "Schlößchen Kitzerstein",
+        "en": "Schlößchen Kitzerstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Schl%C3%B6%C3%9Fchen_Kitzerstein_in_Saalfeld_%28Musikschule%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Schl%C3%B6%C3%9Fchen_Kitzerstein_in_Saalfeld_%28Musikschule%29.jpg/1280px-Schl%C3%B6%C3%9Fchen_Kitzerstein_in_Saalfeld_%28Musikschule%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3888,
+      "height": 4068,
+      "thumbWidth": 1280,
+      "thumbHeight": 1339,
+      "commonsTitle": "File:Schlößchen Kitzerstein in Saalfeld (Musikschule).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schl%C3%B6%C3%9Fchen_Kitzerstein_in_Saalfeld_(Musikschule).jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kasteleto Kitzerstein en Saalfeld, nun muziklernejo",
+      "alt": {
+        "de": "Schlösschen Kitzerstein in Saalfeld, heute Musikschule",
+        "en": "Small palace Kitzerstein in Saalfeld, now a music school"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Saalfeld/Saale",
+      "en": "Saalfeld/Saale"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schl%C3%B6sschen_Kitzerstein",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18630573",
+    "osm": "https://www.openstreetmap.org/way/196075775",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schl%C3%B6sschen_Kitzerstein"
+  },
+  "meta": {
+    "key": "Q18630573",
+    "osmIds": [
+      "way/196075775"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

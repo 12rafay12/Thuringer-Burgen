@@ -1,0 +1,151 @@
+{
+  "slug": "schloss-bischofstein",
+  "osmId": "relation/6050234",
+  "wikidataId": "Q2240305",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.218887,
+  "lng": 10.213473,
+  "translations": {
+    "de": {
+      "name": "Schloss Bischofstein",
+      "description": "Schloss in Deutschland",
+      "summary": "Schloss Bischofstein ist ein Schloss oberhalb des Orts Lengenfeld unterm Stein im Eichsfeld in Nordwestthüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Bischofstein",
+        "revision": "256590897",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Bischofstein, Lengenfeld unterm Stein",
+      "description": "palace in Germany",
+      "summary": "Schloss Bischofstein is a palace above the village of Lengenfeld unterm Stein in the Eichsfeld in northwestern Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Bischofstein",
+        "revision": "256590897",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Willkommen_im_Internat_Schloss_Bischofstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Willkommen_im_Internat_Schloss_Bischofstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 610,
+      "height": 369,
+      "thumbWidth": 1280,
+      "thumbHeight": 774,
+      "commonsTitle": "File:Willkommen im Internat Schloss Bischofstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Willkommen_im_Internat_Schloss_Bischofstein.jpg",
+      "author": "The original uploader was TomHil at German Wikipedia .",
+      "authorUrl": "https://en.wikipedia.org/wiki/de:User:TomHil",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Portal des ehemaligen Internats Schloss Bischofstein im Eichsfeld. Sonstiges: Bild darf zur Weiterempfehlung des Internates Schloss Bischofstein verwendet werden. GNU Free Documentation License.",
+      "alt": {
+        "de": "Portal des ehemaligen Internats Schloss Bischofstein im Eichsfeld",
+        "en": "Portal of the former boarding school Schloss Bischofstein in the Eichsfeld"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Portal_Bischofstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Portal_Bischofstein.jpg/1280px-Portal_Bischofstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Portal Bischofstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portal_Bischofstein.jpg",
+      "author": "Kartenlaser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Kartenlaser&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Portal am Schloss Bischofstein mit Blick in den Innenhof",
+      "alt": {
+        "de": "Portal am Schloss Bischofstein mit Blick in den Innenhof",
+        "en": "Portal at Schloss Bischofstein with a view into the inner courtyard"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Lengenfeld62.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Lengenfeld62.JPG/1280px-Lengenfeld62.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4304,
+      "height": 3218,
+      "thumbWidth": 1280,
+      "thumbHeight": 957,
+      "commonsTitle": "File:Lengenfeld62.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lengenfeld62.JPG",
+      "author": "Kartenlaser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Kartenlaser&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Bischofstein oberhalb von Lengenfeld",
+      "alt": {
+        "de": "Schloss Bischofstein oberhalb von Lengenfeld",
+        "en": "Schloss Bischofstein above Lengenfeld"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/292endorf161009_027.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/292endorf161009_027.JPG/1280px-292endorf161009_027.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4288,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:292endorf161009 027.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:292endorf161009_027.JPG",
+      "author": "Varus111",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Varus111",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Bischofstein im Eichsfeld, Lengenfeld unterm Stein, Thüringen",
+      "alt": {
+        "de": "Schloss Bischofstein im Eichsfeld, Lengenfeld unterm Stein, Thüringen",
+        "en": "Schloss Bischofstein in the Eichsfeld, Lengenfeld unterm Stein, Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Lengenfeld unterm Stein",
+      "en": "Lengenfeld unterm Stein"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Bischofstein",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2240305",
+    "osm": "https://www.openstreetmap.org/relation/6050234",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Bischofstein%2C_Lengenfeld_unterm_Stein"
+  },
+  "meta": {
+    "key": "Q2240305",
+    "osmIds": [
+      "relation/6050234"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

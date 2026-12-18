@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-thalstein",
+  "osmId": "relation/3790045",
+  "wikidataId": "Q16294547",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.943543,
+  "lng": 11.617725,
+  "translations": {
+    "de": {
+      "name": "Schloss Thalstein",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Thalstein ist ein Schloss am Jenzig bei Jena.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Thalstein",
+        "revision": "264054928",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Thalstein",
+      "description": "palace in Germany",
+      "summary": "Schloss Thalstein is a palace at the Jenzig near Jena.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Thalstein",
+        "revision": "264054928",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Schloss_Thalstein_20042014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Schloss_Thalstein_20042014.jpg/1280px-Schloss_Thalstein_20042014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2839,
+      "height": 2171,
+      "thumbWidth": 1280,
+      "thumbHeight": 979,
+      "commonsTitle": "File:Schloss Thalstein 20042014.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Thalstein_20042014.jpg",
+      "author": "Sarkana",
+      "authorUrl": null,
+      "license": "FAL",
+      "licenseUrl": "http://artlibre.org/licence/lal/en",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Schloss Thalstein im April 2014",
+      "alt": {
+        "de": "Schloss Thalstein im April 2014",
+        "en": "Schloss Thalstein in April 2014"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Talstein_Eingangsbereich_2023-10-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Talstein_Eingangsbereich_2023-10-22.jpg/1280px-Talstein_Eingangsbereich_2023-10-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Talstein Eingangsbereich 2023-10-22.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Talstein_Eingangsbereich_2023-10-22.jpg",
+      "author": "TomWed",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:TomWed&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick von der Zufahrt auf Schloss Talstein, 22. Oktober 2023",
+      "alt": {
+        "de": "Blick von der Zufahrt auf Schloss Talstein, 22. Oktober 2023, Schloss Thalstein",
+        "en": "View from the driveway to Schloss Talstein, 22 October 2023, Schloss Thalstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Talstein_Tor_2023-10-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Talstein_Tor_2023-10-22.jpg/1280px-Talstein_Tor_2023-10-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Talstein Tor 2023-10-22.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Talstein_Tor_2023-10-22.jpg",
+      "author": "TomWed",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:TomWed&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick auf das Tor von Schloss Talstein mit Schriftzug \"F M A 1 9 6 0\" (Fernmeldewerk Arnstadt 1960), 22. Oktober 2023",
+      "alt": {
+        "de": "Blick auf das Tor von Schloss Talstein mit Schriftzug \"F M A 1 9 6 0\" (Fernmeldewerk Arnstadt 1960), 22. Oktober 2023, Schloss Thalstein",
+        "en": "View of the gate of Schloss Talstein with the lettering “F M A 1 9 6 0” (Fernmeldewerk Arnstadt 1960), 22 October 2023, Schloss Thalstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/20040506520DR_Jena-Wenigerjena_Schlo%C3%9F_Thalstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/20040506520DR_Jena-Wenigerjena_Schlo%C3%9F_Thalstein.jpg/1280px-20040506520DR_Jena-Wenigerjena_Schlo%C3%9F_Thalstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2649,
+      "height": 2028,
+      "thumbWidth": 1280,
+      "thumbHeight": 980,
+      "commonsTitle": "File:20040506520DR Jena-Wenigerjena Schloß Thalstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20040506520DR_Jena-Wenigerjena_Schlo%C3%9F_Thalstein.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "06.05.2004 07745 Jena-Wenigerjena, Am Erlkönig 104: Schloß Thalstein (GMP: 50.943554,11.617731) befindet sich zwischen den Siedlungen von Wenigenjena und Kunitz, zwischen Jenzig und Saale und nur wenige hundert Meter nördlich der Erlkönig-Statue. Das Geschoßbuch der Stadt Jena von 1406 nennt auf Seite 163 einen Albrecht Tümpling mit Gütern am Jenzig undir und bie dem Talensteyne. Auf entsprechenden Plänen sind bis 1846 keine Gebäude an der Stelle von Gut Thalstein zu erkennen. Bis 1868 sprach man vom Gut, nicht vom Schloß Thalstein. In der Folgezeit wurde das Anwesen von der Familie von Tümpling erworben. 1960 verkaufte die Familie ihren Besitz an den VEB Fernmeldewerk Arnstadt, der es als Ferienheim nutzte. Nach der Wende stand das Gebäude leer. Seit es 2002 durch das Bundesvermögensamt veräußert wurde, verfällt das denkmalgeschützte Schloß zunehmend. [DSCN3414.JPG]20040506520DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Thalstein",
+        "en": "Picture of Schloss Thalstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/20040506500DR_Jena-Wenigerjena_Schlo%C3%9F_Thalstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/20040506500DR_Jena-Wenigerjena_Schlo%C3%9F_Thalstein.jpg/1280px-20040506500DR_Jena-Wenigerjena_Schlo%C3%9F_Thalstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2624,
+      "height": 1934,
+      "thumbWidth": 1280,
+      "thumbHeight": 943,
+      "commonsTitle": "File:20040506500DR Jena-Wenigerjena Schloß Thalstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20040506500DR_Jena-Wenigerjena_Schlo%C3%9F_Thalstein.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "06.05.2004 07745 Jena-Wenigerjena, Am Erlkönig 104: Schloß Thalstein (GMP: 50.943554,11.617731) befindet sich zwischen den Siedlungen von Wenigenjena und Kunitz, zwischen Jenzig und Saale und nur wenige hundert Meter nördlich der Erlkönig-Statue. Das Geschoßbuch der Stadt Jena von 1406 nennt auf Seite 163 einen Albrecht Tümpling mit Gütern am Jenzig undir und bie dem Talensteyne. Auf entsprechenden Plänen sind bis 1846 keine Gebäude an der Stelle von Gut Thalstein zu erkennen. Bis 1868 sprach man vom Gut, nicht vom Schloß Thalstein. In der Folgezeit wurde das Anwesen von der Familie von Tümpling erworben. 1960 verkaufte die Familie ihren Besitz an den VEB Fernmeldewerk Arnstadt, der es als Ferienheim nutzte. Nach der Wende stand das Gebäude leer. Seit es 2002 durch das Bundesvermögensamt veräußert wurde, verfällt das denkmalgeschützte Schloß zunehmend. [DSCN3416.JPG]20040506500DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Thalstein",
+        "en": "Picture of Schloss Thalstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/20040506560DR_Jena-Wenigerjena_Schlo%C3%9F_Thalstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/20040506560DR_Jena-Wenigerjena_Schlo%C3%9F_Thalstein.jpg/1280px-20040506560DR_Jena-Wenigerjena_Schlo%C3%9F_Thalstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2536,
+      "height": 1887,
+      "thumbWidth": 1280,
+      "thumbHeight": 952,
+      "commonsTitle": "File:20040506560DR Jena-Wenigerjena Schloß Thalstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20040506560DR_Jena-Wenigerjena_Schlo%C3%9F_Thalstein.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "06.05.2004 07745 Jena-Wenigerjena, Am Erlkönig 104: Schloß Thalstein (GMP: 50.943554,11.617731) befindet sich zwischen den Siedlungen von Wenigenjena und Kunitz, zwischen Jenzig und Saale und nur wenige hundert Meter nördlich der Erlkönig-Statue. Das Geschoßbuch der Stadt Jena von 1406 nennt auf Seite 163 einen Albrecht Tümpling mit Gütern am Jenzig undir und bie dem Talensteyne. Auf entsprechenden Plänen sind bis 1846 keine Gebäude an der Stelle von Gut Thalstein zu erkennen. Bis 1868 sprach man vom Gut, nicht vom Schloß Thalstein. In der Folgezeit wurde das Anwesen von der Familie von Tümpling erworben. 1960 verkaufte die Familie ihren Besitz an den VEB Fernmeldewerk Arnstadt, der es als Ferienheim nutzte. Nach der Wende stand das Gebäude leer. Seit es 2002 durch das Bundesvermögensamt veräußert wurde, verfällt das denkmalgeschützte Schloß zunehmend. Blick in den Hof. [DSCN3417.JPG]20040506560DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Thalstein",
+        "en": "Picture of Schloss Thalstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Schloss_Thalstein_20042014h.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Schloss_Thalstein_20042014h.jpg/1280px-Schloss_Thalstein_20042014h.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2230,
+      "height": 2971,
+      "thumbWidth": 1280,
+      "thumbHeight": 1705,
+      "commonsTitle": "File:Schloss Thalstein 20042014h.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Thalstein_20042014h.jpg",
+      "author": "Sarkana",
+      "authorUrl": null,
+      "license": "FAL",
+      "licenseUrl": "http://artlibre.org/licence/lal/en",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Schloss Thalstein im April 2014",
+      "alt": {
+        "de": "Schloss Thalstein im April 2014",
+        "en": "Schloss Thalstein in April 2014"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Jena",
+      "en": "Jena"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Thalstein",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q16294547",
+    "osm": "https://www.openstreetmap.org/relation/3790045",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Thalstein"
+  },
+  "meta": {
+    "key": "Q16294547",
+    "osmIds": [
+      "relation/3790045"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

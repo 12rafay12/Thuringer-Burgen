@@ -1,0 +1,123 @@
+/*
+ * Design tokens for the whole site. This is the single place where colours,
+ * fonts, radii and sizes are defined. Components use them through Tailwind
+ * utilities (`bg-primary-600`, `text-secondary-700`, `rounded-panel`, ...) and
+ * never write a raw colour.
+ *
+ * The two brand colours are sampled from the logo (public/brand/logo.png):
+ * forest green #246624 (the hill and the lettering) and old gold #927e2e (the
+ * castles). Both scales put the logo colour at step 600.
+ *
+ * Two layers:
+ *   1. Palette scales (primary, secondary, tertiary, neutral): the raw colours.
+ *   2. Semantic roles (ground, ink, line, castle, ...): what a colour is for.
+ *      Change a role here and every component that uses it follows.
+ *
+ * `static` keeps every variable in the output even when no utility uses it,
+ * because the map reads some colours from CSS at runtime.
+ */
+@theme static {
+  /* Primary: forest green from the logo. Brand colour, actions, dark sections. */
+  --color-primary-50: #f1f7ef;
+  --color-primary-100: #dfeedb;
+  --color-primary-200: #bfdcb8;
+  --color-primary-300: #93c28b;
+  --color-primary-400: #5f9f58;
+  --color-primary-500: #3a8236;
+  --color-primary-600: #246624;
+  --color-primary-700: #1d521d;
+  --color-primary-800: #163d17;
+  --color-primary-900: #0f2a10;
+
+  /* Secondary: old gold from the castles in the logo. Highlights and rings. */
+  --color-secondary-50: #faf6e6;
+  --color-secondary-100: #f2e9c2;
+  --color-secondary-200: #e6d58f;
+  --color-secondary-300: #d4bc5c;
+  --color-secondary-400: #b99f3f;
+  --color-secondary-500: #a28c33;
+  --color-secondary-600: #927e2e;
+  --color-secondary-700: #766425;
+  --color-secondary-800: #5a4c1e;
+
+  /* Tertiary: heraldic red, from the red and silver lion of the state arms. */
+  --color-tertiary-50: #fbeeee;
+  --color-tertiary-100: #f5d3d4;
+  --color-tertiary-500: #c8343a;
+  --color-tertiary-600: #b02a30;
+  --color-tertiary-700: #8f2026;
+
+  /* Petrol blue: only the palace marker on the map. */
+  --color-petrol-500: #2a6784;
+
+  /* Plum: only the ruin marker on the map. */
+  --color-plum-600: #6d4a7c;
+
+  /* Neutral: grey with a green cast, so it sits quietly next to the forest green. */
+  --color-neutral-0: #ffffff;
+  --color-neutral-50: #f5f8f3;
+  --color-neutral-100: #eaf0e7;
+  --color-neutral-200: #d6dfd2;
+  --color-neutral-300: #b9c5b4;
+  --color-neutral-500: #687667;
+  --color-neutral-600: #505e51;
+  --color-neutral-700: #3a463b;
+  --color-neutral-900: #152017;
+
+  /* Semantic roles. */
+  --color-ground: var(--color-neutral-50);
+  --color-surface: var(--color-neutral-0);
+  --color-ink: var(--color-neutral-900);
+  --color-ink-muted: var(--color-neutral-600);
+  --color-line: var(--color-neutral-200);
+  --color-focus: var(--color-primary-600);
+  --color-castle: var(--color-tertiary-600);
+  --color-palace: var(--color-petrol-500);
+  --color-fortress: var(--color-secondary-700);
+  --color-ruin: var(--color-plum-600);
+
+  --radius-control: 0.5rem;
+  --radius-panel: 1rem;
+  --radius-pill: 999px;
+
+  --shadow-lift: 0 18px 40px -18px rgb(15 42 16 / 0.35), 0 6px 14px -8px rgb(15 42 16 / 0.2);
+  --drop-shadow-map: 0 20px 30px rgb(15 42 16 / 0.18);
+  --shadow-frame: 0 24px 60px -30px rgb(15 42 16 / 0.45);
+
+  --spacing-header: 4.5rem;
+  --spacing-sidebar: 28rem;
+}
+
+/* Entrance animations: `animate-fade-up` and `animate-rise` (home hero), `animate-slow-zoom` (castle photo). */
+@theme {
+  --animate-fade-up: fade-up 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-rise: rise 1400ms cubic-bezier(0.22, 1, 0.36, 1) 200ms both;
+  --animate-slow-zoom: slow-zoom 20s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(1.5rem);
+    }
+  }
+
+  @keyframes slow-zoom {
+    from {
+      transform: scale(1.1);
+    }
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(35%);
+    }
+  }
+}
+
+/* next/font sets the family variables on <html>; `inline` resolves them at use. */
+@theme inline {
+  --font-sans: var(--font-barlow), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-barlow-condensed), var(--font-barlow), ui-sans-serif,
+    system-ui, sans-serif;
+}

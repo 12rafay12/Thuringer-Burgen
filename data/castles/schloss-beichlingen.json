@@ -1,0 +1,228 @@
+{
+  "slug": "schloss-beichlingen",
+  "osmId": "way/122115157",
+  "wikidataId": "Q1570790",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.235045,
+  "lng": 11.259533,
+  "translations": {
+    "de": {
+      "name": "Schloss Beichlingen",
+      "description": "Schloss in Kölleda, Landkreis Sömmerda, Thüringen",
+      "summary": "Das Schloss Beichlingen liegt in der Ortschaft Beichlingen etwa 9 km nördlich von Kölleda in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Beichlingen",
+        "revision": "261657870",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Beichlingen",
+      "description": "castle in Kölleda, Thuringia, Germany",
+      "summary": "Schloss Beichlingen lies in the village of Beichlingen, about 9 km north of Kölleda in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Beichlingen",
+        "revision": "261657870",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Schloss_Beichlingen_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Schloss_Beichlingen_2006.jpg/1280px-Schloss_Beichlingen_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3008,
+      "height": 2000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Schloss Beichlingen 2006.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Beichlingen_2006.jpg",
+      "author": "Varus111",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Varus111",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Beichlingen, Thüringen",
+      "alt": {
+        "de": "Schloss Beichlingen, Thüringen",
+        "en": "Schloss Beichlingen, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Beichlingen%2C_Schloss%2C_Gartentor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Beichlingen%2C_Schloss%2C_Gartentor.jpg/1280px-Beichlingen%2C_Schloss%2C_Gartentor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Beichlingen, Schloss, Gartentor.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beichlingen,_Schloss,_Gartentor.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Beichlingen, castle, garden gate",
+      "alt": {
+        "de": "Beichlingen, Schloss, Gartentor",
+        "en": "Beichlingen, castle, garden gate"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Castle_Beichlingen_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Castle_Beichlingen_03.jpg/1280px-Castle_Beichlingen_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Castle Beichlingen 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Beichlingen_03.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Beichlingen, Thüringen",
+      "alt": {
+        "de": "Schloss Beichlingen, Thüringen",
+        "en": "Schloss Beichlingen, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Castle_Beichlingen_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Castle_Beichlingen_02.jpg/1280px-Castle_Beichlingen_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Castle Beichlingen 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Beichlingen_02.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Beichlingen, Thüringen",
+      "alt": {
+        "de": "Schloss Beichlingen, Thüringen",
+        "en": "Schloss Beichlingen, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Castle_Beichlingen_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Castle_Beichlingen_04.jpg/1280px-Castle_Beichlingen_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Castle Beichlingen 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Beichlingen_04.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Beichlingen, Thüringen",
+      "alt": {
+        "de": "Schloss Beichlingen, Thüringen",
+        "en": "Schloss Beichlingen, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Castle_Beichlingen_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Castle_Beichlingen_05.jpg/1280px-Castle_Beichlingen_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Castle Beichlingen 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Beichlingen_05.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Beichlingen, Thüringen",
+      "alt": {
+        "de": "Schloss Beichlingen, Thüringen",
+        "en": "Schloss Beichlingen, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Castle_Beichlingen_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Castle_Beichlingen_06.jpg/1280px-Castle_Beichlingen_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Castle Beichlingen 06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Beichlingen_06.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Beichlingen, Thüringen",
+      "alt": {
+        "de": "Schloss Beichlingen, Thüringen",
+        "en": "Schloss Beichlingen, Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Beichlingen",
+      "en": "Beichlingen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "hotel",
+        "basis": "wikidata"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Beichlingen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1570790",
+    "osm": "https://www.openstreetmap.org/way/122115157",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Beichlingen"
+  },
+  "meta": {
+    "key": "Q1570790",
+    "osmIds": [
+      "way/122115157"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

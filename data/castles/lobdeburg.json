@@ -1,0 +1,222 @@
+{
+  "slug": "lobdeburg",
+  "osmId": "way/182035640",
+  "wikidataId": "Q1867057",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.890636,
+  "lng": 11.620231,
+  "translations": {
+    "de": {
+      "name": "Lobdeburg",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Lobdeburg ist eine Burgruine zwischen Lobeda und Drackendorf, Ortsteilen von Jena.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Lobdeburg",
+        "revision": "267435039",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Lobdeburg",
+      "description": "castle ruin in Jena, Germany",
+      "summary": "The Lobdeburg is a castle ruin between Lobeda and Drackendorf, districts of Jena.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Lobdeburg",
+        "revision": "267435039",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Lobdeburg_jJena_November_2022_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Lobdeburg_jJena_November_2022_front.jpg/1280px-Lobdeburg_jJena_November_2022_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Lobdeburg jJena November 2022 front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lobdeburg_jJena_November_2022_front.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Ruins of Lobdeburg castle in Jena, Germany, November 2022 front view",
+      "alt": {
+        "de": "Ruine der Lobdeburg in Jena, November 2022, Vorderansicht",
+        "en": "Ruins of Lobdeburg castle in Jena, Germany, November 2022 front view"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/20220521-_in_Lobdeburg_Jena_%2852091210053%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20220521-_in_Lobdeburg_Jena_%2852091210053%29.jpg/1280px-20220521-_in_Lobdeburg_Jena_%2852091210053%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:20220521- in Lobdeburg Jena (52091210053).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20220521-_in_Lobdeburg_Jena_(52091210053).jpg",
+      "author": "zitronenzucker",
+      "authorUrl": "https://www.flickr.com/people/21334622@N00",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Lobdeburg Castle, Jena, Germany",
+      "alt": {
+        "de": "Lobdeburg, Jena, Deutschland",
+        "en": "Lobdeburg Castle, Jena, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Burgruine_Lobdeburg_P4160542.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Burgruine_Lobdeburg_P4160542.jpg/1280px-Burgruine_Lobdeburg_P4160542.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burgruine Lobdeburg P4160542.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Lobdeburg_P4160542.jpg",
+      "author": "Worldfootage",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Worldfootage",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Lobdeburg von Süden",
+      "alt": {
+        "de": "Burgruine Lobdeburg von Süden",
+        "en": "Lobdeburg castle ruin from the south"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/20220521-Lobdeburg_Blick_Uniklinikum_Jena_%2852091214501%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/20220521-Lobdeburg_Blick_Uniklinikum_Jena_%2852091214501%29.jpg/1280px-20220521-Lobdeburg_Blick_Uniklinikum_Jena_%2852091214501%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5248,
+      "height": 3498,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:20220521-Lobdeburg Blick Uniklinikum Jena (52091214501).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20220521-Lobdeburg_Blick_Uniklinikum_Jena_(52091214501).jpg",
+      "author": "zitronenzucker",
+      "authorUrl": "https://www.flickr.com/people/21334622@N00",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "View from Lobdeburg Castle towards the university hospital in Jena, Germany",
+      "alt": {
+        "de": "Blick von der Lobdeburg auf das Universitätsklinikum in Jena, Deutschland",
+        "en": "View from Lobdeburg Castle towards the university hospital in Jena, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Jena%2C_Lobdeburg_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Jena%2C_Lobdeburg_%282%29.jpg/1280px-Jena%2C_Lobdeburg_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4640,
+      "height": 3080,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Jena, Lobdeburg (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jena,_Lobdeburg_(2).jpg",
+      "author": "Daniel Schmidt",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Kyriondaniel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Lobdeburg in Jena mit dem Ortsteil Drackendorf im Hintergrund.",
+      "alt": {
+        "de": "Die Lobdeburg in Jena mit dem Ortsteil Drackendorf im Hintergrund",
+        "en": "The Lobdeburg in Jena with the district of Drackendorf in the background"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Jena%2C_Lobdeburg-Turm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Jena%2C_Lobdeburg-Turm.jpg/1280px-Jena%2C_Lobdeburg-Turm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4484,
+      "height": 2971,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Jena, Lobdeburg-Turm.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jena,_Lobdeburg-Turm.jpg",
+      "author": "Daniel Schmidt",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Kyriondaniel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Innenseite der Turmruine der Lobdeburg in Jena",
+      "alt": {
+        "de": "Innenseite der Turmruine der Lobdeburg in Jena",
+        "en": "Inside of the tower ruin of the Lobdeburg in Jena"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Lobdeburg_1995-12_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Lobdeburg_1995-12_03.jpg/1280px-Lobdeburg_1995-12_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4326,
+      "height": 2820,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Lobdeburg 1995-12 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lobdeburg_1995-12_03.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Lobdeburg, 1995",
+      "alt": {
+        "de": "Lobdeburg, 1995",
+        "en": "Lobdeburg, 1995"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Jena",
+      "en": "Jena"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Lobdeburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1867057",
+    "osm": "https://www.openstreetmap.org/way/182035640",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Lobdeburg"
+  },
+  "meta": {
+    "key": "Q1867057",
+    "osmIds": [
+      "way/182035640"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

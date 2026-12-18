@@ -1,0 +1,222 @@
+{
+  "slug": "burg-ranis",
+  "osmId": "node/1340966291",
+  "wikidataId": "Q1013581",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.662598,
+  "lng": 11.564368,
+  "translations": {
+    "de": {
+      "name": "Burg Ranis",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Ranis liegt auf dem Felsen eines Zechsteinriffes, das Teil eines größeren Riff-Komplexes über dem Orlatal bildet, in und über der thüringischen Stadt Ranis unweit von Pößneck in einer Höhe von 405 m ü. NHN.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Ranis",
+        "revision": "270251717",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Ranis",
+      "description": "tower",
+      "summary": "Burg Ranis lies on the rock of a Zechstein reef, part of a larger reef complex above the Orla valley, in and above the Thuringian town of Ranis, not far from Pößneck, at a height of 405 m above sea level (NHN).",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Ranis",
+        "revision": "270251717",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Burg_Ranis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Burg_Ranis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1200,
+      "height": 1600,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Burg Ranis.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Ranis.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Auf der Burg Ranis",
+      "alt": {
+        "de": "Auf der Burg Ranis",
+        "en": "At Burg Ranis"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/140216_Burg_Ranis_Fassade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/140216_Burg_Ranis_Fassade.jpg/1280px-140216_Burg_Ranis_Fassade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3922,
+      "height": 2548,
+      "thumbWidth": 1280,
+      "thumbHeight": 832,
+      "commonsTitle": "File:140216 Burg Ranis Fassade.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:140216_Burg_Ranis_Fassade.jpg",
+      "author": "Ansgar Koreng",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Code",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Facade of Ranis castle as seen from south east.",
+      "alt": {
+        "de": "Fassade der Burg Ranis von der Stadt Ranis aus gesehen",
+        "en": "Facade of Ranis castle as seen from south east"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/2015_Burg_Ranis_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2015_Burg_Ranis_07.jpg/1280px-2015_Burg_Ranis_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 10957,
+      "height": 5812,
+      "thumbWidth": 1280,
+      "thumbHeight": 679,
+      "commonsTitle": "File:2015 Burg Ranis 07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Burg_Ranis_07.jpg",
+      "author": "Derzno",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Derzno",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Ranis, Ranis, Thüringen",
+      "alt": {
+        "de": "Burg Ranis, Ranis, Thüringen",
+        "en": "Burg Ranis, Ranis, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/2015_Burg_Ranis_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2015_Burg_Ranis_06.jpg/1280px-2015_Burg_Ranis_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 9629,
+      "height": 5346,
+      "thumbWidth": 1280,
+      "thumbHeight": 711,
+      "commonsTitle": "File:2015 Burg Ranis 06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Burg_Ranis_06.jpg",
+      "author": "Derzno",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Derzno",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Ranis, Ranis, Thüringen",
+      "alt": {
+        "de": "Burg Ranis, Ranis, Thüringen",
+        "en": "Burg Ranis, Ranis, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/2015_Burg_Ranis_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2015_Burg_Ranis_08.jpg/1280px-2015_Burg_Ranis_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:2015 Burg Ranis 08.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Burg_Ranis_08.jpg",
+      "author": "Derzno",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Derzno",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Ranis, Ranis, Thüringen",
+      "alt": {
+        "de": "Burg Ranis, Ranis, Thüringen",
+        "en": "Burg Ranis, Ranis, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/2015_Burg_Ranis_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/2015_Burg_Ranis_01.jpg/1280px-2015_Burg_Ranis_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5118,
+      "height": 3412,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:2015 Burg Ranis 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Burg_Ranis_01.jpg",
+      "author": "Derzno",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Derzno",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Ranis, Ranis, Thüringen",
+      "alt": {
+        "de": "Burg Ranis, Ranis, Thüringen",
+        "en": "Burg Ranis, Ranis, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/2015_Burg_Ranis_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/2015_Burg_Ranis_04.jpg/1280px-2015_Burg_Ranis_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5059,
+      "height": 3373,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:2015 Burg Ranis 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Burg_Ranis_04.jpg",
+      "author": "Derzno",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Derzno",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Ranis, Ranis, Thüringen",
+      "alt": {
+        "de": "Burg Ranis, Ranis, Thüringen",
+        "en": "Burg Ranis, Ranis, Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1000,
+    "location": {
+      "de": "Ranis",
+      "en": "Ranis"
+    },
+    "heritage": [
+      {
+        "de": "Baudenkmal",
+        "en": "architectural heritage monument"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.burgfreunde-ranis.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Ranis",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1013581",
+    "osm": "https://www.openstreetmap.org/node/1340966291",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Ranis"
+  },
+  "meta": {
+    "key": "Q1013581",
+    "osmIds": [
+      "node/1340966291"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "burg-meiningen",
+  "osmId": null,
+  "wikidataId": "Q1013101",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.5703,
+  "lng": 10.4128,
+  "translations": {
+    "de": {
+      "name": "Burg Meiningen",
+      "description": "bis 1682 bestehende Stadtburg in Meiningen, Thüringen",
+      "summary": "Die Burg Meiningen war eine Stadtburg in der heutigen Kreisstadt Meiningen und existierte bis 1682. Heute befindet sich an gleicher Stelle das barocke Schloss Elisabethenburg. Der Palas der Burg wurde als Nordflügel in die Dreiflügelanlage integriert und fortan „Altes Schloss“ genannt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Meiningen",
+        "revision": "266043418",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Meiningen",
+      "description": "town castle in Meiningen, Thuringia, Germany, demolished in 1682",
+      "summary": "Burg Meiningen was a town castle in today's district town of Meiningen and existed until 1682. Today the Baroque Schloss Elisabethenburg stands on the same site. The palas of the castle was integrated as the north wing into the three-wing complex and from then on called \"Altes Schloss\" (\"Old Palace\").",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Meiningen",
+        "revision": "266043418",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Meiningen-Schloss01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Meiningen-Schloss01.jpg/1280px-Meiningen-Schloss01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1629,
+      "height": 1159,
+      "thumbWidth": 1280,
+      "thumbHeight": 911,
+      "commonsTitle": "File:Meiningen-Schloss01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meiningen-Schloss01.jpg",
+      "author": "Kramer96",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Kramer96",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Castle Schloss Elisabethenburg in Meiningen, Germany, the „Bibrasbau“.",
+      "alt": {
+        "de": "Der Bibrasbau vom Schloss Elisabethenburg in Meiningen, erbaut 1511 von den Würzburger Bischöfen",
+        "en": "Castle Schloss Elisabethenburg in Meiningen, Germany, the „Bibrasbau“"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Meiningen",
+      "en": "Meiningen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Meiningen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1013101",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q1013101",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

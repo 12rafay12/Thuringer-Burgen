@@ -1,0 +1,222 @@
+{
+  "slug": "forsthaus-willroda",
+  "osmId": "way/264815287",
+  "wikidataId": "Q1324872",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.91782,
+  "lng": 11.089565,
+  "translations": {
+    "de": {
+      "name": "Forsthaus Willroda",
+      "description": "Gebäudekomplex im Südosten der thüringischen Landeshauptstadt Erfurt",
+      "summary": "Der heute Forsthaus Willroda genannte Gebäudekomplex, aufgeführt in der Liste von Burgen und Schlössern in Thüringen, ist eine Anlage im Südosten der thüringischen Landeshauptstadt Erfurt. Sie liegt im Willrodaer Forst zwischen Egstedt und Schellroda auf dem Gebiet des Stadtteils Egstedt. Das Forsthaus Willroda besteht aus mehreren Gebäuden, die als befestigtes Gut errichtet wurden und später umgebaut und erweitert als Jagdschloss, dann als Forsthaus dienten.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Forsthaus_Willroda",
+        "revision": "264169362",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Willroda",
+      "description": "building in Erfurt (Germany)",
+      "summary": "The building complex now called Forsthaus Willroda, listed in the list of castles and palaces in Thuringia, is a site in the southeast of the Thuringian state capital Erfurt. It lies in the Willrodaer Forst between Egstedt and Schellroda in the area of the district of Egstedt. The Forsthaus Willroda consists of several buildings that were built as a fortified estate and later, after conversion and extension, served as a hunting lodge and then as a forester's lodge.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Forsthaus_Willroda",
+        "revision": "264169362",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Willrode-5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Willrode-5.JPG/1280px-Willrode-5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4275,
+      "height": 2107,
+      "thumbWidth": 1280,
+      "thumbHeight": 631,
+      "commonsTitle": "File:Willrode-5.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Willrode-5.JPG",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Forsthaus Willroda",
+      "alt": {
+        "de": "Forsthaus Willroda",
+        "en": "Willroda forester's lodge"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Forester%27s_lodge_Forsthaus_Willroda%2C_Erfurt_south_side_May_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Forester%27s_lodge_Forsthaus_Willroda%2C_Erfurt_south_side_May_2023.jpg/1280px-Forester%27s_lodge_Forsthaus_Willroda%2C_Erfurt_south_side_May_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Forester's lodge Forsthaus Willroda, Erfurt south side May 2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forester%27s_lodge_Forsthaus_Willroda,_Erfurt_south_side_May_2023.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Forester's lodge Forsthaus Willroda, Erfurt south side May 2023",
+      "alt": {
+        "de": "Forsthaus Willroda, Erfurt, Südseite, Mai 2023",
+        "en": "Forester's lodge Forsthaus Willroda, Erfurt south side May 2023"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Forester%C3%84s_lodge_Forsthaus_Willroda%2C_Erfurt_backside_May_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Forester%C3%84s_lodge_Forsthaus_Willroda%2C_Erfurt_backside_May_2023.jpg/1280px-Forester%C3%84s_lodge_Forsthaus_Willroda%2C_Erfurt_backside_May_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:ForesterÄs lodge Forsthaus Willroda, Erfurt backside May 2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forester%C3%84s_lodge_Forsthaus_Willroda,_Erfurt_backside_May_2023.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Forester's lodge Forsthaus Willroda, Erfurt backside May 2023",
+      "alt": {
+        "de": "Forsthaus Willroda, Erfurt, Rückseite, Mai 2023",
+        "en": "Forester's lodge Forsthaus Willroda, Erfurt backside May 2023"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Forester%27s_lodge_Forsthaus_Willroda%2C_Erfurt_west_side_May_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Forester%27s_lodge_Forsthaus_Willroda%2C_Erfurt_west_side_May_2023.jpg/1280px-Forester%27s_lodge_Forsthaus_Willroda%2C_Erfurt_west_side_May_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Forester's lodge Forsthaus Willroda, Erfurt west side May 2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forester%27s_lodge_Forsthaus_Willroda,_Erfurt_west_side_May_2023.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Forester's lodge Forsthaus Willroda, Erfurt west side May 2023",
+      "alt": {
+        "de": "Forsthaus Willroda, Erfurt, Westseite, Mai 2023",
+        "en": "Forester's lodge Forsthaus Willroda, Erfurt west side May 2023"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Willrode-6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Willrode-6.JPG/1280px-Willrode-6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4288,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Willrode-6.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Willrode-6.JPG",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Willroda, Forsthaus mit Lapidarium",
+      "alt": {
+        "de": "Willroda, Forsthaus mit Lapidarium",
+        "en": "Willroda, forester's lodge with lapidarium"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Willrode-9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Willrode-9.JPG/1280px-Willrode-9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4288,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Willrode-9.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Willrode-9.JPG",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Willroda, ehem. Brunnenhaus",
+      "alt": {
+        "de": "Willroda, ehem. Brunnenhaus",
+        "en": "Willroda, former well house"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Willroda_Luftbild.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Willroda_Luftbild.JPG/1280px-Willroda_Luftbild.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Willroda Luftbild.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Willroda_Luftbild.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Forestry House Willroda near Egstedt in Thuringia",
+      "alt": {
+        "de": "Forsthaus Willroda bei Egstedt in Thüringen",
+        "en": "Forestry House Willroda near Egstedt in Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Erfurt",
+      "en": "Erfurt"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.willrode.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Forsthaus_Willroda",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1324872",
+    "osm": "https://www.openstreetmap.org/way/264815287",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Willroda"
+  },
+  "meta": {
+    "key": "Q1324872",
+    "osmIds": [
+      "way/264815287"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

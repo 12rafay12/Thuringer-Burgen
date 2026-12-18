@@ -1,0 +1,222 @@
+{
+  "slug": "burg-niederrossla",
+  "osmId": "way/207794557",
+  "wikidataId": "Q18604056",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.036453,
+  "lng": 11.484447,
+  "translations": {
+    "de": {
+      "name": "Burg Niederroßla",
+      "description": "Burg am Ufer der Ilm in Niederroßla im Landkreis Weimarer Land in Thüringen",
+      "summary": "Die Burg Niederroßla steht am rechten Ufer der Ilm im Ortsteil Niederroßla der Landgemeinde Ilmtal-Weinstraße im Landkreis Weimarer Land in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Niederro%C3%9Fla",
+        "revision": "271888689",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wasserburg Niederroßla",
+      "description": "castle on the bank of the Ilm in Niederroßla in the Weimarer Land district in Thuringia",
+      "summary": "Burg Niederroßla stands on the right bank of the Ilm in the district of Niederroßla of the rural municipality of Ilmtal-Weinstraße in the Weimarer Land district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Niederro%C3%9Fla",
+        "revision": "271888689",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Niederro%C3%9Fla-Wasserburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Niederro%C3%9Fla-Wasserburg.jpg/1280px-Niederro%C3%9Fla-Wasserburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2657,
+      "height": 1772,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Niederroßla-Wasserburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Niederro%C3%9Fla-Wasserburg.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Niederroßla, the moated castle",
+      "alt": {
+        "de": "Niederroßla, die Wasserburg",
+        "en": "Niederroßla, the moated castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Wohnungen_an_der_Wasserburg_Niederro%C3%9Fla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Wohnungen_an_der_Wasserburg_Niederro%C3%9Fla.jpg/1280px-Wohnungen_an_der_Wasserburg_Niederro%C3%9Fla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wohnungen an der Wasserburg Niederroßla.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wohnungen_an_der_Wasserburg_Niederro%C3%9Fla.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "loghejoj apud la akvokastelo Niederroßla",
+      "alt": {
+        "de": "Wegweiser zum Wasserschloss Niederroßla",
+        "en": "Signposts to the moated castle of Niederroßla"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Wasserburg_Niederro%C3%9Fla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Wasserburg_Niederro%C3%9Fla.jpg/1280px-Wasserburg_Niederro%C3%9Fla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wasserburg Niederroßla.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserburg_Niederro%C3%9Fla.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "akvokastelo Niederroßla",
+      "alt": {
+        "de": "Wasserschloss Niederroßla",
+        "en": "Moated castle Niederroßla"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Wasserburg_Niederro%C3%9Fla_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Wasserburg_Niederro%C3%9Fla_4.jpg/1280px-Wasserburg_Niederro%C3%9Fla_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wasserburg Niederroßla 4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserburg_Niederro%C3%9Fla_4.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "akvokastelo Niederroßla",
+      "alt": {
+        "de": "Wasserschloss Niederroßla",
+        "en": "Moated castle Niederroßla"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Wasserburg_Niederro%C3%9Fla_Modell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Wasserburg_Niederro%C3%9Fla_Modell.jpg/1280px-Wasserburg_Niederro%C3%9Fla_Modell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wasserburg Niederroßla Modell.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserburg_Niederro%C3%9Fla_Modell.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "akvokastelo Niederroßla, maketo",
+      "alt": {
+        "de": "Modell des Wasserschlosses Niederroßla",
+        "en": "Model of the moated castle Niederroßla"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Wasserburg_Niederro%C3%9Fla_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Wasserburg_Niederro%C3%9Fla_7.jpg/1280px-Wasserburg_Niederro%C3%9Fla_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3464,
+      "thumbWidth": 1280,
+      "thumbHeight": 855,
+      "commonsTitle": "File:Wasserburg Niederroßla 7.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserburg_Niederro%C3%9Fla_7.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "vojshildo al la akvokastelo de Niederroßla",
+      "alt": {
+        "de": "Hinweisschild zum Wasserschloss Niederroßla",
+        "en": "Sign to the moated castle of Niederroßla"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Wehr_hinter_der_Wasserburg_Niederro%C3%9Fla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Wehr_hinter_der_Wasserburg_Niederro%C3%9Fla.jpg/1280px-Wehr_hinter_der_Wasserburg_Niederro%C3%9Fla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wehr hinter der Wasserburg Niederroßla.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wehr_hinter_der_Wasserburg_Niederro%C3%9Fla.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "kluzaro post la Burgo Niederroßla",
+      "alt": {
+        "de": "Gebäude hinter der Burg Niederroßla",
+        "en": "Building behind Burg Niederroßla"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Niederroßla",
+      "en": "Niederroßla"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": "http://www.wasserburg-niederrossla.de",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Niederro%C3%9Fla",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18604056",
+    "osm": "https://www.openstreetmap.org/way/207794557",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wasserburg_Niederro%C3%9Fla"
+  },
+  "meta": {
+    "key": "Q18604056",
+    "osmIds": [
+      "way/207794557"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

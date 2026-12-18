@@ -1,0 +1,85 @@
+{
+  "slug": "schloss-dippach",
+  "osmId": "relation/19147188",
+  "wikidataId": "Q2240627",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.919808,
+  "lng": 10.046121,
+  "translations": {
+    "de": {
+      "name": "Schloss Dippach",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Dippacher Schloss ist ein Baudenkmal im Ortsteil Dippach der Stadt Werra-Suhl-Tal im Wartburgkreis in Thüringen und befindet sich am Schlossplatz im östlichen Teil der Ortslage, nahe der Kirche.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Dippach",
+        "revision": "269982072",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Dippach",
+      "description": "palace in Germany",
+      "summary": "The Dippacher Schloss is a listed building in the district of Dippach of the town of Werra-Suhl-Tal in the Wartburgkreis in Thuringia and is located on the Schlossplatz in the eastern part of the village, near the church.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Dippach",
+        "revision": "269982072",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/WAK_DIPPACH_SCHLOSS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/WAK_DIPPACH_SCHLOSS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1175,
+      "height": 881,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WAK DIPPACH SCHLOSS.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_DIPPACH_SCHLOSS.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The Castle in Dippach",
+      "alt": {
+        "de": "Das Dippacher Schloss",
+        "en": "The Castle in Dippach"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Dippach",
+      "en": "Dippach"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Dippach",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2240627",
+    "osm": "https://www.openstreetmap.org/relation/19147188",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Dippach"
+  },
+  "meta": {
+    "key": "Q2240627",
+    "osmIds": [
+      "relation/19147188"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

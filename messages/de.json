@@ -1,0 +1,132 @@
+{
+  "metadata": {
+    "siteName": "Thüringer-Burgen"
+  },
+  "common": {
+    "skipToContent": "Zum Inhalt springen",
+    "homeLink": "Thüringer-Burgen, Startseite",
+    "photoCredit": "Foto: <a>{author}</a>, <l>{license}</l>",
+    "breadcrumbLabel": "Pfad zu dieser Seite"
+  },
+  "language": {
+    "label": "Sprache",
+    "de": "Deutsch",
+    "en": "English"
+  },
+  "home": {
+    "metaTitle": "Thüringer-Burgen: Burgen und Schlösser in Thüringen",
+    "metaDescription": "Interaktive Karte mit {total} Burgen, Schlössern, Festungen und Ruinen in Thüringen. Nach Name oder Ort suchen, nach Art filtern, zu jeder Burg eine eigene Seite.",
+    "ogAlt": "Thüringer-Burgen: Karte der Burgen und Schlösser in Thüringen",
+    "title": "Burgen und Schlösser in Thüringen",
+    "intro": "{total} Burgen, Schlösser, Festungen und Ruinen in Thüringen. Finde sie auf der Karte oder in der Liste.",
+    "ctaMap": "Karte öffnen",
+    "ctaFeatured": "Ausgewählte Anlagen"
+  },
+  "explorer": {
+    "searchLabel": "Name oder Ort",
+    "searchPlaceholder": "z. B. Wartburg",
+    "kindLegend": "Art",
+    "kindAll": "Alle",
+    "kindCastle": "Burgen",
+    "kindPalace": "Schlösser",
+    "kindFortress": "Festungen",
+    "ruinsOnly": "Nur Ruinen",
+    "useLegend": "Heute genutzt als",
+    "useHint": "Zeigt Anlagen, die alle gewählten Nutzungen haben.",
+    "useSelected": "{count} gewählt",
+    "resultCount": "{count} von {total} angezeigt",
+    "noResultsTitle": "Nichts gefunden.",
+    "noResultsHint": "Prüfe die Schreibweise oder entferne einen Filter.",
+    "resetFilters": "Filter zurücksetzen",
+    "listLabel": "Liste der Burgen, Schlösser und Festungen",
+    "mapLabel": "Karte der Burgen, Schlösser und Festungen in Thüringen. Die Liste enthält dieselben Einträge.",
+    "mapLoading": "Karte wird geladen"
+  },
+  "kinds": {
+    "burg": "Burg",
+    "schloss": "Schloss",
+    "festung": "Festung",
+    "wallanlage": "Wallanlage",
+    "ruin": "Ruine"
+  },
+  "uses": {
+    "hotel": "Hotel",
+    "hostel": "Jugendherberge",
+    "restaurant": "Gastronomie",
+    "brewery": "Brauerei",
+    "museum": "Museum",
+    "library": "Bibliothek",
+    "archive": "Archiv",
+    "events": "Veranstaltungen",
+    "office": "Verwaltung und Büros",
+    "housing": "Wohnungen",
+    "health": "Gesundheit und Pflege",
+    "kindergarten": "Kindergarten",
+    "viewpoint": "Aussichtsturm",
+    "church": "Kirche"
+  },
+  "footer": {
+    "sources": "Kartendaten © <osm>OpenStreetMap</osm>-Mitwirkende. Burgdaten aus OpenStreetMap und Wikidata, Texte aus Wikipedia (CC BY-SA 4.0), Bilder von Wikimedia Commons."
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "text": "Diese Adresse gibt es nicht. Auf der Startseite findest du alle Burgen auf der Karte.",
+    "home": "Zur Karte"
+  },
+  "error": {
+    "title": "Etwas ist schiefgelaufen",
+    "text": "Die Seite konnte nicht geladen werden. Versuche es noch einmal.",
+    "retry": "Neu laden"
+  },
+  "nav": {
+    "label": "Hauptnavigation",
+    "map": "Karte"
+  },
+  "featured": {
+    "title": "Ausgewählte Burgen und Schlösser",
+    "intro": "{count} Anlagen aus verschiedenen Teilen Thüringens."
+  },
+  "mapSection": {
+    "title": "Alle Burgen auf einer Karte",
+    "text": "Zoome hinein: Gruppen lösen sich in einzelne Burgen, Schlösser und Festungen auf. Das Land Thüringen ist hervorgehoben.",
+    "cta": "Große Karte öffnen"
+  },
+  "map": {
+    "metaTitle": "Thüringer-Burgen: Karte der Burgen und Schlösser",
+    "metaDescription": "Karte mit {total} Burgen, Schlössern, Festungen und Ruinen in Thüringen. Gruppen zoomen auf, die Liste daneben filtert nach Name, Ort und Art.",
+    "title": "Karte der Burgen und Schlösser",
+    "intro": "{total} Einträge. Wähle einen Punkt oder suche nach einem Namen oder Ort.",
+    "breadcrumb": "Karte"
+  },
+  "breadcrumb": {
+    "home": "Startseite"
+  },
+  "castle": {
+    "metaTitle": "{name}: {kind} in {location} | Thüringer-Burgen",
+    "metaTitleNoPlace": "{name}: {kind} in Thüringen | Thüringer-Burgen",
+    "metaDescriptionFallback": "{name}: {kind} in Thüringen. Lage auf der Karte, Fotos mit Quellenangabe, Eckdaten und weiterführende Links bei Thüringer-Burgen.",
+    "about": "Über diese Anlage",
+    "noText": "Zu dieser Anlage gibt es noch keinen Beschreibungstext.",
+    "textSource": "Quelle: <a>{label}</a>",
+    "facts": "Auf einen Blick",
+    "factKind": "Art",
+    "factUses": "Heute genutzt als",
+    "factPlace": "Ort",
+    "factOrigin": "Entstehung",
+    "factHeritage": "Schutzstatus",
+    "factCoordinates": "Koordinaten",
+    "coordinates": "{lat}° N, {lng}° O",
+    "locator": "Lage in Thüringen",
+    "locatorLabel": "Karte von Thüringen mit der Lage von {name}",
+    "allOnMap": "Alle Burgen auf der Karte",
+    "links": "Weiterführende Links",
+    "linkWebsite": "Offizielle Website",
+    "linkWikipedia": "Wikipedia-Artikel",
+    "linkWikidata": "Wikidata-Eintrag",
+    "linkOsm": "OpenStreetMap",
+    "linkCommons": "Bilder bei Wikimedia Commons",
+    "gallery": "Bilder",
+    "nearby": "In der Nähe",
+    "nearbyDistance": "{km} km"
+  }
+}

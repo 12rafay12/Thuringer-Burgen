@@ -1,0 +1,195 @@
+{
+  "slug": "schloss-berka",
+  "osmId": "way/204364803",
+  "wikidataId": "Q1762490",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.043202,
+  "lng": 10.384152,
+  "translations": {
+    "de": {
+      "name": "Schloss Berka",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Berka befindet sich im Zentrum der westthüringischen Gemeinde Berka vor dem Hainich. Es ist ein Baudenkmal und Sitz der Gemeindeverwaltung.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Berka",
+        "revision": "269801482",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Berka (Wartburgkreis)",
+      "description": "palace in Germany",
+      "summary": "Schloss Berka is located in the centre of the West Thuringian municipality of Berka vor dem Hainich. It is a listed building and the seat of the municipal administration.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Berka",
+        "revision": "269801482",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Berka_Hainich_Schloss1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Berka_Hainich_Schloss1.jpg/1280px-Berka_Hainich_Schloss1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1716,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Berka Hainich Schloss1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berka_Hainich_Schloss1.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The castle in Berka vor dem Hainich.",
+      "alt": {
+        "de": "Das Schloss in Berka vor dem Hainich",
+        "en": "The castle in Berka vor dem Hainich"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Berka_Hainich_Schloss2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Berka_Hainich_Schloss2.jpg/1280px-Berka_Hainich_Schloss2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Berka Hainich Schloss2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berka_Hainich_Schloss2.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The backside of the castle in Berka vor dem Hainich.",
+      "alt": {
+        "de": "Die Rückseite des Schlosses in Berka vor dem Hainich",
+        "en": "The backside of the castle in Berka vor dem Hainich"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Berka_Hainich_Schloss3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Berka_Hainich_Schloss3.jpg/1280px-Berka_Hainich_Schloss3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Berka Hainich Schloss3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berka_Hainich_Schloss3.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "At the castle in Berka vor dem Hainich.",
+      "alt": {
+        "de": "Am Schloss in Berka vor dem Hainich",
+        "en": "At the castle in Berka vor dem Hainich"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Berka_Hainich_Gut1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Berka_Hainich_Gut1.jpg/1280px-Berka_Hainich_Gut1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Berka Hainich Gut1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berka_Hainich_Gut1.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The access yard in Berka vor dem Hainich.",
+      "alt": {
+        "de": "Der Gutshof von Berka vor dem Hainich",
+        "en": "The access yard in Berka vor dem Hainich"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Berka_Hainich_Gut2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Berka_Hainich_Gut2.jpg/1280px-Berka_Hainich_Gut2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Berka Hainich Gut2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berka_Hainich_Gut2.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The access yard in Berka vor dem Hainich.",
+      "alt": {
+        "de": "Der Wirtschaftshof in Berka vor dem Hainich",
+        "en": "The access yard in Berka vor dem Hainich"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Berka_Hainich_Gut3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Berka_Hainich_Gut3.jpg/1280px-Berka_Hainich_Gut3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Berka Hainich Gut3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berka_Hainich_Gut3.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The gateway.",
+      "alt": {
+        "de": "Der Torweg, Schloss Berka",
+        "en": "The gateway, Schloss Berka (Wartburgkreis)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Berka vor dem Hainich",
+      "en": "Berka vor dem Hainich"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Berka",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1762490",
+    "osm": "https://www.openstreetmap.org/way/204364803",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Berka_(Wartburgkreis)"
+  },
+  "meta": {
+    "key": "Q1762490",
+    "osmIds": [
+      "way/204364803"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

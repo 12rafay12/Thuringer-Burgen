@@ -1,0 +1,217 @@
+{
+  "slug": "neues-jagdschloss-hummelshain",
+  "osmId": "way/129743975",
+  "wikidataId": "Q1688561",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.770157,
+  "lng": 11.627729,
+  "translations": {
+    "de": {
+      "name": "Neues Jagdschloss Hummelshain",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Neue Schloss Hummelshain ist ein Schloss in der Gemeinde Hummelshain im Saale-Holzland-Kreis in Thüringen. Es wurde 1880–85 als Jagd- und Residenzschloss der Herzöge von Sachsen-Altenburg durch die Berliner Architekten Ernst von Ihne und Paul Stegmüller errichtet und gilt als herausragendes Zeugnis der Baukunst des Historismus. Es ist der letzte landesherrliche Residenz-Neubau in Thüringen. und markiert somit den Schlusspunkt einer kulturellen Epoche.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Neues_Schloss_Hummelshain%2C_Jagd-_und_Residenzschloss",
+        "revision": "268779968",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Neues Jagdschloss Hummelshain",
+      "description": "palace in Germany",
+      "summary": "The Neues Schloss Hummelshain is a palace in the municipality of Hummelshain in the Saale-Holzland-Kreis in Thuringia. It was built in 1880–85 as a hunting and residential palace of the dukes of Saxe-Altenburg by the Berlin architects Ernst von Ihne and Paul Stegmüller and is regarded as an outstanding testimony of Historicist architecture. It is the last new residence built by a ruling prince in Thuringia and thus marks the end point of a cultural epoch.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Neues_Schloss_Hummelshain%2C_Jagd-_und_Residenzschloss",
+        "revision": "268779968",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Jagdschloss_Hummelshain6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Jagdschloss_Hummelshain6.JPG/1280px-Jagdschloss_Hummelshain6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 2560,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Jagdschloss Hummelshain6.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jagdschloss_Hummelshain6.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Nordfassade des Jagdschlosses in Hummelshain (Thüringen).",
+      "alt": {
+        "de": "Nordfassade des Jagdschlosses in Hummelshain (Thüringen)",
+        "en": "North façade of the hunting lodge in Hummelshain (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Jagdschloss_Hummelshain%2C_170314%2C_ako.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Jagdschloss_Hummelshain%2C_170314%2C_ako.jpg/1280px-Jagdschloss_Hummelshain%2C_170314%2C_ako.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5402,
+      "height": 3601,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Jagdschloss Hummelshain, 170314, ako.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jagdschloss_Hummelshain,_170314,_ako.jpg",
+      "author": "Ansgar Koreng",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Code",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Jagdschloss Hummelshain, a castle in Thuringia, Germany.",
+      "alt": {
+        "de": "Jagdschloss Hummelshain, Thüringen, Deutschland",
+        "en": "Jagdschloss Hummelshain, a castle in Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Neues_Schloss_Hummelshain_Gro%C3%9Fer_Saal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Neues_Schloss_Hummelshain_Gro%C3%9Fer_Saal.jpg/1280px-Neues_Schloss_Hummelshain_Gro%C3%9Fer_Saal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 13033,
+      "height": 4887,
+      "thumbWidth": 1280,
+      "thumbHeight": 480,
+      "commonsTitle": "File:Neues Schloss Hummelshain Großer Saal.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Hummelshain_Gro%C3%9Fer_Saal.jpg",
+      "author": "Mario Binar",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Sojabrot",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Großer Saal, mit Fresken und Holzarbeiten.",
+      "alt": {
+        "de": "Großer Saal, mit Fresken und Holzarbeiten, Neues Jagdschloss Hummelshain",
+        "en": "Great hall with frescoes and woodwork, Neues Jagdschloss Hummelshain"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Neues_Schloss_Hummelshain_S%C3%BCdseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Neues_Schloss_Hummelshain_S%C3%BCdseite.jpg/1280px-Neues_Schloss_Hummelshain_S%C3%BCdseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 10439,
+      "height": 6959,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Neues Schloss Hummelshain Südseite.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Hummelshain_S%C3%BCdseite.jpg",
+      "author": "Mario Binar",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Sojabrot",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick auf die Südseite vom Neuen Schloss und die Teichanlage.",
+      "alt": {
+        "de": "Blick auf die Südseite vom Neuen Schloss und die Teichanlage, Neues Jagdschloss Hummelshain",
+        "en": "View of the south side of the New Palace and the pond area, Neues Jagdschloss Hummelshain"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Loggia_mit_Mosaik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Loggia_mit_Mosaik.jpg/1280px-Loggia_mit_Mosaik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5568,
+      "height": 3712,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Loggia mit Mosaik.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loggia_mit_Mosaik.jpg",
+      "author": "Wolfgang Vogelsang",
+      "authorUrl": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kreuzgewölbe der Loggia des Westflügels",
+      "alt": {
+        "de": "Kreuzgewölbe der Loggia des Westflügels, Neues Jagdschloss Hummelshain",
+        "en": "Cross vault of the loggia of the west wing, Neues Jagdschloss Hummelshain"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/September_2016_ohne_WZ_%2818_von_30%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/September_2016_ohne_WZ_%2818_von_30%29.jpg/1280px-September_2016_ohne_WZ_%2818_von_30%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5357,
+      "height": 3571,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:September 2016 ohne WZ (18 von 30).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:September_2016_ohne_WZ_(18_von_30).jpg",
+      "author": "Alex schlotter",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Alex_schlotter&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das neue Jagdschloss in Hummelshain aus Sicht des alten Schlosses",
+      "alt": {
+        "de": "Das neue Jagdschloss in Hummelshain aus Sicht des alten Schlosses",
+        "en": "The new hunting lodge in Hummelshain seen from the old palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Westfl%C3%BCgel_mit_Denkmal_Hirschgruppe%2C_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Westfl%C3%BCgel_mit_Denkmal_Hirschgruppe%2C_2021.jpg/1280px-Westfl%C3%BCgel_mit_Denkmal_Hirschgruppe%2C_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4827,
+      "height": 3218,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Westflügel mit Denkmal Hirschgruppe, 2021.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Westfl%C3%BCgel_mit_Denkmal_Hirschgruppe,_2021.jpg",
+      "author": "Birk Noack",
+      "authorUrl": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "„Westflügel mit Denkmal Hirschgruppe“ (2021, Foto: Birk Noack)",
+      "alt": {
+        "de": "„Westflügel mit Denkmal Hirschgruppe“ (2021, Foto: Birk Noack), Neues Jagdschloss Hummelshain",
+        "en": "“West wing with deer group monument” (2021), Neues Jagdschloss Hummelshain"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Hummelshain",
+      "en": "Hummelshain"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Neues_Schloss_Hummelshain%2C_Jagd-_und_Residenzschloss",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1688561",
+    "osm": "https://www.openstreetmap.org/way/129743975",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Neues_Jagdschloss_Hummelshain"
+  },
+  "meta": {
+    "key": "Q1688561",
+    "osmIds": [
+      "way/129743975"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

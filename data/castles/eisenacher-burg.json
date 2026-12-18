@@ -1,0 +1,215 @@
+{
+  "slug": "eisenacher-burg",
+  "osmId": null,
+  "wikidataId": "Q1311268",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.9625,
+  "lng": 10.3084,
+  "translations": {
+    "de": {
+      "name": "Eisenacher Burg",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Eisenacher Burg ist eine abgegangene mittelalterliche Höhenburganlage auf 385 m ü. NN. Das Bodendenkmal befindet sich im Stadtgebiet von Eisenach, auf der gleichnamigen bewaldeten Anhöhe, etwa 500 m südlich der Wartburg.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Eisenacher_Burg",
+        "revision": "241595889",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Eisenacher Burg",
+      "description": "castle",
+      "summary": "The Eisenacher Burg is a lost medieval hilltop castle complex at 385 m above sea level. The ground monument is located in the urban area of Eisenach, on the wooded hill of the same name, about 500 m south of the Wartburg.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Eisenacher_Burg",
+        "revision": "241595889",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/ESA_EISENACHER_1995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/ESA_EISENACHER_1995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1137,
+      "height": 833,
+      "thumbWidth": 1280,
+      "thumbHeight": 938,
+      "commonsTitle": "File:ESA EISENACHER 1995.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_EISENACHER_1995.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The castle Eisenacher Burg in Eisenach.",
+      "alt": {
+        "de": "Die Eisenacher Burg in Eisenach",
+        "en": "The castle Eisenacher Burg in Eisenach"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Eisenach24_Wartbgw._01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Eisenach24_Wartbgw._01.JPG/1280px-Eisenach24_Wartbgw._01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Eisenach24 Wartbgw. 01.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenach24_Wartbgw._01.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wanderung unterhalb der Eisenacher Burg in Richtung Süden (Sängerwiese), die Wanderwege Lutherweg, Pummpälzweg, Bergwanderweg der Freundschaft, ... nutzen alle diesen Wegabschnitt, da er einen imposanten Ausblick auf die Südseite der Wartburg bietet. Aus Naturschutzgründen werden die toten oder umgestürzten Bäume nicht mehr entfernt. Es gelten die Festlegungen für ein Totalreservat.",
+      "alt": {
+        "de": "Wanderung unterhalb der Eisenacher Burg in Richtung Süden (Sängerwiese), die Wanderwege Lutherweg, Pummpälzweg",
+        "en": "Hike below the Eisenach castle towards the south (Sängerwiese), on the Lutherweg and Pummpälzweg trails"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Eisenach24_Wartbgw._03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Eisenach24_Wartbgw._03.JPG/1280px-Eisenach24_Wartbgw._03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Eisenach24 Wartbgw. 03.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenach24_Wartbgw._03.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wanderung unterhalb der Eisenacher Burg in Richtung Süden (Sängerwiese), die Wanderwege Lutherweg, Pummpälzweg, Bergwanderweg der Freundschaft, ... nutzen alle diesen Wegabschnitt, da er einen imposanten Ausblick auf die Südseite der Wartburg bietet. Aus Naturschutzgründen werden die toten oder umgestürzten Bäume nicht mehr entfernt. Es gelten die Festlegungen für ein Totalreservat.",
+      "alt": {
+        "de": "Wanderung unterhalb der Eisenacher Burg in Richtung Süden (Sängerwiese), die Wanderwege Lutherweg, Pummpälzweg",
+        "en": "Hike below the Eisenach castle towards the south (Sängerwiese), on the Lutherweg and Pummpälzweg trails"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Eisenach24_Wartbgw._04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Eisenach24_Wartbgw._04.JPG/1280px-Eisenach24_Wartbgw._04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Eisenach24 Wartbgw. 04.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenach24_Wartbgw._04.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wanderung unterhalb der Eisenacher Burg in Richtung Süden (Sängerwiese), die Wanderwege Lutherweg, Pummpälzweg, Bergwanderweg der Freundschaft, ... nutzen alle diesen Wegabschnitt, da er einen imposanten Ausblick auf die Südseite der Wartburg bietet. Aus Naturschutzgründen werden die toten oder umgestürzten Bäume nicht mehr entfernt. Es gelten die Festlegungen für ein Totalreservat.",
+      "alt": {
+        "de": "Wanderung unterhalb der Eisenacher Burg in Richtung Süden (Sängerwiese), die Wanderwege Lutherweg, Pummpälzweg",
+        "en": "Hike below the Eisenach castle towards the south (Sängerwiese), on the Lutherweg and Pummpälzweg trails"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Eisenach24_Wartbgw._05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Eisenach24_Wartbgw._05.JPG/1280px-Eisenach24_Wartbgw._05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Eisenach24 Wartbgw. 05.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenach24_Wartbgw._05.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wanderung unterhalb der Eisenacher Burg in Richtung Süden (Sängerwiese), die Wanderwege Lutherweg, Pummpälzweg, Bergwanderweg der Freundschaft, ... nutzen alle diesen Wegabschnitt, da er einen imposanten Ausblick auf die Südseite der Wartburg bietet. Aus Naturschutzgründen werden die toten oder umgestürzten Bäume nicht mehr entfernt. Es gelten die Festlegungen für ein Totalreservat.",
+      "alt": {
+        "de": "Wanderung unterhalb der Eisenacher Burg in Richtung Süden (Sängerwiese), die Wanderwege Lutherweg, Pummpälzweg",
+        "en": "Hike below the Eisenach castle towards the south (Sängerwiese), on the Lutherweg and Pummpälzweg trails"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Eisenach24_Wartbgw._06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Eisenach24_Wartbgw._06.JPG/1280px-Eisenach24_Wartbgw._06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Eisenach24 Wartbgw. 06.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenach24_Wartbgw._06.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wanderung unterhalb der Eisenacher Burg in Richtung Süden (Sängerwiese), die Wanderwege Lutherweg, Pummpälzweg, Bergwanderweg der Freundschaft, ... nutzen alle diesen Wegabschnitt, da er einen imposanten Ausblick auf die Südseite der Wartburg bietet. Aus Naturschutzgründen werden die toten oder umgestürzten Bäume nicht mehr entfernt. Es gelten die Festlegungen für ein Totalreservat.",
+      "alt": {
+        "de": "Wanderung unterhalb der Eisenacher Burg in Richtung Süden (Sängerwiese), die Wanderwege Lutherweg, Pummpälzweg",
+        "en": "Hike below the Eisenach castle towards the south (Sängerwiese), on the Lutherweg and Pummpälzweg trails"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Eisenach24_Viehburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Eisenach24_Viehburg.jpg/1280px-Eisenach24_Viehburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4134,
+      "height": 3334,
+      "thumbWidth": 1280,
+      "thumbHeight": 1032,
+      "commonsTitle": "File:Eisenach24 Viehburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenach24_Viehburg.jpg",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wanderung unterhalb der Eisenacher Burg in Richtung Süden (Sängerwiese). Zahlreiche Informationstafel erläutern die Notwendigkeit des Totalreservates in diesem Bereich. Aus Naturschutzgründen werden die toten oder umgestürzten Bäume nicht mehr entfernt. Es gelten die Festlegungen für ein Totalreservat.",
+      "alt": {
+        "de": "Wanderung unterhalb der Eisenacher Burg in Richtung Süden (Sängerwiese)",
+        "en": "Hike below the Eisenach castle towards the south (Sängerwiese)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1260,
+    "location": {
+      "de": "Eisenach",
+      "en": "Eisenach"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Eisenacher_Burg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1311268",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Eisenacher_Burg"
+  },
+  "meta": {
+    "key": "Q1311268",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "slug": "wasserburg-kapellendorf",
+  "osmId": "way/204357150",
+  "wikidataId": "Q2550838",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.975519,
+  "lng": 11.466826,
+  "translations": {
+    "de": {
+      "name": "Wasserburg Kapellendorf",
+      "description": "Schloss in Deutschland",
+      "summary": "Die Wasserburg Kapellendorf befindet sich in einer Talsenke des Sulzbachs in der Mitte der Gemeinde Kapellendorf, die in der Mitte des Städtedreiecks Jena – Weimar – Apolda liegt. Die Wasserburg gehört zu den größten und besterhaltenen Burgen Thüringens. Sie wurde im 12. Jahrhundert gegründet und wird gegenwärtig als Museum und als Veranstaltungsort genutzt. Die Wasserburg Kapellendorf ist eine Außenstelle des Stadtmuseums Erfurt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Kapellendorf",
+        "revision": "271514419",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wasserburg Kapellendorf",
+      "description": "palace in Germany",
+      "summary": "The Wasserburg Kapellendorf is located in a valley depression of the Sulzbach in the middle of the municipality of Kapellendorf, which lies in the middle of the city triangle Jena – Weimar – Apolda. The moated castle is one of the largest and best-preserved castles in Thuringia. It was founded in the 12th century and is currently used as a museum and event venue. The Wasserburg Kapellendorf is an outpost of the Stadtmuseum Erfurt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Kapellendorf",
+        "revision": "271514419",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Wasserburg-in-Kapellendorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Wasserburg-in-Kapellendorf.jpg/1280px-Wasserburg-in-Kapellendorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3754,
+      "height": 2150,
+      "thumbWidth": 1280,
+      "thumbHeight": 733,
+      "commonsTitle": "File:Wasserburg-in-Kapellendorf.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserburg-in-Kapellendorf.jpg",
+      "author": "Misburg3014",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Misburg3014&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Moated Castle in Kapellendorf (Thüringen, Germany), total view from the entrance side",
+      "alt": {
+        "de": "Die Wasserburg in Kapellendorf (Thüringen), Gesamtansicht der Vorderseite",
+        "en": "Moated Castle in Kapellendorf (Thüringen, Germany), total view from the entrance side"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Kapellendorf_Wasserburg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Kapellendorf_Wasserburg_02.jpg/1280px-Kapellendorf_Wasserburg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7869,
+      "height": 2538,
+      "thumbWidth": 1280,
+      "thumbHeight": 413,
+      "commonsTitle": "File:Kapellendorf Wasserburg 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kapellendorf_Wasserburg_02.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burghof Panorama Wasserburg Kapellendorf",
+      "alt": {
+        "de": "Burghof Panorama Wasserburg Kapellendorf",
+        "en": "Panorama of the courtyard of Wasserburg Kapellendorf"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Kapellendorf_Wasserburg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Kapellendorf_Wasserburg_01.jpg/1280px-Kapellendorf_Wasserburg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7514,
+      "height": 3290,
+      "thumbWidth": 1280,
+      "thumbHeight": 560,
+      "commonsTitle": "File:Kapellendorf Wasserburg 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kapellendorf_Wasserburg_01.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wasserburg Kapellendorf",
+      "alt": {
+        "de": "Wasserburg Kapellendorf",
+        "en": "Wasserburg Kapellendorf"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Kapellendorf_1978-05_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Kapellendorf_1978-05_01.jpg/1280px-Kapellendorf_1978-05_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4356,
+      "height": 2832,
+      "thumbWidth": 1280,
+      "thumbHeight": 832,
+      "commonsTitle": "File:Kapellendorf 1978-05 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kapellendorf_1978-05_01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kapellendorf 1978",
+      "alt": {
+        "de": "Kapellendorf 1978",
+        "en": "Kapellendorf 1978"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Kapellendorf_1978-05_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Kapellendorf_1978-05_04.jpg/1280px-Kapellendorf_1978-05_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4344,
+      "height": 2814,
+      "thumbWidth": 1280,
+      "thumbHeight": 829,
+      "commonsTitle": "File:Kapellendorf 1978-05 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kapellendorf_1978-05_04.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kapellendorf 1978",
+      "alt": {
+        "de": "Kapellendorf 1978",
+        "en": "Kapellendorf 1978"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kapellendorf_1978-05_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Kapellendorf_1978-05_03.jpg/1280px-Kapellendorf_1978-05_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4332,
+      "height": 2814,
+      "thumbWidth": 1280,
+      "thumbHeight": 831,
+      "commonsTitle": "File:Kapellendorf 1978-05 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kapellendorf_1978-05_03.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kapellendorf 1978",
+      "alt": {
+        "de": "Kapellendorf 1978",
+        "en": "Kapellendorf 1978"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Wasserburg_Kapellendorf_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Wasserburg_Kapellendorf_01.jpg/1280px-Wasserburg_Kapellendorf_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Wasserburg Kapellendorf 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserburg_Kapellendorf_01.jpg",
+      "author": "Holger Eberle",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Holgereberle&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wasserburg Kapellendorf - Kapellendorf, Weimarer Land, Thüringen, Deutschland",
+      "alt": {
+        "de": "Wasserburg Kapellendorf - Kapellendorf, Weimarer Land, Thüringen, Deutschland",
+        "en": "Wasserburg Kapellendorf, Kapellendorf, Weimarer Land, Thuringia, Germany"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1000,
+    "location": {
+      "de": "Kapellendorf",
+      "en": "Kapellendorf"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      },
+      {
+        "kind": "events",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.thueringerschloesser.de/objekt/wasserburg-kapellendorf/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wasserburg_Kapellendorf",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2550838",
+    "osm": "https://www.openstreetmap.org/way/204357150",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wasserburg_Kapellendorf"
+  },
+  "meta": {
+    "key": "Q2550838",
+    "osmIds": [
+      "way/204357150"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

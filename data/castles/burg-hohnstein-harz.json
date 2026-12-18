@@ -1,0 +1,222 @@
+{
+  "slug": "burg-hohnstein-harz",
+  "osmId": "way/204356333",
+  "wikidataId": "Q1012461",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.569989,
+  "lng": 10.837661,
+  "translations": {
+    "de": {
+      "name": "Burg Hohnstein (Harz)",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burg Hohnstein ist die Ruine einer Höhenburg bei Neustadt/Harz im Landkreis Nordhausen in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Hohnstein_(Harz)",
+        "revision": "241830783",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Hohnstein Castle",
+      "description": "Germany castle ruins",
+      "summary": "Hohnstein Castle is one of the largest and best-preserved castle ruins in Germany and is located near Neustadt in the vicinity of Nordhausen in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Hohnstein_Castle",
+        "revision": "1364997530",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Hohnstein1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Hohnstein1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 704,
+      "height": 489,
+      "thumbWidth": 1280,
+      "thumbHeight": 889,
+      "commonsTitle": "File:Hohnstein1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hohnstein1.jpg",
+      "author": "Norbert Radtke",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:Dramburg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Hohnstein Castle, Thuringia, Germany",
+      "alt": {
+        "de": "Ruine Burg Hohnstein",
+        "en": "Hohnstein Castle, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Blick_von_Burgruine_Hohenstein_Aug_%C2%B415_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Blick_von_Burgruine_Hohenstein_Aug_%C2%B415_-_panoramio.jpg/1280px-Blick_von_Burgruine_Hohenstein_Aug_%C2%B415_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Blick von Burgruine Hohenstein Aug ´15 - panoramio.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_von_Burgruine_Hohenstein_Aug_%C2%B415_-_panoramio.jpg",
+      "author": "donpaul 2008",
+      "authorUrl": "https://web.archive.org/web/20161102184322/http://www.panoramio.com/user/7586431?with_photo_id=122587953",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick von Burgruine Hohenstein Aug ´15",
+      "alt": {
+        "de": "Blick von Burgruine Hohenstein Aug ´15, Burg Hohnstein (Harz)",
+        "en": "View from the Hohenstein castle ruin, August 2015, Hohnstein Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Aufstieg_Burgruine_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Aufstieg_Burgruine_-_panoramio.jpg/1280px-Aufstieg_Burgruine_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3456,
+      "height": 4608,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Aufstieg Burgruine - panoramio.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aufstieg_Burgruine_-_panoramio.jpg",
+      "author": "donpaul 2008",
+      "authorUrl": "https://web.archive.org/web/20161031161732/http://www.panoramio.com/user/7586431?with_photo_id=122587968",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Aufstieg Burgruine",
+      "alt": {
+        "de": "Aufstieg Burgruine, Burg Hohnstein (Harz)",
+        "en": "Path up to the castle ruin, Hohnstein Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/ALIM0099_Burgruine_Hohnstein%2C_Neustadt%2C_Reste_des_Burgtors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/ALIM0099_Burgruine_Hohnstein%2C_Neustadt%2C_Reste_des_Burgtors.jpg/1280px-ALIM0099_Burgruine_Hohnstein%2C_Neustadt%2C_Reste_des_Burgtors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3072,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:ALIM0099 Burgruine Hohnstein, Neustadt, Reste des Burgtors.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ALIM0099_Burgruine_Hohnstein,_Neustadt,_Reste_des_Burgtors.jpg",
+      "author": "Greedragon",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Greedragon&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Hohnstein, Neustadt, Reste des Burgtors",
+      "alt": {
+        "de": "Burgruine Hohnstein, Neustadt, Reste des Burgtors",
+        "en": "Hohnstein castle ruin, Neustadt, remains of the castle gate"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Burg_Hohnstein_14.08.2013_AP_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Burg_Hohnstein_14.08.2013_AP_04.JPG/1280px-Burg_Hohnstein_14.08.2013_AP_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3008,
+      "height": 2000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Burg Hohnstein 14.08.2013 AP 04.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Hohnstein_14.08.2013_AP_04.JPG",
+      "author": "Ütze ( talk ) http://www.oder-havel-kanal.de/",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Andreas_Preu%C3%9F",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Burg Hohnstein.",
+      "alt": {
+        "de": "Burg Hohnstein",
+        "en": "Burg Hohnstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Burg_Hohnstein_14.08.2013_AP_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Burg_Hohnstein_14.08.2013_AP_05.JPG/1280px-Burg_Hohnstein_14.08.2013_AP_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3008,
+      "height": 2000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Burg Hohnstein 14.08.2013 AP 05.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Hohnstein_14.08.2013_AP_05.JPG",
+      "author": "Ütze ( talk ) http://www.oder-havel-kanal.de/",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Andreas_Preu%C3%9F",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Burg Hohnstein.",
+      "alt": {
+        "de": "Burg Hohnstein",
+        "en": "Burg Hohnstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Burg_Hohnstein_14.08.2013_AP_07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Burg_Hohnstein_14.08.2013_AP_07.JPG/1280px-Burg_Hohnstein_14.08.2013_AP_07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3008,
+      "height": 2000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Burg Hohnstein 14.08.2013 AP 07.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Hohnstein_14.08.2013_AP_07.JPG",
+      "author": "Ütze ( talk ) http://www.oder-havel-kanal.de/",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Andreas_Preu%C3%9F",
+      "license": "GFDL 1.2",
+      "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Burg Hohnstein.",
+      "alt": {
+        "de": "Burg Hohnstein",
+        "en": "Burg Hohnstein"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1120,
+    "location": {
+      "de": "Neustadt/Harz",
+      "en": "Neustadt/Harz"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Hohnstein_(Harz)",
+      "en": "https://en.wikipedia.org/wiki/Hohnstein_Castle"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1012461",
+    "osm": "https://www.openstreetmap.org/way/204356333",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Hohnstein_(Harz)"
+  },
+  "meta": {
+    "key": "Q1012461",
+    "osmIds": [
+      "way/204356333"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

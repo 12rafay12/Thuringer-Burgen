@@ -1,0 +1,215 @@
+{
+  "slug": "stadtschloss-jena",
+  "osmId": null,
+  "wikidataId": "Q126910035",
+  "type": "schloss",
+  "condition": "site",
+  "lat": 50.929722,
+  "lng": 11.590389,
+  "translations": {
+    "de": {
+      "name": "Stadtschloss Jena",
+      "description": "abgegangenes Gebäude in Jena, Thüringen",
+      "summary": "Das Stadtschloss Jena war ein Residenzschloss mit Nebengebäuden in Jena. Es wurde ab dem 13. Jahrhundert mehrmals umgebaut und befand sich in der Nordostecke innerhalb der Jenaer Stadtmauer. Im 17. Jahrhundert war es für kurze Zeit Residenzschloss der ernestinischen Linie Sachsen-Jena. Nach deren Aussterben 1690 wandelte man das Schloss und seine Nebengebäude zur Bibliothek und als Museum um, auch wissenschaftliche Sammlungen waren dort untergebracht. 1905 musste das Jenaer Schloss mit seinen Nebengebäuden dem Neubau des Universitätshauptgebäudes weichen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Stadtschloss_Jena",
+        "revision": "272556559",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Stadtschloss Jena",
+      "description": "lost building in Jena, Thuringia",
+      "summary": "The Stadtschloss Jena was a residential palace with outbuildings in Jena. It was rebuilt several times from the 13th century and stood in the northeast corner within the Jena town wall. In the 17th century it was briefly the residential palace of the Ernestine line of Saxe-Jena. After that line died out in 1690, the palace and its outbuildings were converted into a library and a museum, and scientific collections were also housed there. In 1905 the Jena palace with its outbuildings had to make way for the new main building of the university.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Stadtschloss_Jena",
+        "revision": "272556559",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/GermanischesMuseumJenaSchloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/GermanischesMuseumJenaSchloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 500,
+      "height": 369,
+      "thumbWidth": 1280,
+      "thumbHeight": 945,
+      "commonsTitle": "File:GermanischesMuseumJenaSchloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GermanischesMuseumJenaSchloss.jpg",
+      "author": null,
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": null,
+      "alt": {
+        "de": "Ansicht von Stadtschloss Jena",
+        "en": "View of Stadtschloss Jena"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/View_of_Jena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/View_of_Jena.jpg/1280px-View_of_Jena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3998,
+      "height": 2704,
+      "thumbWidth": 1280,
+      "thumbHeight": 866,
+      "commonsTitle": "File:View of Jena.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Jena.jpg",
+      "author": "17th-century German (?) engraving",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "17-century view of Jena, from Matthaüs Merian's Topographia Germaniae.",
+      "alt": {
+        "de": "Ansicht von Jena aus dem 17. Jahrhundert, aus Matthäus Merians Topographia Germaniae",
+        "en": "17-century view of Jena, from Matthaüs Merian's Topographia Germaniae"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Romantikerhaus%2C_Stadtschloss_Jena%2C_Goethe%2C_Carl_August.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Romantikerhaus%2C_Stadtschloss_Jena%2C_Goethe%2C_Carl_August.jpg/1280px-Romantikerhaus%2C_Stadtschloss_Jena%2C_Goethe%2C_Carl_August.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3881,
+      "height": 2791,
+      "thumbWidth": 1280,
+      "thumbHeight": 921,
+      "commonsTitle": "File:Romantikerhaus, Stadtschloss Jena, Goethe, Carl August.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Romantikerhaus,_Stadtschloss_Jena,_Goethe,_Carl_August.jpg",
+      "author": "Catatine",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Catatine",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Kopie des Gemäldes \"Herzog Carl August und Goethe im Hof des Jenaer Schlosses\" von Hans W. Schmidt (1907), Romantikerhaus Jena",
+      "alt": {
+        "de": "Kopie des Gemäldes \"Herzog Carl August und Goethe im Hof des Jenaer Schlosses\" von Hans W",
+        "en": "Copy of the painting “Duke Carl August and Goethe in the courtyard of the Jena palace”"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Inscription_Universit%C3%A4tshauptgeb%C3%A4ude_Jena_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Inscription_Universit%C3%A4tshauptgeb%C3%A4ude_Jena_01.jpg/1280px-Inscription_Universit%C3%A4tshauptgeb%C3%A4ude_Jena_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3096,
+      "height": 4128,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Inscription Universitätshauptgebäude Jena 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inscription_Universit%C3%A4tshauptgeb%C3%A4ude_Jena_01.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Inschrift im Innenhof des Universitätshauptgebäudes Jena, Thüringen",
+      "alt": {
+        "de": "Inschrift im Innenhof des Universitätshauptgebäudes Jena, Thüringen",
+        "en": "Inscription in the inner courtyard of the main university building in Jena, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Romantikerhaus_Innen%2C_Modell_Stadtschloss_Jena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Romantikerhaus_Innen%2C_Modell_Stadtschloss_Jena.jpg/1280px-Romantikerhaus_Innen%2C_Modell_Stadtschloss_Jena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2989,
+      "height": 3647,
+      "thumbWidth": 1280,
+      "thumbHeight": 1562,
+      "commonsTitle": "File:Romantikerhaus Innen, Modell Stadtschloss Jena.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Romantikerhaus_Innen,_Modell_Stadtschloss_Jena.jpg",
+      "author": "Catatine",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Catatine",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Modell des ehemaligen Jenaer Stadtschlosses im Romantikerhaus Jena",
+      "alt": {
+        "de": "Modell des ehemaligen Jenaer Stadtschlosses im Romantikerhaus Jena",
+        "en": "Model of the former Jena town palace in the Romantikerhaus Jena"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/%281570%29_Mellingers_Stadtansicht_von_Jena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%281570%29_Mellingers_Stadtansicht_von_Jena.jpg/1280px-%281570%29_Mellingers_Stadtansicht_von_Jena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2660,
+      "height": 1285,
+      "thumbWidth": 1280,
+      "thumbHeight": 618,
+      "commonsTitle": "File:(1570) Mellingers Stadtansicht von Jena.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(1570)_Mellingers_Stadtansicht_von_Jena.jpg",
+      "author": "Johann Mellinger (Kupferstecher)",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Jena - Stadtansicht von Osten - Faksimile, das Original befindet sich in der Kupferstichsammlung der Städt. Museen Jena)",
+      "alt": {
+        "de": "Jena - Stadtansicht von Osten - Faksimile, das Original befindet sich in der Kupferstichsammlung der Städt",
+        "en": "View of the town of Jena from the east, facsimile; the original is in the copperplate collection of the city"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Grundriss_Johann-Wilhelmerbau_2OG_Jena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Grundriss_Johann-Wilhelmerbau_2OG_Jena.jpg/1280px-Grundriss_Johann-Wilhelmerbau_2OG_Jena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2266,
+      "height": 1482,
+      "thumbWidth": 1280,
+      "thumbHeight": 837,
+      "commonsTitle": "File:Grundriss Johann-Wilhelmerbau 2OG Jena.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grundriss_Johann-Wilhelmerbau_2OG_Jena.jpg",
+      "author": "Gottfried Wiessner (1841)",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Grundriss des Johann-Wilhelmer-Baus 2.OG am Stadtschloss Jena",
+      "alt": {
+        "de": "Grundriss des Johann-Wilhelmer-Baus 2.OG am Stadtschloss Jena",
+        "en": "Ground plan of the Johann-Wilhelm building, second floor, at the Jena town palace"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Jena",
+      "en": "Jena"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Stadtschloss_Jena",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q126910035",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Stadtschloss_Jena"
+  },
+  "meta": {
+    "key": "Q126910035",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

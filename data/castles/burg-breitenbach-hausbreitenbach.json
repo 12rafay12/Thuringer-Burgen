@@ -1,0 +1,83 @@
+{
+  "slug": "burg-breitenbach-hausbreitenbach",
+  "osmId": null,
+  "wikidataId": "Q1011168",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.9405,
+  "lng": 10.105,
+  "translations": {
+    "de": {
+      "name": "Burg Breitenbach (Hausbreitenbach)",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die abgegangene Wasserburg Breitenbach war ein im Mittelalter errichteter Verwaltungssitz und eine Befestigungsanlage bei Berka/Werra gegenüber dem ehemaligen Gut inmitten einer Wiese am Unterlauf der Suhl am nördlichen Ortsrand von Hausbreitenbach im Wartburgkreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Breitenbach_(Hausbreitenbach)",
+        "revision": "262608474",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Breitenbach",
+      "description": "castle in Thüringen, Deutschland",
+      "summary": "The lost moated castle Breitenbach was a medieval administrative seat and fortification near Berka/Werra, opposite the former estate in the middle of a meadow on the lower Suhl, at the northern edge of Hausbreitenbach in the Wartburgkreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Breitenbach_(Hausbreitenbach)",
+        "revision": "262608474",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/WAK_Wasserburg_Hausbreitenbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/WAK_Wasserburg_Hausbreitenbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 886,
+      "height": 484,
+      "thumbWidth": 1280,
+      "thumbHeight": 699,
+      "commonsTitle": "File:WAK Wasserburg Hausbreitenbach.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Wasserburg_Hausbreitenbach.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Lage der Wasserburg Hausbreitenbach",
+      "alt": {
+        "de": "Lage der Wasserburg Hausbreitenbach",
+        "en": "Location of the Hausbreitenbach moated castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Berka/Werra",
+      "en": "Berka/Werra"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Breitenbach_(Hausbreitenbach)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1011168",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q1011168",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

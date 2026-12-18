@@ -1,0 +1,52 @@
+{
+  "slug": "burg-am-berg",
+  "osmId": "node/14051441001",
+  "wikidataId": null,
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.463624,
+  "lng": 10.935685,
+  "translations": {
+    "de": {
+      "name": "Burg am Berg",
+      "description": "Burg in Eisfeld, Thüringen",
+      "summary": null,
+      "source": null
+    },
+    "en": {
+      "name": "Burg am Berg",
+      "description": "Castle in Eisfeld, Thuringia",
+      "summary": null,
+      "source": null
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Eisfeld",
+      "en": "Eisfeld"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/node/14051441001",
+    "commons": null
+  },
+  "meta": {
+    "key": "node/14051441001",
+    "osmIds": [
+      "node/14051441001"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

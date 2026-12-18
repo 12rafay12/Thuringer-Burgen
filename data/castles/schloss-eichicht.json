@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-eichicht",
+  "osmId": "way/121558299",
+  "wikidataId": "Q2240785",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.607898,
+  "lng": 11.44014,
+  "translations": {
+    "de": {
+      "name": "Schloss Eichicht",
+      "description": "Schloss in Deutschland",
+      "summary": "Schloss Eichicht ist eine Schlossanlage mit der Adresse Schlossstraße 1 im Ortsteil Eichicht der Gemeinde Kaulsdorf im Landkreis Saalfeld-Rudolstadt in Thüringen. Sie geht auf eine mittelalterliche Burganlage zurück, die zum Schutz der Saaleübergänge und der vorbeiführenden Straße errichtet worden war.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Eichicht",
+        "revision": "266618775",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Eichicht",
+      "description": "palace in Germany",
+      "summary": "Schloss Eichicht is a palace complex at Schlossstraße 1 in the district of Eichicht of the municipality of Kaulsdorf in the Saalfeld-Rudolstadt district in Thuringia. It goes back to a medieval castle complex that was built to protect the Saale crossings and the road passing by.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Eichicht",
+        "revision": "266618775",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/20120704200DR_Eichicht_%28Kaulsdorf_Saale%29_Schlo%C3%9F_Eichicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/20120704200DR_Eichicht_%28Kaulsdorf_Saale%29_Schlo%C3%9F_Eichicht.jpg/1280px-20120704200DR_Eichicht_%28Kaulsdorf_Saale%29_Schlo%C3%9F_Eichicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2470,
+      "height": 1869,
+      "thumbWidth": 1280,
+      "thumbHeight": 969,
+      "commonsTitle": "File:20120704200DR Eichicht (Kaulsdorf Saale) Schloß Eichicht.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120704200DR_Eichicht_(Kaulsdorf_Saale)_Schlo%C3%9F_Eichicht.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "04.07.2012 07338 Eichicht (Kaulsdorf/Saale), Schloßstraße 1 (GMP: 50.607910,11.440302): Schloß Eichicht. Ersterwähnung 1383 als Burg, 1696 Umbau zum Schloß. In der DDR-Zeit Volkseigentum, genutzt als Altersheim, dann von 1948 bis 1963 als Kindererholungsheim und von 1963 bis 1990 als Lehrlingswohnheim der Deutschen Reichsbahn. Ab 2000 Privatbesitz. [DSCNn4228.TIF]20120704200DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Ansicht von Schloss Eichicht",
+        "en": "View of Schloss Eichicht"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/20.01.2024_PanoBild_Schlo%C3%9F_Eichicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/20.01.2024_PanoBild_Schlo%C3%9F_Eichicht.jpg/1280px-20.01.2024_PanoBild_Schlo%C3%9F_Eichicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8308,
+      "height": 3922,
+      "thumbWidth": 1280,
+      "thumbHeight": 604,
+      "commonsTitle": "File:20.01.2024 PanoBild Schloß Eichicht.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20.01.2024_PanoBild_Schlo%C3%9F_Eichicht.jpg",
+      "author": "Max Buchholz",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Max_Buchholz&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Einzelkulturdenkmal • Jagdschule • Wildspezialitäten • Onlineshop • Hofladen • standesamtliche Hochzeiten • Tagungen • Eventlocation",
+      "alt": {
+        "de": "Bild von Schloss Eichicht",
+        "en": "Picture of Schloss Eichicht"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Nebengeb%C3%A4ude_des_Schlosses_Eichicht.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Nebengeb%C3%A4ude_des_Schlosses_Eichicht.JPG/1280px-Nebengeb%C3%A4ude_des_Schlosses_Eichicht.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 3672,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Nebengebäude des Schlosses Eichicht.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nebengeb%C3%A4ude_des_Schlosses_Eichicht.JPG",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Side building of the castle Eichicht, Thuringia, Germany",
+      "alt": {
+        "de": "Nebengebäude des Schlosses Eichicht, Thüringen",
+        "en": "Side building of the castle Eichicht, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Schloss_Eichicht_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Schloss_Eichicht_1.JPG/1280px-Schloss_Eichicht_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 3672,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Eichicht 1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Eichicht_1.JPG",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Castle Eichicht, Thuringia, Germany",
+      "alt": {
+        "de": "Schloss Eichicht, Thüringen",
+        "en": "Castle Eichicht, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Schloss_Eichicht_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Schloss_Eichicht_2.JPG/1280px-Schloss_Eichicht_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 3672,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Eichicht 2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Eichicht_2.JPG",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Castle Eichicht, Thuringia, Germany",
+      "alt": {
+        "de": "Schloss Eichicht, Thüringen",
+        "en": "Castle Eichicht, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Schloss_Eichicht_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Schloss_Eichicht_3.JPG/1280px-Schloss_Eichicht_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 3672,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Eichicht 3.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Eichicht_3.JPG",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Castle Eichicht, Thuringia, Germany",
+      "alt": {
+        "de": "Schloss Eichicht, Thüringen",
+        "en": "Castle Eichicht, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Informationen_zum_Schloss_Eichicht.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Informationen_zum_Schloss_Eichicht.JPG/1280px-Informationen_zum_Schloss_Eichicht.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3672,
+      "height": 4896,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Informationen zum Schloss Eichicht.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Informationen_zum_Schloss_Eichicht.JPG",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Information about castle Eichicht, Thuringia, Germany",
+      "alt": {
+        "de": "Informationen zum Schloss Eichicht, Thüringen",
+        "en": "Information about castle Eichicht, Thuringia, Germany"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kaulsdorf",
+      "en": "Kaulsdorf"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://schloss-eichicht.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Eichicht",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2240785",
+    "osm": "https://www.openstreetmap.org/way/121558299",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Eichicht"
+  },
+  "meta": {
+    "key": "Q2240785",
+    "osmIds": [
+      "way/121558299"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

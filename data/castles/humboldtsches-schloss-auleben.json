@@ -1,0 +1,66 @@
+{
+  "slug": "humboldtsches-schloss-auleben",
+  "osmId": "way/103429343",
+  "wikidataId": null,
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.424315,
+  "lng": 10.928466,
+  "translations": {
+    "de": {
+      "name": "Humboldtsches Schloss Auleben",
+      "description": "Schloss in Heringen/Helme, Thüringen",
+      "summary": "Das Humboldtsche Schloss steht in Auleben, einem Ortsteil von Heringen/Helme im Landkreis Nordhausen. Es ist ein schlichter, zweigeschossiger Renaissancebau aus Bruchstein mit Krüppelwalmdach. An der Stelle stand im 14. Jahrhundert eine kleine Burg, die für die Grafen von Hohnstein errichtet wurde. 1518 folgte ein Neubau. Das Gebäude ist wohl das älteste Rittergut des Dorfes und war lehensfrei. 1756 kam es an Carl Friedrich von Dacheröden und 1829 an Wilhelm und Theodor von Humboldt. 1908/09 wurde es restauriert. Seit 1945 gehört es der Gemeinde. Heute dient es als Dorfgemeinschaftshaus mit Humboldtzimmer und Heimatstube.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Alle Burgen: Humboldtsches Schloss (Auleben), Objekt 7382.",
+        "url": "https://www.alleburgen.de/bd.php?id=7382",
+        "references": [
+          "https://www.alleburgen.de/bd.php?id=7382"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Humboldt Palace Auleben",
+      "description": "Palace in Heringen/Helme, Thuringia",
+      "summary": "The Humboldt Palace stands in Auleben, a district of Heringen/Helme in the Nordhausen district. It is a plain two-storey Renaissance building of quarry stone with a hipped-gable roof. A small castle built for the Counts of Hohnstein stood on the site in the 14th century. A new building followed in 1518. It is probably the oldest manor of the village and was held free of feudal obligations. In 1756 it passed to Carl Friedrich von Dacheröden and in 1829 to Wilhelm and Theodor von Humboldt. It was restored in 1908/09. Since 1945 it has belonged to the municipality. Today it serves as a village community house with a Humboldt room and a local history room.",
+      "source": {
+        "label": "Researched by Claude from: Alle Burgen: Humboldtsches Schloss (Auleben), Objekt 7382.",
+        "url": "https://www.alleburgen.de/bd.php?id=7382",
+        "references": [
+          "https://www.alleburgen.de/bd.php?id=7382"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Heringen/Helme",
+      "en": "Heringen/Helme"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/way/103429343",
+    "commons": null
+  },
+  "meta": {
+    "key": "way/103429343",
+    "osmIds": [
+      "way/103429343"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

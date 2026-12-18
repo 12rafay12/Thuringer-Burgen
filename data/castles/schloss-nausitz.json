@@ -1,0 +1,89 @@
+{
+  "slug": "schloss-nausitz",
+  "osmId": "way/176724486",
+  "wikidataId": "Q138031339",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.314451,
+  "lng": 11.338417,
+  "translations": {
+    "de": {
+      "name": "Schloss Nausitz",
+      "description": "Schloss in Roßleben-Wiehe, Thüringen",
+      "summary": "Schloss Nausitz steht in Nausitz, einem Ortsteil von Roßleben-Wiehe im Kyffhäuserkreis. 1696 ließ von Creutz ein neues Wohnhaus des Ritterguts errichten. Ab 1861 erneuerte Georg Rudolph von Römer das Herrenhaus grundlegend und legte einen Park mit seltenen Bäumen an. 1945 wurde das Schloss entschädigungslos enteignet. Von 1948 bis 1995 war es ein Kinderheim, ab 1996 eine Bildungseinrichtung. 2007 wurde es als Hotel mit Gaststätte verpachtet, was nicht von Dauer war. Vom Rittergut sind noch Wirtschaftsgebäude und das Verwalterhaus erhalten.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Stadt Roßleben-Wiehe: Nausitz.",
+        "url": "https://www.rossleben-wiehe.de/stadt/ortschaften/nausitz.html",
+        "references": [
+          "https://www.rossleben-wiehe.de/stadt/ortschaften/nausitz.html"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Schloss Nausitz",
+      "description": "Palace in Roßleben-Wiehe, Thuringia",
+      "summary": "Schloss Nausitz stands in Nausitz, a district of Roßleben-Wiehe in the Kyffhäuserkreis. In 1696 von Creutz had a new residence built for the manor estate. From 1861 Georg Rudolph von Römer had the manor house thoroughly renewed and laid out a park with rare trees. The palace was expropriated without compensation in 1945. From 1948 to 1995 it was a children's home, and from 1996 an educational institution. In 2007 it was leased as a hotel with a restaurant, which did not last. Of the manor estate, farm buildings and the steward's house survive.",
+      "source": {
+        "label": "Researched by Claude from: Stadt Roßleben-Wiehe: Nausitz.",
+        "url": "https://www.rossleben-wiehe.de/stadt/ortschaften/nausitz.html",
+        "references": [
+          "https://www.rossleben-wiehe.de/stadt/ortschaften/nausitz.html"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Nausitz_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Nausitz_Schloss.JPG/1280px-Nausitz_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Nausitz Schloss.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nausitz_Schloss.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle in Nausitz in Thuringia",
+      "alt": {
+        "de": "Schloss in Nausitz in Thüringen",
+        "en": "Castle in Nausitz in Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Roßleben-Wiehe",
+      "en": "Roßleben-Wiehe"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q138031339",
+    "osm": "https://www.openstreetmap.org/way/176724486",
+    "commons": null
+  },
+  "meta": {
+    "key": "Q138031339",
+    "osmIds": [
+      "way/176724486"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "slug": "burg-rauenstein",
+  "osmId": "way/204046169",
+  "wikidataId": "Q1013587",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.420016,
+  "lng": 11.054904,
+  "translations": {
+    "de": {
+      "name": "Burg Rauenstein",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burg Rauenstein ist die Ruine einer Spornburg auf 510 m ü. NN in Rauenstein in Thüringen. Sie war seit dem 14. Jahrhundert Sitz des Adelsgeschlechts der Schaumberger und damit Stammsitz der Linie Schaumberg-Rauenstein.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Rauenstein",
+        "revision": "272823609",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Rauenstein",
+      "description": "castle ruin in Rauenstein, Thüringen",
+      "summary": "Burg Rauenstein is the ruin of a spur castle at 510 m above sea level in Rauenstein in Thuringia. From the 14th century it was the seat of the noble family of the Schaumberger and thus the ancestral seat of the Schaumberg-Rauenstein line.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Rauenstein",
+        "revision": "272823609",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Rauenstein-001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Rauenstein-001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1181,
+      "height": 1772,
+      "thumbWidth": 1280,
+      "thumbHeight": 1921,
+      "commonsTitle": "File:Rauenstein-001.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rauenstein-001.JPG",
+      "author": "MacElch (Rainer Kunze)",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruine des Bergfrieds",
+      "alt": {
+        "de": "Ruine des Bergfrieds, Burg Rauenstein",
+        "en": "Ruin of the keep, Burg Rauenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Rauenstein-Burgruine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Rauenstein-Burgruine.jpg/1280px-Rauenstein-Burgruine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5616,
+      "height": 3744,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Rauenstein-Burgruine.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rauenstein-Burgruine.jpg",
+      "author": "Störfix",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:St%C3%B6rfix",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Rauenstein, OT der Gemeinde Frankenblick",
+      "alt": {
+        "de": "Burgruine Rauenstein, OT der Gemeinde Frankenblick",
+        "en": "Rauenstein castle ruin, district of the municipality of Frankenblick"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Rauenstein_pano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Rauenstein_pano.jpg/1280px-Rauenstein_pano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4397,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 559,
+      "commonsTitle": "File:Rauenstein pano.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rauenstein_pano.jpg",
+      "author": "Mike aus dem Bayerwald",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Mike_aus_dem_Bayerwald",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick von der Burgruine Rauenstein auf Rauenstein und Umgebung. Bei guter Sicht sind ganz links der Staffelberg und Kloster Banz zu erkennen.",
+      "alt": {
+        "de": "Blick von der Burgruine Rauenstein auf Rauenstein und Umgebung",
+        "en": "View from the Rauenstein castle ruin over Rauenstein and the surrounding area"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Rauenstein19092011_%2830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Rauenstein19092011_%2830%29.jpg/1280px-Rauenstein19092011_%2830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3872,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 857,
+      "commonsTitle": "File:Rauenstein19092011 (30).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rauenstein19092011_(30).jpg",
+      "author": "Mike aus dem Bayerwald",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Mike_aus_dem_Bayerwald",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Rauenstein in Effelder-Rauenstein in Thüringen",
+      "alt": {
+        "de": "Burgruine Rauenstein in Effelder-Rauenstein in Thüringen",
+        "en": "Rauenstein castle ruin in Effelder-Rauenstein, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Rauenstein19092011_%2845%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Rauenstein19092011_%2845%29.jpg/1280px-Rauenstein19092011_%2845%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3872,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 857,
+      "commonsTitle": "File:Rauenstein19092011 (45).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rauenstein19092011_(45).jpg",
+      "author": "Mike aus dem Bayerwald~commonswiki",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Rauenstein in Effelder-Rauenstein in Thüringen",
+      "alt": {
+        "de": "Burgruine Rauenstein in Effelder-Rauenstein in Thüringen",
+        "en": "Rauenstein castle ruin in Effelder-Rauenstein, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Rauenstein19092011_%2850%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Rauenstein19092011_%2850%29.jpg/1280px-Rauenstein19092011_%2850%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3872,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 857,
+      "commonsTitle": "File:Rauenstein19092011 (50).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rauenstein19092011_(50).jpg",
+      "author": "Mike aus dem Bayerwald~commonswiki",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Rauenstein in Effelder-Rauenstein in Thüringen",
+      "alt": {
+        "de": "Burgruine Rauenstein in Effelder-Rauenstein in Thüringen",
+        "en": "Rauenstein castle ruin in Effelder-Rauenstein, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Rauenstein19092011_%2834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Rauenstein19092011_%2834%29.jpg/1280px-Rauenstein19092011_%2834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 3872,
+      "thumbWidth": 1280,
+      "thumbHeight": 1912,
+      "commonsTitle": "File:Rauenstein19092011 (34).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rauenstein19092011_(34).jpg",
+      "author": "Mike aus dem Bayerwald~commonswiki",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Rauenstein in Effelder-Rauenstein in Thüringen",
+      "alt": {
+        "de": "Burgruine Rauenstein in Effelder-Rauenstein in Thüringen",
+        "en": "Rauenstein castle ruin in Effelder-Rauenstein, Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1349,
+    "location": {
+      "de": "Frankenblick",
+      "en": "Frankenblick"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Rauenstein",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1013587",
+    "osm": "https://www.openstreetmap.org/way/204046169",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Rauenstein"
+  },
+  "meta": {
+    "key": "Q1013587",
+    "osmIds": [
+      "way/204046169"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": [
+      "Q18629298"
+    ]
+  }
+}

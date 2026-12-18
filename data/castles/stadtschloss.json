@@ -1,0 +1,52 @@
+{
+  "slug": "stadtschloss",
+  "osmId": "node/611662157",
+  "wikidataId": null,
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.354141,
+  "lng": 11.10186,
+  "translations": {
+    "de": {
+      "name": "Stadtschloß",
+      "description": "Burg in Kyffhäuserland, Thüringen",
+      "summary": null,
+      "source": null
+    },
+    "en": {
+      "name": "Stadtschloß",
+      "description": "Castle in Kyffhäuserland, Thuringia",
+      "summary": null,
+      "source": null
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kyffhäuserland",
+      "en": "Kyffhäuserland"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/node/611662157",
+    "commons": null
+  },
+  "meta": {
+    "key": "node/611662157",
+    "osmIds": [
+      "node/611662157"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "schloss-crossen",
+  "osmId": "way/264762236",
+  "wikidataId": "Q919241",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.978104,
+  "lng": 11.975177,
+  "translations": {
+    "de": {
+      "name": "Schloss Crossen",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Crossen ist eine barocke Schlossanlage in Crossen an der Elster im Osten Thüringens. Sie befindet sich auf einem Bergsporn über dem Tal der Weißen Elster. Bekannt ist das Schloss Crossen für seinen prunkvollen Barocksaal, der mit italienischen Illusionsmalereien ausgeschmückt ist. Nach zehnjährigem Leerstand und Verfall wurde es Anfang März 2017 durch die Stadt Bad Köstritz gekauft und soll schrittweise saniert werden.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Crossen",
+        "revision": "262791312",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Crossen Palace",
+      "description": "château",
+      "summary": "Crossen Palace is a Baroque palace in the municipality of Crossen an der Elster in the east of the German federal state of Thuringia, located between Gera in the south and Zeitz in the north. It is situated on the hillside of White Elster valley.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Crossen_Palace",
+        "revision": "1356929656",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/050708-CrossenSchlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/050708-CrossenSchlo%C3%9F.jpg/1280px-050708-CrossenSchlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2864,
+      "height": 2144,
+      "thumbWidth": 1280,
+      "thumbHeight": 958,
+      "commonsTitle": "File:050708-CrossenSchloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:050708-CrossenSchlo%C3%9F.jpg",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Crossen Castle (district of Saale-Holzland-Kreis, Thuringia)",
+      "alt": {
+        "de": "Schloß Crossen in Crossen an der Elster, Ansicht von der Zufahrt",
+        "en": "Crossen Castle (district of Saale-Holzland-Kreis, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Crossen_Schloss_Bergfried.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Crossen_Schloss_Bergfried.jpg/1280px-Crossen_Schloss_Bergfried.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4153,
+      "height": 2769,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Crossen Schloss Bergfried.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crossen_Schloss_Bergfried.jpg",
+      "author": "Radler59",
+      "authorUrl": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Crossen mit Bergfried in Crossen an der Elster",
+      "alt": {
+        "de": "Schloss Crossen mit Bergfried in Crossen an der Elster",
+        "en": "Schloss Crossen with keep in Crossen on the Elster"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/CrossenZSchl.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/CrossenZSchl.JPG/1280px-CrossenZSchl.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2713,
+      "height": 1645,
+      "thumbWidth": 1280,
+      "thumbHeight": 776,
+      "commonsTitle": "File:CrossenZSchl.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CrossenZSchl.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "View of the castle of Crossen an der Elster (district of Saale-Holzland-Kreis, Thuringia) from the village",
+      "alt": {
+        "de": "Schloß Crossen an der Elster vom Ort aus gesehen",
+        "en": "View of the castle of Crossen an der Elster (district of Saale-Holzland-Kreis, Thuringia) from the village"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Crossen_a._d._Elster%2C_Th%C3%BCringen_-_Schloss_%28Zeno_Ansichtskarten%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Crossen_a._d._Elster%2C_Th%C3%BCringen_-_Schloss_%28Zeno_Ansichtskarten%29.jpg/1280px-Crossen_a._d._Elster%2C_Th%C3%BCringen_-_Schloss_%28Zeno_Ansichtskarten%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2159,
+      "height": 1364,
+      "thumbWidth": 1280,
+      "thumbHeight": 809,
+      "commonsTitle": "File:Crossen a. d. Elster, Thüringen - Schloss (Zeno Ansichtskarten).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crossen_a._d._Elster,_Th%C3%BCringen_-_Schloss_(Zeno_Ansichtskarten).jpg",
+      "author": "Osw. Bergmann, Crossen a. d. Elster",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss",
+      "alt": {
+        "de": "Schloss, Schloss Crossen",
+        "en": "Palace, Crossen Palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Schloss_Crossen_Nebenbau.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Schloss_Crossen_Nebenbau.JPG/1280px-Schloss_Crossen_Nebenbau.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Crossen Nebenbau.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Crossen_Nebenbau.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Crossen (Thüringen).",
+      "alt": {
+        "de": "Schloss Crossen (Thüringen)",
+        "en": "Schloss Crossen (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Schloss_Crossen_Westbau.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Schloss_Crossen_Westbau.JPG/1280px-Schloss_Crossen_Westbau.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Crossen Westbau.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Crossen_Westbau.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Crossen (Thüringen).",
+      "alt": {
+        "de": "Schloss Crossen (Thüringen)",
+        "en": "Schloss Crossen (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Fotothek_df_hauptkatalog_0009628_Schloss_Crossen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Fotothek_df_hauptkatalog_0009628_Schloss_Crossen.jpg/1280px-Fotothek_df_hauptkatalog_0009628_Schloss_Crossen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1097,
+      "thumbWidth": 1280,
+      "thumbHeight": 878,
+      "commonsTitle": "File:Fotothek df hauptkatalog 0009628 Schloss Crossen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fotothek_df_hauptkatalog_0009628_Schloss_Crossen.jpg",
+      "author": "Paul Wolff",
+      "authorUrl": "https://www.wikidata.org/wiki/Q2063196",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Blick auf Schloss Crossen, A. 18. .Jh., Parkseite",
+      "alt": {
+        "de": "Blick auf Schloss Crossen, A. 18. .Jh., Parkseite",
+        "en": "View of Schloss Crossen, early 18th century, park side"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Crossen an der Elster",
+      "en": "Crossen an der Elster"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Crossen",
+      "en": "https://en.wikipedia.org/wiki/Crossen_Palace"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q919241",
+    "osm": "https://www.openstreetmap.org/way/264762236",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Crossen"
+  },
+  "meta": {
+    "key": "Q919241",
+    "osmIds": [
+      "way/264762236"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

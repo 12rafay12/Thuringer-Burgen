@@ -1,0 +1,222 @@
+{
+  "slug": "oberes-schloss-greiz",
+  "osmId": "way/1078163841",
+  "wikidataId": "Q2009514",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.657924,
+  "lng": 12.196867,
+  "translations": {
+    "de": {
+      "name": "Oberes Schloss (Greiz)",
+      "description": "Schloss in Thüringen",
+      "summary": "Das Obere Schloss ist das Wahrzeichen der thüringischen Stadt Greiz. Es ist ein architektonisch wertvolles und markantes Kulturdenkmal.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Oberes_Schloss_(Greiz)",
+        "revision": "266835813",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Oberes Schloss",
+      "description": "castle in Greiz, Thuringia, Germany",
+      "summary": "The Obere Schloss is the landmark of the Thuringian town of Greiz. It is an architecturally valuable and striking cultural monument.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Oberes_Schloss_(Greiz)",
+        "revision": "266835813",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Oberes_Schloss_Greiz_AS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Oberes_Schloss_Greiz_AS.jpg/1280px-Oberes_Schloss_Greiz_AS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Oberes Schloss Greiz AS.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oberes_Schloss_Greiz_AS.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Oberes Schloss (Greiz)",
+      "alt": {
+        "de": "Oberes Schloss (Greiz)",
+        "en": "Upper Palace (Greiz), Oberes Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Greiz_2013-05_0691_Oberes_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Greiz_2013-05_0691_Oberes_Schloss.JPG/1280px-Greiz_2013-05_0691_Oberes_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Greiz 2013-05 0691 Oberes Schloss.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greiz_2013-05_0691_Oberes_Schloss.JPG",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Greiz, Thuringia, Germany, on Whitsunday 2013: View over the Weiße Elster towards Oberes Schloss (Upper Castle)",
+      "alt": {
+        "de": "Greiz, Thüringen, Deutschland, am Pfingstsonntag 2013: Blick über die Weiße Elster zum Oberen Schloss",
+        "en": "Greiz, Thuringia, Germany, on Whitsunday 2013: View over the Weiße Elster towards Oberes Schloss (Upper Castle)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Greiz_2013-05_0695_Oberes_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Greiz_2013-05_0695_Oberes_Schloss.JPG/1280px-Greiz_2013-05_0695_Oberes_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Greiz 2013-05 0695 Oberes Schloss.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greiz_2013-05_0695_Oberes_Schloss.JPG",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Greiz, Thuringia, Germany, on Whitsunday 2013: Driveway towards Oberes Schloss (Upper Castle)",
+      "alt": {
+        "de": "Greiz, Thüringen, Deutschland, am Pfingstsonntag 2013: Auffahrt zum Oberen Schloss",
+        "en": "Greiz, Thuringia, Germany, on Whitsunday 2013: Driveway towards Oberes Schloss (Upper Castle)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Greiz_2013-05_0692_Oberes_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Greiz_2013-05_0692_Oberes_Schloss.JPG/1280px-Greiz_2013-05_0692_Oberes_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Greiz 2013-05 0692 Oberes Schloss.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greiz_2013-05_0692_Oberes_Schloss.JPG",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Greiz, Thuringia, Germany, on Whitsunday 2013: View over the Weiße Elster towards Oberes Schloss (Upper Castle)",
+      "alt": {
+        "de": "Greiz, Thüringen, Deutschland, am Pfingstsonntag 2013: Blick über die Weiße Elster zum Oberen Schloss",
+        "en": "Greiz, Thuringia, Germany, on Whitsunday 2013: View over the Weiße Elster towards Oberes Schloss (Upper Castle)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Greiz_2013-05_0707_Oberes_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Greiz_2013-05_0707_Oberes_Schloss.JPG/1280px-Greiz_2013-05_0707_Oberes_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Greiz 2013-05 0707 Oberes Schloss.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greiz_2013-05_0707_Oberes_Schloss.JPG",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Greiz, Thuringia, Germany, on Whitsunday 2013: Oberes Schloss (Upper Castle)",
+      "alt": {
+        "de": "Greiz, Thüringen, Deutschland, am Pfingstsonntag 2013: Oberes Schloss",
+        "en": "Greiz, Thuringia, Germany, on Whitsunday 2013: Oberes Schloss (Upper Castle)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Greiz_2013-05_0708_Oberes_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Greiz_2013-05_0708_Oberes_Schloss.JPG/1280px-Greiz_2013-05_0708_Oberes_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Greiz 2013-05 0708 Oberes Schloss.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greiz_2013-05_0708_Oberes_Schloss.JPG",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Greiz, Thuringia, Germany, on Whitsunday 2013: Oberes Schloss (Upper Castle)",
+      "alt": {
+        "de": "Greiz, Thüringen, Deutschland, am Pfingstsonntag 2013: Oberes Schloss",
+        "en": "Greiz, Thuringia, Germany, on Whitsunday 2013: Oberes Schloss (Upper Castle)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Greiz_2013-05_0715_Oberes_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Greiz_2013-05_0715_Oberes_Schloss.JPG/1280px-Greiz_2013-05_0715_Oberes_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Greiz 2013-05 0715 Oberes Schloss.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greiz_2013-05_0715_Oberes_Schloss.JPG",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Greiz, Thuringia, Germany, on Whitsunday 2013: Oberes Schloss (Upper Castle)",
+      "alt": {
+        "de": "Greiz, Thüringen, Deutschland, am Pfingstsonntag 2013: Oberes Schloss",
+        "en": "Greiz, Thuringia, Germany, on Whitsunday 2013: Oberes Schloss (Upper Castle)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Greiz",
+      "en": "Greiz"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Oberes_Schloss_(Greiz)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2009514",
+    "osm": "https://www.openstreetmap.org/way/1078163841",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Oberes_Schloss_(Greiz)"
+  },
+  "meta": {
+    "key": "Q2009514",
+    "osmIds": [
+      "way/1078163841"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

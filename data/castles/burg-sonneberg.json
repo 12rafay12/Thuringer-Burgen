@@ -1,0 +1,110 @@
+{
+  "slug": "burg-sonneberg",
+  "osmId": null,
+  "wikidataId": "Q1014012",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.3706,
+  "lng": 11.1727,
+  "translations": {
+    "de": {
+      "name": "Burg Sonneberg",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burg Sonneberg, auch Schloss Sonneberg oder Schlossberg Sonneberg', ist eine abgegangene Spornburg auf dem Gebiet der heutigen Stadt Sonneberg in Thüringen. Sie war der Herrschaftssitz der niederadeligen Herren von Sonneberg, die im 13. Jahrhundert auf dem Herrschaftsgebiet der Herzöge von Andechs-Meranien im Raum Coburg zwischen dem Thüringer Schiefergebirge im Norden und den bischöflichen Besitzungen im Volkfeldgau im Süden eine herrschaftliche Verwaltung errichteten und aufrechterhielten.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Sonneberg",
+        "revision": "243979731",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Sonneberg",
+      "description": "castle",
+      "summary": "Burg Sonneberg, also called Schloss Sonneberg or Schlossberg Sonneberg, is a lost spur castle in the area of today's town of Sonneberg in Thuringia. It was the seat of the lesser noble lords of Sonneberg, who in the 13th century established and maintained a lordly administration in the territory of the dukes of Andechs-Merania in the Coburg region, between the Thuringian Slate Mountains in the north and the episcopal possessions in the Volkfeldgau in the south.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Sonneberg",
+        "revision": "243979731",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Sonnenberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Sonnenberg.jpg/1280px-Sonnenberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2004,
+      "height": 1641,
+      "thumbWidth": 1280,
+      "thumbHeight": 1048,
+      "commonsTitle": "File:Sonnenberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sonnenberg.jpg",
+      "author": "Martin Zeiler",
+      "authorUrl": "https://de.wikipedia.org/wiki/Martin_Zeiler",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Zweite Auflage des 1648 erschienen Bands",
+      "alt": {
+        "de": "Ansicht von Burg Sonneberg",
+        "en": "View of Burg Sonneberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Burg_Sonneberg_um_1555_auf_dem_Schlo%C3%9Fberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Burg_Sonneberg_um_1555_auf_dem_Schlo%C3%9Fberg.jpg/1280px-Burg_Sonneberg_um_1555_auf_dem_Schlo%C3%9Fberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1724,
+      "height": 1456,
+      "thumbWidth": 1280,
+      "thumbHeight": 1081,
+      "commonsTitle": "File:Burg Sonneberg um 1555 auf dem Schloßberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Sonneberg_um_1555_auf_dem_Schlo%C3%9Fberg.jpg",
+      "author": "Frau Büttner",
+      "authorUrl": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Sonneberg auf dem Schloßber um 1555",
+      "alt": {
+        "de": "Burg Sonneberg auf dem Schloßber um 1555",
+        "en": "Burg Sonneberg on the Schloßberg around 1555"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Sonneberg",
+      "en": "Sonneberg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Sonneberg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1014012",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Sonneberg"
+  },
+  "meta": {
+    "key": "Q1014012",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

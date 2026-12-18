@@ -1,0 +1,127 @@
+{
+  "slug": "burg-oppershausen",
+  "osmId": null,
+  "wikidataId": "Q1013432",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.138517,
+  "lng": 10.445532,
+  "translations": {
+    "de": {
+      "name": "Burg Oppershausen",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Oppershausen ist eine ehemalige Wasserburg, später ein schlossartiges Herrenhaus in Oppershausen im Unstrut-Hainich-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Oppershausen",
+        "revision": "264045171",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Oppershausen",
+      "description": "castle",
+      "summary": "Burg Oppershausen is a former moated castle, later a palace-like manor house, in Oppershausen in the Unstrut-Hainich-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Oppershausen",
+        "revision": "264045171",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/AltesGutshausVMSOppershausen220809FotoAndreKaiser.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/AltesGutshausVMSOppershausen220809FotoAndreKaiser.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 474,
+      "height": 712,
+      "thumbWidth": 1280,
+      "thumbHeight": 1923,
+      "commonsTitle": "File:AltesGutshausVMSOppershausen220809FotoAndreKaiser.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AltesGutshausVMSOppershausen220809FotoAndreKaiser.JPG",
+      "author": "Foto André Kaiser",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Altes Gutshaus und Kursächsischer Viertelmeilenstein Oppershausen",
+      "alt": {
+        "de": "Altes Gutshaus und Kursächsischer Viertelmeilenstein Oppershausen",
+        "en": "Old manor house and Electoral Saxon quarter-mile stone, Oppershausen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Oppershausen_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Oppershausen_01.jpg/1280px-Oppershausen_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2248,
+      "thumbWidth": 1280,
+      "thumbHeight": 789,
+      "commonsTitle": "File:Oppershausen 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oppershausen_01.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Alten Gutshaus (Schloss) Oppershausen",
+      "alt": {
+        "de": "Alten Gutshaus (Schloss) Oppershausen",
+        "en": "Old manor house (palace) Oppershausen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Oppershausen_1989-08-29_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Oppershausen_1989-08-29_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1268,
+      "height": 1936,
+      "thumbWidth": 1280,
+      "thumbHeight": 1954,
+      "commonsTitle": "File:Oppershausen 1989-08-29 08.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oppershausen_1989-08-29_08.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "1989 in Oppershausen",
+      "alt": {
+        "de": "Bild von Burg Oppershausen",
+        "en": "Picture of Burg Oppershausen"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1222,
+    "location": {
+      "de": "Oppershausen",
+      "en": "Oppershausen"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Oppershausen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1013432",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Oppershausen"
+  },
+  "meta": {
+    "key": "Q1013432",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "slug": "schnepfenburg-bad-salzungen",
+  "osmId": null,
+  "wikidataId": "Q2247901",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.8118,
+  "lng": 10.2345,
+  "translations": {
+    "de": {
+      "name": "Schnepfenburg (Bad Salzungen)",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Schnepfenburg war eine im Mittelalter errichtete Burg in der Stadt Bad Salzungen im Wartburgkreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schnepfenburg_(Bad_Salzungen)",
+        "revision": "272849967",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schnepfenburg",
+      "description": "castle in Thuringia, Germany",
+      "summary": "The Schnepfenburg was a castle built in the Middle Ages in the town of Bad Salzungen in the Wartburgkreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schnepfenburg_(Bad_Salzungen)",
+        "revision": "272849967",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Bad_Salzungen_2011-by-RaBoe-108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Bad_Salzungen_2011-by-RaBoe-108.jpg/1280px-Bad_Salzungen_2011-by-RaBoe-108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1800,
+      "height": 1197,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Bad Salzungen 2011-by-RaBoe-108.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Salzungen_2011-by-RaBoe-108.jpg",
+      "author": "© Ra Boe / Wikipedia Create the proper attribution for your usage by clicking on this button! This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Germany license. Attribution: Ra Boe / Wikipedia You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original. https://creativecommons.org/licenses/by-sa/3.0/de/deed.en CC BY-SA 3.0 de Creative Commons Attribution-Share Alike 3.0 de true true Internet: Titel Foto: Ra Boe / Wikipedia , Original ; Lizenz: CC by-sa 3.0 Print: Titel Foto: Ra Boe / Wikipedia, Lizenz: CC by-sa 3.0 I have published this image as author Ra Boe under the \" CC-BY-SA-3.0 \" in Wikipedia. This means that free, commercial usage outside of Wikipedia is permitted under the following licence terms: Online media: The author \" RaBoe/Wikipedia \" is named A weblink to the original image is provided: //commons.wikimedia.org/wiki/File:Bad_Salzungen_2011-by-RaBoe-108.jpg A copy of, or the Uniform Resource Identifier ( https://creativecommons.org/licenses/by-sa/3.0/de/legalcode ) for, this License with every copy Print media: The author \" RaBoe/Wikipedia\" is named A copy of, or the Uniform Resource Identifier ( https://creativecommons.org/licenses/by-sa/3.0/de/legalcode ) for, this License with every copy Please send me a specimen copy or the URL of the website where the image is used. Please write an email to raboe001-at-web.de , if you need the image in a higher resolution need my postal address for sending a specimen copy have further questions about the terms of the licence PS: In case of refusal of the above terms the author reserves the right to take legal action. This license and the rights granted hereunder will terminate automatically upon any breach by you of the terms of this license. In this case the author reserves to demand declaration to cease and desist, and compensation (according to the MFM fee references currently in force). Any of the above conditions can be waived if you get permission from the copyright holder. Foto selbst aufgenommen mit Nikon-D50: Objektiv Tamron 18 - 250 mm von Wikipedia-User: Ra Boe This photo was taken with an Nikon-D50: , Objective Tamron 18 - 250 mm by Wikipedia user: Ra Boe",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:Raboe001",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bad Salzungen 2011",
+      "alt": {
+        "de": "Bad Salzungen 2011",
+        "en": "Bad Salzungen 2011, Schnepfenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Schnepfenburg%2C_Stadtkirche%2C_von_Osten_Bad_Salzungen_20250216_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Schnepfenburg%2C_Stadtkirche%2C_von_Osten_Bad_Salzungen_20250216_0001.jpg/1280px-Schnepfenburg%2C_Stadtkirche%2C_von_Osten_Bad_Salzungen_20250216_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schnepfenburg, Stadtkirche, von Osten Bad Salzungen 20250216 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schnepfenburg,_Stadtkirche,_von_Osten_Bad_Salzungen_20250216_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bad Salzungen: Schnepfenburg, Stadtkirche, von Osten",
+      "alt": {
+        "de": "Bad Salzungen: Schnepfenburg, Stadtkirche, von Osten",
+        "en": "Bad Salzungen: Schnepfenburg, town church, from the east"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Schnepfenburg_Bad_Salzungen_20250216_0008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Schnepfenburg_Bad_Salzungen_20250216_0008.jpg/1280px-Schnepfenburg_Bad_Salzungen_20250216_0008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5505,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schnepfenburg Bad Salzungen 20250216 0008.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schnepfenburg_Bad_Salzungen_20250216_0008.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bad Salzungen: Schnepfenburg",
+      "alt": {
+        "de": "Bad Salzungen: Schnepfenburg",
+        "en": "Bad Salzungen: Schnepfenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Thuringia_BadSalzungen_asv2020-07_img18_Burgsee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Thuringia_BadSalzungen_asv2020-07_img18_Burgsee.jpg/1280px-Thuringia_BadSalzungen_asv2020-07_img18_Burgsee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7808,
+      "height": 4392,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Thuringia BadSalzungen asv2020-07 img18 Burgsee.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuringia_BadSalzungen_asv2020-07_img18_Burgsee.jpg",
+      "author": "A.Savin",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:A.Savin",
+      "license": "FAL",
+      "licenseUrl": "http://artlibre.org/licence/lal/en",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Lake in Bad Salzungen (Thuringia, Germany)",
+      "alt": {
+        "de": "Burgsee in Bad Salzungen (Thüringen, Deutschland)",
+        "en": "Lake in Bad Salzungen (Thuringia, Germany), Schnepfenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Thuringia_BadSalzungen_asv2020-07_img18a_BANNER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Thuringia_BadSalzungen_asv2020-07_img18a_BANNER.jpg/1280px-Thuringia_BadSalzungen_asv2020-07_img18a_BANNER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7805,
+      "height": 1115,
+      "thumbWidth": 1280,
+      "thumbHeight": 183,
+      "commonsTitle": "File:Thuringia BadSalzungen asv2020-07 img18a BANNER.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuringia_BadSalzungen_asv2020-07_img18a_BANNER.jpg",
+      "author": "A.Savin",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:A.Savin",
+      "license": "FAL",
+      "licenseUrl": "http://artlibre.org/licence/lal/en",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Wikivoyage banner of Bad Salzungen (Thuringia, Germany)",
+      "alt": {
+        "de": "Wikivoyage-Banner von Bad Salzungen (Thüringen, Deutschland)",
+        "en": "Wikivoyage banner of Bad Salzungen (Thuringia, Germany), Schnepfenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/BASA_Schnepfenburg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/BASA_Schnepfenburg_02.jpg/1280px-BASA_Schnepfenburg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:BASA Schnepfenburg 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BASA_Schnepfenburg_02.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Schnepfenburg in Bad Salzungen - Spuren einer zerstörten Burganlage. An der Fassade des Amtsgerichtes befindet sich diesr Stein mit der Darstellung eines Vogels (Schnepfe) - er soll aus der Burg stammen.",
+      "alt": {
+        "de": "Die Schnepfenburg in Bad Salzungen - Spuren einer zerstörten Burganlage",
+        "en": "The Schnepfenburg in Bad Salzungen: traces of a destroyed castle complex"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/BASA_Schnepfenburg_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/BASA_Schnepfenburg_05.jpg/1280px-BASA_Schnepfenburg_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:BASA Schnepfenburg 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BASA_Schnepfenburg_05.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Schnepfenburg in Bad Salzungen - Spuren einer zerstörten Burganlage. Schießscharten an der Amtsgerichtsterasse.",
+      "alt": {
+        "de": "Die Schnepfenburg in Bad Salzungen - Spuren einer zerstörten Burganlage",
+        "en": "The Schnepfenburg in Bad Salzungen: traces of a destroyed castle complex"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Salzungen",
+      "en": "Bad Salzungen"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schnepfenburg_(Bad_Salzungen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2247901",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schnepfenburg"
+  },
+  "meta": {
+    "key": "Q2247901",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

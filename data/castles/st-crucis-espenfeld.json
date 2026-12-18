@@ -1,0 +1,228 @@
+{
+  "slug": "st-crucis-espenfeld",
+  "osmId": "way/264650086",
+  "wikidataId": "Q15848461",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.810677,
+  "lng": 10.893202,
+  "translations": {
+    "de": {
+      "name": "St. Crucis (Espenfeld)",
+      "description": "Kirchengebäude im Ilm-Kreis, Thüringen",
+      "summary": "Die evangelische Dorfkirche St. Crucis steht im Ortsteil Espenfeld der Stadt Arnstadt im Ilm-Kreis in Thüringen. Sie gehört zum Pfarrbereich Ländlicher Raum in der Region Arnstadt-Ilmenau im Kirchenkreis Gotha der Evangelischen Kirche in Mitteldeutschland.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/St._Crucis_(Espenfeld)",
+        "revision": "267424766",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "St. Crucis (Espenfeld)",
+      "description": "church building in Espenfeld, Thuringia, Germany",
+      "summary": "The Evangelical village church of St. Crucis stands in the district of Espenfeld of the town of Arnstadt in the Ilm-Kreis in Thuringia. It belongs to the Ländlicher Raum parish area in the Arnstadt-Ilmenau region in the Gotha church district of the Evangelical Church in Central Germany.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/St._Crucis_(Espenfeld)",
+        "revision": "267424766",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/St._Crucis_Espenfeld_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/St._Crucis_Espenfeld_-_3.jpg/1280px-St._Crucis_Espenfeld_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4128,
+      "height": 3096,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:St. Crucis Espenfeld - 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Crucis_Espenfeld_-_3.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Kirche in Espenfeld, Thüringen",
+      "alt": {
+        "de": "Kirche in Espenfeld, Thüringen",
+        "en": "Church in Espenfeld, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Kirche_Sanctae_Crucis_%28Espenfeld%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Kirche_Sanctae_Crucis_%28Espenfeld%29.jpg/1280px-Kirche_Sanctae_Crucis_%28Espenfeld%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Kirche Sanctae Crucis (Espenfeld).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirche_Sanctae_Crucis_(Espenfeld).jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "protestantisma preghejo Sankta Kruco (Espenfeld)",
+      "alt": {
+        "de": "Evangelische Kirche zum Heiligen Kreuz (Espenfeld)",
+        "en": "Protestant church of the Holy Cross (Espenfeld)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/St._Crucis_%28Espenfeld%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/St._Crucis_%28Espenfeld%29_1.jpg/1280px-St._Crucis_%28Espenfeld%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:St. Crucis (Espenfeld) 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Crucis_(Espenfeld)_1.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "protestantisma preghejo Sankta Kruco (Espenfeld)",
+      "alt": {
+        "de": "Evangelische Kirche zum Heiligen Kreuz (Espenfeld)",
+        "en": "Protestant church of the Holy Cross (Espenfeld)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/St._Crucis_%28Espenfeld%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/St._Crucis_%28Espenfeld%29_2.jpg/1280px-St._Crucis_%28Espenfeld%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4916,
+      "height": 2966,
+      "thumbWidth": 1280,
+      "thumbHeight": 772,
+      "commonsTitle": "File:St. Crucis (Espenfeld) 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Crucis_(Espenfeld)_2.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "protestantisma preghejo Sankta Kruco (Espenfeld)",
+      "alt": {
+        "de": "Evangelische Kirche zum Heiligen Kreuz (Espenfeld)",
+        "en": "Protestant church of the Holy Cross (Espenfeld)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Church_Espenfeld_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Church_Espenfeld_2.jpg/1280px-Church_Espenfeld_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4128,
+      "height": 3096,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Church Espenfeld 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_Espenfeld_2.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Kirche in Espenfeld, Arnstadt, Thüringen",
+      "alt": {
+        "de": "Kirche in Espenfeld, Arnstadt, Thüringen",
+        "en": "Church in Espenfeld, Arnstadt, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Church_Espenfeld_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Church_Espenfeld_1.jpg/1280px-Church_Espenfeld_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4128,
+      "height": 3096,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Church Espenfeld 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_Espenfeld_1.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Kirche in Espenfeld, Arnstadt, Thüringen",
+      "alt": {
+        "de": "Kirche in Espenfeld, Arnstadt, Thüringen",
+        "en": "Church in Espenfeld, Arnstadt, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/St._Crucis_Espenfeld_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/St._Crucis_Espenfeld_-_2.jpg/1280px-St._Crucis_Espenfeld_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4128,
+      "height": 3096,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:St. Crucis Espenfeld - 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Crucis_Espenfeld_-_2.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Kirche in Espenfeld, Thüringen",
+      "alt": {
+        "de": "Kirche in Espenfeld, Thüringen",
+        "en": "Church in Espenfeld, Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Arnstadt",
+      "en": "Arnstadt"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "church",
+        "basis": "wikidata"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/St._Crucis_(Espenfeld)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15848461",
+    "osm": "https://www.openstreetmap.org/way/264650086",
+    "commons": "https://commons.wikimedia.org/wiki/Category:St._Crucis_(Espenfeld)"
+  },
+  "meta": {
+    "key": "Q15848461",
+    "osmIds": [
+      "way/264650086"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

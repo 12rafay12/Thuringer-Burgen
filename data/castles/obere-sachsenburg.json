@@ -1,0 +1,222 @@
+{
+  "slug": "obere-sachsenburg",
+  "osmId": "way/150800337",
+  "wikidataId": "Q2009371",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.296755,
+  "lng": 11.161939,
+  "translations": {
+    "de": {
+      "name": "Obere Sachsenburg",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Obere Sachsenburg ist eine Burgruine bei Sachsenburg, einem Ortsteil der Stadt und Landgemeinde An der Schmücke im Kyffhäuserkreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Obere_Sachsenburg",
+        "revision": "271839853",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Obere Sachsenburg",
+      "description": "castle ruin in An der Schmücke, Germany",
+      "summary": "The Obere Sachsenburg is a castle ruin near Sachsenburg, a district of the town and rural municipality of An der Schmücke in the Kyffhäuserkreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Obere_Sachsenburg",
+        "revision": "271839853",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ob._Sachsenburg%2C_Palas%2C_im_Hintergrund_Bergfried.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ob._Sachsenburg%2C_Palas%2C_im_Hintergrund_Bergfried.jpg/1280px-Ob._Sachsenburg%2C_Palas%2C_im_Hintergrund_Bergfried.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Ob. Sachsenburg, Palas, im Hintergrund Bergfried.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ob._Sachsenburg,_Palas,_im_Hintergrund_Bergfried.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruinen",
+      "alt": {
+        "de": "Burgruinen, Obere Sachsenburg",
+        "en": "Castle ruins, Obere Sachsenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Obere_Sachsenburg_-_Palas_und_Bergfried%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Obere_Sachsenburg_-_Palas_und_Bergfried%2C_2019.jpg/1280px-Obere_Sachsenburg_-_Palas_und_Bergfried%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Obere Sachsenburg - Palas und Bergfried, 2019.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Obere_Sachsenburg_-_Palas_und_Bergfried,_2019.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruinen",
+      "alt": {
+        "de": "Burgruinen, Obere Sachsenburg",
+        "en": "Castle ruins, Obere Sachsenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Die_Obere_und_die_Untere_Sachsenburg%2C_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Die_Obere_und_die_Untere_Sachsenburg%2C_2013.jpg/1280px-Die_Obere_und_die_Untere_Sachsenburg%2C_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Die Obere und die Untere Sachsenburg, 2013.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Die_Obere_und_die_Untere_Sachsenburg,_2013.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruinen",
+      "alt": {
+        "de": "Burgruinen, Obere Sachsenburg",
+        "en": "Castle ruins, Obere Sachsenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Palas_der_oberen_Sachsenburg_%282012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Palas_der_oberen_Sachsenburg_%282012%29.jpg/1280px-Palas_der_oberen_Sachsenburg_%282012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Palas der oberen Sachsenburg (2012).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palas_der_oberen_Sachsenburg_(2012).jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruine einer Höhenburg an der Sachsenpforte",
+      "alt": {
+        "de": "Ruine einer Höhenburg an der Sachsenpforte, Obere Sachsenburg",
+        "en": "Ruin of a hill castle at the Sachsenpforte, Obere Sachsenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Obere_Sachsenburg%2C_Th%C3%BCringen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Obere_Sachsenburg%2C_Th%C3%BCringen.jpg/1280px-Obere_Sachsenburg%2C_Th%C3%BCringen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Obere Sachsenburg, Thüringen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Obere_Sachsenburg,_Th%C3%BCringen.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Obere Sachsenburg, Thüringen",
+      "alt": {
+        "de": "Obere Sachsenburg, Thüringen",
+        "en": "Obere Sachsenburg, Thüringen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Obere_Sachsenburg%2C_Thuringia%2C_December_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Obere_Sachsenburg%2C_Thuringia%2C_December_2020.jpg/1280px-Obere_Sachsenburg%2C_Thuringia%2C_December_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 2250,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Obere Sachsenburg, Thuringia, December 2020.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Obere_Sachsenburg,_Thuringia,_December_2020.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Obere Sachsenburg, between Sachsenburg and Oldisleben, December 2020, Kyffhäuser hills in the far background",
+      "alt": {
+        "de": "Obere Sachsenburg zwischen Sachsenburg und Oldisleben, Dezember 2020, im Hintergrund der Kyffhäuser",
+        "en": "Obere Sachsenburg, between Sachsenburg and Oldisleben, December 2020, Kyffhäuser hills in the far background"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Obere_sachsenburg_topview_december_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Obere_sachsenburg_topview_december_2020.jpg/1280px-Obere_sachsenburg_topview_december_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 2250,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Obere sachsenburg topview december 2020.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Obere_sachsenburg_topview_december_2020.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Obere Sachsenburg, Thuringia, topview, December 2020",
+      "alt": {
+        "de": "Obere Sachsenburg, Thüringen, Ansicht von oben, Dezember 2020",
+        "en": "Obere Sachsenburg, Thuringia, topview, December 2020"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "An der Schmücke",
+      "en": "An der Schmücke"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Obere_Sachsenburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2009371",
+    "osm": "https://www.openstreetmap.org/way/150800337",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Obere_Sachsenburg"
+  },
+  "meta": {
+    "key": "Q2009371",
+    "osmIds": [
+      "way/150800337"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

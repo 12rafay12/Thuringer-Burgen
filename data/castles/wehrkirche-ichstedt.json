@@ -1,0 +1,206 @@
+{
+  "slug": "wehrkirche-ichstedt",
+  "osmId": "node/5634504401",
+  "wikidataId": "Q32860681",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.386436,
+  "lng": 11.205243,
+  "translations": {
+    "de": {
+      "name": "Wehrkirche Ichstedt",
+      "description": "Kirchengebäude in Bad Frankenhausen/Kyffhäuser, Kyffhäuserkreis, Thüringen",
+      "summary": "Die Wehrkirche Ichstedt, auch „Alter Turm“ genannt, ist eine in der zweiten Hälfte des 12. Jahrhunderts errichtete Wehrkirche in Ichstedt und gilt als eine der ältesten Wehrkirchen Thüringens. Sie wurde als Ersatz für eine baufällig gewordene hölzerne Kirche erbaut, die sich an der gleichen Stelle befand. Die Pfarrfunktion der Kirche endete bereits im 15. Jahrhundert und die Wehrkirche wurde durch die Vorgängerkirche der St.-Wigberti-Kirche im Zentrum Ichstedts, die 1436 erstmals erwähnt wurde, ersetzt. 1717 wurde die St.-Wigberti-Kirche in der heutigen Form erbaut. Ab dem 15. Jahrhundert wurde die Wehrkirche bzw. der alte Turm als Armenhaus und teilweise als Leichenhalle genutzt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wehrkirche_Ichstedt",
+        "revision": "214522364",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wehrkirche Ichstedt",
+      "description": "church building in Bad Frankenhausen/Kyffhäuser, Kyffhäuserkreis, Thuringia",
+      "summary": "The Wehrkirche Ichstedt, also called \"Alter Turm\" (\"Old Tower\"), is a fortified church built in the second half of the 12th century in Ichstedt and is regarded as one of the oldest fortified churches in Thuringia. It was built to replace a dilapidated wooden church that stood on the same site. The church's parish function ended as early as the 15th century, and the fortified church was replaced by the predecessor church of the St.-Wigberti-Kirche in the centre of Ichstedt, which was first mentioned in 1436. In 1717 the St.-Wigberti-Kirche was built in its present form. From the 15th century the fortified church, or old tower, was used as an almshouse and partly as a mortuary.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wehrkirche_Ichstedt",
+        "revision": "214522364",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Wehrkirche_Ichstedt_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Wehrkirche_Ichstedt_5.jpg/1280px-Wehrkirche_Ichstedt_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wehrkirche Ichstedt 5.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wehrkirche_Ichstedt_5.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Wehrkirche Ichstedt, Thüringen",
+      "alt": {
+        "de": "Wehrkirche Ichstedt, Thüringen",
+        "en": "Fortified church of Ichstedt, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Wehrkirche_Ichstedt_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Wehrkirche_Ichstedt_6.jpg/1280px-Wehrkirche_Ichstedt_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wehrkirche Ichstedt 6.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wehrkirche_Ichstedt_6.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Bauarbeiten an der Wehrkirche Ichstedt, Thüringen",
+      "alt": {
+        "de": "Bauarbeiten an der Wehrkirche Ichstedt, Thüringen",
+        "en": "Construction work at the fortified church of Ichstedt, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Wehrkirche_Ichstedt_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Wehrkirche_Ichstedt_4.jpg/1280px-Wehrkirche_Ichstedt_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wehrkirche Ichstedt 4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wehrkirche_Ichstedt_4.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Mauerwerk der Wehrkirche Ichstedt, Thüringen",
+      "alt": {
+        "de": "Mauerwerk der Wehrkirche Ichstedt, Thüringen",
+        "en": "Masonry of the fortified church of Ichstedt, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Wehrkirche_Ichstedt_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Wehrkirche_Ichstedt_2.jpg/1280px-Wehrkirche_Ichstedt_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3024,
+      "height": 4032,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Wehrkirche Ichstedt 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wehrkirche_Ichstedt_2.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Wehrkirche Ichstedt, Thüringen",
+      "alt": {
+        "de": "Wehrkirche Ichstedt, Thüringen",
+        "en": "Fortified church of Ichstedt, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Wehrkirche_Ichstedt_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Wehrkirche_Ichstedt_3.jpg/1280px-Wehrkirche_Ichstedt_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3024,
+      "height": 4032,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Wehrkirche Ichstedt 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wehrkirche_Ichstedt_3.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Fenster in der Wehrkirche Ichstedt, Thüringen",
+      "alt": {
+        "de": "Fenster in der Wehrkirche Ichstedt, Thüringen",
+        "en": "Window in the fortified church of Ichstedt, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Ichstedt%2C_die_Wehrkirche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Ichstedt%2C_die_Wehrkirche.jpg/1280px-Ichstedt%2C_die_Wehrkirche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2899,
+      "height": 4023,
+      "thumbWidth": 1280,
+      "thumbHeight": 1776,
+      "commonsTitle": "File:Ichstedt, die Wehrkirche.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ichstedt,_die_Wehrkirche.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ichstedt, the fortified church",
+      "alt": {
+        "de": "Ichstedt, die Wehrkirche",
+        "en": "Ichstedt, the fortified church"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Frankenhausen/Kyffhäuser",
+      "en": "Bad Frankenhausen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "church",
+        "basis": "wikidata"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wehrkirche_Ichstedt",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q32860681",
+    "osm": "https://www.openstreetmap.org/node/5634504401",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wehrkirche_Ichstedt"
+  },
+  "meta": {
+    "key": "Q32860681",
+    "osmIds": [
+      "node/5634504401"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

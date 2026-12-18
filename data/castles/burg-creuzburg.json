@@ -1,0 +1,222 @@
+{
+  "slug": "burg-creuzburg",
+  "osmId": "way/1462682645",
+  "wikidataId": "Q1011394",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.051322,
+  "lng": 10.244714,
+  "translations": {
+    "de": {
+      "name": "Burg Creuzburg",
+      "description": "Schloss im Amt Creuzburg, Wartburgkreis, Thüringen",
+      "summary": "Die Creuzburg befindet sich nordwestlich von Eisenach im gleichnamigen Ort im Wartburgkreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Creuzburg",
+        "revision": "271737387",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Creuzburg",
+      "description": "castle in Creuzburg, Thuringia, Germany",
+      "summary": "The Creuzburg is located northwest of Eisenach in the village of the same name in the Wartburgkreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Creuzburg",
+        "revision": "271737387",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Creuzburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Creuzburg.jpg/1280px-Creuzburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2288,
+      "height": 1712,
+      "thumbWidth": 1280,
+      "thumbHeight": 958,
+      "commonsTitle": "File:Creuzburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Creuzburg.jpg",
+      "author": null,
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": null,
+      "alt": {
+        "de": "Ansicht von Burg Creuzburg",
+        "en": "View of Burg Creuzburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Creuzburg24_Schlossgeb%C3%A4ude_Pic10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Creuzburg24_Schlossgeb%C3%A4ude_Pic10.JPG/1280px-Creuzburg24_Schlossgeb%C3%A4ude_Pic10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Creuzburg24 Schlossgebäude Pic10.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Creuzburg24_Schlossgeb%C3%A4ude_Pic10.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Aufnahme zeigt das Herzoghaus der Creuzburg, es wurde vom Landesbaumeister Krone für den damaligen Eisenacher Herzog Wilhelm Heinrich um das Treppenbauwerk (linker Bildrand) ergänzt, diese ragt aus der Gebäudeflucht des romanischen Palas hervor in den Hofraum.",
+      "alt": {
+        "de": "Das Herzoghaus der Creuzburg",
+        "en": "The Herzoghaus (ducal house) of the Creuzburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Creuzburg_im_westth%C3%BCringischen_Wartburgkreis._Burg_Creuzburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Creuzburg_im_westth%C3%BCringischen_Wartburgkreis._Burg_Creuzburg.jpg/1280px-Creuzburg_im_westth%C3%BCringischen_Wartburgkreis._Burg_Creuzburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 3672,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Creuzburg im westthüringischen Wartburgkreis. Burg Creuzburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Creuzburg_im_westth%C3%BCringischen_Wartburgkreis._Burg_Creuzburg.jpg",
+      "author": "Heinz K. S.",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Heinz_K._S.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Creuzburg in Creuzburg im thüringischen Wartburgkreis vom \"Herkules-Wartburg\"-Radwanderweg aus gesehen.",
+      "alt": {
+        "de": "Burg Creuzburg in Creuzburg im thüringischen Wartburgkreis vom \"Herkules-Wartburg\"-Radwanderweg aus gesehen",
+        "en": "Burg Creuzburg in Creuzburg, Wartburgkreis, seen from the Herkules-Wartburg cycle route"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Creuzburg_1994-04-23_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Creuzburg_1994-04-23_03.jpg/1280px-Creuzburg_1994-04-23_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4380,
+      "height": 2850,
+      "thumbWidth": 1280,
+      "thumbHeight": 833,
+      "commonsTitle": "File:Creuzburg 1994-04-23 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Creuzburg_1994-04-23_03.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Creuzburg, 1994",
+      "alt": {
+        "de": "Creuzburg, 1994",
+        "en": "Creuzburg, 1994"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Creuzburg24_Schlossgeb%C3%A4ude_Pic12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Creuzburg24_Schlossgeb%C3%A4ude_Pic12.JPG/1280px-Creuzburg24_Schlossgeb%C3%A4ude_Pic12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4333,
+      "height": 3859,
+      "thumbWidth": 1280,
+      "thumbHeight": 1140,
+      "commonsTitle": "File:Creuzburg24 Schlossgebäude Pic12.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Creuzburg24_Schlossgeb%C3%A4ude_Pic12.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Aufnahme zeigt den Zugang zum Gewölbekeller unmittelbar nördlich vom Westtor. Das Kellergewölbe war in der DDR-Zeit als Kohlenkeller in Nutzung, die Freilegung des Gewölbes durch die Bürgerinitiative erfolgte mit Schupkarren in Handarbeit.",
+      "alt": {
+        "de": "Die Aufnahme zeigt den Zugang zum Gewölbekeller unmittelbar nördlich vom Westtor, Burg Creuzburg",
+        "en": "The entrance to the vaulted cellar directly north of the west gate, Burg Creuzburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Creuzburg_1994-04-23_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Creuzburg_1994-04-23_01.jpg/1280px-Creuzburg_1994-04-23_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4308,
+      "height": 2680,
+      "thumbWidth": 1280,
+      "thumbHeight": 796,
+      "commonsTitle": "File:Creuzburg 1994-04-23 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Creuzburg_1994-04-23_01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Creuzburg, 1994",
+      "alt": {
+        "de": "Creuzburg, 1994",
+        "en": "Creuzburg, 1994"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Creuzburg24_Portal_zum_Herzoghaus_der_Creuzburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Creuzburg24_Portal_zum_Herzoghaus_der_Creuzburg.jpg/1280px-Creuzburg24_Portal_zum_Herzoghaus_der_Creuzburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4109,
+      "height": 3727,
+      "thumbWidth": 1280,
+      "thumbHeight": 1161,
+      "commonsTitle": "File:Creuzburg24 Portal zum Herzoghaus der Creuzburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Creuzburg24_Portal_zum_Herzoghaus_der_Creuzburg.jpg",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Portal i kartusze z herbem Saksonii i inicjałami WH - Wilhelma Henryk (księcia Saksonii-Eisenach (1691–1741)",
+      "alt": {
+        "de": "Die Aufnahme zeigt den Haupteingang zum Herzoghaus der Creuzburg in Form eines Portales mit Wappenschmuck",
+        "en": "Portal i kartusze z herbem Saksonii i inicjałami WH - Wilhelma Henryk (księcia Saksonii-Eisenach (1691–1741), Burg Creuzburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1165,
+    "location": {
+      "de": "Creuzburg",
+      "en": "Creuzburg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.burg-creuzburg.de",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Creuzburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1011394",
+    "osm": "https://www.openstreetmap.org/way/1462682645",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Creuzburg"
+  },
+  "meta": {
+    "key": "Q1011394",
+    "osmIds": [
+      "way/1462682645"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

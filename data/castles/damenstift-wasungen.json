@@ -1,0 +1,72 @@
+{
+  "slug": "damenstift-wasungen",
+  "osmId": "node/1431243113",
+  "wikidataId": null,
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.665094,
+  "lng": 10.366546,
+  "translations": {
+    "de": {
+      "name": "Adeliges Damenstift Wasungen",
+      "description": "Burg in Wasungen, Thüringen",
+      "summary": "Das Adelige Damenstift in Wasungen im Landkreis Schmalkalden-Meiningen ließ 1596 der hennebergische Statthalter Bernhard Marschalk von Ostheim bauen. Er setzte es auf die Reste eines Wohn- und Wehrturms in der nordwestlichen Ecke der Stadtmauer. Teile der Kemenate und die Stadtmauer blieben erhalten und wurden einbezogen. Nach der Reformation sollte das Haus vier verarmten adligen Damen als Wohnung dienen. Bis 1931 behielt es diese Aufgabe. Danach richtete die Stadt Wohnungen ein. Nach der Wende wurde es 1995/96 saniert. Heute zeigt das Stadtmuseum Wasungen im ersten Obergeschoss die Stadtgeschichte und die Geschichte des Damenstifts.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Stadt Wasungen: Stadtmuseum Wasungen.",
+        "url": "https://wasungen.de/kultur-und-tourismus/kultur-entdecken/stadtmuseum-wasungen",
+        "references": [
+          "https://wasungen.de/kultur-und-tourismus/kultur-entdecken/stadtmuseum-wasungen"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Noble Ladies' Foundation Wasungen",
+      "description": "Castle in Wasungen, Thuringia",
+      "summary": "The Noble Ladies' Foundation (Adeliges Damenstift) in Wasungen in the Schmalkalden-Meiningen district was built in 1596 by the Henneberg governor Bernhard Marschalk von Ostheim. He placed it on the remains of a residential and defensive tower in the northwest corner of the town wall. Parts of the chamber building and the town wall survived and were incorporated. After the Reformation the house was meant to be a home for four impoverished ladies of noble birth. It kept this purpose until 1931. The town then set up flats in it. After the political change of 1989/90 it was renovated in 1995/96. Today the Wasungen town museum on the first floor shows the town's history and the history of the foundation.",
+      "source": {
+        "label": "Researched by Claude from: Stadt Wasungen: Stadtmuseum Wasungen.",
+        "url": "https://wasungen.de/kultur-und-tourismus/kultur-entdecken/stadtmuseum-wasungen",
+        "references": [
+          "https://wasungen.de/kultur-und-tourismus/kultur-entdecken/stadtmuseum-wasungen"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Wasungen",
+      "en": "Wasungen"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/node/1431243113",
+    "commons": null
+  },
+  "meta": {
+    "key": "node/1431243113",
+    "osmIds": [
+      "node/1431243113"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

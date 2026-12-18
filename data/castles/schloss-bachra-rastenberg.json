@@ -1,0 +1,87 @@
+{
+  "slug": "schloss-bachra-rastenberg",
+  "osmId": "way/1193746079",
+  "wikidataId": "Q106989972",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.198935,
+  "lng": 11.356776,
+  "translations": {
+    "de": {
+      "name": "Schloss Bachra",
+      "description": "Schloss in Bachra (Rastenberg), Deutschland",
+      "summary": "Das sogenannte Schloss Bachra steht in der seit 1994 zur Stadt Rastenberg gehörigen Ortschaft Bachra im Nordosten des Landkreises Sömmerda im Norden von Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Bachra",
+        "revision": "212632982",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Bachra",
+      "description": "castle in Bachra (Rastenberg), Germany",
+      "summary": "The so-called Schloss Bachra stands in the village of Bachra, which has belonged to the town of Rastenberg since 1994, in the northeast of the Sömmerda district in the north of Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Bachra",
+        "revision": "212632982",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Schloss_in_Bachra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Schloss_in_Bachra.JPG/1280px-Schloss_in_Bachra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss in Bachra.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_in_Bachra.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle in Bachra",
+      "alt": {
+        "de": "Schloss in Bachra",
+        "en": "Castle in Bachra"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Rastenberg",
+      "en": "Rastenberg"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Bachra",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q106989972",
+    "osm": "https://www.openstreetmap.org/way/1193746079",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Bachra"
+  },
+  "meta": {
+    "key": "Q106989972",
+    "osmIds": [
+      "way/1193746079"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": [
+      "way/191799508"
+    ]
+  }
+}

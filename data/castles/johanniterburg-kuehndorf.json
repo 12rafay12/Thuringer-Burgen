@@ -1,0 +1,222 @@
+{
+  "slug": "johanniterburg-kuehndorf",
+  "osmId": "way/95779628",
+  "wikidataId": "Q1684134",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.609733,
+  "lng": 10.491693,
+  "translations": {
+    "de": {
+      "name": "Johanniterburg Kühndorf",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Johanniterburg Kühndorf, später auch als Schloss Kühndorf bezeichnet, wurde 1315 vom Johanniterorden auf den Resten einer Vorgängerburg als Kastell aus Breitwohntürmen errichtet und durch die Grafen von Henneberg zur letzten Residenz ausgebaut. Seit 1991 wurde die Burg aus privaten Mitteln renoviert und kann besichtigt werden. Die Johanniterburg Kühndorf ist das einzige private Objekt der Burgenstraße Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Johanniterburg_K%C3%BChndorf",
+        "revision": "269221651",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Kuehndorf Castle",
+      "description": "Castle in Thuringia, Germany",
+      "summary": "The Johanniterburg Kühndorf, later also called Schloss Kühndorf, was built in 1315 by the Order of St John as a kastell of large residential towers on the remains of a predecessor castle and was extended by the counts of Henneberg into their last residence. Since 1991 the castle has been renovated with private funds and can be visited. The Johanniterburg Kühndorf is the only privately owned site on the Burgenstraße Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Johanniterburg_K%C3%BChndorf",
+        "revision": "269221651",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Johanniterburg_Ansicht_von_Nordosten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Johanniterburg_Ansicht_von_Nordosten.jpg/1280px-Johanniterburg_Ansicht_von_Nordosten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Johanniterburg Ansicht von Nordosten.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johanniterburg_Ansicht_von_Nordosten.jpg",
+      "author": "Sophie von Eichborn",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Sophie_von_Eichborn&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Johanniterburg. Ansicht von Nordosten.",
+      "alt": {
+        "de": "Johanniterburg. Ansicht von Nordosten",
+        "en": "Knights Hospitaller castle, view from the northeast, Kuehndorf Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/K%C3%BChndorf_Johanniterburg_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/K%C3%BChndorf_Johanniterburg_04.jpg/1280px-K%C3%BChndorf_Johanniterburg_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5403,
+      "height": 3205,
+      "thumbWidth": 1280,
+      "thumbHeight": 759,
+      "commonsTitle": "File:Kühndorf Johanniterburg 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%BChndorf_Johanniterburg_04.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Kühndorf von Norden",
+      "alt": {
+        "de": "Burg Kühndorf von Norden",
+        "en": "Burg Kühndorf from the north, Kuehndorf Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/K%C3%BChndorf_Johanniterburg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/K%C3%BChndorf_Johanniterburg_01.jpg/1280px-K%C3%BChndorf_Johanniterburg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4511,
+      "height": 2887,
+      "thumbWidth": 1280,
+      "thumbHeight": 819,
+      "commonsTitle": "File:Kühndorf Johanniterburg 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%BChndorf_Johanniterburg_01.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Kühndorf, einzige im deutschen Sprachraum erhaltene Johanniterburg aus dem 13. Jahrhundert",
+      "alt": {
+        "de": "Burg Kühndorf, einzige im deutschen Sprachraum erhaltene Johanniterburg aus dem 13. Jahrhundert",
+        "en": "Burg Kühndorf, the only Knights Hospitaller castle of the 13th century preserved in the German-speaking world, Kuehndorf Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/K%C3%BChndorf_Johanniterburg_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/K%C3%BChndorf_Johanniterburg_03.jpg/1280px-K%C3%BChndorf_Johanniterburg_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Kühndorf Johanniterburg 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%BChndorf_Johanniterburg_03.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Kühndorf von Südosten",
+      "alt": {
+        "de": "Burg Kühndorf von Südosten",
+        "en": "Burg Kühndorf from the southeast, Kuehndorf Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/K%C3%BChndorf_Johanniterburg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/K%C3%BChndorf_Johanniterburg_02.jpg/1280px-K%C3%BChndorf_Johanniterburg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Kühndorf Johanniterburg 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%BChndorf_Johanniterburg_02.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "alte Einfahrt zur Johanniterburg Kühndorf",
+      "alt": {
+        "de": "Alte Einfahrt zur Johanniterburg Kühndorf",
+        "en": "Old entrance to the Hospitaller castle of Kühndorf, Kuehndorf Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Burg-kuehndorf-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Burg-kuehndorf-001.jpg/1280px-Burg-kuehndorf-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2848,
+      "height": 2136,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg-kuehndorf-001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg-kuehndorf-001.jpg",
+      "author": "Dontworry",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Dontworry",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "castle Kuehndorf in Kuehndorf, Thuringia, Germany, balcony with honeycombs",
+      "alt": {
+        "de": "Burg Kuehndorf in Kuehndorf, Thueringen, Balkon mit Honigwaben, Johanniterburg Kühndorf",
+        "en": "Castle Kuehndorf in Kuehndorf, Thuringia, Germany, balcony with honeycombs"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Burg-kuehndorf-004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Burg-kuehndorf-004.jpg/1280px-Burg-kuehndorf-004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2848,
+      "height": 2136,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg-kuehndorf-004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg-kuehndorf-004.jpg",
+      "author": "Dontworry",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Dontworry",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "castle Kuehndorf in Kuehndorf, Thuringia, Germany",
+      "alt": {
+        "de": "Burg Kuehndorf in Kuehndorf, Thueringen, Johanniterburg Kühndorf",
+        "en": "Castle Kuehndorf in Kuehndorf, Thuringia, Germany"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1315,
+    "location": {
+      "de": "Kühndorf",
+      "en": "Kühndorf"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Johanniterburg_K%C3%BChndorf",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1684134",
+    "osm": "https://www.openstreetmap.org/way/95779628",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_K%C3%BChndorf"
+  },
+  "meta": {
+    "key": "Q1684134",
+    "osmIds": [
+      "way/95779628"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

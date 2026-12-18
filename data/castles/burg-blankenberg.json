@@ -1,0 +1,129 @@
+{
+  "slug": "burg-blankenberg",
+  "osmId": "way/1388278417",
+  "wikidataId": "Q18603933",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.400967,
+  "lng": 11.715135,
+  "translations": {
+    "de": {
+      "name": "Burg Blankenberg",
+      "description": "Burgruine in Rosenthal am Rennsteig, Thüringen",
+      "summary": "Die Burg Blankenberg, auch Planckenberg und Altes Schloss genannt, war eine Burganlage auf einem nach Süden gerichteten Bergsporn dicht südlich der Ortskerns von Blankenberg im heutigen Saale-Orla-Kreis in Thüringen. Die Spornburg gehörte ursprünglich zu einer Reihe von Sicherungsfestungen an der Saale, war ursprünglich Reichslehen und hatte dann über die Jahrhunderte verschiedene Besitzer.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Blankenberg_(Th%C3%BCringen)",
+        "revision": "256757049",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgruine Blankenberg",
+      "description": "Castle ruin in Rosenthal am Rennsteig, Thuringia",
+      "summary": "Burg Blankenberg, also called Planckenberg and Altes Schloss, was a castle complex on a south-facing rocky spur close to the south of the village centre of Blankenberg in today's Saale-Orla-Kreis in Thuringia. The spur castle originally belonged to a series of defensive fortresses on the Saale, was initially an imperial fief and then had various owners over the centuries.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Blankenberg_(Th%C3%BCringen)",
+        "revision": "256757049",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Schlo%C3%9Fmodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Schlo%C3%9Fmodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1000,
+      "height": 682,
+      "thumbWidth": 1280,
+      "thumbHeight": 873,
+      "commonsTitle": "File:Schloßmodell.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlo%C3%9Fmodell.jpg",
+      "author": "Ronnyg81",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Modell des Blankenberger Schloßes",
+      "alt": {
+        "de": "Modell des Blankenberger Schloßes",
+        "en": "Model of Blankenberg Palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Burgruine1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Burgruine1.JPG/1280px-Burgruine1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burgruine1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine1.JPG",
+      "author": "Ronnyg81",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Ronnyg81&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Teilansicht der Blankenberger Burgruine",
+      "alt": {
+        "de": "Teilansicht der Blankenberger Burgruine",
+        "en": "Partial view of the Blankenberg castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Torbogen_zum_Turnierplatz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Torbogen_zum_Turnierplatz.JPG/1280px-Torbogen_zum_Turnierplatz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Torbogen zum Turnierplatz.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torbogen_zum_Turnierplatz.JPG",
+      "author": "Ronnyg81",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Ronnyg81&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Torbogen und Eingang zum Turnierplatz der Burgruine Blankenberg",
+      "alt": {
+        "de": "Torbogen und Eingang zum Turnierplatz der Burgruine Blankenberg",
+        "en": "Archway and entrance to the tournament ground of the Blankenberg castle ruin"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Rosenthal am Rennsteig",
+      "en": "Rosenthal am Rennsteig"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Blankenberg_(Th%C3%BCringen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18603933",
+    "osm": "https://www.openstreetmap.org/way/1388278417",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burgruine_Blankenberg_(Th%C3%BCringen)"
+  },
+  "meta": {
+    "key": "Q18603933",
+    "osmIds": [
+      "way/1388278417"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

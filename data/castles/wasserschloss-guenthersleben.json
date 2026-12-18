@@ -1,0 +1,226 @@
+{
+  "slug": "wasserschloss-guenthersleben",
+  "osmId": null,
+  "wikidataId": "Q1771086",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.9028,
+  "lng": 10.7592,
+  "translations": {
+    "de": {
+      "name": "Wasserschloss Günthersleben",
+      "description": "Schloss in Deutschland",
+      "summary": "Die Anlage des ehemaligen Wasserschlosses in Günthersleben ist neben der Kirche St. Petri die interessanteste Sehenswürdigkeit des Ortsteils im thüringischen Landkreis Gotha. Das Schloss war bis 1945 der Sitz der Herren des Ortes. Das intakte Wasserschloss mit Wirtschaftsgebäuden wurde von 1947 bis Anfang der 1950er Jahre abgerissen. Das Gelände hat man später als ein kleines Naherholungsgebiet mit einem Informationspavillon und einem kleinen Heimatmuseum des Geoparks Inselsberg – Drei Gleichen gestaltet.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wasserschloss_G%C3%BCnthersleben",
+        "revision": "238135800",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wasserschloss Günthersleben",
+      "description": "palace in Germany",
+      "summary": "The complex of the former moated palace in Günthersleben is, alongside the church of St. Petri, the most interesting sight of the village in the Thuringian district of Gotha. Until 1945 the palace was the seat of the lords of the village. The intact moated palace with its farm buildings was demolished from 1947 to the early 1950s. The site was later laid out as a small recreation area with an information pavilion and a small local history museum of the Geopark Inselsberg – Drei Gleichen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wasserschloss_G%C3%BCnthersleben",
+        "revision": "238135800",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/G%C3%BCnthersleben-Schloss-Grundmauern.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/G%C3%BCnthersleben-Schloss-Grundmauern.jpg/1280px-G%C3%BCnthersleben-Schloss-Grundmauern.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4288,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Günthersleben-Schloss-Grundmauern.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%BCnthersleben-Schloss-Grundmauern.jpg",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Grundmauern des Güntherslebener Schlosses",
+      "alt": {
+        "de": "Grundmauern des Güntherslebener Schlosses",
+        "en": "Foundation walls of the Günthersleben palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/G%C3%BCnthersleben-Schloss-Pavillon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/G%C3%BCnthersleben-Schloss-Pavillon.jpg/1280px-G%C3%BCnthersleben-Schloss-Pavillon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4288,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Günthersleben-Schloss-Pavillon.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%BCnthersleben-Schloss-Pavillon.jpg",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Günthersleben, Info-Pavillon des Schlosses",
+      "alt": {
+        "de": "Günthersleben, Info-Pavillon des Schlosses",
+        "en": "Günthersleben, information pavilion of the palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/G%C3%BCnthersleben-Schloss-Br%C3%BCcke-Nord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/G%C3%BCnthersleben-Schloss-Br%C3%BCcke-Nord.jpg/1280px-G%C3%BCnthersleben-Schloss-Br%C3%BCcke-Nord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4288,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Günthersleben-Schloss-Brücke-Nord.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%BCnthersleben-Schloss-Br%C3%BCcke-Nord.jpg",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Nördliche Brücke über den Wassergraben des Schlosses in Günthersleben",
+      "alt": {
+        "de": "Nördliche Brücke über den Wassergraben des Schlosses in Günthersleben",
+        "en": "Northern bridge over the moat of the palace in Günthersleben"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/G%C3%BCnthersleben-Wasserschloss-CTH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/G%C3%BCnthersleben-Wasserschloss-CTH.jpg/1280px-G%C3%BCnthersleben-Wasserschloss-CTH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4288,
+      "height": 2104,
+      "thumbWidth": 1280,
+      "thumbHeight": 628,
+      "commonsTitle": "File:Günthersleben-Wasserschloss-CTH.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%BCnthersleben-Wasserschloss-CTH.jpg",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wasserschloss Günthersleben, Brücke und Wassergraben",
+      "alt": {
+        "de": "Wasserschloss Günthersleben, Brücke und Wassergraben",
+        "en": "Wasserschloss Günthersleben, bridge and moat"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/G%C3%BCnthersleben%2C_GTH%2C_Wasserburg%2C_s%C3%BCd%C3%B6stl._Bastion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/G%C3%BCnthersleben%2C_GTH%2C_Wasserburg%2C_s%C3%BCd%C3%B6stl._Bastion.jpg/1280px-G%C3%BCnthersleben%2C_GTH%2C_Wasserburg%2C_s%C3%BCd%C3%B6stl._Bastion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Günthersleben, GTH, Wasserburg, südöstl. Bastion.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%BCnthersleben,_GTH,_Wasserburg,_s%C3%BCd%C3%B6stl._Bastion.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Fundamente der Wasserburg mit Burggraben",
+      "alt": {
+        "de": "Fundamente der Wasserburg mit Burggraben, Wasserschloss Günthersleben",
+        "en": "Foundations of the moated castle with moat, Wasserschloss Günthersleben"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/G%C3%BCnthersleben-Wasserschloss-2-CTH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/G%C3%BCnthersleben-Wasserschloss-2-CTH.jpg/1280px-G%C3%BCnthersleben-Wasserschloss-2-CTH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3216,
+      "height": 2136,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Günthersleben-Wasserschloss-2-CTH.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%BCnthersleben-Wasserschloss-2-CTH.jpg",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Günthersleben, Wasserschloss, südlicher Graben",
+      "alt": {
+        "de": "Günthersleben, Wasserschloss, südlicher Graben",
+        "en": "Günthersleben, moated palace, southern moat"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/G%C3%BCnthersleben-Wasserschloss-3-CTH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/G%C3%BCnthersleben-Wasserschloss-3-CTH.jpg/1280px-G%C3%BCnthersleben-Wasserschloss-3-CTH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3216,
+      "height": 2136,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Günthersleben-Wasserschloss-3-CTH.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%BCnthersleben-Wasserschloss-3-CTH.jpg",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Günthersleben, Wasserschloss, nördlicher Graben",
+      "alt": {
+        "de": "Günthersleben, Wasserschloss, nördlicher Graben",
+        "en": "Günthersleben, moated palace, northern moat"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Drei Gleichen",
+      "en": "Drei Gleichen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wasserschloss_G%C3%BCnthersleben",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1771086",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wasserschloss_G%C3%BCnthersleben"
+  },
+  "meta": {
+    "key": "Q1771086",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

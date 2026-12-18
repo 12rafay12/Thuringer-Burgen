@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-ostramondra",
+  "osmId": "way/204250993",
+  "wikidataId": "Q19308698",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.200849,
+  "lng": 11.332221,
+  "translations": {
+    "de": {
+      "name": "Schloss Ostramondra",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Ostramondra steht in der Gemeinde Ostramondra auf einer ehemaligen Wasserburg am Zusammenfluss des Flüsschens Schafau und dem Krebsbach im Landkreis Sömmerda in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Ostramondra",
+        "revision": "261904998",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Ostramondra",
+      "description": "palace in Germany",
+      "summary": "Schloss Ostramondra stands in the municipality of Ostramondra on a former moated castle at the confluence of the small river Schafau and the Krebsbach in the Sömmerda district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Ostramondra",
+        "revision": "261904998",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Schloss_Ostramondra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Schloss_Ostramondra.jpg/1280px-Schloss_Ostramondra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Ostramondra.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Ostramondra.jpg",
+      "author": "Wikswat",
+      "authorUrl": "https://de.wikipedia.org/wiki/User:Wikswat",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Ostramondra",
+      "alt": {
+        "de": "Schloss Ostramondra",
+        "en": "Schloss Ostramondra"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/K85_0741_0025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/K85_0741_0025.jpg/1280px-K85_0741_0025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3000,
+      "height": 2000,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:K85 0741 0025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K85_0741_0025.jpg",
+      "author": "DiSTE",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:DiSTE&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wallgraben 2020",
+      "alt": {
+        "de": "Wallgraben 2020, Schloss Ostramondra",
+        "en": "Moat 2020, Schloss Ostramondra"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/20040504500DR_Ostramondra_Rittergut_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/20040504500DR_Ostramondra_Rittergut_Schlo%C3%9F.jpg/1280px-20040504500DR_Ostramondra_Rittergut_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1917,
+      "thumbWidth": 1280,
+      "thumbHeight": 959,
+      "commonsTitle": "File:20040504500DR Ostramondra Rittergut Schloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20040504500DR_Ostramondra_Rittergut_Schlo%C3%9F.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "04.05.2004 99636 Ostramondra: Auf dem Gelände einer ehemaligen Wasserburg steht das Schloß Ostramondra (GMP: 51.200849,11.332183). Die Wiese im Vordergrund ist der abgelassene Schloßteich. Hinter dem Schloß liegt der große Rittergutshof, der (2004) noch bewirtschaftet wird. Privatbesitz. [DSCN3329.JPG]20040504500DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Ostramondra",
+        "en": "Picture of Schloss Ostramondra"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/20040504510DR_Ostramondra_Rittergut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/20040504510DR_Ostramondra_Rittergut.jpg/1280px-20040504510DR_Ostramondra_Rittergut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1913,
+      "thumbWidth": 1280,
+      "thumbHeight": 957,
+      "commonsTitle": "File:20040504510DR Ostramondra Rittergut.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20040504510DR_Ostramondra_Rittergut.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "04.05.2004 99636 Ostramondra: Auf dem Gelände einer ehemaligen Wasserburg steht das Schloß Ostramondra (GMP: 51.200849,11.332183). Hinter dem Schloß liegt der hier abgebildete große Rittergutshof, der (2004) noch bewirtschaftet wird. Privatbesitz. [DSCN3323.JPG]20040504507DRJPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Ostramondra",
+        "en": "Picture of Schloss Ostramondra"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/20040504507DR_Ostramondra_Rittergut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/20040504507DR_Ostramondra_Rittergut.jpg/1280px-20040504507DR_Ostramondra_Rittergut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2527,
+      "height": 1884,
+      "thumbWidth": 1280,
+      "thumbHeight": 954,
+      "commonsTitle": "File:20040504507DR Ostramondra Rittergut.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20040504507DR_Ostramondra_Rittergut.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "04.05.2004 99636 Ostramondra: Auf dem Gelände einer ehemaligen Wasserburg steht das Schloß Ostramondra (GMP: 51.200849,11.332183). Hinter dem Schloß liegt der hier abgebildete große Rittergutshof, der (2004) noch bewirtschaftet wird. Privatbesitz. [DSCN3323.JPG]20040504507DRJPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Ostramondra",
+        "en": "Picture of Schloss Ostramondra"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/20040504503DR_Ostramondra_Rittergut_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/20040504503DR_Ostramondra_Rittergut_Schlo%C3%9F.jpg/1280px-20040504503DR_Ostramondra_Rittergut_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2516,
+      "height": 1850,
+      "thumbWidth": 1280,
+      "thumbHeight": 941,
+      "commonsTitle": "File:20040504503DR Ostramondra Rittergut Schloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20040504503DR_Ostramondra_Rittergut_Schlo%C3%9F.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "04.05.2004 99636 Ostramondra: Auf dem Gelände einer ehemaligen Wasserburg steht das Schloß Ostramondra (GMP: 51.200849,11.332183). Hinter dem Schloß liegt der große Rittergutshof, der (2004) noch bewirtschaftet wird. Privatbesitz. [DSCN3324.JPG]20040504503DRJPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Ostramondra",
+        "en": "Picture of Schloss Ostramondra"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ostramondra_2010-05-01_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ostramondra_2010-05-01_04.jpg/1280px-Ostramondra_2010-05-01_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2512,
+      "height": 1851,
+      "thumbWidth": 1280,
+      "thumbHeight": 943,
+      "commonsTitle": "File:Ostramondra 2010-05-01 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostramondra_2010-05-01_04.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2010 in Ostramondra",
+      "alt": {
+        "de": "Bild von Schloss Ostramondra",
+        "en": "Picture of Schloss Ostramondra"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Ostramondra",
+      "en": "Ostramondra"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Ostramondra",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q19308698",
+    "osm": "https://www.openstreetmap.org/way/204250993",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Ostramondra"
+  },
+  "meta": {
+    "key": "Q19308698",
+    "osmIds": [
+      "way/204250993"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

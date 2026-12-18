@@ -1,0 +1,87 @@
+{
+  "slug": "burg-langenberg",
+  "osmId": null,
+  "wikidataId": "Q126823326",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.923889,
+  "lng": 12.062,
+  "translations": {
+    "de": {
+      "name": "Burg Langenberg",
+      "description": "BURG LANGENBERG | Deutschland | Thüringen | Gera | Gera, OT Langenberg",
+      "summary": "Die Burg Langenberg lag auf dem Hausberg über dem Ort Langenberg, heute ein Ortsteil von Gera. Wann sie entstand und wann sie unterging, ist nicht belegt. Manche vermuten dort schon im 9. oder 10. Jahrhundert eine befestigte Militärstation, aus der im 11. Jahrhundert eine Steinburg wurde. Eine Urkunde von 1060, die Langenberg erstmals nennt, entstand erst im 13. Jahrhundert und gilt als Fälschung des Bistums Naumburg. Zum „Burgwardum Langenberch“ gehörten Burgmannen und ein Vorwerk, die „untere Burg“. Der Ortsname wird als „lange Burg“ gedeutet, nach dem schmalen, langgezogenen Grundriss der oberen Burg.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Stadt Gera: Ortsteil Langenberg, Geschichte.",
+        "url": "http://www.gera.de/verwaltung-buergerservice/ueber-gera/ortsteile-der-stadt-gera/ortsteil-langenberg",
+        "references": [
+          "http://www.gera.de/verwaltung-buergerservice/ueber-gera/ortsteile-der-stadt-gera/ortsteil-langenberg"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Burg Langenberg",
+      "description": "Castle site in Gera, Thuringia",
+      "summary": "Burg Langenberg stood on the Hausberg above the village of Langenberg, today a district of Gera. When it was built and when it fell is not documented. Some assume a fortified military post there as early as the 9th or 10th century, which became a stone castle in the 11th century. A document of 1060 that first names Langenberg was written only in the 13th century and is considered a forgery by the Diocese of Naumburg. The “Burgwardum Langenberch” had castle men and an outer farm, the “lower castle”. The place name is read as “long castle”, after the narrow, elongated plan of the upper castle.",
+      "source": {
+        "label": "Researched by Claude from: Stadt Gera: Ortsteil Langenberg, Geschichte.",
+        "url": "http://www.gera.de/verwaltung-buergerservice/ueber-gera/ortsteile-der-stadt-gera/ortsteil-langenberg",
+        "references": [
+          "http://www.gera.de/verwaltung-buergerservice/ueber-gera/ortsteile-der-stadt-gera/ortsteil-langenberg"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Gera-Langenberg_1998-04-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Gera-Langenberg_1998-04-17.jpg/1280px-Gera-Langenberg_1998-04-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4098,
+      "height": 2664,
+      "thumbWidth": 1280,
+      "thumbHeight": 832,
+      "commonsTitle": "File:Gera-Langenberg 1998-04-17.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gera-Langenberg_1998-04-17.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgwall bei Gera-Langenberg, 1998",
+      "alt": {
+        "de": "Burgwall bei Gera-Langenberg, 1998",
+        "en": "Castle wall at Gera-Langenberg, 1998"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Gera",
+      "en": "Gera"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q126823326",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q126823326",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

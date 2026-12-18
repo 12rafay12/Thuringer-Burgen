@@ -1,0 +1,222 @@
+{
+  "slug": "kemenate-ziegenrueck",
+  "osmId": "way/142986126",
+  "wikidataId": "Q15116479",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.613792,
+  "lng": 11.648837,
+  "translations": {
+    "de": {
+      "name": "Kemenate Ziegenrück",
+      "description": "Burg im Saale-Orla-Kreis, Thüringen",
+      "summary": "Die Kemenate Ziegenrück liegt in Ziegenrück im Saale-Orla-Kreis. Ziegenrück gehört zu der Sonderform der Kemenaten, die sich im Bereich der oberen Saale-Elster-Linie befinden.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Kemenate_Ziegenr%C3%BCck",
+        "revision": "253646111",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Kemenate Ziegenrück",
+      "description": "castle in the Saale-Orla-Kreis, Thuringia",
+      "summary": "The Kemenate Ziegenrück is located in Ziegenrück in the Saale-Orla-Kreis. Ziegenrück belongs to the special form of kemenates found in the area of the upper Saale-Elster line.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Kemenate_Ziegenr%C3%BCck",
+        "revision": "253646111",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Burg-Ziegenr%C3%BCck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Burg-Ziegenr%C3%BCck.jpg/1280px-Burg-Ziegenr%C3%BCck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1539,
+      "height": 1080,
+      "thumbWidth": 1280,
+      "thumbHeight": 898,
+      "commonsTitle": "File:Burg-Ziegenrück.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg-Ziegenr%C3%BCck.jpg",
+      "author": "Tnemtsoni",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Tnemtsoni&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg in Ziegenrück",
+      "alt": {
+        "de": "Burg in Ziegenrück",
+        "en": "Castle in Ziegenrück"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Ziegenr%C3%BCck_Kemenate_8169409.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ziegenr%C3%BCck_Kemenate_8169409.jpg/1280px-Ziegenr%C3%BCck_Kemenate_8169409.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3888,
+      "height": 5184,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Ziegenrück Kemenate 8169409.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ziegenr%C3%BCck_Kemenate_8169409.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kemenate Ziegenrück",
+      "alt": {
+        "de": "Kemenate Ziegenrück",
+        "en": "Kemenate Ziegenrück"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kemenate_Ziegenr%C3%BCck_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Kemenate_Ziegenr%C3%BCck_II.jpg/1280px-Kemenate_Ziegenr%C3%BCck_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3840,
+      "height": 2160,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Kemenate Ziegenrück II.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kemenate_Ziegenr%C3%BCck_II.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kemenate Ziegenrück II",
+      "alt": {
+        "de": "Kemenate Ziegenrück II",
+        "en": "Kemenate Ziegenrück II"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/19750524100UR_Ziegenr%C3%BCck_Blick_von_der_Promenade_zur_Kemenate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/19750524100UR_Ziegenr%C3%BCck_Blick_von_der_Promenade_zur_Kemenate.jpg/1280px-19750524100UR_Ziegenr%C3%BCck_Blick_von_der_Promenade_zur_Kemenate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2781,
+      "height": 1730,
+      "thumbWidth": 1280,
+      "thumbHeight": 796,
+      "commonsTitle": "File:19750524100UR Ziegenrück Blick von der Promenade zur Kemenate.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:19750524100UR_Ziegenr%C3%BCck_Blick_von_der_Promenade_zur_Kemenate.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "24.05.1975 DDR 6557 [07924] Ziegenrück: Blick von der Saale-Promenade zur einstigen Burg. 1550 brannte das Schloß ab. Erhalten blieb der spätgotische Wohnturm, die Kemanate (GMP: 50.61354011.649250). Die Burg Ziegenrück war eine Bastion des Reichsgutskomplexes Saalfeld und wurde 1222 erstmals genannt. Sie lag strategisch günstig auf einem Felssporn hoch über der Saale zwischen dem Dreba- und dem Sormitztal und diente wohl der Überwachung und Sicherung des Flussübergangs der Saale für die damalige Straße von Nord nach Süd. Die Burg war im Besitz der Grafen von Orlamünde. Ab dem 14. Jahrhundert gehörte sie dem Thüringer Landgrafen. Vorübergehend war Vogt Heinrich II. von Plauen Inhaber. 1448-1481 wurde die Veste an die Herren von Obernitz verpfändet. 1485 waren die Ernestiner der Linie Wettin Eigner. Nach mehreren Bränden wurde die Burg im 18. und 19. Jahrhundert abgebrochen. Die Kemenate diente dann als Jugendherberge. [U19750522K03D22.TIF]19750524100UR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Kemenate Ziegenrück",
+        "en": "Picture of Kemenate Ziegenrück"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Burg_Ziegenr%C3%BCck_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Burg_Ziegenr%C3%BCck_-_panoramio.jpg/1280px-Burg_Ziegenr%C3%BCck_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 1456,
+      "thumbWidth": 1280,
+      "thumbHeight": 719,
+      "commonsTitle": "File:Burg Ziegenrück - panoramio.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Ziegenr%C3%BCck_-_panoramio.jpg",
+      "author": "Schwarzweiss",
+      "authorUrl": "https://web.archive.org/web/20161031112052/http://www.panoramio.com/user/8900648?with_photo_id=124915038",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Ziegenrück",
+      "alt": {
+        "de": "Burg Ziegenrück",
+        "en": "Burg Ziegenrück"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Die_Saale_in_Ziegenr%C3%BCck.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Die_Saale_in_Ziegenr%C3%BCck.JPG/1280px-Die_Saale_in_Ziegenr%C3%BCck.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Die Saale in Ziegenrück.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Die_Saale_in_Ziegenr%C3%BCck.JPG",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "die Saale in Ziegenrück",
+      "alt": {
+        "de": "Die Saale in Ziegenrück",
+        "en": "The Saale in Ziegenrück"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/19750524120UR_Ziegenr%C3%BCck_Blick_%C3%BCber_die_Saale_zur_Kemenate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/19750524120UR_Ziegenr%C3%BCck_Blick_%C3%BCber_die_Saale_zur_Kemenate.jpg/1280px-19750524120UR_Ziegenr%C3%BCck_Blick_%C3%BCber_die_Saale_zur_Kemenate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1792,
+      "height": 2780,
+      "thumbWidth": 1280,
+      "thumbHeight": 1986,
+      "commonsTitle": "File:19750524120UR Ziegenrück Blick über die Saale zur Kemenate.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:19750524120UR_Ziegenr%C3%BCck_Blick_%C3%BCber_die_Saale_zur_Kemenate.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "24.05.1975 DDR 6557 [07924] Ziegenrück: Blick über die Saale zur einstigen Burg. 1550 brannte das Schloß ab. Erhalten blieb der spätgotische Wohnturm, die Kemanate (GMP: 50.61354011.649250). Die Burg Ziegenrück war eine Bastion des Reichsgutskomplexes Saalfeld und wurde 1222 erstmals genannt. Sie lag strategisch günstig auf einem Felssporn hoch über der Saale zwischen dem Dreba- und dem Sormitztal und diente wohl der Überwachung und Sicherung des Flussübergangs der Saale für die damalige Straße von Nord nach Süd. Die Burg war im Besitz der Grafen von Orlamünde. Ab dem 14. Jahrhundert gehörte sie dem Thüringer Landgrafen. Vorübergehend war Vogt Heinrich II. von Plauen Inhaber. 1448-1481 wurde die Veste an die Herren von Obernitz verpfändet. 1485 waren die Ernestiner der Linie Wettin Eigner. Nach mehreren Bränden wurde die Burg im 18. und 19. Jahrhundert abgebrochen. Die Kemenate diente dann als Jugendherberge. [U19750522K03D23.TIF]19750524120UR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Kemenate Ziegenrück",
+        "en": "Picture of Kemenate Ziegenrück"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Ziegenrück",
+      "en": "Ziegenrück"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Kemenate_Ziegenr%C3%BCck",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15116479",
+    "osm": "https://www.openstreetmap.org/way/142986126",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Kemenate_Ziegenr%C3%BCck"
+  },
+  "meta": {
+    "key": "Q15116479",
+    "osmIds": [
+      "way/142986126"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

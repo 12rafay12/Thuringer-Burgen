@@ -1,0 +1,129 @@
+{
+  "slug": "schloss-kleinballhausen",
+  "osmId": "way/529817115",
+  "wikidataId": "Q28805443",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.153988,
+  "lng": 10.87379,
+  "translations": {
+    "de": {
+      "name": "Schloss Kleinballhausen",
+      "description": "Bauwerk in Deutschland",
+      "summary": "Das Schloss Kleinballhausen ist ein früheres Rittergut und heutiges Baudenkmal in der Ortslage Kleinballhausen der Gemeinde Ballhausen im Unstrut-Hainich-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Kleinballhausen",
+        "revision": "272601422",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Kleinballhausen",
+      "description": "building in Germany",
+      "summary": "Schloss Kleinballhausen is a former knight's estate and today a listed building in the village area of Kleinballhausen in the municipality of Ballhausen in the Unstrut-Hainich-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Kleinballhausen",
+        "revision": "272601422",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Ballhausen_-_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Ballhausen_-_Schloss.jpg/1280px-Ballhausen_-_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Ballhausen - Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ballhausen_-_Schloss.jpg",
+      "author": "Wikswat",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss in Kleinballhausen 2010",
+      "alt": {
+        "de": "Schloss in Kleinballhausen 2010",
+        "en": "Palace in Kleinballhausen 2010"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Ballhausen_-_altes_Wirtschaftsgeb%C3%A4ude.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Ballhausen_-_altes_Wirtschaftsgeb%C3%A4ude.jpg/1280px-Ballhausen_-_altes_Wirtschaftsgeb%C3%A4ude.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Ballhausen - altes Wirtschaftsgebäude.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ballhausen_-_altes_Wirtschaftsgeb%C3%A4ude.jpg",
+      "author": "Wikswat",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wirtschaftsgebäude des ehemaligen Gutes in Kleinballhausen",
+      "alt": {
+        "de": "Wirtschaftsgebäude des ehemaligen Gutes in Kleinballhausen",
+        "en": "Farm building of the former estate in Kleinballhausen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Ballhausen_-_Wappen_in_der_Schlosswand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ballhausen_-_Wappen_in_der_Schlosswand.jpg/1280px-Ballhausen_-_Wappen_in_der_Schlosswand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2976,
+      "height": 3968,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Ballhausen - Wappen in der Schlosswand.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ballhausen_-_Wappen_in_der_Schlosswand.jpg",
+      "author": "Wikswat",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wappen in der Schlosswand",
+      "alt": {
+        "de": "Wappen in der Schlosswand, Schloss Kleinballhausen",
+        "en": "Coat of arms in the palace wall, Schloss Kleinballhausen"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Ballhausen",
+      "en": "Ballhausen"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Kleinballhausen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q28805443",
+    "osm": "https://www.openstreetmap.org/way/529817115",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Kleinballhausen"
+  },
+  "meta": {
+    "key": "Q28805443",
+    "osmIds": [
+      "way/529817115"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

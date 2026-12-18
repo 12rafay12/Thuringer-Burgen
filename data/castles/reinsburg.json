@@ -1,0 +1,217 @@
+{
+  "slug": "reinsburg",
+  "osmId": "node/312069595",
+  "wikidataId": "Q2141716",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.769378,
+  "lng": 10.938918,
+  "translations": {
+    "de": {
+      "name": "Reinsburg",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Reinsburg ist die Burgruine einer Kammburg in den Thüringer Reinsbergen. Sie befindet sich zwischen Kleinbreitenbach, Reinsfeld und Schmerfeld.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Reinsburg",
+        "revision": "229542417",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Reinsburg",
+      "description": "castle in Thuringia, Germany",
+      "summary": "The Reinsburg is the castle ruin of a ridge castle in the Thuringian Reinsberge. It is located between Kleinbreitenbach, Reinsfeld and Schmerfeld.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Reinsburg",
+        "revision": "229542417",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Reinsburg_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Reinsburg_04.jpg/1280px-Reinsburg_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4128,
+      "height": 3096,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Reinsburg 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinsburg_04.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Mauerreste der Reinsburg bei Plaue, Thüringen",
+      "alt": {
+        "de": "Mauerreste der Reinsburg bei Plaue, Thüringen",
+        "en": "Wall remains of the Reinsburg near Plaue, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Reinsburg%2C_vom_Wipfrakesselblick_aus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Reinsburg%2C_vom_Wipfrakesselblick_aus.jpg/1280px-Reinsburg%2C_vom_Wipfrakesselblick_aus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Reinsburg, vom Wipfrakesselblick aus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinsburg,_vom_Wipfrakesselblick_aus.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "iama kastelo Reinsburg, disde la belvidejo Wipfrakesselblick",
+      "alt": {
+        "de": "Die ehemalige Burg Reinsburg, vom Aussichtspunkt Wipfrakesselblick",
+        "en": "The former castle Reinsburg, seen from the Wipfrakesselblick viewpoint"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Reinsfeld_1992-01-19_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Reinsfeld_1992-01-19_05.jpg/1280px-Reinsfeld_1992-01-19_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4386,
+      "height": 2778,
+      "thumbWidth": 1280,
+      "thumbHeight": 811,
+      "commonsTitle": "File:Reinsfeld 1992-01-19 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinsfeld_1992-01-19_05.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Reinsfeld, 1992",
+      "alt": {
+        "de": "Reinsfeld, 1992, Reinsburg",
+        "en": "Reinsfeld, 1992, Reinsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Reinsfeld%2C_IK%2C_Reinsburg%2C_Blick_von_Reinsfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Reinsfeld%2C_IK%2C_Reinsburg%2C_Blick_von_Reinsfeld.jpg/1280px-Reinsfeld%2C_IK%2C_Reinsburg%2C_Blick_von_Reinsfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Reinsfeld, IK, Reinsburg, Blick von Reinsfeld.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinsfeld,_IK,_Reinsburg,_Blick_von_Reinsfeld.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "die Burganlage liegt auf dem Gipfel bei Reinsfeld",
+      "alt": {
+        "de": "Die Burganlage liegt auf dem Gipfel bei Reinsfeld, Reinsburg",
+        "en": "The castle complex lies on the summit near Reinsfeld, Reinsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Reinsfeld%2C_IK%2C_Reinsburg%2C_Blick_ins_Wipfratal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Reinsfeld%2C_IK%2C_Reinsburg%2C_Blick_ins_Wipfratal.jpg/1280px-Reinsfeld%2C_IK%2C_Reinsburg%2C_Blick_ins_Wipfratal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Reinsfeld, IK, Reinsburg, Blick ins Wipfratal.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinsfeld,_IK,_Reinsburg,_Blick_ins_Wipfratal.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "markante Berghöhe mit mittelalterlicher Burganalge",
+      "alt": {
+        "de": "Markante Berghöhe mit mittelalterlicher Burganalge, Reinsburg",
+        "en": "Striking mountain height with a medieval castle complex, Reinsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Reinsfeld%2C_IK%2C_Reinsburg%2C_das_Plateau_war_seit_der_Latene-Zeit_besiedelt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Reinsfeld%2C_IK%2C_Reinsburg%2C_das_Plateau_war_seit_der_Latene-Zeit_besiedelt.jpg/1280px-Reinsfeld%2C_IK%2C_Reinsburg%2C_das_Plateau_war_seit_der_Latene-Zeit_besiedelt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Reinsfeld, IK, Reinsburg, das Plateau war seit der Latene-Zeit besiedelt.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinsfeld,_IK,_Reinsburg,_das_Plateau_war_seit_der_Latene-Zeit_besiedelt.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gipfelburg als ausflugsziel",
+      "alt": {
+        "de": "Gipfelburg als ausflugsziel, Reinsburg",
+        "en": "Summit castle as an excursion destination, Reinsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Reinsburg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Reinsburg_02.jpg/1280px-Reinsburg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4128,
+      "height": 3096,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Reinsburg 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinsburg_02.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Blick auf Kleinbreitenbach und Plaue von der Reinsburg bei Plaue, Thüringen",
+      "alt": {
+        "de": "Blick auf Kleinbreitenbach und Plaue von der Reinsburg bei Plaue, Thüringen",
+        "en": "View of Kleinbreitenbach and Plaue from the Reinsburg near Plaue, Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Arnstadt",
+      "en": "Arnstadt"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Reinsburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2141716",
+    "osm": "https://www.openstreetmap.org/node/312069595",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Reinsburg"
+  },
+  "meta": {
+    "key": "Q2141716",
+    "osmIds": [
+      "node/312069595"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

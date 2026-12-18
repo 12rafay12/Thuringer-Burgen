@@ -1,0 +1,225 @@
+{
+  "slug": "renaissanceschloss-dornburg",
+  "osmId": "way/133612217",
+  "wikidataId": "Q79024165",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.005087,
+  "lng": 11.66681,
+  "translations": {
+    "de": {
+      "name": "Renaissanceschloss Dornburg",
+      "description": "Schloss in Dornburg, Thüringen",
+      "summary": "Das Renaissanceschloss ist eines der drei Dornburger Schlösser, die auf einem Felsen hoch über dem Saaletal in Dornburg-Camburg stehen. Es stammt aus dem 16. Jahrhundert und ist eng mit Johann Wolfgang von Goethe verbunden, der die gepflegten Schlossgärten schätzte. Die drei Schlösser entstanden als einzelne Anlagen und wurden ab 1824 unter Großherzog Carl August durch die Gartengestaltung zusammengeführt. Nach 1918 wurde das Renaissanceschloss Museum. Nach Angabe der Stiftung Thüringer Schlösser und Gärten ist es wegen Sanierungsarbeiten geschlossen, die Gärten sind ganzjährig zugänglich.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Thüringer Schlösser: Dornburger Schlösser und Gärten; Wikipedia: Dornburger Schlösser.",
+        "url": "https://www.thueringerschloesser.de/objekt/dornburg",
+        "references": [
+          "https://www.thueringerschloesser.de/objekt/dornburg",
+          "https://de.wikipedia.org/wiki/Dornburger_Schl%C3%B6sser"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Renaissanceschloss Dornburg",
+      "description": "palace in Dornburg, Thuringia, Germany",
+      "summary": "The Renaissance Palace is one of the three Dornburg palaces on a rock high above the Saale valley in Dornburg-Camburg. It dates from the 16th century and is closely linked to Johann Wolfgang von Goethe, who loved the carefully kept palace gardens. The three palaces arose as separate complexes and were joined from 1824 by garden design under Grand Duke Carl August. After 1918 the Renaissance Palace became a museum. According to the Stiftung Thüringer Schlösser und Gärten it is closed for renovation, while the gardens are open all year.",
+      "source": {
+        "label": "Researched by Claude from: Thüringer Schlösser: Dornburger Schlösser und Gärten; Wikipedia: Dornburger Schlösser.",
+        "url": "https://www.thueringerschloesser.de/objekt/dornburg",
+        "references": [
+          "https://www.thueringerschloesser.de/objekt/dornburg",
+          "https://de.wikipedia.org/wiki/Dornburger_Schl%C3%B6sser"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Dornburg_an_der_Saale_Dornburger_Schl%C3%B6sser_Renaissanceschloss_Foto_2008_Wolfgang_Pehlemann_Wiesbaden_IMG_0106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Dornburg_an_der_Saale_Dornburger_Schl%C3%B6sser_Renaissanceschloss_Foto_2008_Wolfgang_Pehlemann_Wiesbaden_IMG_0106.jpg/1280px-Dornburg_an_der_Saale_Dornburger_Schl%C3%B6sser_Renaissanceschloss_Foto_2008_Wolfgang_Pehlemann_Wiesbaden_IMG_0106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1000,
+      "thumbWidth": 1280,
+      "thumbHeight": 800,
+      "commonsTitle": "File:Dornburg an der Saale Dornburger Schlösser Renaissanceschloss Foto 2008 Wolfgang Pehlemann Wiesbaden IMG 0106.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornburg_an_der_Saale_Dornburger_Schl%C3%B6sser_Renaissanceschloss_Foto_2008_Wolfgang_Pehlemann_Wiesbaden_IMG_0106.jpg",
+      "author": "Wolfgang Pehlemann Wiesbaden Germany",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dornburg an der Saale Dornburger Schlösser Renaissanceschloss Foto 2008 Wolfgang Pehlemann Wiesbaden IMG_0106",
+      "alt": {
+        "de": "Ansicht von Renaissanceschloss Dornburg",
+        "en": "View of Renaissanceschloss Dornburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Renaissanceschloss_Dornburg_2022CF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Renaissanceschloss_Dornburg_2022CF.jpg/1280px-Renaissanceschloss_Dornburg_2022CF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6056,
+      "height": 4037,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Renaissanceschloss Dornburg 2022CF.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Renaissanceschloss_Dornburg_2022CF.jpg",
+      "author": "Clemensfranz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Clemensfranz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dornburg in Thüringen. Das Renaissanceschloss ist eins der drei Dornburger Schlösser. Es steht unter Denkmalschutz.",
+      "alt": {
+        "de": "Dornburg in Thüringen",
+        "en": "Dornburg in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Dornburger_Schl%C3%B6sser_2016-12-06_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Dornburger_Schl%C3%B6sser_2016-12-06_01.jpg/1280px-Dornburger_Schl%C3%B6sser_2016-12-06_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Dornburger Schlösser 2016-12-06 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornburger_Schl%C3%B6sser_2016-12-06_01.jpg",
+      "author": "(c) Gabriele Köhler",
+      "authorUrl": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dornburger Schlösser 2016",
+      "alt": {
+        "de": "Dornburger Schlösser 2016",
+        "en": "Dornburg Palaces 2016"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Dornburger_Schl%C3%B6sser_2016-12-06_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Dornburger_Schl%C3%B6sser_2016-12-06_02.jpg/1280px-Dornburger_Schl%C3%B6sser_2016-12-06_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5324,
+      "height": 3471,
+      "thumbWidth": 1280,
+      "thumbHeight": 835,
+      "commonsTitle": "File:Dornburger Schlösser 2016-12-06 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornburger_Schl%C3%B6sser_2016-12-06_02.jpg",
+      "author": "(c) Gabriele Köhler",
+      "authorUrl": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dornburger Schlösser 2016",
+      "alt": {
+        "de": "Dornburger Schlösser 2016",
+        "en": "Dornburg Palaces 2016"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Dornburger_Schl%C3%B6sser_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Dornburger_Schl%C3%B6sser_07.jpg/1280px-Dornburger_Schl%C3%B6sser_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Dornburger Schlösser 07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornburger_Schl%C3%B6sser_07.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Dornburger Schlösser, Thüringen; Blick aus dem Saaletal",
+      "alt": {
+        "de": "Dornburger Schlösser, Thüringen; Blick aus dem Saaletal",
+        "en": "Dornburg Palaces, Thuringia: view from the Saale valley"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Dornburg_an_der_Saale%2C_Renaissance-Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Dornburg_an_der_Saale%2C_Renaissance-Schloss.JPG/1280px-Dornburg_an_der_Saale%2C_Renaissance-Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Dornburg an der Saale, Renaissance-Schloss.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornburg_an_der_Saale,_Renaissance-Schloss.JPG",
+      "author": "MichaelWE",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:MichaelWE&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "1539-1547 als Herrenhaus errichtet, 1608 umgebaut, im 18.Jh. nach Süden erweitert, 1824 v.Großherzog Carl August erworben, 1828 mehrere Monate Wohnsitz Goethes",
+      "alt": {
+        "de": "1539-1547 als Herrenhaus errichtet, 1608 umgebaut, im 18.Jh. nach Süden erweitert, 1824 v.Großherzog Carl August, Renaissanceschloss Dornburg",
+        "en": "Built 1539–1547 as a manor house, rebuilt 1608, extended to the south in the 18th century, 1824 by Grand Duke Carl August, Renaissanceschloss Dornburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Dornburger_Schl%C3%B6sser_2006-12-27_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Dornburger_Schl%C3%B6sser_2006-12-27_01.jpg/1280px-Dornburger_Schl%C3%B6sser_2006-12-27_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3024,
+      "height": 2016,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Dornburger Schlösser 2006-12-27 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornburger_Schl%C3%B6sser_2006-12-27_01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dornburger Schlösser, 2006",
+      "alt": {
+        "de": "Dornburger Schlösser, 2006",
+        "en": "Dornburg Palaces, 2006"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Dornburg-Camburg",
+      "en": "Dornburg-Camburg"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": "http://www.dornburg-schloesser.de",
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q79024165",
+    "osm": "https://www.openstreetmap.org/way/133612217",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Dornburger_Schl%C3%B6sser%2C_Renaissanceschloss"
+  },
+  "meta": {
+    "key": "Q79024165",
+    "osmIds": [
+      "way/133612217"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": [
+      "Q79024909"
+    ]
+  }
+}

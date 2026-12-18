@@ -1,0 +1,222 @@
+{
+  "slug": "ebersburg",
+  "osmId": "node/8022027204",
+  "wikidataId": "Q1279749",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.55407,
+  "lng": 10.880211,
+  "translations": {
+    "de": {
+      "name": "Ebersburg",
+      "description": "Burgruine im Harz in Deutschland",
+      "summary": "Die Ebersburg, ursprünglich Ebersberg genannt, ist die im Harz befindliche Ruine einer Höhenburg im thüringischen Landkreis Nordhausen. Sie liegt bei Sägemühle, einem Weiler der Gemeinde Harztor. Die Burg wurde im 12. Jahrhundert erbaut und gehört zu den Allzunah-Burgen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Ebersburg_(Harz)",
+        "revision": "269783289",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Ebersburg castle ruin",
+      "description": "castle ruin in Harz, Germany",
+      "summary": "The Ebersburg, originally called Ebersberg, is the ruin of a hilltop castle in the Harz in the Thuringian district of Nordhausen. It lies near Sägemühle, a hamlet of the municipality of Harztor. The castle was built in the 12th century and is one of the Allzunah castles.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Ebersburg_(Harz)",
+        "revision": "269783289",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ebersburg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ebersburg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 986,
+      "height": 1454,
+      "thumbWidth": 1280,
+      "thumbHeight": 1888,
+      "commonsTitle": "File:Ebersburg 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ebersburg_02.jpg",
+      "author": "MacElch (Rainer Kunze)",
+      "authorUrl": "https://de.wikipedia.org/wiki/User:MacElch",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ebersburg, Bergfried",
+      "alt": {
+        "de": "Ebersburg, Bergfried",
+        "en": "Ebersburg, keep"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Herrmannsacker_January_2016_by_Vincent_Eisfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Herrmannsacker_January_2016_by_Vincent_Eisfeld.jpg/1280px-Herrmannsacker_January_2016_by_Vincent_Eisfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 2072,
+      "thumbWidth": 1280,
+      "thumbHeight": 485,
+      "commonsTitle": "File:Herrmannsacker January 2016 by Vincent Eisfeld.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herrmannsacker_January_2016_by_Vincent_Eisfeld.jpg",
+      "author": "Vincent Eisfeld",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Vincent_Eisfeld",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick von der Ebersburg auf Herrmannsacker im Januar 2016 (ganz im Hintergrund ist die Hainleite erkennbar)",
+      "alt": {
+        "de": "Blick von der Ebersburg auf Herrmannsacker im Januar 2016 (ganz im Hintergrund ist die Hainleite erkennbar)",
+        "en": "View from the Ebersburg over Herrmannsacker in January 2016, with the Hainleite hills far in the background"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Burgruine_Ebersburg_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Burgruine_Ebersburg_06.jpg/1280px-Burgruine_Ebersburg_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5000,
+      "height": 2536,
+      "thumbWidth": 1280,
+      "thumbHeight": 649,
+      "commonsTitle": "File:Burgruine Ebersburg 06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Ebersburg_06.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Panorama Burghof Ruine Ebersburg",
+      "alt": {
+        "de": "Panorama Burghof Ruine Ebersburg",
+        "en": "Panorama of the courtyard of the Ebersburg ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ebersburg_%28Harz%29_13.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ebersburg_%28Harz%29_13.JPG/1280px-Ebersburg_%28Harz%29_13.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 3672,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Ebersburg (Harz) 13.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ebersburg_(Harz)_13.JPG",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Castle Ebersburg (Harz), Thuringia, Germany",
+      "alt": {
+        "de": "Burg Ebersburg (Harz), Thüringen, Deutschland",
+        "en": "Castle Ebersburg (Harz), Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ebersburg_%28Harz%29_12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Ebersburg_%28Harz%29_12.JPG/1280px-Ebersburg_%28Harz%29_12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 3672,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Ebersburg (Harz) 12.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ebersburg_(Harz)_12.JPG",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Castle Ebersburg (Harz), Thuringia, Germany",
+      "alt": {
+        "de": "Burg Ebersburg (Harz), Thüringen, Deutschland",
+        "en": "Castle Ebersburg (Harz), Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ebersburg_%28Harz%29_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Ebersburg_%28Harz%29_10.JPG/1280px-Ebersburg_%28Harz%29_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 3672,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Ebersburg (Harz) 10.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ebersburg_(Harz)_10.JPG",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Castle Ebersburg (Harz), Thuringia, Germany",
+      "alt": {
+        "de": "Burg Ebersburg (Harz), Thüringen, Deutschland",
+        "en": "Castle Ebersburg (Harz), Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Ebersburg_%28Harz%29_9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ebersburg_%28Harz%29_9.JPG/1280px-Ebersburg_%28Harz%29_9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 3672,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Ebersburg (Harz) 9.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ebersburg_(Harz)_9.JPG",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Castle Ebersburg (Harz), Thuringia, Germany",
+      "alt": {
+        "de": "Burg Ebersburg (Harz), Thüringen, Deutschland",
+        "en": "Castle Ebersburg (Harz), Thuringia, Germany"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Herrmannsacker",
+      "en": "Herrmannsacker"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Ebersburg_(Harz)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1279749",
+    "osm": "https://www.openstreetmap.org/node/8022027204",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Ebersburg_(Harz)"
+  },
+  "meta": {
+    "key": "Q1279749",
+    "osmIds": [
+      "node/8022027204"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

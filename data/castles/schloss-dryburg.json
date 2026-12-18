@@ -1,0 +1,217 @@
+{
+  "slug": "schloss-dryburg",
+  "osmId": "way/204324084",
+  "wikidataId": "Q2240669",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.109302,
+  "lng": 10.646489,
+  "translations": {
+    "de": {
+      "name": "Schloss Dryburg",
+      "description": "Schloss in Bad Langensalza, Deutschland",
+      "summary": "Schloss Dryburg ist das älteste erhaltene Wohngebäude in Bad Langensalza im Thüringer Unstrut-Hainich-Kreis. Es handelt sich um einen viergeschossigen Bau über L-förmigem Grundriss, der ehemals eine Burganlage mit Trockengraben und Vorburg war.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Dryburg",
+        "revision": "241013222",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Dryburg",
+      "description": "château in Bad Langensalza, Germany",
+      "summary": "Schloss Dryburg is the oldest surviving residential building in Bad Langensalza in the Thuringian Unstrut-Hainich-Kreis. It is a four-storey building on an L-shaped plan that was formerly a castle complex with a dry moat and an outer bailey.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Dryburg",
+        "revision": "241013222",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Dryburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Dryburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1000,
+      "height": 476,
+      "thumbWidth": 1280,
+      "thumbHeight": 609,
+      "commonsTitle": "File:Dryburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dryburg.jpg",
+      "author": "Albrecht Kiesow",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Dryburg, eine ehemalige Burganlage mit Trockengraben und Vorburg, ist heute das älteste erhaltene Wohngebäude von Bad Langensalza im Unstrut-Hainich-Kreis in Thüringen, ein viergeschossiger Bau über L-förmigem Grundriss.",
+      "alt": {
+        "de": "Schloss Dryburg, eine ehemalige Burganlage mit Trockengraben und Vorburg, ist heute das älteste erhaltene Wohngebäude",
+        "en": "Schloss Dryburg, a former castle complex with dry moat and outer bailey, is now the oldest surviving residential building"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Bad_Langensalza_Schloss_Dryburg_von_unten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Bad_Langensalza_Schloss_Dryburg_von_unten.jpg/1280px-Bad_Langensalza_Schloss_Dryburg_von_unten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4992,
+      "height": 3744,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Bad Langensalza Schloss Dryburg von unten.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Langensalza_Schloss_Dryburg_von_unten.jpg",
+      "author": "Ousw",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ousw",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Bad Langensalza Schloss Dryburg von unten",
+      "alt": {
+        "de": "Bad Langensalza Schloss Dryburg von unten",
+        "en": "Bad Langensalza, Schloss Dryburg seen from below"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/LangensalzaDryburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/LangensalzaDryburg.JPG/1280px-LangensalzaDryburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:LangensalzaDryburg.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LangensalzaDryburg.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dryburg castle in Bad Langensalza (Unstrut-Hainich_kreis, Thuringia)",
+      "alt": {
+        "de": "Schloss Dryburg in Bad Langensalza",
+        "en": "Dryburg castle in Bad Langensalza (Unstrut-Hainich_kreis, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Bad_Langensalza_Dryburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bad_Langensalza_Dryburg.jpg/1280px-Bad_Langensalza_Dryburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3029,
+      "height": 2019,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Bad Langensalza Dryburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Langensalza_Dryburg.jpg",
+      "author": "Michael Wittwer",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Wittwer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Dryburg in Bad Langensalza (Thüringen), von Ecke Karlstraße/Am Wilden Graben",
+      "alt": {
+        "de": "Schloss Dryburg in Bad Langensalza (Thüringen), von Ecke Karlstraße/Am Wilden Graben",
+        "en": "Schloss Dryburg in Bad Langensalza (Thuringia), from the corner of Karlstraße and Am Wilden Graben"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Bad_Langensalza_2021_-_Schloss_und_Marktkirche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Bad_Langensalza_2021_-_Schloss_und_Marktkirche.jpg/1280px-Bad_Langensalza_2021_-_Schloss_und_Marktkirche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2736,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Bad Langensalza 2021 - Schloss und Marktkirche.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Langensalza_2021_-_Schloss_und_Marktkirche.jpg",
+      "author": "Michael Wittwer",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Wittwer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick auf Schloss Dryburg und Marktkirche St. Bonifacii in Bad Langensalza, von der Straße \"Am Wilden Graben\" aus nach SO",
+      "alt": {
+        "de": "Blick auf Schloss Dryburg und Marktkirche St. Bonifacii in Bad Langensalza, von der Straße \"Am Wilden Graben\" aus nach",
+        "en": "View of Schloss Dryburg and the market church of St. Bonifacii in Bad Langensalza, from the street Am Wilden Graben"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Schloss_Dryburg_Bad_Langensalza.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Schloss_Dryburg_Bad_Langensalza.JPG/1280px-Schloss_Dryburg_Bad_Langensalza.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Dryburg Bad Langensalza.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Dryburg_Bad_Langensalza.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Dryburg in Bad Langensalza (Thüringen)",
+      "alt": {
+        "de": "Schloss Dryburg in Bad Langensalza (Thüringen)",
+        "en": "Schloss Dryburg in Bad Langensalza (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Schloss_Dryburg_Bad_Langensalza2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Schloss_Dryburg_Bad_Langensalza2.JPG/1280px-Schloss_Dryburg_Bad_Langensalza2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Dryburg Bad Langensalza2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Dryburg_Bad_Langensalza2.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Schloss Dryburg in Bad Langensalza (Thüringen).",
+      "alt": {
+        "de": "Das Schloss Dryburg in Bad Langensalza (Thüringen)",
+        "en": "Schloss Dryburg in Bad Langensalza (Thuringia)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Langensalza",
+      "en": "Bad Langensalza"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Dryburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2240669",
+    "osm": "https://www.openstreetmap.org/way/204324084",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Dryburg"
+  },
+  "meta": {
+    "key": "Q2240669",
+    "osmIds": [
+      "way/204324084"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

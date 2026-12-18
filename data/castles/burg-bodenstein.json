@@ -1,0 +1,222 @@
+{
+  "slug": "burg-bodenstein",
+  "osmId": "way/234932599",
+  "wikidataId": "Q1011102",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.453585,
+  "lng": 10.342574,
+  "translations": {
+    "de": {
+      "name": "Burg Bodenstein",
+      "description": "Burg in Leinefelde-Worbis, Landkreis Eichsfeld, Thüringen",
+      "summary": "Die Burg Bodenstein ist eine mittelalterliche Burg oberhalb des Dorfes Wintzingerode, heute Ortsteil von Leinefelde-Worbis im Landkreis Eichsfeld in Thüringen, nach dem sich die Familie der späteren Burgherren benannte. Sie ist die am besten erhaltene Burg im Eichsfeld. Die Höhenburg liegt im Ohmgebirge im nördlichen Eichsfeld. Im Tal vor der Burg liegt das Dorf Wintzingerode und der Unstrut-Hahle-Radweg. Die nächstgelegene Stadt ist Leinefelde-Worbis.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Bodenstein",
+        "revision": "271888563",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Bodenstein",
+      "description": "castle in Leinefelde-Worbis, Thuringia, Germany",
+      "summary": "Burg Bodenstein is a medieval castle above the village of Wintzingerode, today a district of Leinefelde-Worbis in the Eichsfeld district in Thuringia, after which the family of the later castle lords named themselves. It is the best-preserved castle in the Eichsfeld. The hilltop castle lies in the Ohmgebirge in the northern Eichsfeld. In the valley in front of the castle lie the village of Wintzingerode and the Unstrut-Hahle cycle route. The nearest town is Leinefelde-Worbis.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Bodenstein",
+        "revision": "271888563",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/0702247011_bodenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/0702247011_bodenstein.jpg/1280px-0702247011_bodenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1500,
+      "height": 1051,
+      "thumbWidth": 1280,
+      "thumbHeight": 897,
+      "commonsTitle": "File:0702247011 bodenstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:0702247011_bodenstein.jpg",
+      "author": "pixlux.de",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Pixlux.de&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle Bodenstein, entrance, Germany",
+      "alt": {
+        "de": "Burg Bodenstein, Eingang, Deutschland",
+        "en": "Castle Bodenstein, entrance, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Burg_Bodenstein_-_Blick_von_Osten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Burg_Bodenstein_-_Blick_von_Osten.jpg/1280px-Burg_Bodenstein_-_Blick_von_Osten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 11287,
+      "height": 5730,
+      "thumbWidth": 1280,
+      "thumbHeight": 650,
+      "commonsTitle": "File:Burg Bodenstein - Blick von Osten.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Bodenstein_-_Blick_von_Osten.jpg",
+      "author": "Börste",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:B%C3%B6rste&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Bild zeigt den Blick von Osten über die Zugbrücke auf Burg Bodenstein im Ohmgebirge, Thüringen. Aufgenommen am 7. September 2024.",
+      "alt": {
+        "de": "Das Bild zeigt den Blick von Osten über die Zugbrücke auf Burg Bodenstein im Ohmgebirge, Thüringen",
+        "en": "View from the east across the drawbridge to Burg Bodenstein in the Ohmgebirge, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Wintzingerode_St._Katharina_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Wintzingerode_St._Katharina_02.jpg/1280px-Wintzingerode_St._Katharina_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7170,
+      "height": 3331,
+      "thumbWidth": 1280,
+      "thumbHeight": 595,
+      "commonsTitle": "File:Wintzingerode St. Katharina 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wintzingerode_St._Katharina_02.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dorfplatz Wintzingerode mit Wehrkirche St. Katharina und Burg Bodenstein",
+      "alt": {
+        "de": "Dorfplatz Wintzingerode mit Wehrkirche St. Katharina und Burg Bodenstein",
+        "en": "Wintzingerode village square with the fortified church of St. Catherine and Burg Bodenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Unstrut-Hahle-Radweg_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Unstrut-Hahle-Radweg_03.jpg/1280px-Unstrut-Hahle-Radweg_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7000,
+      "height": 1775,
+      "thumbWidth": 1280,
+      "thumbHeight": 325,
+      "commonsTitle": "File:Unstrut-Hahle-Radweg 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unstrut-Hahle-Radweg_03.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick vom Unstrut-Hahle-Radweg über Wintzingerode zur Burg Bodenstein",
+      "alt": {
+        "de": "Blick vom Unstrut-Hahle-Radweg über Wintzingerode zur Burg Bodenstein",
+        "en": "View from the Unstrut-Hahle cycle path over Wintzingerode to Burg Bodenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Burg_Scharfenstein_%28Eichsfeld%29_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Burg_Scharfenstein_%28Eichsfeld%29_13.jpg/1280px-Burg_Scharfenstein_%28Eichsfeld%29_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6000,
+      "height": 1272,
+      "thumbWidth": 1280,
+      "thumbHeight": 271,
+      "commonsTitle": "File:Burg Scharfenstein (Eichsfeld) 13.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Scharfenstein_(Eichsfeld)_13.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick von der Aussichtsterrasse der Burg Scharfenstein nach Nordosten ins Eichsfeld. Links Burg Bodenstein, dahinter der Brocken, rechts die Eichsfelder Pforte",
+      "alt": {
+        "de": "Blick von der Aussichtsterrasse der Burg Scharfenstein nach Nordosten ins Eichsfeld, Burg Bodenstein",
+        "en": "View from the viewing terrace of Burg Scharfenstein to the northeast into the Eichsfeld, Burg Bodenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Burg_Bodenstein_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Burg_Bodenstein_01.jpg/1280px-Burg_Bodenstein_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burg Bodenstein 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Bodenstein_01.jpg",
+      "author": "Michael Fiegle",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Fiegle",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Bodenstein (Ohmgebirge) von Osten gesehen.",
+      "alt": {
+        "de": "Burg Bodenstein (Ohmgebirge) von Osten gesehen",
+        "en": "Burg Bodenstein (Ohmgebirge) seen from the east"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Bodenstein_Burg_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Bodenstein_Burg_07.jpg/1280px-Bodenstein_Burg_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5304,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 880,
+      "commonsTitle": "File:Bodenstein Burg 07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bodenstein_Burg_07.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Bodenstein, Blick in den Burghof",
+      "alt": {
+        "de": "Burg Bodenstein, Blick in den Burghof",
+        "en": "Burg Bodenstein, view into the castle courtyard"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Leinefelde-Worbis",
+      "en": "Leinefelde-Worbis"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.burg-bodenstein.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Bodenstein",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1011102",
+    "osm": "https://www.openstreetmap.org/way/234932599",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Bodenstein"
+  },
+  "meta": {
+    "key": "Q1011102",
+    "osmIds": [
+      "way/234932599"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

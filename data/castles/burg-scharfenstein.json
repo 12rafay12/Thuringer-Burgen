@@ -1,0 +1,217 @@
+{
+  "slug": "burg-scharfenstein",
+  "osmId": "way/203926505",
+  "wikidataId": "Q1013849",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.363341,
+  "lng": 10.268963,
+  "translations": {
+    "de": {
+      "name": "Burg Scharfenstein",
+      "description": "Burg in Deutschland",
+      "summary": "Die Burg Scharfenstein ist eine hochmittelalterliche Burg im Eichsfeld, die im Jahr 1209 erstmals urkundlich erwähnt wurde.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Scharfenstein_(Eichsfeld)",
+        "revision": "272715949",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Scharfenstein",
+      "description": "castle in Leinefelde-Worbis",
+      "summary": "Burg Scharfenstein is a High Medieval castle in the Eichsfeld that was first mentioned in documents in 1209.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Scharfenstein_(Eichsfeld)",
+        "revision": "272715949",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Burg_Scharfenstein_-_Nordwestseite_der_Kernburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Burg_Scharfenstein_-_Nordwestseite_der_Kernburg.jpg/1280px-Burg_Scharfenstein_-_Nordwestseite_der_Kernburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2480,
+      "height": 1654,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Burg Scharfenstein - Nordwestseite der Kernburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Scharfenstein_-_Nordwestseite_der_Kernburg.jpg",
+      "author": "Rainer Kunze",
+      "authorUrl": "https://en.wikipedia.org/wiki/de:User:MacElch",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Nordwestseite der Kernburg",
+      "alt": {
+        "de": "Nordwestseite der Kernburg, Burg Scharfenstein",
+        "en": "Northwest side of the main castle, Burg Scharfenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Burg_Scharfenstein_%28Eichsfeld%29_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Burg_Scharfenstein_%28Eichsfeld%29_08.jpg/1280px-Burg_Scharfenstein_%28Eichsfeld%29_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 9662,
+      "height": 3470,
+      "thumbWidth": 1280,
+      "thumbHeight": 460,
+      "commonsTitle": "File:Burg Scharfenstein (Eichsfeld) 08.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Scharfenstein_(Eichsfeld)_08.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "im Schloss (Kernburg) der Burg Scharfenstein (Eichsfeld)",
+      "alt": {
+        "de": "Im Schloss (Kernburg) der Burg Scharfenstein (Eichsfeld)",
+        "en": "Inside the palace (main castle) of Burg Scharfenstein (Eichsfeld)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Burg_Scharfenstein_%28Eichsfeld%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Burg_Scharfenstein_%28Eichsfeld%29_02.jpg/1280px-Burg_Scharfenstein_%28Eichsfeld%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8833,
+      "height": 3615,
+      "thumbWidth": 1280,
+      "thumbHeight": 524,
+      "commonsTitle": "File:Burg Scharfenstein (Eichsfeld) 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Scharfenstein_(Eichsfeld)_02.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burginnenhof der Burg Scharfenstein (Eichsfeld)",
+      "alt": {
+        "de": "Burginnenhof der Burg Scharfenstein (Eichsfeld)",
+        "en": "Inner courtyard of Burg Scharfenstein (Eichsfeld)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Burghof_Burg_Scharfenstein_%28Eichsfeld%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Burghof_Burg_Scharfenstein_%28Eichsfeld%29.jpg/1280px-Burghof_Burg_Scharfenstein_%28Eichsfeld%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7472,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 329,
+      "commonsTitle": "File:Burghof Burg Scharfenstein (Eichsfeld).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burghof_Burg_Scharfenstein_(Eichsfeld).jpg",
+      "author": "Tkarcher",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tkarcher",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Panorama des Burghofs der Burg Scharfenstein im thüringischen Landkreis Eichsfeld.",
+      "alt": {
+        "de": "Panorama des Burghofs der Burg Scharfenstein im thüringischen Landkreis Eichsfeld",
+        "en": "Panorama of the courtyard of Burg Scharfenstein in the Eichsfeld district, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Burg_Scharfenstein_%28Eichsfeld%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Burg_Scharfenstein_%28Eichsfeld%29_12.jpg/1280px-Burg_Scharfenstein_%28Eichsfeld%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7112,
+      "height": 2224,
+      "thumbWidth": 1280,
+      "thumbHeight": 400,
+      "commonsTitle": "File:Burg Scharfenstein (Eichsfeld) 12.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Scharfenstein_(Eichsfeld)_12.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick von der Burg Scharfenstein auf Breitenbach",
+      "alt": {
+        "de": "Blick von der Burg Scharfenstein auf Breitenbach",
+        "en": "View from Burg Scharfenstein to Breitenbach"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Burg_Scharfenstein_%28Eichsfeld%29_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Burg_Scharfenstein_%28Eichsfeld%29_11.jpg/1280px-Burg_Scharfenstein_%28Eichsfeld%29_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6912,
+      "height": 2528,
+      "thumbWidth": 1280,
+      "thumbHeight": 468,
+      "commonsTitle": "File:Burg Scharfenstein (Eichsfeld) 11.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Scharfenstein_(Eichsfeld)_11.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Beuren und oberes Leinetal von der Burg Scharfenstein aus gesehen",
+      "alt": {
+        "de": "Beuren und oberes Leinetal von der Burg Scharfenstein aus gesehen",
+        "en": "Beuren and the upper Leine valley seen from Burg Scharfenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Burg_Scharfenstein_%28Eichsfeld%29_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Burg_Scharfenstein_%28Eichsfeld%29_13.jpg/1280px-Burg_Scharfenstein_%28Eichsfeld%29_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6000,
+      "height": 1272,
+      "thumbWidth": 1280,
+      "thumbHeight": 271,
+      "commonsTitle": "File:Burg Scharfenstein (Eichsfeld) 13.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Scharfenstein_(Eichsfeld)_13.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick von der Aussichtsterrasse der Burg Scharfenstein nach Nordosten ins Eichsfeld. Links Burg Bodenstein, dahinter der Brocken, rechts die Eichsfelder Pforte",
+      "alt": {
+        "de": "Blick von der Aussichtsterrasse der Burg Scharfenstein nach Nordosten ins Eichsfeld",
+        "en": "View from the viewing terrace of Burg Scharfenstein to the northeast into the Eichsfeld"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1209,
+    "location": {
+      "de": "Leinefelde-Worbis",
+      "en": "Leinefelde-Worbis"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Scharfenstein_(Eichsfeld)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1013849",
+    "osm": "https://www.openstreetmap.org/way/203926505",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Scharfenstein_(Eichsfeld)"
+  },
+  "meta": {
+    "key": "Q1013849",
+    "osmIds": [
+      "way/203926505"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

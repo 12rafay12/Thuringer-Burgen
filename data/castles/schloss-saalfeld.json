@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-saalfeld",
+  "osmId": "way/55179196",
+  "wikidataId": "Q2243267",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.653647,
+  "lng": 11.35901,
+  "translations": {
+    "de": {
+      "name": "Schloss Saalfeld",
+      "description": "Schloss in Deutschland",
+      "summary": "Schloss Saalfeld ist ein barockes Schloss auf dem Gelände eines ehemaligen Benediktinerklosters in Saalfeld im Tal der Saale. Es wurde von 1677 bis 1726 und unter mehreren Bauleitern errichtet. Das Gebäude diente bis 1735 als Residenz des Herzogs Johann Ernst von Sachsen-Saalfeld.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Saalfeld",
+        "revision": "259345518",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Saalfeld/Saale",
+      "description": "building in Saalfeld/Saale (Germany)",
+      "summary": "Schloss Saalfeld is a Baroque palace on the grounds of a former Benedictine monastery in Saalfeld in the Saale valley. It was built from 1677 to 1726 under several master builders. Until 1735 the building served as the residence of Duke Johann Ernst of Saxe-Saalfeld.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Saalfeld",
+        "revision": "259345518",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Saalfeld_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_-_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld-Saale%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Saalfeld_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_-_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld-Saale%22.jpg/1280px-Saalfeld_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_-_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld-Saale%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4359,
+      "height": 2451,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Saalfeld Schloßstraße 24 Schloss - Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld-Saale\".jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saalfeld_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_-_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld-Saale%22.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Saalfeld Schloßstraße 24 Schloss - Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld/Saale\"",
+      "alt": {
+        "de": "Saalfeld Schloßstraße 24 Schloss - Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld/Saale\"",
+        "en": "Saalfeld, Schloßstraße 24: palace, part of the ensemble “Schloss und Park Saalfeld/Saale”"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Saalfeld_Schlo%C3%9Fstra%C3%9Fe_22-24_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_-_Saale%22_mit_Einfriedung%2C_Nebengeb%C3%A4ude%2C_Orangerie%2C_Teepavillon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Saalfeld_Schlo%C3%9Fstra%C3%9Fe_22-24_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_-_Saale%22_mit_Einfriedung%2C_Nebengeb%C3%A4ude%2C_Orangerie%2C_Teepavillon.jpg/1280px-Saalfeld_Schlo%C3%9Fstra%C3%9Fe_22-24_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_-_Saale%22_mit_Einfriedung%2C_Nebengeb%C3%A4ude%2C_Orangerie%2C_Teepavillon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 2593,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Saalfeld Schloßstraße 22-24 Sachgesamtheit \"Schloss und Park Saalfeld - Saale\" mit Einfriedung, Nebengebäude, Orangerie, Teepavillon.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saalfeld_Schlo%C3%9Fstra%C3%9Fe_22-24_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_-_Saale%22_mit_Einfriedung,_Nebengeb%C3%A4ude,_Orangerie,_Teepavillon.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Saalfeld Schloßstraße 22-24 Sachgesamtheit \"Schloss und Park Saalfeld - Saale\" mit Einfriedung, Nebengebäude, Orangerie, Teepavillon, Marstall, Brunnen, ehem. Schlossgärtnerei",
+      "alt": {
+        "de": "Saalfeld Schloßstraße 22-24 Sachgesamtheit \"Schloss und Park Saalfeld - Saale\" mit Einfriedung, Nebengebäude",
+        "en": "Saalfeld, Schloßstraße 22–24: ensemble “Schloss und Park Saalfeld/Saale” with enclosure and outbuilding"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Saalfeld-Saale_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_Saale%22_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Saalfeld-Saale_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_Saale%22_5.jpg/1280px-Saalfeld-Saale_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_Saale%22_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4559,
+      "height": 2564,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Saalfeld-Saale Schloßstraße 24 Schloss Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld Saale\" 5.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saalfeld-Saale_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_Saale%22_5.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Saalfeld-Saale Schloßstraße 24 Schloss Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld Saale\" 5",
+      "alt": {
+        "de": "Saalfeld-Saale Schloßstraße 24 Schloss Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld Saale\" 5",
+        "en": "Saalfeld, Schloßstraße 24: palace, part of the ensemble “Schloss und Park Saalfeld/Saale” (view 5)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Saalfeld_Schlo%C3%9Fstra%C3%9Fe_Orangerie_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld-Saale%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Saalfeld_Schlo%C3%9Fstra%C3%9Fe_Orangerie_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld-Saale%22.jpg/1280px-Saalfeld_Schlo%C3%9Fstra%C3%9Fe_Orangerie_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld-Saale%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4520,
+      "height": 2544,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Saalfeld Schloßstraße Orangerie Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld-Saale\".jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saalfeld_Schlo%C3%9Fstra%C3%9Fe_Orangerie_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld-Saale%22.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Saalfeld/Saale , Orangerie, Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld-Saale\"",
+      "alt": {
+        "de": "Schloss Saalfeld/Saale, Orangerie, Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld-Saale\"",
+        "en": "Schloss Saalfeld/Saale, orangery, part of the ensemble “Schloss und Park Saalfeld-Saale”"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Saalfeld-Saale_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_Saale%22_Treppenhaus_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Saalfeld-Saale_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_Saale%22_Treppenhaus_29.jpg/1280px-Saalfeld-Saale_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_Saale%22_Treppenhaus_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4481,
+      "height": 2523,
+      "thumbWidth": 1280,
+      "thumbHeight": 721,
+      "commonsTitle": "File:Saalfeld-Saale Schloßstraße 24 Schloss Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld Saale\" Treppenhaus 29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saalfeld-Saale_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_Saale%22_Treppenhaus_29.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Saalfeld-Saale Schloßstraße 24 Schloss Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld Saale\" 29",
+      "alt": {
+        "de": "Saalfeld-Saale Schloßstraße 24 Schloss Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld Saale\" 29",
+        "en": "Saalfeld, Schloßstraße 24: palace, part of the ensemble “Schloss und Park Saalfeld/Saale” (view 29)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Saalfeld-Saale_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_Saale%22_Schlosskapelle_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Saalfeld-Saale_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_Saale%22_Schlosskapelle_16.jpg/1280px-Saalfeld-Saale_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_Saale%22_Schlosskapelle_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4317,
+      "height": 2428,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Saalfeld-Saale Schloßstraße 24 Schloss Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld Saale\" Schlosskapelle 16.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saalfeld-Saale_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_Saale%22_Schlosskapelle_16.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Saalfeld-Saale Schloßstraße 24 Schloss Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld Saale\" Schlosskapelle 16",
+      "alt": {
+        "de": "Saalfeld-Saale Schloßstraße 24 Schloss Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld Saale\" Schlosskapelle 16",
+        "en": "Saalfeld, Schloßstraße 24: palace chapel, part of the ensemble “Schloss und Park Saalfeld/Saale” (view 16)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Saalfeld-Saale_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_Saale%22_Schlosskapelle_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Saalfeld-Saale_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_Saale%22_Schlosskapelle_20.jpg/1280px-Saalfeld-Saale_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_Saale%22_Schlosskapelle_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4313,
+      "height": 2424,
+      "thumbWidth": 1280,
+      "thumbHeight": 719,
+      "commonsTitle": "File:Saalfeld-Saale Schloßstraße 24 Schloss Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld Saale\" Schlosskapelle 20.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saalfeld-Saale_Schlo%C3%9Fstra%C3%9Fe_24_Schloss_Bestandteil_Sachgesamtheit_%22Schloss_und_Park_Saalfeld_Saale%22_Schlosskapelle_20.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Saalfeld-Saale Schloßstraße 24 Schloss Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld Saale\" Schlosskapelle 20",
+      "alt": {
+        "de": "Saalfeld-Saale Schloßstraße 24 Schloss Bestandteil Sachgesamtheit \"Schloss und Park Saalfeld Saale\" Schlosskapelle 20",
+        "en": "Saalfeld, Schloßstraße 24: palace chapel, part of the ensemble “Schloss und Park Saalfeld/Saale” (view 20)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Saalfeld/Saale",
+      "en": "Saalfeld"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://saalfeld-tourismus.de/residenzschloss-und-schlosspark/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Saalfeld",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2243267",
+    "osm": "https://www.openstreetmap.org/way/55179196",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Saalfeld%2FSaale"
+  },
+  "meta": {
+    "key": "Q2243267",
+    "osmIds": [
+      "way/55179196"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

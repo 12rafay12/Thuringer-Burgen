@@ -1,0 +1,231 @@
+{
+  "slug": "eisenacher-stadtschloss",
+  "osmId": "way/507621491",
+  "wikidataId": "Q1311283",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.975295,
+  "lng": 10.319998,
+  "translations": {
+    "de": {
+      "name": "Eisenacher Stadtschloss",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Eisenacher Stadtschloss ist ein Schloss an der Nordseite des Marktplatzes der Stadt Eisenach in Thüringen. Es war Residenz der Herzöge von Sachsen-Eisenach und später eine Residenz der Großherzöge von Sachsen-Weimar-Eisenach. Heute sind dort Büroräume der Stadtverwaltung (Kulturamt), das Stadtarchiv Eisenach und seit 1931 das Thüringer Museum untergebracht.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Eisenacher_Stadtschloss",
+        "revision": "263925050",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Stadtschloss Eisenach",
+      "description": "château",
+      "summary": "The Eisenacher Stadtschloss is a palace on the north side of the market square of the town of Eisenach in Thuringia. It was the residence of the dukes of Saxe-Eisenach and later a residence of the grand dukes of Saxe-Weimar-Eisenach. Today it houses offices of the city administration (cultural office), the Eisenach city archive and, since 1931, the Thüringer Museum.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Eisenacher_Stadtschloss",
+        "revision": "263925050",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Thuringia_Eisenach_asv2020-07_img29_Market_Square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Thuringia_Eisenach_asv2020-07_img29_Market_Square.jpg/1280px-Thuringia_Eisenach_asv2020-07_img29_Market_Square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7492,
+      "height": 3746,
+      "thumbWidth": 1280,
+      "thumbHeight": 640,
+      "commonsTitle": "File:Thuringia Eisenach asv2020-07 img29 Market Square.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuringia_Eisenach_asv2020-07_img29_Market_Square.jpg",
+      "author": "A.Savin",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:A.Savin",
+      "license": "FAL",
+      "licenseUrl": "http://artlibre.org/licence/lal/en",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "City Palace at Market Square in Eisenach (Thuringia, Germany)",
+      "alt": {
+        "de": "Stadtschloss am Markt in Eisenach (Thüringen, Deutschland)",
+        "en": "City Palace at Market Square in Eisenach (Thuringia, Germany)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/City_palace_-_Stadtschloss_-_Eisenach_-_Thuringia_-_Germany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/City_palace_-_Stadtschloss_-_Eisenach_-_Thuringia_-_Germany.jpg/1280px-City_palace_-_Stadtschloss_-_Eisenach_-_Thuringia_-_Germany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7097,
+      "height": 4737,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:City palace - Stadtschloss - Eisenach - Thuringia - Germany.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_palace_-_Stadtschloss_-_Eisenach_-_Thuringia_-_Germany.jpg",
+      "author": "Norbert Nagel",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NorbertNagel",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "City palace, Eisenach, Thuringia, Germany.",
+      "alt": {
+        "de": "Stadtschloss, Eisenach, Thüringen, Deutschland",
+        "en": "City palace, Eisenach, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/City_castle_of_Eisenach_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/City_castle_of_Eisenach_%282%29.jpg/1280px-City_castle_of_Eisenach_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5563,
+      "height": 3576,
+      "thumbWidth": 1280,
+      "thumbHeight": 823,
+      "commonsTitle": "File:City castle of Eisenach (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_castle_of_Eisenach_(2).jpg",
+      "author": "Krzysztof Golik",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tournasol7",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "South wing of city castle of Eisenach, Thuringia, Germany",
+      "alt": {
+        "de": "Südflügel des Stadtschlosses Eisenach, Thüringen, Deutschland",
+        "en": "South wing of city castle of Eisenach, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Eisenach_Germany_Stadtschloss-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Eisenach_Germany_Stadtschloss-01.jpg/1280px-Eisenach_Germany_Stadtschloss-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5548,
+      "height": 3699,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Eisenach Germany Stadtschloss-01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenach_Germany_Stadtschloss-01.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Cccefalon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenach, Germany: Stadtschloss Eisenach with St.-Georgsbrunnen",
+      "alt": {
+        "de": "Eisenach, Deutschland: Stadtschloss Eisenach mit St.-Georgsbrunnen",
+        "en": "Eisenach, Germany: Stadtschloss Eisenach with St.-Georgsbrunnen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/City_castle_of_Eisenach_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/City_castle_of_Eisenach_%283%29.jpg/1280px-City_castle_of_Eisenach_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4934,
+      "height": 2990,
+      "thumbWidth": 1280,
+      "thumbHeight": 776,
+      "commonsTitle": "File:City castle of Eisenach (3).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_castle_of_Eisenach_(3).jpg",
+      "author": "Krzysztof Golik",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tournasol7",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "South wing of city castle of Eisenach, Thuringia, Germany",
+      "alt": {
+        "de": "Südflügel des Stadtschlosses Eisenach, Thüringen, Deutschland",
+        "en": "South wing of city castle of Eisenach, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/City_castle_of_Eisenach_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/City_castle_of_Eisenach_%281%29.jpg/1280px-City_castle_of_Eisenach_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4792,
+      "height": 3439,
+      "thumbWidth": 1280,
+      "thumbHeight": 919,
+      "commonsTitle": "File:City castle of Eisenach (1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_castle_of_Eisenach_(1).jpg",
+      "author": "Krzysztof Golik",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tournasol7",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "South wing of city castle of Eisenach, Thuringia, Germany",
+      "alt": {
+        "de": "Südflügel des Stadtschlosses Eisenach, Thüringen, Deutschland",
+        "en": "South wing of city castle of Eisenach, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/City_castle_of_Eisenach_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/City_castle_of_Eisenach_%284%29.jpg/1280px-City_castle_of_Eisenach_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4599,
+      "height": 2908,
+      "thumbWidth": 1280,
+      "thumbHeight": 809,
+      "commonsTitle": "File:City castle of Eisenach (4).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_castle_of_Eisenach_(4).jpg",
+      "author": "Krzysztof Golik",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tournasol7",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "South wing of city castle of Eisenach, Thuringia, Germany",
+      "alt": {
+        "de": "Südflügel des Stadtschlosses Eisenach, Thüringen, Deutschland",
+        "en": "South wing of city castle of Eisenach, Thuringia, Germany"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Eisenach",
+      "en": "Eisenach"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      },
+      {
+        "kind": "archive",
+        "basis": "text"
+      },
+      {
+        "kind": "office",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Eisenacher_Stadtschloss",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1311283",
+    "osm": "https://www.openstreetmap.org/way/507621491",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Stadtschloss_Eisenach"
+  },
+  "meta": {
+    "key": "Q1311283",
+    "osmIds": [
+      "way/507621491"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

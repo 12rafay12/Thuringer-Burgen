@@ -1,0 +1,225 @@
+{
+  "slug": "hinteres-schloss-henfstaedt",
+  "osmId": "way/658407725",
+  "wikidataId": "Q130611857",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.516203,
+  "lng": 10.590137,
+  "translations": {
+    "de": {
+      "name": "Hinteres Schloss Henfstädt",
+      "description": "Burg in Henfstädt, Thüringen",
+      "summary": "Das Hintere Schloss in Henfstädt im Landkreis Hildburghausen ist das Hauptgebäude eines ehemaligen Ritterguts. Das Gut war eines der Burggüter der Osterburg. 1358 wird es Johann und Werner Zufraß anvertraut. 1580 belehnte Graf Georg Ernst von Henneberg-Schleusingen den Rat Caspar von Hanstein damit. Dieser ließ 1595/96 das zweigeschossige Renaissance-Herrenhaus mit Treppenturm und geschweiftem Giebel bauen. Später gehörte es der Familie von Harbou. Nach der Enteignung 1945 diente es als Flüchtlingsunterkunft, Internat und Hühnerstall. Ein Unwetter beschädigte 1980 das Dach, danach verfiel das Haus zur Ruine. Seit 2015 wird es mit Hilfe der Deutschen Stiftung Denkmalschutz erhalten.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Deutsche Stiftung Denkmalschutz: Hinteres Schloss Henfstädt; Wikipedia: Hinteres Schloss Henfstädt; Alle Burgen: Objekt 7182.",
+        "url": "https://www.denkmalschutz.de/denkmal/hintere-schloss-henfstaedt.html",
+        "references": [
+          "https://www.denkmalschutz.de/denkmal/hintere-schloss-henfstaedt.html",
+          "https://de.wikipedia.org/wiki/Hinteres_Schloss_Henfst%C3%A4dt",
+          "https://www.alleburgen.de/bd.php?id=7182"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Hinteres Schloss Henfstädt",
+      "description": "castle in Henfstädt, Thuringia, Germany",
+      "summary": "The Hinteres Schloss (Rear Palace) in Henfstädt in the Hildburghausen district is the main building of a former manorial estate. The estate was one of the castle estates of the Osterburg. In 1358 it was entrusted to Johann and Werner Zufraß. In 1580 Count Georg Ernst of Henneberg-Schleusingen granted it as a fief to his councillor Caspar von Hanstein. He had the two-storey Renaissance manor house with a stair tower and curved gable built in 1595/96. It later belonged to the von Harbou family. After expropriation in 1945 it served as a refugee shelter, a boarding school and a henhouse. A storm damaged the roof in 1980, and the house decayed into a ruin. Since 2015 it has been preserved with the help of the Deutsche Stiftung Denkmalschutz.",
+      "source": {
+        "label": "Researched by Claude from: Deutsche Stiftung Denkmalschutz: Hinteres Schloss Henfstädt; Wikipedia: Hinteres Schloss Henfstädt; Alle Burgen: Objekt 7182.",
+        "url": "https://www.denkmalschutz.de/denkmal/hintere-schloss-henfstaedt.html",
+        "references": [
+          "https://www.denkmalschutz.de/denkmal/hintere-schloss-henfstaedt.html",
+          "https://de.wikipedia.org/wiki/Hinteres_Schloss_Henfst%C3%A4dt",
+          "https://www.alleburgen.de/bd.php?id=7182"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Burg_Henfst%C3%A4dt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Burg_Henfst%C3%A4dt.jpg/1280px-Burg_Henfst%C3%A4dt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3072,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Henfstädt.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Henfst%C3%A4dt.jpg",
+      "author": "Benutzer:Hejkal",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:Hejkal",
+      "license": "CC BY-SA 2.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Henfstädt",
+      "alt": {
+        "de": "Burg Henfstädt",
+        "en": "Burg Henfstädt"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Vorderes_Schloss%2C_Einfriedung_Henfst%C3%A4dt_20250309_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Vorderes_Schloss%2C_Einfriedung_Henfst%C3%A4dt_20250309_0001.jpg/1280px-Vorderes_Schloss%2C_Einfriedung_Henfst%C3%A4dt_20250309_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8428,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 836,
+      "commonsTitle": "File:Vorderes Schloss, Einfriedung Henfstädt 20250309 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vorderes_Schloss,_Einfriedung_Henfst%C3%A4dt_20250309_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Henfstädt: Vorderes Schloss, Einfriedung",
+      "alt": {
+        "de": "Henfstädt: Vorderes Schloss, Einfriedung",
+        "en": "Henfstädt: Vorderes Schloss, enclosure"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Vorderes_Schloss%2C_Einfriedung_Henfst%C3%A4dt_20250309_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Vorderes_Schloss%2C_Einfriedung_Henfst%C3%A4dt_20250309_0002.jpg/1280px-Vorderes_Schloss%2C_Einfriedung_Henfst%C3%A4dt_20250309_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8428,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 836,
+      "commonsTitle": "File:Vorderes Schloss, Einfriedung Henfstädt 20250309 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vorderes_Schloss,_Einfriedung_Henfst%C3%A4dt_20250309_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Henfstädt: Vorderes Schloss, Einfriedung",
+      "alt": {
+        "de": "Henfstädt: Vorderes Schloss, Einfriedung",
+        "en": "Henfstädt: Vorderes Schloss, enclosure"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Vorderes_Schloss_Henfst%C3%A4dt_20250309_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Vorderes_Schloss_Henfst%C3%A4dt_20250309_0003.jpg/1280px-Vorderes_Schloss_Henfst%C3%A4dt_20250309_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8428,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 836,
+      "commonsTitle": "File:Vorderes Schloss Henfstädt 20250309 0003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vorderes_Schloss_Henfst%C3%A4dt_20250309_0003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Henfstädt: Vorderes Schloss",
+      "alt": {
+        "de": "Henfstädt: Vorderes Schloss",
+        "en": "Henfstädt: Vorderes Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Vorderes_Schloss%2C_Einfriedung_Henfst%C3%A4dt_20250309_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Vorderes_Schloss%2C_Einfriedung_Henfst%C3%A4dt_20250309_0004.jpg/1280px-Vorderes_Schloss%2C_Einfriedung_Henfst%C3%A4dt_20250309_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7577,
+      "height": 4948,
+      "thumbWidth": 1280,
+      "thumbHeight": 836,
+      "commonsTitle": "File:Vorderes Schloss, Einfriedung Henfstädt 20250309 0004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vorderes_Schloss,_Einfriedung_Henfst%C3%A4dt_20250309_0004.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Henfstädt: Vorderes Schloss, Einfriedung",
+      "alt": {
+        "de": "Henfstädt: Vorderes Schloss, Einfriedung",
+        "en": "Henfstädt: Vorderes Schloss, enclosure"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Vorderes_Schloss_Henfst%C3%A4dt_20250309_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Vorderes_Schloss_Henfst%C3%A4dt_20250309_0002.jpg/1280px-Vorderes_Schloss_Henfst%C3%A4dt_20250309_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7515,
+      "height": 4904,
+      "thumbWidth": 1280,
+      "thumbHeight": 835,
+      "commonsTitle": "File:Vorderes Schloss Henfstädt 20250309 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vorderes_Schloss_Henfst%C3%A4dt_20250309_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Henfstädt: Vorderes Schloss",
+      "alt": {
+        "de": "Henfstädt: Vorderes Schloss",
+        "en": "Henfstädt: Vorderes Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Vorderes_Schloss_Henfst%C3%A4dt_20250309_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Vorderes_Schloss_Henfst%C3%A4dt_20250309_0001.jpg/1280px-Vorderes_Schloss_Henfst%C3%A4dt_20250309_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5504,
+      "height": 8292,
+      "thumbWidth": 1280,
+      "thumbHeight": 1928,
+      "commonsTitle": "File:Vorderes Schloss Henfstädt 20250309 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vorderes_Schloss_Henfst%C3%A4dt_20250309_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Henfstädt: Vorderes Schloss",
+      "alt": {
+        "de": "Henfstädt: Vorderes Schloss",
+        "en": "Henfstädt: Vorderes Schloss"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Henfstädt",
+      "en": "Henfstädt"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q130611857",
+    "osm": "https://www.openstreetmap.org/way/658407725",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Henfst%C3%A4dt"
+  },
+  "meta": {
+    "key": "Q130611857",
+    "osmIds": [
+      "way/658407725"
+    ],
+    "mergeBasis": "name+distance",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

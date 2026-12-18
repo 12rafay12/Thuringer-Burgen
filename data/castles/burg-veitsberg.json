@@ -1,0 +1,60 @@
+{
+  "slug": "burg-veitsberg",
+  "osmId": null,
+  "wikidataId": "Q15108308",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.79215,
+  "lng": 12.09067,
+  "translations": {
+    "de": {
+      "name": "Burg Veitsberg",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Burg Veitsberg ist abgegangene Höhenburg auf dem gleichnamigen Berg bei Veitsberg, einem Ortsteil der Stadt Berga-Wünschendorf im Landkreis Greiz in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Veitsberg",
+        "revision": "258065072",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Veitsberg",
+      "description": "castle in Thuringia, Germany",
+      "summary": "Burg Veitsberg is a lost hilltop castle on the mountain of the same name near Veitsberg, a district of the town of Berga-Wünschendorf in the Greiz district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Veitsberg",
+        "revision": "258065072",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Wünschendorf/Elster",
+      "en": "Wünschendorf/Elster"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Veitsberg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15108308",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q15108308",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

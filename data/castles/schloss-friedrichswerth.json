@@ -1,0 +1,223 @@
+{
+  "slug": "schloss-friedrichswerth",
+  "osmId": "way/654204725",
+  "wikidataId": "Q2241076",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.99223,
+  "lng": 10.543644,
+  "translations": {
+    "de": {
+      "name": "Schloss Friedrichswerth",
+      "description": "Schloss im Landkreis Gotha, Thüringen, Deutschland",
+      "summary": "Das Schloss Friedrichswerth ist ein Barockschloss mit angefügtem Park am Südrand von Friedrichswerth, Ortsteil der Landgemeinde Nessetal, im Landkreis Gotha in Thüringen. Die Anlage blieb bis auf notwendige technische Modernisierungen in weiten Teilen ohne grundlegende Umgestaltungen erhalten.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Friedrichswerth",
+        "revision": "266290707",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Friedrichswerth palace",
+      "description": "palace in Thuringia, Germany",
+      "summary": "Schloss Friedrichswerth is a Baroque palace with an adjoining park on the southern edge of Friedrichswerth, a district of the rural municipality of Nessetal, in the Gotha district in Thuringia. Apart from necessary technical modernisations, the complex has been preserved in large parts without fundamental alterations.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Friedrichswerth",
+        "revision": "266290707",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Schloss_Friedrichswerth_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Schloss_Friedrichswerth_2026.jpg/1280px-Schloss_Friedrichswerth_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Friedrichswerth 2026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Friedrichswerth_2026.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Friedrichswerth in Thüringen",
+      "alt": {
+        "de": "Schloss Friedrichswerth in Thüringen",
+        "en": "Schloss Friedrichswerth in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Schloss_Friedrichswerth_2024-04-08_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Schloss_Friedrichswerth_2024-04-08_01.jpg/1280px-Schloss_Friedrichswerth_2024-04-08_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schloss Friedrichswerth 2024-04-08 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Friedrichswerth_2024-04-08_01.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Friedrichswerth castle.",
+      "alt": {
+        "de": "Schloss Friedrichswerth",
+        "en": "Friedrichswerth castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Schloss_Friedrichswerth_2024-04-08_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Schloss_Friedrichswerth_2024-04-08_02.jpg/1280px-Schloss_Friedrichswerth_2024-04-08_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schloss Friedrichswerth 2024-04-08 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Friedrichswerth_2024-04-08_02.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Friedrichswerth castle.",
+      "alt": {
+        "de": "Schloss Friedrichswerth",
+        "en": "Friedrichswerth castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Schloss_Friedrichswerth_2024-04-08_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Schloss_Friedrichswerth_2024-04-08_03.jpg/1280px-Schloss_Friedrichswerth_2024-04-08_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schloss Friedrichswerth 2024-04-08 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Friedrichswerth_2024-04-08_03.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Friedrichswerth castle.",
+      "alt": {
+        "de": "Schloss Friedrichswerth",
+        "en": "Friedrichswerth castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Schloss_Friedrichswerth_2024-04-08_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Schloss_Friedrichswerth_2024-04-08_04.jpg/1280px-Schloss_Friedrichswerth_2024-04-08_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schloss Friedrichswerth 2024-04-08 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Friedrichswerth_2024-04-08_04.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Friedrichswerth castle.",
+      "alt": {
+        "de": "Schloss Friedrichswerth",
+        "en": "Friedrichswerth castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Schloss_Friedrichswerth_2024-04-08_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Schloss_Friedrichswerth_2024-04-08_05.jpg/1280px-Schloss_Friedrichswerth_2024-04-08_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schloss Friedrichswerth 2024-04-08 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Friedrichswerth_2024-04-08_05.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Friedrichswerth castle.",
+      "alt": {
+        "de": "Schloss Friedrichswerth",
+        "en": "Friedrichswerth castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Schloss_Friedrichswerth_2024-04-08_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Schloss_Friedrichswerth_2024-04-08_06.jpg/1280px-Schloss_Friedrichswerth_2024-04-08_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schloss Friedrichswerth 2024-04-08 06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Friedrichswerth_2024-04-08_06.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Friedrichswerth castle.",
+      "alt": {
+        "de": "Schloss Friedrichswerth",
+        "en": "Friedrichswerth castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1677,
+    "location": {
+      "de": "Friedrichswerth",
+      "en": "Friedrichswerth"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Friedrichswerth",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2241076",
+    "osm": "https://www.openstreetmap.org/way/654204725",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Friedrichswerth"
+  },
+  "meta": {
+    "key": "Q2241076",
+    "osmIds": [
+      "way/654204725",
+      "way/218690434"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

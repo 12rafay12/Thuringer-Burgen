@@ -1,0 +1,112 @@
+{
+  "slug": "schloss-neuenheiligen",
+  "osmId": "way/334517012",
+  "wikidataId": "Q89124817",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.191026,
+  "lng": 10.676293,
+  "translations": {
+    "de": {
+      "name": "Schloss Neuenheiligen",
+      "description": "Schloss in Neunheilingen, einem Ortsteil der Stadt und Landgemeinde Nottertal-Heilinger Höhen im Unstrut-Hainich-Kreis in Thüringen",
+      "summary": "Das denkmalgeschützte Schloss Neunheilingen steht in Neunheilingen, einem Ortsteil der Stadt und Landgemeinde Nottertal-Heilinger Höhen im Unstrut-Hainich-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Neunheilingen",
+        "revision": "253664188",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Neunheilingen",
+      "description": "palace in Neunheilingen, a district of the town and rural municipality of Nottertal-Heilinger Höhen in the Unstrut-Hainich-Kreis in Thuringia",
+      "summary": "The listed Schloss Neunheilingen stands in Neunheilingen, a district of the town and rural municipality of Nottertal-Heilinger Höhen in the Unstrut-Hainich-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Neunheilingen",
+        "revision": "253664188",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Neunheilingen_Schlo%C3%9F_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Neunheilingen_Schlo%C3%9F_1.JPG/1280px-Neunheilingen_Schlo%C3%9F_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Neunheilingen Schloß 1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neunheilingen_Schlo%C3%9F_1.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle in Neunheilingen in Thüringen",
+      "alt": {
+        "de": "Schloss in Neunheilingen in Thüringen, Schloss Neuenheiligen",
+        "en": "Castle in Neunheilingen in Thüringen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Neunheilingen_Schloss_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Neunheilingen_Schloss_2.JPG/1280px-Neunheilingen_Schloss_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Neunheilingen Schloss 2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neunheilingen_Schloss_2.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle (2) in Neunheilingen in Thuringia",
+      "alt": {
+        "de": "Schloss (2) in Neunheilingen in Thüringen, Schloss Neuenheiligen",
+        "en": "Castle (2) in Neunheilingen in Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Nottertal-Heilinger Höhen",
+      "en": "Nottertal-Heilinger Höhen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Neunheilingen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q89124817",
+    "osm": "https://www.openstreetmap.org/way/334517012",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Neunheilingen"
+  },
+  "meta": {
+    "key": "Q89124817",
+    "osmIds": [
+      "way/334517012"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

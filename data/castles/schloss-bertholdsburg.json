@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-bertholdsburg",
+  "osmId": "relation/2742528",
+  "wikidataId": "Q2240277",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.509304,
+  "lng": 10.749783,
+  "translations": {
+    "de": {
+      "name": "Schloss Bertholdsburg",
+      "description": "Schloss in Schleusingen, Thüringen, Deutschland",
+      "summary": "Das Schloss Bertholdsburg ist ein frühneuzeitliches Schloss in der Stadt Schleusingen im Landkreis Hildburghausen in Thüringen. Es befindet sich am westlichen Rand der Altstadt über dem Zusammenfluss von Erle und Nahe. Ihren Namen erhielt die ehemalige Burg nach Berthold VII., dem bedeutendsten Mitglied des Hauses Henneberg.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Bertholdsburg",
+        "revision": "268082813",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Bertholdsburg",
+      "description": "building in Schleusingen (Germany)",
+      "summary": "Schloss Bertholdsburg is an early modern palace in the town of Schleusingen in the Hildburghausen district in Thuringia. It is located on the western edge of the old town above the confluence of the Erle and the Nahe. The former castle took its name from Berthold VII, the most important member of the House of Henneberg.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Bertholdsburg",
+        "revision": "268082813",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/SchleusingenSchlo%C3%9FBertholdsburg2005-07-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/SchleusingenSchlo%C3%9FBertholdsburg2005-07-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1024,
+      "height": 768,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:SchleusingenSchloßBertholdsburg2005-07-07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SchleusingenSchlo%C3%9FBertholdsburg2005-07-07.jpg",
+      "author": "Winfried Gänßler ©WinG",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Winfried_Gaenssler",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schleusingen, Schloß Bertholdsburg, erbaut ungefähr zwischen 1223 und 1232",
+      "alt": {
+        "de": "Schleusingen, Schloß Bertholdsburg, erbaut ungefähr zwischen 1223 und 1232",
+        "en": "Schleusingen, Schloss Bertholdsburg, built roughly between 1223 and 1232"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Schleusingen%2C_Betholdsburg-20160421-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Schleusingen%2C_Betholdsburg-20160421-002.jpg/1280px-Schleusingen%2C_Betholdsburg-20160421-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schleusingen, Betholdsburg-20160421-002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schleusingen,_Betholdsburg-20160421-002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schleusingen, Betholdsburg",
+      "alt": {
+        "de": "Schleusingen, Betholdsburg, Schloss Bertholdsburg",
+        "en": "Schleusingen, Bertholdsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Schleusingen%2C_Betholdsburg-20160421-009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Schleusingen%2C_Betholdsburg-20160421-009.jpg/1280px-Schleusingen%2C_Betholdsburg-20160421-009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schleusingen, Betholdsburg-20160421-009.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schleusingen,_Betholdsburg-20160421-009.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schleusingen, Betholdsburg",
+      "alt": {
+        "de": "Schleusingen, Betholdsburg, Schloss Bertholdsburg",
+        "en": "Schleusingen, Bertholdsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Schleusingen%2C_Betholdsburg-20160421-010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Schleusingen%2C_Betholdsburg-20160421-010.jpg/1280px-Schleusingen%2C_Betholdsburg-20160421-010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schleusingen, Betholdsburg-20160421-010.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schleusingen,_Betholdsburg-20160421-010.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schleusingen, Betholdsburg",
+      "alt": {
+        "de": "Schleusingen, Betholdsburg, Schloss Bertholdsburg",
+        "en": "Schleusingen, Bertholdsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Schleusingen%2C_Betholdsburg-20160421-014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Schleusingen%2C_Betholdsburg-20160421-014.jpg/1280px-Schleusingen%2C_Betholdsburg-20160421-014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schleusingen, Betholdsburg-20160421-014.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schleusingen,_Betholdsburg-20160421-014.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schleusingen, Betholdsburg",
+      "alt": {
+        "de": "Schleusingen, Betholdsburg, Schloss Bertholdsburg",
+        "en": "Schleusingen, Bertholdsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Schleusingen%2C_Betholdsburg-20160421-015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Schleusingen%2C_Betholdsburg-20160421-015.jpg/1280px-Schleusingen%2C_Betholdsburg-20160421-015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schleusingen, Betholdsburg-20160421-015.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schleusingen,_Betholdsburg-20160421-015.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schleusingen, Betholdsburg",
+      "alt": {
+        "de": "Schleusingen, Betholdsburg, Schloss Bertholdsburg",
+        "en": "Schleusingen, Bertholdsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Schleusingen%2C_Betholdsburg-20160421-016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Schleusingen%2C_Betholdsburg-20160421-016.jpg/1280px-Schleusingen%2C_Betholdsburg-20160421-016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schleusingen, Betholdsburg-20160421-016.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schleusingen,_Betholdsburg-20160421-016.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schleusingen, Betholdsburg",
+      "alt": {
+        "de": "Schleusingen, Betholdsburg, Schloss Bertholdsburg",
+        "en": "Schleusingen, Bertholdsburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Schleusingen",
+      "en": "Schleusingen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Bertholdsburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2240277",
+    "osm": "https://www.openstreetmap.org/relation/2742528",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Bertholdsburg_(Schleusingen)"
+  },
+  "meta": {
+    "key": "Q2240277",
+    "osmIds": [
+      "relation/2742528"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "kaeseburg",
+  "osmId": "way/204528202",
+  "wikidataId": "Q1795456",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.999913,
+  "lng": 10.584272,
+  "translations": {
+    "de": {
+      "name": "Käseburg",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die ehemalige Wasserburg Käseburg (Steinhof) war eine im Mittelalter errichtete kleinere Befestigungsanlage am Ortsrand von Brüheim im Landkreis Gotha in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/K%C3%A4seburg",
+        "revision": "272463741",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Käseburg",
+      "description": "castle ruin in Brüheim, Thüringen",
+      "summary": "The former moated castle Käseburg (Steinhof) was a smaller fortification built in the Middle Ages on the edge of the village of Brüheim in the Gotha district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/K%C3%A4seburg",
+        "revision": "272463741",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/GTH_BRUEHHEIM_BURG1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/GTH_BRUEHHEIM_BURG1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 816,
+      "height": 612,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:GTH BRUEHHEIM BURG1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GTH_BRUEHHEIM_BURG1.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The castle in Brüheim village.",
+      "alt": {
+        "de": "Die Burg im Dorf Brüheim, Käseburg",
+        "en": "The castle in Brüheim village, Käseburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Br%C3%BCheim_K%C3%A4seburg_A.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Br%C3%BCheim_K%C3%A4seburg_A.JPG/1280px-Br%C3%BCheim_K%C3%A4seburg_A.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Brüheim Käseburg A.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Br%C3%BCheim_K%C3%A4seburg_A.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle Käseburg in Brüheim (Thuringia)",
+      "alt": {
+        "de": "Käseburg in Brüheim (Thüringen)",
+        "en": "Castle Käseburg in Brüheim (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Br%C3%BCheim-K%C3%A4seburg-CTH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Br%C3%BCheim-K%C3%A4seburg-CTH.jpg/1280px-Br%C3%BCheim-K%C3%A4seburg-CTH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3216,
+      "height": 2136,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Brüheim-Käseburg-CTH.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Br%C3%BCheim-K%C3%A4seburg-CTH.jpg",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Brüheim, Käseburg",
+      "alt": {
+        "de": "Brüheim, Käseburg",
+        "en": "Brüheim, Käseburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/K%C3%A4seburg%2C_Br%C3%BCheim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/K%C3%A4seburg%2C_Br%C3%BCheim.jpg/1280px-K%C3%A4seburg%2C_Br%C3%BCheim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3000,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Käseburg, Brüheim.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%A4seburg,_Br%C3%BCheim.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Käseburg, Brüheim",
+      "alt": {
+        "de": "Käseburg, Brüheim",
+        "en": "Käseburg, Brüheim"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Brueheim-steinhof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Brueheim-steinhof.jpg/1280px-Brueheim-steinhof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2896,
+      "height": 2220,
+      "thumbWidth": 1280,
+      "thumbHeight": 981,
+      "commonsTitle": "File:Brueheim-steinhof.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brueheim-steinhof.jpg",
+      "author": "Wangenheim, Friedrich Hermann Albert",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Der Steinhof (aka Käseburg) in Brüheim, vor 1874 ?",
+      "alt": {
+        "de": "Der Steinhof (aka Käseburg) in Brüheim, vor 1874 ?",
+        "en": "The Steinhof (also called Käseburg) in Brüheim, before 1874?"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/GTH_BRUEHEIM_BURG4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/GTH_BRUEHEIM_BURG4.jpg/1280px-GTH_BRUEHEIM_BURG4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:GTH BRUEHEIM BURG4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GTH_BRUEHEIM_BURG4.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "At Brüheim castle, the southern moat.",
+      "alt": {
+        "de": "An der Burg Brüheim, der südliche Graben, Käseburg",
+        "en": "At Brüheim castle, the southern moat, Käseburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/GTH_BRUEHEIM_BURG3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/GTH_BRUEHEIM_BURG3.jpg/1280px-GTH_BRUEHEIM_BURG3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:GTH BRUEHEIM BURG3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GTH_BRUEHEIM_BURG3.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "At the moat of Brüheim castle.",
+      "alt": {
+        "de": "Am Graben der Burg Brüheim, Käseburg",
+        "en": "At the moat of Brüheim castle, Käseburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Brüheim",
+      "en": "Brüheim"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/K%C3%A4seburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1795456",
+    "osm": "https://www.openstreetmap.org/way/204528202",
+    "commons": "https://commons.wikimedia.org/wiki/Category:K%C3%A4seburg"
+  },
+  "meta": {
+    "key": "Q1795456",
+    "osmIds": [
+      "way/204528202"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

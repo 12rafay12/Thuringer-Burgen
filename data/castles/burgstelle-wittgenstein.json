@@ -1,0 +1,85 @@
+{
+  "slug": "burgstelle-wittgenstein",
+  "osmId": "way/743806790",
+  "wikidataId": "Q1016021",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.928934,
+  "lng": 10.397309,
+  "translations": {
+    "de": {
+      "name": "Burgstelle Wittgenstein",
+      "description": "Burg bei Farnroda, Gde. Wutha-Farnroda, Thüringen, Deutschland",
+      "summary": "Die Burg Wittgenstein ist eine abgegangene hochmittelalterliche Spornburg in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgstelle_Wittgenstein",
+        "revision": "254058966",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgstelle Wittgenstein",
+      "description": "castle",
+      "summary": "Burg Wittgenstein is a lost High Medieval spur castle in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgstelle_Wittgenstein",
+        "revision": "254058966",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/WUFA_Wittgenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/WUFA_Wittgenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1175,
+      "height": 881,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WUFA Wittgenstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WUFA_Wittgenstein.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick über den Graben der Burgstelle Wittgenstein (von Osten)",
+      "alt": {
+        "de": "Blick über den Graben der Burgstelle Wittgenstein (von Osten)",
+        "en": "View across the ditch of the Wittgenstein castle site, from the east"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Wutha-Farnroda",
+      "en": "Wutha-Farnroda"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgstelle_Wittgenstein",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1016021",
+    "osm": "https://www.openstreetmap.org/way/743806790",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burgstelle_Wittgenstein"
+  },
+  "meta": {
+    "key": "Q1016021",
+    "osmIds": [
+      "way/743806790"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

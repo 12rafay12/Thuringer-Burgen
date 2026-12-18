@@ -1,0 +1,222 @@
+{
+  "slug": "burg-tannroda",
+  "osmId": "way/116846469",
+  "wikidataId": "Q1014213",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.858819,
+  "lng": 11.244348,
+  "translations": {
+    "de": {
+      "name": "Burg Tannroda",
+      "description": "Burgruine in Bad Berka, Landkreis Weimarer Land, Thüringen",
+      "summary": "Die Burg Tannroda, auch Blaues Schloss genannt, ist eine teilweise erhaltene Höhenburg auf dem 300 m ü. NHN hohen Lindenberg über dem rechten Ilmufer am westlichen Ortsrand des Ortsteils Tannroda der Stadt Bad Berka im Landkreis Weimarer Land in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Tannroda",
+        "revision": "257446599",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Tannroda",
+      "description": "castle in Landkreis Weimarer Land, Thuringia, Germany",
+      "summary": "Burg Tannroda, also called Blaues Schloss, is a partially preserved hilltop castle on the 300-metre-high (NHN) Lindenberg above the right bank of the Ilm, on the western edge of the district of Tannroda of the town of Bad Berka in the Weimarer Land district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Tannroda",
+        "revision": "257446599",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Tannroda_burg_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Tannroda_burg_1.jpg/1280px-Tannroda_burg_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5556,
+      "height": 2965,
+      "thumbWidth": 1280,
+      "thumbHeight": 683,
+      "commonsTitle": "File:Tannroda burg 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tannroda_burg_1.jpg",
+      "author": "ThoralfSchade",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:ThoralfSchade",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine und Schloss Tannroda",
+      "alt": {
+        "de": "Burgruine und Schloss Tannroda",
+        "en": "Castle ruin and palace of Tannroda"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Tannroda-Schloss-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Tannroda-Schloss-1.JPG/1280px-Tannroda-Schloss-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4288,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Tannroda-Schloss-1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tannroda-Schloss-1.JPG",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tannroda, Schloss, ehem. Stallgebäude",
+      "alt": {
+        "de": "Bild von Burg Tannroda",
+        "en": "Picture of Burg Tannroda"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Treppenraum_Westfl%C3%BCgel%2C_Burg_Tannroda%2C_Lindenberg_9C-9D%2C_Tannroda%2C_99438_Bad_Berka_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Treppenraum_Westfl%C3%BCgel%2C_Burg_Tannroda%2C_Lindenberg_9C-9D%2C_Tannroda%2C_99438_Bad_Berka_01.jpg/1280px-Treppenraum_Westfl%C3%BCgel%2C_Burg_Tannroda%2C_Lindenberg_9C-9D%2C_Tannroda%2C_99438_Bad_Berka_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Treppenraum Westflügel, Burg Tannroda, Lindenberg 9C-9D, Tannroda, 99438 Bad Berka 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Treppenraum_Westfl%C3%BCgel,_Burg_Tannroda,_Lindenberg_9C-9D,_Tannroda,_99438_Bad_Berka_01.jpg",
+      "author": "Kai Kemmann",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:KaiKemmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Stairwell west wing, Tannroda Castle, Lindenberg 9C-9D, Tannroda, 99438 Bad Berka, Germany",
+      "alt": {
+        "de": "Treppenhaus im Westflügel, Schloss Tannroda, Lindenberg 9C-9D, Tannroda, Bad Berka",
+        "en": "Stairwell west wing, Tannroda Castle, Lindenberg 9C-9D, Tannroda, 99438 Bad Berka, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Treppenraum_Westfl%C3%BCgel%2C_Burg_Tannroda%2C_Lindenberg_9C-9D%2C_Tannroda%2C_99438_Bad_Berka_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Treppenraum_Westfl%C3%BCgel%2C_Burg_Tannroda%2C_Lindenberg_9C-9D%2C_Tannroda%2C_99438_Bad_Berka_02.jpg/1280px-Treppenraum_Westfl%C3%BCgel%2C_Burg_Tannroda%2C_Lindenberg_9C-9D%2C_Tannroda%2C_99438_Bad_Berka_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Treppenraum Westflügel, Burg Tannroda, Lindenberg 9C-9D, Tannroda, 99438 Bad Berka 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Treppenraum_Westfl%C3%BCgel,_Burg_Tannroda,_Lindenberg_9C-9D,_Tannroda,_99438_Bad_Berka_02.jpg",
+      "author": "Kai Kemmann",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:KaiKemmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Stairwell west wing, Tannroda Castle, Lindenberg 9C-9D, Tannroda, 99438 Bad Berka, Germany",
+      "alt": {
+        "de": "Treppenhaus im Westflügel, Schloss Tannroda, Lindenberg 9C-9D, Tannroda, Bad Berka",
+        "en": "Stairwell west wing, Tannroda Castle, Lindenberg 9C-9D, Tannroda, 99438 Bad Berka, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Dekoratives_Parkett_aus_Eiche%2C_Obstbaum-_%26_Nadelholz_mit_zentralem_Sternsymbol%2C_Westfl%C3%BCgel%2C_Burg_Tannroda%2C_Lindenberg_9C-9D%2C_Tannroda%2C_99438_Bad_Berka_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Dekoratives_Parkett_aus_Eiche%2C_Obstbaum-_%26_Nadelholz_mit_zentralem_Sternsymbol%2C_Westfl%C3%BCgel%2C_Burg_Tannroda%2C_Lindenberg_9C-9D%2C_Tannroda%2C_99438_Bad_Berka_01.jpg/1280px-Dekoratives_Parkett_aus_Eiche%2C_Obstbaum-_%26_Nadelholz_mit_zentralem_Sternsymbol%2C_Westfl%C3%BCgel%2C_Burg_Tannroda%2C_Lindenberg_9C-9D%2C_Tannroda%2C_99438_Bad_Berka_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Dekoratives Parkett aus Eiche, Obstbaum- & Nadelholz mit zentralem Sternsymbol, Westflügel, Burg Tannroda, Lindenberg 9C-9D, Tannroda, 99438 Bad Berka 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dekoratives_Parkett_aus_Eiche,_Obstbaum-_%26_Nadelholz_mit_zentralem_Sternsymbol,_Westfl%C3%BCgel,_Burg_Tannroda,_Lindenberg_9C-9D,_Tannroda,_99438_Bad_Berka_01.jpg",
+      "author": "Kai Kemmann",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:KaiKemmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Decorative parquet made of oak, fruit tree and coniferous wood with central star motif, west wing, Tannroda Castle, Lindenberg 9C-9D, Tannroda, 99438 Bad Berka, Germany",
+      "alt": {
+        "de": "Zierparkett aus Eiche, Obstbaum- und Nadelholz mit zentralem Sternmotiv, Westflügel, Schloss Tannroda",
+        "en": "Decorative parquet made of oak, fruit tree and coniferous wood with central star motif, west wing, Tannroda Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Dekoratives_Parkett_aus_Eiche%2C_Obstbaum-_%26_Nadelholz_mit_zentralem_Sternsymbol%2C_Westfl%C3%BCgel%2C_Burg_Tannroda%2C_Lindenberg_9C-9D%2C_Tannroda%2C_99438_Bad_Berka_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Dekoratives_Parkett_aus_Eiche%2C_Obstbaum-_%26_Nadelholz_mit_zentralem_Sternsymbol%2C_Westfl%C3%BCgel%2C_Burg_Tannroda%2C_Lindenberg_9C-9D%2C_Tannroda%2C_99438_Bad_Berka_02.jpg/1280px-Dekoratives_Parkett_aus_Eiche%2C_Obstbaum-_%26_Nadelholz_mit_zentralem_Sternsymbol%2C_Westfl%C3%BCgel%2C_Burg_Tannroda%2C_Lindenberg_9C-9D%2C_Tannroda%2C_99438_Bad_Berka_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Dekoratives Parkett aus Eiche, Obstbaum- & Nadelholz mit zentralem Sternsymbol, Westflügel, Burg Tannroda, Lindenberg 9C-9D, Tannroda, 99438 Bad Berka 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dekoratives_Parkett_aus_Eiche,_Obstbaum-_%26_Nadelholz_mit_zentralem_Sternsymbol,_Westfl%C3%BCgel,_Burg_Tannroda,_Lindenberg_9C-9D,_Tannroda,_99438_Bad_Berka_02.jpg",
+      "author": "Kai Kemmann",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:KaiKemmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Decorative parquet made of oak, fruit tree and coniferous wood with central star motif, west wing, Tannroda Castle, Lindenberg 9C-9D, Tannroda, 99438 Bad Berka, Germany",
+      "alt": {
+        "de": "Zierparkett aus Eiche, Obstbaum- und Nadelholz mit zentralem Sternmotiv, Westflügel, Schloss Tannroda",
+        "en": "Decorative parquet made of oak, fruit tree and coniferous wood with central star motif, west wing, Tannroda Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Tannroda_an_der_Ilm.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Tannroda_an_der_Ilm.JPG/1280px-Tannroda_an_der_Ilm.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3930,
+      "height": 2917,
+      "thumbWidth": 1280,
+      "thumbHeight": 950,
+      "commonsTitle": "File:Tannroda an der Ilm.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tannroda_an_der_Ilm.JPG",
+      "author": "MichaelWE",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:MichaelWE&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "LSG TH-23 „Ilmtal von Oettern bis Kranichfeld“, Blick auf die Burg auf dem Lindenberg oberhalb von Tannroda an der Ilm",
+      "alt": {
+        "de": "LSG TH-23 „Ilmtal von Oettern bis Kranichfeld“, Blick auf die Burg auf dem Lindenberg oberhalb von Tannroda an der Ilm",
+        "en": "View of the castle on the Lindenberg above Tannroda on the Ilm, in the Ilm valley landscape protection area"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1100,
+    "location": {
+      "de": "Bad Berka",
+      "en": "Bad Berka"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Tannroda",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1014213",
+    "osm": "https://www.openstreetmap.org/way/116846469",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Tannroda"
+  },
+  "meta": {
+    "key": "Q1014213",
+    "osmIds": [
+      "way/116846469"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "slug": "burgruine-teutleben",
+  "osmId": "node/611625039",
+  "wikidataId": "Q1015548",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.133788,
+  "lng": 11.449454,
+  "translations": {
+    "de": {
+      "name": "Burgruine Teutleben",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burgruine Teutleben ist die Ruine einer Wasserburg im gleichnamigen Ortsteil Teutleben in der Landgemeinde Buttstädt im Landkreis Sömmerda in Thüringen, Deutschland.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Teutleben",
+        "revision": "272849095",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgruine Teutleben",
+      "description": "castle ruin",
+      "summary": "The Burgruine Teutleben is the ruin of a moated castle in the district of Teutleben of the same name in the rural municipality of Buttstädt in the Sömmerda district in Thuringia, Germany.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Teutleben",
+        "revision": "272849095",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Burgruine_Teutleben_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Burgruine_Teutleben_2.jpg/1280px-Burgruine_Teutleben_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3456,
+      "height": 4608,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Burgruine Teutleben 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Teutleben_2.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burgruine Teutleben, Eßleben-Teutleben, Thüringen",
+      "alt": {
+        "de": "Burgruine Teutleben, Eßleben-Teutleben, Thüringen",
+        "en": "Teutleben castle ruin, Eßleben-Teutleben, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Burgruine_Teutleben_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Burgruine_Teutleben_1.jpg/1280px-Burgruine_Teutleben_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burgruine Teutleben 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Teutleben_1.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burgruine Teutleben, Eßleben-Teutleben, Thüringen",
+      "alt": {
+        "de": "Burgruine Teutleben, Eßleben-Teutleben, Thüringen",
+        "en": "Teutleben castle ruin, Eßleben-Teutleben, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Burgruine_Teutleben_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Burgruine_Teutleben_3.jpg/1280px-Burgruine_Teutleben_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3456,
+      "height": 4608,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Burgruine Teutleben 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Teutleben_3.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burgruine Teutleben, Eßleben-Teutleben, Thüringen",
+      "alt": {
+        "de": "Burgruine Teutleben, Eßleben-Teutleben, Thüringen",
+        "en": "Teutleben castle ruin, Eßleben-Teutleben, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Burgruine_Teutleben_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Burgruine_Teutleben_5.jpg/1280px-Burgruine_Teutleben_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3456,
+      "height": 4608,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Burgruine Teutleben 5.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Teutleben_5.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burgruine Teutleben, Eßleben-Teutleben, Thüringen",
+      "alt": {
+        "de": "Burgruine Teutleben, Eßleben-Teutleben, Thüringen",
+        "en": "Teutleben castle ruin, Eßleben-Teutleben, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Burgruine_Teutleben_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Burgruine_Teutleben_6.jpg/1280px-Burgruine_Teutleben_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3456,
+      "height": 4608,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Burgruine Teutleben 6.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Teutleben_6.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Infotafel Burgruine Teutleben, Eßleben-Teutleben, Thüringen",
+      "alt": {
+        "de": "Infotafel Burgruine Teutleben, Eßleben-Teutleben, Thüringen",
+        "en": "Information board at the Teutleben castle ruin, Eßleben-Teutleben, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Burgruine_Teutleben_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Burgruine_Teutleben_4.jpg/1280px-Burgruine_Teutleben_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3456,
+      "height": 4608,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Burgruine Teutleben 4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Teutleben_4.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burgruine Teutleben, Eßleben-Teutleben, Thüringen",
+      "alt": {
+        "de": "Burgruine Teutleben, Eßleben-Teutleben, Thüringen",
+        "en": "Teutleben castle ruin, Eßleben-Teutleben, Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Eßleben-Teutleben",
+      "en": "Eßleben-Teutleben"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Teutleben",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1015548",
+    "osm": "https://www.openstreetmap.org/node/611625039",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burgruine_Teutleben"
+  },
+  "meta": {
+    "key": "Q1015548",
+    "osmIds": [
+      "node/611625039"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

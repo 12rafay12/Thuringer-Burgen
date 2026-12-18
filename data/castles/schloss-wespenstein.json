@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-wespenstein",
+  "osmId": "way/204534598",
+  "wikidataId": "Q1464463",
+  "type": "schloss",
+  "condition": "ruin",
+  "lat": 50.526686,
+  "lng": 11.302699,
+  "translations": {
+    "de": {
+      "name": "Schloss Wespenstein",
+      "description": "Burgruine in Deutschland",
+      "summary": "Das Schloss Wespenstein liegt in der Stadt Gräfenthal in Thüringen direkt an der Grenze nach Bayern. Es sicherte den Passabschnitt eines mittelalterlichen Heer- und Handelsweges von Leipzig über Saalfeld nach Nürnberg über den Kamm des Thüringer Schiefergebirges und hatte somit strategische Bedeutung.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Wespenstein",
+        "revision": "267780657",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Wespenstein",
+      "description": "château",
+      "summary": "Schloss Wespenstein lies in the town of Gräfenthal in Thuringia directly on the border with Bavaria. It secured the pass section of a medieval military and trade route from Leipzig via Saalfeld to Nuremberg over the ridge of the Thuringian Slate Mountains and thus had strategic importance.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Wespenstein",
+        "revision": "267780657",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Graefenthal-Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Graefenthal-Schloss.jpg/1280px-Graefenthal-Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3456,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Graefenthal-Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Graefenthal-Schloss.jpg",
+      "author": "Störfix",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:St%C3%B6rfix",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Wespenstein in Gräfenthal in Südthüringen",
+      "alt": {
+        "de": "Schloss Wespenstein in Gräfenthal in Südthüringen",
+        "en": "Schloss Wespenstein in Gräfenthal in southern Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Spruch_am_Schloss_Wespenstein.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Spruch_am_Schloss_Wespenstein.JPG/1280px-Spruch_am_Schloss_Wespenstein.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 3672,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Spruch am Schloss Wespenstein.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spruch_am_Schloss_Wespenstein.JPG",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Saying at Castle Wespenstein in Gräfenthal, Thuringia, Germany",
+      "alt": {
+        "de": "Spruch am Schloss Wespenstein in Gräfenthal, Thüringen",
+        "en": "Saying at Castle Wespenstein in Gräfenthal, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Schloss_Wespenstein_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Schloss_Wespenstein_1.JPG/1280px-Schloss_Wespenstein_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 3672,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Wespenstein 1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wespenstein_1.JPG",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Castle Wespenstein in Gräfenthal, Thuringia, Germany",
+      "alt": {
+        "de": "Schloss Wespenstein in Gräfenthal, Thüringen",
+        "en": "Castle Wespenstein in Gräfenthal, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Schloss_Wespenstein_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Schloss_Wespenstein_3.JPG/1280px-Schloss_Wespenstein_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 3672,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Wespenstein 3.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wespenstein_3.JPG",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Castle Wespenstein in Gräfenthal, Thuringia, Germany",
+      "alt": {
+        "de": "Schloss Wespenstein in Gräfenthal, Thüringen",
+        "en": "Castle Wespenstein in Gräfenthal, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Schloss_Wespenstein_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Schloss_Wespenstein_4.JPG/1280px-Schloss_Wespenstein_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 3672,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Wespenstein 4.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wespenstein_4.JPG",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Castle Wespenstein in Gräfenthal, Thuringia, Germany",
+      "alt": {
+        "de": "Schloss Wespenstein in Gräfenthal, Thüringen",
+        "en": "Castle Wespenstein in Gräfenthal, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Detail_am_Schloss_Wespenstein.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Detail_am_Schloss_Wespenstein.JPG/1280px-Detail_am_Schloss_Wespenstein.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 3672,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Detail am Schloss Wespenstein.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detail_am_Schloss_Wespenstein.JPG",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Castle Wespenstein in Gräfenthal, Thuringia, Germany",
+      "alt": {
+        "de": "Detail am Schloss Wespenstein in Gräfenthal, Thüringen",
+        "en": "Castle Wespenstein in Gräfenthal, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Schloss_Wespenstein_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Schloss_Wespenstein_9.jpg/1280px-Schloss_Wespenstein_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 2921,
+      "thumbWidth": 1280,
+      "thumbHeight": 811,
+      "commonsTitle": "File:Schloss Wespenstein 9.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wespenstein_9.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kastelo Wespenstein",
+      "alt": {
+        "de": "Burg Wespenstein",
+        "en": "Wespenstein castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Gräfenthal",
+      "en": "Gräfenthal"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.graefenthal.de/schloss-wespenstein",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Wespenstein",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1464463",
+    "osm": "https://www.openstreetmap.org/way/204534598",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Wespenstein"
+  },
+  "meta": {
+    "key": "Q1464463",
+    "osmIds": [
+      "way/204534598"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "slug": "schloss-nimritz",
+  "osmId": "way/204156239",
+  "wikidataId": "Q22693796",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.700425,
+  "lng": 11.651789,
+  "translations": {
+    "de": {
+      "name": "Schloss Nimritz",
+      "description": "historisches Gebäude in Nimritz im Thüringer Saale-Orla-Kreis",
+      "summary": "Schloss Nimritz ist ein historisches Gebäude in Nimritz im Thüringer Saale-Orla-Kreis.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Nimritz",
+        "revision": "245349642",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Nimritz",
+      "description": "building in Nimritz, Thuringia, Germany",
+      "summary": "Schloss Nimritz is a historic building in Nimritz in the Thuringian Saale-Orla-Kreis.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Nimritz",
+        "revision": "245349642",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Nimritz_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Nimritz_Schloss.jpg/1280px-Nimritz_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3520,
+      "height": 2027,
+      "thumbWidth": 1280,
+      "thumbHeight": 737,
+      "commonsTitle": "File:Nimritz Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nimritz_Schloss.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Nimritz Schloss",
+      "alt": {
+        "de": "Nimritz Schloss",
+        "en": "Nimritz palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Nimritz_Schloss_W.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Nimritz_Schloss_W.jpg/1280px-Nimritz_Schloss_W.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3759,
+      "height": 5639,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:Nimritz Schloss W.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nimritz_Schloss_W.jpg",
+      "author": "Dirk Bindmann",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dirk_Bindmann&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Nimritz von Westen",
+      "alt": {
+        "de": "Schloss Nimritz von Westen",
+        "en": "Schloss Nimritz from the west"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Nimritz_Schloss_Turm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Nimritz_Schloss_Turm.jpg/1280px-Nimritz_Schloss_Turm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3624,
+      "height": 5436,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:Nimritz Schloss Turm.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nimritz_Schloss_Turm.jpg",
+      "author": "Dirk Bindmann",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dirk_Bindmann&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Nimritz: Turm",
+      "alt": {
+        "de": "Schloss Nimritz: Turm",
+        "en": "Schloss Nimritz: tower"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Nimritz",
+      "en": "Nimritz"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Nimritz",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q22693796",
+    "osm": "https://www.openstreetmap.org/way/204156239",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Nimritz"
+  },
+  "meta": {
+    "key": "Q22693796",
+    "osmIds": [
+      "way/204156239"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

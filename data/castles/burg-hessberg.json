@@ -1,0 +1,60 @@
+{
+  "slug": "burg-hessberg",
+  "osmId": null,
+  "wikidataId": "Q1012331",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.4179,
+  "lng": 10.7698,
+  "translations": {
+    "de": {
+      "name": "Burg Heßberg",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Heßberg ist eine abgegangene hochmittelalterliche Niederungsburg am rechten Ufer der Werra, etwa drei Kilometer östlich der heutigen Kreisstadt Hildburghausen in Thüringen.\nDie Burg befand sich westlich der Kirche und war Stammsitz des gleichnamigen Adelsgeschlechtes von Heßberg.\nGeringe Mauerreste, die der Burganlage zugerechnet werden können, wurden unter dem ehemaligen Schulgebäude und westlich der Kirche lokalisiert.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_He%C3%9Fberg",
+        "revision": "253236299",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Heßberg Castle",
+      "description": "castle",
+      "summary": "Burg Heßberg is a lost High Medieval lowland castle on the right bank of the Werra, about three kilometres east of today's district town of Hildburghausen in Thuringia. The castle stood west of the church and was the ancestral seat of the noble family of Heßberg of the same name. Slight wall remains that can be attributed to the castle complex were located under the former school building and west of the church.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_He%C3%9Fberg",
+        "revision": "253236299",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Veilsdorf",
+      "en": "Veilsdorf"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_He%C3%9Fberg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1012331",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q1012331",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

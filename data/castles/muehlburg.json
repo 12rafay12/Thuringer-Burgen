@@ -1,0 +1,222 @@
+{
+  "slug": "muehlburg",
+  "osmId": "way/204052302",
+  "wikidataId": "Q1958366",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.869155,
+  "lng": 10.831847,
+  "translations": {
+    "de": {
+      "name": "Mühlburg",
+      "description": "Burgruine in Thüringen",
+      "summary": "Die Mühlburg, auch Mühlberg genannt, auf einem 375 m ü. NN hohen Sporn der Schlossleite über dem Dorf Mühlberg ist die älteste Burg der Drei Gleichen und gilt als ältestes erhaltenes Bauwerk Thüringens.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/M%C3%BChlburg_(Burg)",
+        "revision": "262373907",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Mühlburg",
+      "description": "Castle in Thuringia, Germany",
+      "summary": "The Mühlburg, also called Mühlberg, on a 375-metre-high (above sea level) spur of the Schlossleite above the village of Mühlberg, is the oldest castle of the Drei Gleichen and is regarded as the oldest surviving building in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/M%C3%BChlburg_(Burg)",
+        "revision": "262373907",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/M%C3%BChlburg1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/M%C3%BChlburg1.JPG/1280px-M%C3%BChlburg1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Mühlburg1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%BChlburg1.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Mühlburg bei Mühlberg (Thüringen).",
+      "alt": {
+        "de": "Die Mühlburg bei Mühlberg (Thüringen)",
+        "en": "The Mühlburg near Mühlberg (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/M%C3%BChlburg_Drei_Gleichen_2020CF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/M%C3%BChlburg_Drei_Gleichen_2020CF.jpg/1280px-M%C3%BChlburg_Drei_Gleichen_2020CF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5956,
+      "height": 3960,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Mühlburg Drei Gleichen 2020CF.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%BChlburg_Drei_Gleichen_2020CF.jpg",
+      "author": "Clemensfranz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Clemensfranz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Drei Gleichen in Thüringen. Die Mühlburg befindet sich einem Hügel in der Nähe des Ortes Mühlberg der Gemeinde Drei Gleichen. Es ist wahrscheinlich das älteste Gebäude Thüringens.",
+      "alt": {
+        "de": "Drei Gleichen in Thüringen, Mühlburg",
+        "en": "The Drei Gleichen in Thuringia, Mühlburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Muehlburg_castle_May_2022_aerial_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Muehlburg_castle_May_2022_aerial_front_view.jpg/1280px-Muehlburg_castle_May_2022_aerial_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Muehlburg castle May 2022 aerial front view.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muehlburg_castle_May_2022_aerial_front_view.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Mühlburg castle, aerial front view, Thuringia, Germany, May 2022",
+      "alt": {
+        "de": "Burg Mühlburg, Luftaufnahme von vorn, Thüringen, Deutschland, Mai 2022",
+        "en": "Mühlburg castle, aerial front view, Thuringia, Germany, May 2022"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Muehlburg_castle_may_2022_down_view_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Muehlburg_castle_may_2022_down_view_2.jpg/1280px-Muehlburg_castle_may_2022_down_view_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Muehlburg castle may 2022 down view 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muehlburg_castle_may_2022_down_view_2.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Mühlburg castle, down view, Thuringia, Germany, May 2022",
+      "alt": {
+        "de": "Burg Mühlburg, Ansicht von oben, Thüringen, Deutschland, Mai 2022",
+        "en": "Mühlburg castle, down view, Thuringia, Germany, May 2022"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/M%C3%BChlburg_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/M%C3%BChlburg_2.jpg/1280px-M%C3%BChlburg_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Mühlburg 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%BChlburg_2.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Mühlburg",
+      "alt": {
+        "de": "Mühlburg",
+        "en": "Mühlburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/M%C3%BChlburg_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/M%C3%BChlburg_3.jpg/1280px-M%C3%BChlburg_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Mühlburg 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%BChlburg_3.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Mühlburg",
+      "alt": {
+        "de": "Mühlburg",
+        "en": "Mühlburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/M%C3%BChlburg_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/M%C3%BChlburg_1.jpg/1280px-M%C3%BChlburg_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Mühlburg 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%BChlburg_1.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Mühlburg",
+      "alt": {
+        "de": "Mühlburg",
+        "en": "Mühlburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Thüringen",
+      "en": "Thuringia"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/M%C3%BChlburg_(Burg)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1958366",
+    "osm": "https://www.openstreetmap.org/way/204052302",
+    "commons": "https://commons.wikimedia.org/wiki/Category:M%C3%BChlburg"
+  },
+  "meta": {
+    "key": "Q1958366",
+    "osmIds": [
+      "way/204052302"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

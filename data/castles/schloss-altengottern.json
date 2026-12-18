@@ -1,0 +1,200 @@
+{
+  "slug": "schloss-altengottern",
+  "osmId": "way/583963901",
+  "wikidataId": "Q14544589",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.164066,
+  "lng": 10.573892,
+  "translations": {
+    "de": {
+      "name": "Schloss Altengottern",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Altengottern ist ein denkmalgeschütztes ehemaliges Rittergut in Altengottern, einem Ortsteil der Gemeinde Unstrut-Hainich im Unstrut-Hainich-Kreis (Thüringen). Das Gebäude wird zurzeit von der AWO als Kinder- und Jugendheim genutzt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Altengottern",
+        "revision": "261920778",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Altengottern",
+      "description": "palace in Germany",
+      "summary": "Schloss Altengottern is a listed former knight's estate in Altengottern, a district of the municipality of Unstrut-Hainich in the Unstrut-Hainich-Kreis (Thuringia). The building is currently used by the AWO as a children's and youth home.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Altengottern",
+        "revision": "261920778",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Altgottern_Schloss_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Altgottern_Schloss_01.jpg/1280px-Altgottern_Schloss_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Altgottern Schloss 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altgottern_Schloss_01.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Altengottern, AWO Kinderheim",
+      "alt": {
+        "de": "Schloss Altengottern, AWO Kinderheim",
+        "en": "Schloss Altengottern, AWO children's home"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Altengottern_Schloss_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Altengottern_Schloss_1.JPG/1280px-Altengottern_Schloss_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Altengottern Schloss 1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altengottern_Schloss_1.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle in Altengottern in Thuringia",
+      "alt": {
+        "de": "Schloss in Altengottern in Thüringen",
+        "en": "Castle in Altengottern in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Altengottern_Schloss_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Altengottern_Schloss_2.JPG/1280px-Altengottern_Schloss_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Altengottern Schloss 2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altengottern_Schloss_2.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle in Altengottern in Thuringia",
+      "alt": {
+        "de": "Schloss in Altengottern in Thüringen",
+        "en": "Castle in Altengottern in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Schloss_Altengottern.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Schloss_Altengottern.jpg/1280px-Schloss_Altengottern.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3392,
+      "height": 2876,
+      "thumbWidth": 1280,
+      "thumbHeight": 1085,
+      "commonsTitle": "File:Schloss Altengottern.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Altengottern.jpg",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Schloss von Altengottern (Thüringen).",
+      "alt": {
+        "de": "Das Schloss von Altengottern (Thüringen)",
+        "en": "The palace of Altengottern (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Altgottern-Sammlung_Duncker_%285367396%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Altgottern-Sammlung_Duncker_%285367396%29.jpg/1280px-Altgottern-Sammlung_Duncker_%285367396%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2415,
+      "height": 1782,
+      "thumbWidth": 1280,
+      "thumbHeight": 944,
+      "commonsTitle": "File:Altgottern-Sammlung Duncker (5367396).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altgottern-Sammlung_Duncker_(5367396).jpg",
+      "author": "Alexander Duncker",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Altengottern , Kreis Langensalza , Provinz Sachsen",
+      "alt": {
+        "de": "Schloss Altengottern, Kreis Langensalza, Provinz Sachsen",
+        "en": "Schloss Altengottern, Langensalza district, Province of Saxony"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Schloss_Altgottern_Sammlung_Duncker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Schloss_Altgottern_Sammlung_Duncker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1118,
+      "height": 839,
+      "thumbWidth": 1280,
+      "thumbHeight": 961,
+      "commonsTitle": "File:Schloss Altgottern Sammlung Duncker.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Altgottern_Sammlung_Duncker.jpg",
+      "author": "Alexander Duncker",
+      "authorUrl": "https://en.wikipedia.org/wiki/en:Alexander_Duncker",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Altengottern , Kreis Langensalza , Provinz Sachsen",
+      "alt": {
+        "de": "Schloss Altengottern, Kreis Langensalza, Provinz Sachsen",
+        "en": "Schloss Altengottern, Langensalza district, Province of Saxony"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Unstrut-Hainich",
+      "en": "Unstrut-Hainich"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Altengottern",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q14544589",
+    "osm": "https://www.openstreetmap.org/way/583963901",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Altgottern"
+  },
+  "meta": {
+    "key": "Q14544589",
+    "osmIds": [
+      "way/583963901"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

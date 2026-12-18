@@ -1,0 +1,218 @@
+{
+  "slug": "schloss-behringen",
+  "osmId": "way/611990867",
+  "wikidataId": "Q2240224",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.022705,
+  "lng": 10.513553,
+  "translations": {
+    "de": {
+      "name": "Schloss Behringen",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Behringen in Behringen am Hainich in Thüringen stammt überwiegend aus der Renaissance- und der Barock-Zeit. Es wurde ab dem 16. Jahrhundert unter der Adelsfamilie von Wangenheim erbaut, die von 1305 bis zur Enteignung im Jahre 1945 in Behringen ansässig war.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Behringen",
+        "revision": "269964537",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Behringen",
+      "description": "palace in Germany",
+      "summary": "Schloss Behringen in Behringen am Hainich in Thuringia dates predominantly from the Renaissance and Baroque periods. It was built from the 16th century under the noble family of Wangenheim, who were resident in Behringen from 1305 until the expropriation in 1945.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Behringen",
+        "revision": "269964537",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Schloss_Behringen_2024-04-08_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Schloss_Behringen_2024-04-08_01.jpg/1280px-Schloss_Behringen_2024-04-08_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schloss Behringen 2024-04-08 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Behringen_2024-04-08_01.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Behringen castle.",
+      "alt": {
+        "de": "Schloss Behringen",
+        "en": "Behringen castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Schloss_Behringen_at_night_2024-04-08_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Schloss_Behringen_at_night_2024-04-08_01.jpg/1280px-Schloss_Behringen_at_night_2024-04-08_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schloss Behringen at night 2024-04-08 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Behringen_at_night_2024-04-08_01.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Behringen castle at night.",
+      "alt": {
+        "de": "Schloss Behringen bei Nacht",
+        "en": "Behringen castle at night"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Schloss_Behringen_at_night_2024-04-08_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Schloss_Behringen_at_night_2024-04-08_02.jpg/1280px-Schloss_Behringen_at_night_2024-04-08_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schloss Behringen at night 2024-04-08 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Behringen_at_night_2024-04-08_02.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Behringen castle at night.",
+      "alt": {
+        "de": "Schloss Behringen bei Nacht",
+        "en": "Behringen castle at night"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Schloss_Behringen_at_night_2024-04-08_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Schloss_Behringen_at_night_2024-04-08_03.jpg/1280px-Schloss_Behringen_at_night_2024-04-08_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schloss Behringen at night 2024-04-08 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Behringen_at_night_2024-04-08_03.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Behringen castle at night.",
+      "alt": {
+        "de": "Schloss Behringen bei Nacht",
+        "en": "Behringen castle at night"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Schloss_Behringen_at_night_2024-04-08_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Schloss_Behringen_at_night_2024-04-08_04.jpg/1280px-Schloss_Behringen_at_night_2024-04-08_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schloss Behringen at night 2024-04-08 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Behringen_at_night_2024-04-08_04.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Behringen castle at night.",
+      "alt": {
+        "de": "Schloss Behringen bei Nacht",
+        "en": "Behringen castle at night"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Schloss_Behringen_at_night_2024-04-08_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Schloss_Behringen_at_night_2024-04-08_05.jpg/1280px-Schloss_Behringen_at_night_2024-04-08_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schloss Behringen at night 2024-04-08 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Behringen_at_night_2024-04-08_05.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Behringen castle at night.",
+      "alt": {
+        "de": "Schloss Behringen bei Nacht",
+        "en": "Behringen castle at night"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Schloss_Behringen_2024-04-09_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Schloss_Behringen_2024-04-09_01.jpg/1280px-Schloss_Behringen_2024-04-09_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schloss Behringen 2024-04-09 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Behringen_2024-04-09_01.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Behringen castle in Hörselberg-Hainich.",
+      "alt": {
+        "de": "Schloss Behringen in Hörselberg-Hainich",
+        "en": "Behringen castle in Hörselberg-Hainich"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Hörselberg-Hainich",
+      "en": "Hörselberg-Hainich"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Behringen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2240224",
+    "osm": "https://www.openstreetmap.org/way/611990867",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Behringen"
+  },
+  "meta": {
+    "key": "Q2240224",
+    "osmIds": [
+      "way/611990867",
+      "way/92034596"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

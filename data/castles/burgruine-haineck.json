@@ -1,0 +1,195 @@
+{
+  "slug": "burgruine-haineck",
+  "osmId": "way/95359005",
+  "wikidataId": "Q1015319",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.119214,
+  "lng": 10.342834,
+  "translations": {
+    "de": {
+      "name": "Burgruine Haineck",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burgruine Haineck ist der Rest einer Höhenburg auf einem Bergsporn bei 375 m ü. NN oberhalb der Gemeinde Nazza im Wartburgkreis (Thüringen) am Westrand des Hainichs; es handelt sich um die einzige sichtbare Burgruine des Gebirgszuges.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Haineck",
+        "revision": "269968535",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Haineck",
+      "description": "castle ruin",
+      "summary": "The Burgruine Haineck is the remains of a hilltop castle on a rocky spur at 375 m above sea level above the municipality of Nazza in the Wartburgkreis (Thuringia) on the western edge of the Hainich; it is the only visible castle ruin of the mountain range.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Haineck",
+        "revision": "269968535",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Burg_Haineck_Nazza_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Burg_Haineck_Nazza_2009.jpg/1280px-Burg_Haineck_Nazza_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2848,
+      "height": 4288,
+      "thumbWidth": 1280,
+      "thumbHeight": 1927,
+      "commonsTitle": "File:Burg Haineck Nazza 2009.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Haineck_Nazza_2009.jpg",
+      "author": "Varus111",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Varus111",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burg Haineck, Nazza, Thüringen",
+      "alt": {
+        "de": "Burg Haineck, Nazza, Thüringen",
+        "en": "Burg Haineck, Nazza, Thüringen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Burg_Haineck%2C_Blick_auf_den_Innenhof_mit_dem_Stumpf_des_Bergfrieds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Burg_Haineck%2C_Blick_auf_den_Innenhof_mit_dem_Stumpf_des_Bergfrieds.jpg/1280px-Burg_Haineck%2C_Blick_auf_den_Innenhof_mit_dem_Stumpf_des_Bergfrieds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Haineck, Blick auf den Innenhof mit dem Stumpf des Bergfrieds.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Haineck,_Blick_auf_den_Innenhof_mit_dem_Stumpf_des_Bergfrieds.jpg",
+      "author": "Chattus",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Chattus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick von der Treppe des rekonstruierten Turms auf den Innenhof der Burg Haineck",
+      "alt": {
+        "de": "Blick von der Treppe des rekonstruierten Turms auf den Innenhof der Burg Haineck",
+        "en": "View from the stairs of the reconstructed tower to the inner courtyard of Burg Haineck"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Burg_Haineck%2C_Portal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Burg_Haineck%2C_Portal.jpg/1280px-Burg_Haineck%2C_Portal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2736,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Burg Haineck, Portal.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Haineck,_Portal.jpg",
+      "author": "Chattus",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Chattus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das restaurierte Portal mit dem Wappen der Familie von Hopffgarten",
+      "alt": {
+        "de": "Das restaurierte Portal mit dem Wappen der Familie von Hopffgarten, Burgruine Haineck",
+        "en": "The restored portal with the coat of arms of the von Hopffgarten family, Burg Haineck"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Burg_Haineck%2C_Westturm_mit_%22Rapunzelzopf%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Burg_Haineck%2C_Westturm_mit_%22Rapunzelzopf%22.jpg/1280px-Burg_Haineck%2C_Westturm_mit_%22Rapunzelzopf%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2736,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Burg Haineck, Westturm mit \"Rapunzelzopf\".jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Haineck,_Westturm_mit_%22Rapunzelzopf%22.jpg",
+      "author": "Chattus",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Chattus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Der renovierte Westturm der Burg Haineck mit herabhängendem Tau, dem \"Rapunzelzopf\". Auf der Tafel in der Luke ist zu lesen: \"Zopf außer Betrieb. Bitte Treppe benutzen.\"",
+      "alt": {
+        "de": "Der renovierte Westturm der Burg Haineck mit herabhängendem Tau, dem \"Rapunzelzopf\"",
+        "en": "The renovated west tower of Burg Haineck with a hanging rope, the “Rapunzel braid”"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/WAK_HAINECK_PORTAL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/WAK_HAINECK_PORTAL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1200,
+      "height": 1600,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:WAK HAINECK PORTAL.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_HAINECK_PORTAL.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The restaurated portal of Haineck castle.",
+      "alt": {
+        "de": "Das restaurierte Portal der Burg Haineck",
+        "en": "The restaurated portal of Haineck castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Nazza_Plan_Haineck.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Nazza_Plan_Haineck.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1153,
+      "height": 704,
+      "thumbWidth": 1280,
+      "thumbHeight": 782,
+      "commonsTitle": "File:Nazza Plan Haineck.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nazza_Plan_Haineck.png",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Map of the castle Haineck.",
+      "alt": {
+        "de": "Plan zur Burg Haineck",
+        "en": "Map of the castle Haineck"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Nazza",
+      "en": "Nazza"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Haineck",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1015319",
+    "osm": "https://www.openstreetmap.org/way/95359005",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Haineck_(Nazza)"
+  },
+  "meta": {
+    "key": "Q1015319",
+    "osmIds": [
+      "way/95359005"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

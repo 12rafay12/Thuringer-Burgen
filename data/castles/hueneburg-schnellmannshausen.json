@@ -1,0 +1,215 @@
+{
+  "slug": "hueneburg-schnellmannshausen",
+  "osmId": null,
+  "wikidataId": "Q1652307",
+  "type": "burg",
+  "condition": "site",
+  "lat": 51.1089,
+  "lng": 10.1957,
+  "translations": {
+    "de": {
+      "name": "Hüneburg (Schnellmannshausen)",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Hüneburg ist eine abgegangene hochmittelalterliche Befestigung auf dem östlichen Bergsporn des Heldrasteins, oberhalb des Heldratales in der Gemeinde Schnellmannshausen im Wartburgkreis (Thüringen).",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/H%C3%BCneburg_(Schnellmannshausen)",
+        "revision": "262544835",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Hüneburg",
+      "description": "castle in Thuringia, Germany",
+      "summary": "The Hüneburg is a lost High Medieval fortification on the eastern rocky spur of the Heldrastein, above the Heldra valley in the municipality of Schnellmannshausen in the Wartburgkreis (Thuringia).",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/H%C3%BCneburg_(Schnellmannshausen)",
+        "revision": "262544835",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/01_08_2008_Heldrastein.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/01_08_2008_Heldrastein.JPG/1280px-01_08_2008_Heldrastein.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1752,
+      "height": 1168,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:01 08 2008 Heldrastein.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:01_08_2008_Heldrastein.JPG",
+      "author": "Michael Schnittger @ Treffurt Dnkyvirtual",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Dnkyvirtual",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick auf den Heldrastein",
+      "alt": {
+        "de": "Blick auf den Heldrastein, Hüneburg (Schnellmannshausen)",
+        "en": "View of the Heldrastein, Hüneburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Buchenwald_im_Schutzgebiet_%E2%80%9EMertelstal_-_Heldrastein%E2%80%9C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Buchenwald_im_Schutzgebiet_%E2%80%9EMertelstal_-_Heldrastein%E2%80%9C.jpg/1280px-Buchenwald_im_Schutzgebiet_%E2%80%9EMertelstal_-_Heldrastein%E2%80%9C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Buchenwald im Schutzgebiet „Mertelstal - Heldrastein“.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buchenwald_im_Schutzgebiet_%E2%80%9EMertelstal_-_Heldrastein%E2%80%9C.jpg",
+      "author": "Heinz K. S.",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Heinz_K._S.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Mit dem Namen „Mertelstal – Heldrastein“ wurde ein großes zusammenhängendes Buchenwaldgebiet im thüringischen Wartburgkreis im Januar 1997 zum Naturschutzgebiet erklärt und später mit etwa gleichen Grenzen und Erhaltungszielen als ein Fauna-Flora-Habitat-Gebiet in das europaweite Schutzgebietssystem „Natura 2000“ integriert. Die geschützten Bereiche werden von den durch Bergstürze entstandenen Abrisswänden der Hüneburg (495,4 m), des Heldrasteins (503,8 m) und des Dreiherrensteins (488,5 m) geprägt und liegen an der Landesgrenze zu Hessen, innerhalb des Naturparks „Eichsfeld-Hainich-Werratal“. This is a picture of the protected area listed at WDPA under the ID 14485 This is a picture of the protected area listed at WDPA under the ID 555520194",
+      "alt": {
+        "de": "Mit dem Namen „Mertelstal – Heldrastein“ wurde ein großes zusammenhängendes Buchenwaldgebiet im thüringischen, Hüneburg (Schnellmannshausen)",
+        "en": "Mit dem Namen „Mertelstal – Heldrastein“ wurde ein großes zusammenhängendes Buchenwaldgebiet im thüringischen, Hüneburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Werra_Tal_Blick_vom_Heldrastein_nach_Schnellmannshausen_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Werra_Tal_Blick_vom_Heldrastein_nach_Schnellmannshausen_-_panoramio.jpg/1280px-Werra_Tal_Blick_vom_Heldrastein_nach_Schnellmannshausen_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Werra Tal Blick vom Heldrastein nach Schnellmannshausen - panoramio.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Werra_Tal_Blick_vom_Heldrastein_nach_Schnellmannshausen_-_panoramio.jpg",
+      "author": "Gottfried Hoffmann -…",
+      "authorUrl": "https://web.archive.org/web/20161023174235/http://www.panoramio.com/user/2742393?with_photo_id=63532052",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Werra Tal Blick vom Heldrastein nach Schnellmannshausen",
+      "alt": {
+        "de": "Werra Tal Blick vom Heldrastein nach Schnellmannshausen",
+        "en": "Werra valley view from the Heldrastein to Schnellmannshausen, Hüneburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Heldrastein_thueringen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Heldrastein_thueringen.jpg/1280px-Heldrastein_thueringen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3504,
+      "height": 2336,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Heldrastein thueringen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heldrastein_thueringen.jpg",
+      "author": "Michael Schnittger Treffurt by www.move11.de",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Dnkyvirtual",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Heldrastein von der schönen Aussicht , weisen Bank (Osten) im April 2007 aus fotografiert",
+      "alt": {
+        "de": "Heldrastein von der schönen Aussicht , weisen Bank (Osten) im April 2007 aus fotografiert, Hüneburg (Schnellmannshausen)",
+        "en": "Heldrastein from the Schöne Aussicht, white bench (east), photographed in April 2007, Hüneburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/WAK_HUENEBURG_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/WAK_HUENEBURG_1.jpg/1280px-WAK_HUENEBURG_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1716,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK HUENEBURG 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_HUENEBURG_1.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "At the Hueneburg castle.",
+      "alt": {
+        "de": "An der Hünenburg, Hüneburg (Schnellmannshausen)",
+        "en": "At the Hueneburg castle, Hüneburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Der_Heldrastein_-_Informationen_zur_H%C3%BCneburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Der_Heldrastein_-_Informationen_zur_H%C3%BCneburg.jpg/1280px-Der_Heldrastein_-_Informationen_zur_H%C3%BCneburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2365,
+      "height": 1687,
+      "thumbWidth": 1280,
+      "thumbHeight": 913,
+      "commonsTitle": "File:Der Heldrastein - Informationen zur Hüneburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Der_Heldrastein_-_Informationen_zur_H%C3%BCneburg.jpg",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Informationstafel vom Verein IG Heldradstein gibt weitere Hinweise zur Geschichte des Heldrasteins mit der Besiedlung der Hüneburg und der mittelalterlichen Burg der Herren von Treffurt.",
+      "alt": {
+        "de": "Die Informationstafel vom Verein IG Heldradstein gibt weitere Hinweise zur Geschichte des Heldrasteins mit der, Hüneburg (Schnellmannshausen)",
+        "en": "The information board of the IG Heldradstein association gives further hints on the history of the Heldrastein, Hüneburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Der_Heldrastein_-_Informationen_zum_Bodendenkmal_H%C3%BCneburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Der_Heldrastein_-_Informationen_zum_Bodendenkmal_H%C3%BCneburg.jpg/1280px-Der_Heldrastein_-_Informationen_zum_Bodendenkmal_H%C3%BCneburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1976,
+      "height": 1406,
+      "thumbWidth": 1280,
+      "thumbHeight": 911,
+      "commonsTitle": "File:Der Heldrastein - Informationen zum Bodendenkmal Hüneburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Der_Heldrastein_-_Informationen_zum_Bodendenkmal_H%C3%BCneburg.jpg",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Informationstafel vom Thür. Landesamt für Denkmalpflege und Archäologie gibt Hinweise zur Geschichte des Heldrasteins mit der Besiedlung der Hüneburg und der mittelalterlichen Burg der Herren von Treffurt.",
+      "alt": {
+        "de": "Bild von Hüneburg (Schnellmannshausen)",
+        "en": "Picture of Hüneburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Nazza",
+      "en": "Nazza"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/H%C3%BCneburg_(Schnellmannshausen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1652307",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:H%C3%BCneburg_(Schnellmannshausen)"
+  },
+  "meta": {
+    "key": "Q1652307",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

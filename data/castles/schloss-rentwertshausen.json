@@ -1,0 +1,78 @@
+{
+  "slug": "schloss-rentwertshausen",
+  "osmId": "way/177929948",
+  "wikidataId": null,
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.454664,
+  "lng": 10.439322,
+  "translations": {
+    "de": {
+      "name": "Schloss Rentwertshausen",
+      "description": "Schloss in Grabfeld, Thüringen",
+      "summary": "Das Schloss Rentwertshausen in der Gemeinde Grabfeld geht auf eine mittelalterliche Niederungsburg des 14. Jahrhunderts zurück. Von 1330 bis 1535 gehörten Dorf und Burg den Herren von Bibra. Danach wechselten die Besitzer mehrfach, darunter die von Witzleben von 1578 bis 1744. In den Jahren 1775 bis 1778 entstand bei einem Umbau ein neues Gutshaus des 18. Jahrhunderts. 1928 kaufte die Gemeinde das Schloss von den Kindern der Familie de Harde. Einen Teil des Kaufpreises stiftete der Brauereibesitzer Ch. Heurich aus Washington. Heute sind dort das Büro des Ortsbürgermeisters, ein Kulturraum, ein Vereinszimmer und Wohnungen untergebracht. Der zum Schloss gehörende Wartturm wurde zum Kirchturm umgebaut.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Grabfeld-Grenzenlos: Rentwertshausen; Wikipedia: Rentwertshausen.",
+        "url": "https://grabfeld-grenzenlos.de/gemeinde-grabfeld/rentwertshausen",
+        "references": [
+          "https://grabfeld-grenzenlos.de/gemeinde-grabfeld/rentwertshausen",
+          "https://de.wikipedia.org/wiki/Rentwertshausen"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Schloss Rentwertshausen",
+      "description": "Palace in Grabfeld, Thuringia",
+      "summary": "Schloss Rentwertshausen in the municipality of Grabfeld goes back to a medieval lowland castle of the 14th century. From 1330 to 1535 the village and castle belonged to the Lords of Bibra. After that the owners changed several times, including the von Witzleben family from 1578 to 1744. A conversion in 1775 to 1778 produced a new manor house of the 18th century. In 1928 the municipality bought the palace from the children of the de Harde family. Part of the price was donated by the brewery owner Ch. Heurich of Washington. Today it houses the mayor's office, a cultural room, a club room and flats. The palace's watchtower was converted into a church tower.",
+      "source": {
+        "label": "Researched by Claude from: Grabfeld-Grenzenlos: Rentwertshausen; Wikipedia: Rentwertshausen.",
+        "url": "https://grabfeld-grenzenlos.de/gemeinde-grabfeld/rentwertshausen",
+        "references": [
+          "https://grabfeld-grenzenlos.de/gemeinde-grabfeld/rentwertshausen",
+          "https://de.wikipedia.org/wiki/Rentwertshausen"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Grabfeld",
+      "en": "Grabfeld"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "office",
+        "basis": "text"
+      },
+      {
+        "kind": "housing",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/way/177929948",
+    "commons": null
+  },
+  "meta": {
+    "key": "way/177929948",
+    "osmIds": [
+      "way/177929948"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

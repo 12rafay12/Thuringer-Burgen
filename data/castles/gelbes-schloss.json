@@ -1,0 +1,66 @@
+{
+  "slug": "gelbes-schloss",
+  "osmId": "way/990155898",
+  "wikidataId": null,
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.562488,
+  "lng": 10.235331,
+  "translations": {
+    "de": {
+      "name": "Gelbes Schloss",
+      "description": "Schloss in Rhönblick, Thüringen",
+      "summary": "Das Gelbe Schloss war einer von fünf Rittersitzen in Helmershausen, einem Ortsteil von Rhönblick. Christof von Ostheim besaß mehrere Höfe „bei der Linde“. Er verkaufte sie 1599 an die Herren von Zweiffeln. 1696 wurden die Freiherrn von Speßhardt Besitzer. Ihre Familie verkaufte die Höfe 1766 an die Gemeinde.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Helmershausen.",
+        "url": "https://de.wikipedia.org/wiki/Helmershausen",
+        "references": [
+          "https://de.wikipedia.org/wiki/Helmershausen"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Gelbes Schloss",
+      "description": "Palace in Rhönblick, Thuringia",
+      "summary": "The Yellow Palace was one of five knightly seats in Helmershausen, a district of Rhönblick. Christof von Ostheim owned several farmsteads “by the linden tree”. He sold them in 1599 to the Lords of Zweiffeln. In 1696 the Barons von Speßhardt became the owners. Their family sold the farmsteads to the municipality in 1766.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Helmershausen.",
+        "url": "https://de.wikipedia.org/wiki/Helmershausen",
+        "references": [
+          "https://de.wikipedia.org/wiki/Helmershausen"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Rhönblick",
+      "en": "Rhönblick"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/way/990155898",
+    "commons": null
+  },
+  "meta": {
+    "key": "way/990155898",
+    "osmIds": [
+      "way/990155898"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

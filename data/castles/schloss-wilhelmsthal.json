@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-wilhelmsthal",
+  "osmId": "way/204380070",
+  "wikidataId": "Q913605",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.918472,
+  "lng": 10.303716,
+  "translations": {
+    "de": {
+      "name": "Schloss Wilhelmsthal",
+      "description": "Schloss bei Eisenach, Deutschland",
+      "summary": "Das Schloss Wilhelmsthal ist eine Schloss- und Gartenanlage in Wilhelmsthal, einem Ortsteil von Eckardtshausen in der Gemeinde Gerstungen im Wartburgkreis in Thüringen. Das Sommer- und Jagdschloss befindet sich etwa sieben Kilometer südlich von Eisenach im Tal der Elte. Der Gebäudekomplex wurde in zahlreichen Bauabschnitten von 1709 bis 1913 errichtet. Schloss Wilhelmsthal gilt als letzte erhaltene weltliche Uraufführungsstätte des Komponisten Georg Philipp Telemann.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Wilhelmsthal_(Gerstungen)",
+        "revision": "267697633",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Wilhelmsthal",
+      "description": "Castle next to Eisenach, Germany",
+      "summary": "Schloss Wilhelmsthal is a palace and garden complex in Wilhelmsthal, a district of Eckardtshausen in the municipality of Gerstungen in the Wartburgkreis in Thuringia. The summer and hunting palace is located about seven kilometres south of Eisenach in the Elte valley. The building complex was erected in numerous construction phases from 1709 to 1913. Schloss Wilhelmsthal is regarded as the last surviving secular premiere venue of the composer Georg Philipp Telemann.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Wilhelmsthal_(Gerstungen)",
+        "revision": "267697633",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Pavillion_Wilhelmsthal_%28Marksuhl%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Pavillion_Wilhelmsthal_%28Marksuhl%29.jpg/1280px-Pavillion_Wilhelmsthal_%28Marksuhl%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4689,
+      "height": 2454,
+      "thumbWidth": 1280,
+      "thumbHeight": 670,
+      "commonsTitle": "File:Pavillion Wilhelmsthal (Marksuhl).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillion_Wilhelmsthal_(Marksuhl).jpg",
+      "author": "YPS",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:YPS&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Pavillion (links) und Telemannsaal",
+      "alt": {
+        "de": "Pavillion (links) und Telemannsaal, Schloss Wilhelmsthal",
+        "en": "Pavilion (left) and Telemann hall, Schloss Wilhelmsthal"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Die_Schweizerh%C3%A4user_im_Schlo%C3%9Fpark_Wilhelmsthal_bei_Eisenach_%28SM_6154z%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Die_Schweizerh%C3%A4user_im_Schlo%C3%9Fpark_Wilhelmsthal_bei_Eisenach_%28SM_6154z%29.png/1280px-Die_Schweizerh%C3%A4user_im_Schlo%C3%9Fpark_Wilhelmsthal_bei_Eisenach_%28SM_6154z%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 9729,
+      "height": 5682,
+      "thumbWidth": 1280,
+      "thumbHeight": 748,
+      "commonsTitle": "File:Die Schweizerhäuser im Schloßpark Wilhelmsthal bei Eisenach (SM 6154z).png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Die_Schweizerh%C3%A4user_im_Schlo%C3%9Fpark_Wilhelmsthal_bei_Eisenach_(SM_6154z).png",
+      "author": "Georg Melchior Kraus",
+      "authorUrl": "https://en.wikipedia.org/wiki/en:Georg_Melchior_Kraus",
+      "license": "PDM-owner",
+      "licenseUrl": null,
+      "licenseStatus": "check",
+      "attributionRequired": false,
+      "caption": "landscape · architecture · hut, cabin, lodge · landscapes with waters, waterscapes, seascapes (in the temperate zone) · (high) hill",
+      "alt": {
+        "de": "Landschaft · Architektur · Hütte, Häuschen · Landschaften mit Gewässern (in der gemäßigten Zone), Seestücke · Berg, Schloss Wilhelmsthal",
+        "en": "Landscape · architecture · hut, cabin, lodge · landscapes with waters, waterscapes, seascapes (in the temperate zone) ·, Schloss Wilhelmsthal"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Felsgrotte_im_Park_zu_Wilhelmsthal_bei_Eisenach_%28SM_6161z%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Felsgrotte_im_Park_zu_Wilhelmsthal_bei_Eisenach_%28SM_6161z%29.png/1280px-Felsgrotte_im_Park_zu_Wilhelmsthal_bei_Eisenach_%28SM_6161z%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8819,
+      "height": 5762,
+      "thumbWidth": 1280,
+      "thumbHeight": 836,
+      "commonsTitle": "File:Felsgrotte im Park zu Wilhelmsthal bei Eisenach (SM 6161z).png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Felsgrotte_im_Park_zu_Wilhelmsthal_bei_Eisenach_(SM_6161z).png",
+      "author": "Georg Melchior Kraus",
+      "authorUrl": "https://en.wikipedia.org/wiki/en:Georg_Melchior_Kraus",
+      "license": "PDM-owner",
+      "licenseUrl": null,
+      "licenseStatus": "check",
+      "attributionRequired": false,
+      "caption": "landscape · cave, grotto · public gardens, park · names of cities and villages (EISENACH)",
+      "alt": {
+        "de": "Landschaft · Höhle, Grotte · öffentliche Gärten, Park · Namen von Städten und Dörfern (EISENACH), Schloss Wilhelmsthal",
+        "en": "Landscape · cave, grotto · public gardens, park · names of cities and villages (EISENACH), Schloss Wilhelmsthal"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/See_in_Wilhelmstal_bei_Eisenach_%28SM_6156z%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/See_in_Wilhelmstal_bei_Eisenach_%28SM_6156z%29.png/1280px-See_in_Wilhelmstal_bei_Eisenach_%28SM_6156z%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7497,
+      "height": 5210,
+      "thumbWidth": 1280,
+      "thumbHeight": 890,
+      "commonsTitle": "File:See in Wilhelmstal bei Eisenach (SM 6156z).png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:See_in_Wilhelmstal_bei_Eisenach_(SM_6156z).png",
+      "author": "Georg Melchior Kraus",
+      "authorUrl": "https://en.wikipedia.org/wiki/en:Georg_Melchior_Kraus",
+      "license": "PDM-owner",
+      "licenseUrl": null,
+      "licenseStatus": "check",
+      "attributionRequired": false,
+      "caption": "landscape · architecture · lake (+ landscape with figures, staffage) · names of cities and villages (EISENACH) · names of historical buildings, sites, streets, etc. (SCHLOSS WILHELMSTAL)",
+      "alt": {
+        "de": "Landschaft · Architektur · See (+ Landschaftsdarstellung mit Figuren, Staffage) · Namen von Städten und Dörfern, Schloss Wilhelmsthal",
+        "en": "Landscape · architecture · lake (+ landscape with figures, staffage) · names of cities and villages (EISENACH) · names, Schloss Wilhelmsthal"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/WAK_Wilhelmsthaer_See_25_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/WAK_Wilhelmsthaer_See_25_002.jpg/1280px-WAK_Wilhelmsthaer_See_25_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5664,
+      "height": 4248,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WAK Wilhelmsthaer See 25 002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Wilhelmsthaer_See_25_002.jpg",
+      "author": "Dk0704",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Dk0704",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Der Wilhelmsthaler See und Schloss Wilhelmsthal bei Eisenach im Februar 2025",
+      "alt": {
+        "de": "Der Wilhelmsthaler See und Schloss Wilhelmsthal bei Eisenach im Februar 2025",
+        "en": "The Wilhelmsthal lake and Schloss Wilhelmsthal near Eisenach in February 2025"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Altes_Schloss_Wilhelmsthal_%28Marksuhl%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Altes_Schloss_Wilhelmsthal_%28Marksuhl%29.jpg/1280px-Altes_Schloss_Wilhelmsthal_%28Marksuhl%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 2996,
+      "thumbWidth": 1280,
+      "thumbHeight": 783,
+      "commonsTitle": "File:Altes Schloss Wilhelmsthal (Marksuhl).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altes_Schloss_Wilhelmsthal_(Marksuhl).jpg",
+      "author": "YPS",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:YPS&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick auf das Corps de Logis des Alten Schlosses Wilhelmsthal",
+      "alt": {
+        "de": "Blick auf das Corps de Logis des Alten Schlosses Wilhelmsthal",
+        "en": "View of the main building of the Old Palace Wilhelmsthal"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Prinzessinnenhaus_Wilhelmsthal_%28Marksuhl%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Prinzessinnenhaus_Wilhelmsthal_%28Marksuhl%29.jpg/1280px-Prinzessinnenhaus_Wilhelmsthal_%28Marksuhl%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4823,
+      "height": 2740,
+      "thumbWidth": 1280,
+      "thumbHeight": 727,
+      "commonsTitle": "File:Prinzessinnenhaus Wilhelmsthal (Marksuhl).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prinzessinnenhaus_Wilhelmsthal_(Marksuhl).jpg",
+      "author": "YPS",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:YPS&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick auf Prinzessinnen- und Prinzenhaus",
+      "alt": {
+        "de": "Blick auf Prinzessinnen- und Prinzenhaus, Schloss Wilhelmsthal",
+        "en": "View of the Princesses' and Princes' House, Schloss Wilhelmsthal"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1709,
+    "location": {
+      "de": "Gerstungen",
+      "en": "Gerstungen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Wilhelmsthal_(Gerstungen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q913605",
+    "osm": "https://www.openstreetmap.org/way/204380070",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Wilhelmsthal_(Gerstungen)"
+  },
+  "meta": {
+    "key": "Q913605",
+    "osmIds": [
+      "way/204380070"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

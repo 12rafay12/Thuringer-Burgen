@@ -1,0 +1,222 @@
+{
+  "slug": "winterpalais-gotha",
+  "osmId": "way/330830547",
+  "wikidataId": "Q2585063",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.947823,
+  "lng": 10.709217,
+  "translations": {
+    "de": {
+      "name": "Winterpalais (Gotha)",
+      "description": "Schloss in Gotha, Thüringen, abgerissen 2010",
+      "summary": "Das Winterpalais in Gotha, Friedrichstraße 2, war ein überwiegend 1822 erbautes klassizistisches Stadtschloss und ein bedeutendes Kulturdenkmal. Es wurde 2010 zu weiten Teilen abgerissen und durch einen 2014 fertiggestellten Neubau ersetzt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Winterpalais_(Gotha)",
+        "revision": "264579142",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Winterpalais (Gotha)",
+      "description": "demolished palace in Gotha, Thuringia, Germany",
+      "summary": "The Winterpalais in Gotha, Friedrichstraße 2, was a Neoclassical town palace built mainly in 1822 and an important cultural monument. It was largely demolished in 2010 and replaced by a new building completed in 2014.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Winterpalais_(Gotha)",
+        "revision": "264579142",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Winterpalais_Gotha_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Winterpalais_Gotha_2006.jpg/1280px-Winterpalais_Gotha_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2304,
+      "height": 1728,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Winterpalais Gotha 2006.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterpalais_Gotha_2006.jpg",
+      "author": "Elmar Nolte",
+      "authorUrl": "https://de.wikipedia.org/wiki/User:Elmar_Nolte",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Winterpalais Gotha 2006",
+      "alt": {
+        "de": "Winterpalais Gotha 2006",
+        "en": "Winterpalais Gotha 2006"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/GLAM_Gotha_Friedrichstra%C3%9Fe_2-4-7149.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/GLAM_Gotha_Friedrichstra%C3%9Fe_2-4-7149.jpg/1280px-GLAM_Gotha_Friedrichstra%C3%9Fe_2-4-7149.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8192,
+      "height": 5464,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:GLAM Gotha Friedrichstraße 2-4-7149.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GLAM_Gotha_Friedrichstra%C3%9Fe_2-4-7149.jpg",
+      "author": "GodeNehler",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GodeNehler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Friedrichstraße in Gotha",
+      "alt": {
+        "de": "Friedrichstraße in Gotha",
+        "en": "Friedrichstraße in Gotha"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Winterpalais_Gotha_at_night_2026-06-27_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Winterpalais_Gotha_at_night_2026-06-27_01.jpg/1280px-Winterpalais_Gotha_at_night_2026-06-27_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8144,
+      "height": 5424,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Winterpalais Gotha at night 2026-06-27 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterpalais_Gotha_at_night_2026-06-27_01.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Building Winterpalais in Gotha at night.",
+      "alt": {
+        "de": "Winterpalais in Gotha bei Nacht",
+        "en": "Building Winterpalais in Gotha at night"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Winterpalais_Gotha_at_night_2026-06-27_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Winterpalais_Gotha_at_night_2026-06-27_02.jpg/1280px-Winterpalais_Gotha_at_night_2026-06-27_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8144,
+      "height": 5424,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Winterpalais Gotha at night 2026-06-27 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterpalais_Gotha_at_night_2026-06-27_02.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Building Winterpalais in Gotha at night.",
+      "alt": {
+        "de": "Winterpalais in Gotha bei Nacht",
+        "en": "Building Winterpalais in Gotha at night"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Winterpalais%2C_R%C3%BCckseite.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Winterpalais%2C_R%C3%BCckseite.JPG/1280px-Winterpalais%2C_R%C3%BCckseite.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3072,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Winterpalais, Rückseite.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterpalais,_R%C3%BCckseite.JPG",
+      "author": "Hannibal34",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Hannibal34&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wiederaufbau nach Teilabriss, Bauzustand am 16.09.2012",
+      "alt": {
+        "de": "Wiederaufbau nach Teilabriss, Bauzustand am 16.09.2012, Winterpalais (Gotha)",
+        "en": "Reconstruction after partial demolition, state of construction on 16 September 2012, Winterpalais (Gotha)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Winterpalais_Gotha_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Winterpalais_Gotha_2010.JPG/1280px-Winterpalais_Gotha_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Winterpalais Gotha 2010.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterpalais_Gotha_2010.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Winterpalais in Gotha (Thüringen).",
+      "alt": {
+        "de": "Das Winterpalais in Gotha (Thüringen)",
+        "en": "The Winter Palace in Gotha (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Winterpalais_Fassade-Eckhofplatz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Winterpalais_Fassade-Eckhofplatz.jpg/1280px-Winterpalais_Fassade-Eckhofplatz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2304,
+      "height": 1728,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Winterpalais Fassade-Eckhofplatz.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterpalais_Fassade-Eckhofplatz.jpg",
+      "author": "Elmar Nolte",
+      "authorUrl": "https://de.wikipedia.org/wiki/User:Elmar_Nolte",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Winterpalais Gotha, Fassade-Eckhofplatz 2006",
+      "alt": {
+        "de": "Winterpalais Gotha, Fassade-Eckhofplatz 2006",
+        "en": "Winterpalais Gotha, façade at Eckhofplatz, 2006"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Gotha",
+      "en": "Gotha"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Winterpalais_(Gotha)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2585063",
+    "osm": "https://www.openstreetmap.org/way/330830547",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Winterpalais_(Gotha)"
+  },
+  "meta": {
+    "key": "Q2585063",
+    "osmIds": [
+      "way/330830547"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "burgruine-reichenfels",
+  "osmId": "node/241769833",
+  "wikidataId": "Q20480121",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.707186,
+  "lng": 12.038881,
+  "translations": {
+    "de": {
+      "name": "Burgruine Reichenfels",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burgruine Reichenfels ist eine kleine mittelalterliche Höhenburg bei Hohenleuben im Landkreis Greiz in Thüringen. Die ruinösen Mauerreste dieser Spornburg und die sie umgebenden öffentlichen und privaten Gebäude bilden den Hohenleubener Ortsteil Reichenfels.\nDie Burg war einst Verwaltungssitz der kleinen mittelalterlichen Herrschaft „Pflege Reichenfels“.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Reichenfels",
+        "revision": "271283160",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgruine Reichenfels",
+      "description": "castle ruin",
+      "summary": "The Burgruine Reichenfels is a small medieval hilltop castle near Hohenleuben in the Greiz district in Thuringia. The ruined wall remains of this spur castle and the public and private buildings surrounding them make up the Hohenleuben district of Reichenfels. The castle was once the administrative seat of the small medieval lordship \"Pflege Reichenfels\".",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Reichenfels",
+        "revision": "271283160",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Aufgang_zur_Burgruine_Reichenfels.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Aufgang_zur_Burgruine_Reichenfels.JPG/1280px-Aufgang_zur_Burgruine_Reichenfels.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2288,
+      "height": 1712,
+      "thumbWidth": 1280,
+      "thumbHeight": 958,
+      "commonsTitle": "File:Aufgang zur Burgruine Reichenfels.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aufgang_zur_Burgruine_Reichenfels.JPG",
+      "author": "Rudolf Eberhard Neuber",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Rudolf_Eberhard_Neuber",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Aufgang vom Museumshof zur Burgruine Reichenfels",
+      "alt": {
+        "de": "Aufgang vom Museumshof zur Burgruine Reichenfels",
+        "en": "Path from the museum courtyard up to the Reichenfels castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Burgruine_Reichenfels_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Burgruine_Reichenfels_03.jpg/1280px-Burgruine_Reichenfels_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6000,
+      "height": 1655,
+      "thumbWidth": 1280,
+      "thumbHeight": 353,
+      "commonsTitle": "File:Burgruine Reichenfels 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Reichenfels_03.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "innerer Burghof (Kernburg) der Burgruine Reichenfels",
+      "alt": {
+        "de": "Innerer Burghof (Kernburg) der Burgruine Reichenfels",
+        "en": "Inner courtyard (main castle) of the Reichenfels castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Burgruine_Reichenfels%2C_Hohenleuben.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Burgruine_Reichenfels%2C_Hohenleuben.jpg/1280px-Burgruine_Reichenfels%2C_Hohenleuben.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burgruine Reichenfels, Hohenleuben.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Reichenfels,_Hohenleuben.jpg",
+      "author": "Jeannine Mauch",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:MinettesOddsAndEnds&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": null,
+      "alt": {
+        "de": "Bild von Burgruine Reichenfels",
+        "en": "Picture of Burgruine Reichenfels"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Burgruine_Reichenfels_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Burgruine_Reichenfels_01.jpg/1280px-Burgruine_Reichenfels_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5000,
+      "height": 1900,
+      "thumbWidth": 1280,
+      "thumbHeight": 486,
+      "commonsTitle": "File:Burgruine Reichenfels 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Reichenfels_01.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hof der Vorburg, Burgruine Reichenfels",
+      "alt": {
+        "de": "Hof der Vorburg, Burgruine Reichenfels",
+        "en": "Courtyard of the outer bailey, Reichenfels castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Burgruine_Reichenfels_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Burgruine_Reichenfels_05.jpg/1280px-Burgruine_Reichenfels_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4500,
+      "height": 1780,
+      "thumbWidth": 1280,
+      "thumbHeight": 506,
+      "commonsTitle": "File:Burgruine Reichenfels 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Reichenfels_05.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "SW Blick auf die Schleifen der Triebes von der Burgruine Reichenfels",
+      "alt": {
+        "de": "SW Blick auf die Schleifen der Triebes von der Burgruine Reichenfels",
+        "en": "Southwest view of the loops of the Triebes river from the Reichenfels castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Burgruine_Reichenfels%2C_Aufgang_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Burgruine_Reichenfels%2C_Aufgang_%284%29.jpg/1280px-Burgruine_Reichenfels%2C_Aufgang_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burgruine Reichenfels, Aufgang (4).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Reichenfels,_Aufgang_(4).jpg",
+      "author": "Aagnverglaser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aagnverglaser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Reichenfels, Aufgang",
+      "alt": {
+        "de": "Burgruine Reichenfels, Aufgang",
+        "en": "Reichenfels castle ruin, approach"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Burgruine_Reichenfels%2C_Aufgang_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Burgruine_Reichenfels%2C_Aufgang_%283%29.jpg/1280px-Burgruine_Reichenfels%2C_Aufgang_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burgruine Reichenfels, Aufgang (3).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Reichenfels,_Aufgang_(3).jpg",
+      "author": "Aagnverglaser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aagnverglaser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Reichenfels, Aufgang",
+      "alt": {
+        "de": "Burgruine Reichenfels, Aufgang",
+        "en": "Reichenfels castle ruin, approach"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Hohenleuben",
+      "en": "Hohenleuben"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Reichenfels",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q20480121",
+    "osm": "https://www.openstreetmap.org/node/241769833",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burgruine_Reichenfels"
+  },
+  "meta": {
+    "key": "Q20480121",
+    "osmIds": [
+      "node/241769833"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-poschwitz",
+  "osmId": "way/216005003",
+  "wikidataId": "Q14912586",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.000569,
+  "lng": 12.46471,
+  "translations": {
+    "de": {
+      "name": "Schloss Poschwitz",
+      "description": "Schloss in Deutschland",
+      "summary": "Schloss Poschwitz war jahrhundertelang Sitz der Herren von der Gabelentz und befindet sich im Stadtteil Poschwitz der ostthüringischen Skat- und Residenzstadt Altenburg. Hier wurde in einer Gelehrtenrunde um den Schlossherren Hans Carl Leopold von der Gabelentz im Jahr 1813 das Skatspiel erfunden.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Poschwitz",
+        "revision": "270832803",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Poschwitz",
+      "description": "château in Poschwitz, Altenburg, Thuringia, Germany",
+      "summary": "Schloss Poschwitz was for centuries the seat of the lords of von der Gabelentz and is located in the district of Poschwitz of the East Thuringian Skat and residence town of Altenburg. Here, in a circle of scholars around the lord of the palace Hans Carl Leopold von der Gabelentz, the card game Skat was invented in 1813.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Poschwitz",
+        "revision": "270832803",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Schloss_Poschwitz_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Schloss_Poschwitz_3.jpg/1280px-Schloss_Poschwitz_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2304,
+      "height": 1728,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Poschwitz 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Poschwitz_3.jpg",
+      "author": "Lucas Friese",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Lucas_Friese",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle in Altenburg-Poschwitz in Thuringia",
+      "alt": {
+        "de": "Schloss Poschwitz im gleichnamigen Altenburger Stadtteil in Ostthüringen",
+        "en": "Castle in Altenburg-Poschwitz in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Schloss_Poschwitz_bei_Altenburg_1871_by_Carl_Heyn_%281834%E2%80%931906%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Schloss_Poschwitz_bei_Altenburg_1871_by_Carl_Heyn_%281834%E2%80%931906%29.jpg/1280px-Schloss_Poschwitz_bei_Altenburg_1871_by_Carl_Heyn_%281834%E2%80%931906%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2872,
+      "height": 3062,
+      "thumbWidth": 1280,
+      "thumbHeight": 1365,
+      "commonsTitle": "File:Schloss Poschwitz bei Altenburg 1871 by Carl Heyn (1834–1906).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Poschwitz_bei_Altenburg_1871_by_Carl_Heyn_(1834%E2%80%931906).jpg",
+      "author": "Carl Heyn",
+      "authorUrl": "https://www.wikidata.org/wiki/Q52149885",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Original caption: Schloss Poschwitz near Altenburg , seat of the family of linguists von der Gabelentz. Original drawing by C. Heyn .",
+      "alt": {
+        "de": "Originalbeschriftung: Schloß Poschwitz bei Altenburg, Sitz der Sprachforscherfamilie v. d",
+        "en": "Original caption: Schloss Poschwitz near Altenburg, seat of the family of linguists von der Gabelentz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/PoschwitzSchlo%C3%9FGr.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/PoschwitzSchlo%C3%9FGr.JPG/1280px-PoschwitzSchlo%C3%9FGr.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2864,
+      "height": 2144,
+      "thumbWidth": 1280,
+      "thumbHeight": 958,
+      "commonsTitle": "File:PoschwitzSchloßGr.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PoschwitzSchlo%C3%9FGr.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Poschwitz Castle (Altenburg, Thuringia)",
+      "alt": {
+        "de": "Schloß Poschwitz (Stadt Altenburg)",
+        "en": "Poschwitz Castle (Altenburg, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/PoschwitzSchlo%C3%9FP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/PoschwitzSchlo%C3%9FP.JPG/1280px-PoschwitzSchlo%C3%9FP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2864,
+      "height": 2144,
+      "thumbWidth": 1280,
+      "thumbHeight": 958,
+      "commonsTitle": "File:PoschwitzSchloßP.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PoschwitzSchlo%C3%9FP.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Pavilion near Poschwitz Castle (Altenburg, Thuringia)",
+      "alt": {
+        "de": "Pavillon bei Schloß Poschwitz (Stadt Altenburg)",
+        "en": "Pavilion near Poschwitz Castle (Altenburg, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Schloss_-_Poschwitz_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Schloss_-_Poschwitz_2.jpg/1280px-Schloss_-_Poschwitz_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2816,
+      "height": 2112,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss - Poschwitz 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_-_Poschwitz_2.jpg",
+      "author": "Lucas Friese",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Lucas_Friese",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "The castle in Poschwitz, a district of Altenburg, Thuringia, Germany",
+      "alt": {
+        "de": "Das Poschwitzer Schloss im thüringischen Altenburg",
+        "en": "The castle in Poschwitz, a district of Altenburg, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Park_Poschwitz_Fr%C3%BChling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Park_Poschwitz_Fr%C3%BChling.jpg/1280px-Park_Poschwitz_Fr%C3%BChling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2816,
+      "height": 2112,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Park Poschwitz Frühling.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Park_Poschwitz_Fr%C3%BChling.jpg",
+      "author": "Lucas Friese",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Lucas_Friese",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "The park in the Altenburger district Poschwitz in Thuringia, Germany.",
+      "alt": {
+        "de": "Der Poschwitzer Park mit dem Schloss im Hintergrund im thüringischen Altenburg",
+        "en": "The park in the Altenburger district Poschwitz in Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Wallteich_Schloss_Poschwitz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Wallteich_Schloss_Poschwitz.jpg/1280px-Wallteich_Schloss_Poschwitz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2816,
+      "height": 2112,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wallteich Schloss Poschwitz.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wallteich_Schloss_Poschwitz.jpg",
+      "author": "Lucas Friese",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Lucas_Friese",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Poschwitz castle in Altenburg/Thuringia",
+      "alt": {
+        "de": "Schloss Poschwitz im thüringischen Altenburg",
+        "en": "Poschwitz castle in Altenburg/Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Altenburg",
+      "en": "Altenburg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Poschwitz",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q14912586",
+    "osm": "https://www.openstreetmap.org/way/216005003",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Poschwitz"
+  },
+  "meta": {
+    "key": "Q14912586",
+    "osmIds": [
+      "way/216005003"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

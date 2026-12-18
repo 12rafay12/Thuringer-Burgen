@@ -1,0 +1,66 @@
+{
+  "slug": "wasserburg-rockhausen",
+  "osmId": "node/9245269471",
+  "wikidataId": null,
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.902862,
+  "lng": 11.039139,
+  "translations": {
+    "de": {
+      "name": "Wasserburg Rockhausen",
+      "description": "Wasserburg in Amt Wachsenburg, Thüringen",
+      "summary": "Die Adelsfamilie von Rockhausen saß auf einer vor 1240 errichteten Wasserburg in Rockhausen, die heute als „Freigut“ an der Nordwestseite des Dorfes steht. Der kreisförmige Platz innerhalb des Wassergrabens maß nur etwa 15 Meter im Durchmesser und bot höchstens einer Familie Raum. 1851 wurde das Freigut neu errichtet. Es besitzt noch Spuren eines bewässerten Schutzgrabens, den ein Bach speist. Von der Wasserburg sind nur niedrige Mauerreste übrig. Der Nachfolgebau wird heute als Privathaus genutzt.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Rockhausen.",
+        "url": "https://de.wikipedia.org/wiki/Rockhausen",
+        "references": [
+          "https://de.wikipedia.org/wiki/Rockhausen"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Wasserburg Rockhausen",
+      "description": "Moated castle in Amt Wachsenburg, Thuringia",
+      "summary": "The noble family von Rockhausen lived in a moated castle built before 1240 in Rockhausen, which today stands as the “Freigut” on the northwest side of the village. The circular area inside the moat measured only about 15 metres across and could have housed one family at most. The Freigut was rebuilt in 1851. It still has traces of a water-filled protective ditch fed by a stream. Only low wall remains survive from the moated castle. The successor building is used as a private house today.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Rockhausen.",
+        "url": "https://de.wikipedia.org/wiki/Rockhausen",
+        "references": [
+          "https://de.wikipedia.org/wiki/Rockhausen"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Amt Wachsenburg",
+      "en": "Amt Wachsenburg"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/node/9245269471",
+    "commons": null
+  },
+  "meta": {
+    "key": "node/9245269471",
+    "osmIds": [
+      "node/9245269471"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

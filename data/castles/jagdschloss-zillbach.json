@@ -1,0 +1,217 @@
+{
+  "slug": "jagdschloss-zillbach",
+  "osmId": "way/914125610",
+  "wikidataId": "Q18287749",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.703658,
+  "lng": 10.294251,
+  "translations": {
+    "de": {
+      "name": "Jagdschloss Zillbach",
+      "description": "Jagdschloss in Zillbach im heutigen Landkreis Schmalkalden-Meiningen in Thüringen",
+      "summary": "Das Jagdschloss Zillbach befindet sich in Zillbach im heutigen Landkreis Schmalkalden-Meiningen in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Jagdschloss_Zillbach",
+        "revision": "257617632",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Jagdschloss Zillbach",
+      "description": "hunting lodge in Zillbach in today's Schmalkalden-Meiningen district in Thuringia",
+      "summary": "The Jagdschloss Zillbach is located in Zillbach in today's Schmalkalden-Meiningen district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Jagdschloss_Zillbach",
+        "revision": "257617632",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/SM_Schloss_Zillbach_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/SM_Schloss_Zillbach_04.jpg/1280px-SM_Schloss_Zillbach_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1549,
+      "height": 2191,
+      "thumbWidth": 1280,
+      "thumbHeight": 1811,
+      "commonsTitle": "File:SM Schloss Zillbach 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SM_Schloss_Zillbach_04.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ansichten und Details zum Schloss Zillbach, in Zillbach, Gemeinde Schwallungen.",
+      "alt": {
+        "de": "Ansichten und Details zum Schloss Zillbach, in Zillbach, Gemeinde Schwallungen",
+        "en": "Views and details of Schloss Zillbach, in Zillbach, municipality of Schwallungen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Jagdschloss_Schwallungen_20250330_0005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Jagdschloss_Schwallungen_20250330_0005.jpg/1280px-Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Jagdschloss_Schwallungen_20250330_0005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Zillbach, Heinrich-Cotta-Straße, Jagdschloss Schwallungen 20250330 0005.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zillbach,_Heinrich-Cotta-Stra%C3%9Fe,_Jagdschloss_Schwallungen_20250330_0005.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, Jagdschloss",
+      "alt": {
+        "de": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, Jagdschloss",
+        "en": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, hunting lodge"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Torbogen_Schwallungen_20250330_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Torbogen_Schwallungen_20250330_0002.jpg/1280px-Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Torbogen_Schwallungen_20250330_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Zillbach, Heinrich-Cotta-Straße, Torbogen Schwallungen 20250330 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zillbach,_Heinrich-Cotta-Stra%C3%9Fe,_Torbogen_Schwallungen_20250330_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, Torbogen",
+      "alt": {
+        "de": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, Torbogen",
+        "en": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, archway"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Jagdschloss_Schwallungen_20250330_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Jagdschloss_Schwallungen_20250330_0003.jpg/1280px-Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Jagdschloss_Schwallungen_20250330_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8321,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 847,
+      "commonsTitle": "File:Zillbach, Heinrich-Cotta-Straße, Jagdschloss Schwallungen 20250330 0003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zillbach,_Heinrich-Cotta-Stra%C3%9Fe,_Jagdschloss_Schwallungen_20250330_0003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, Jagdschloss",
+      "alt": {
+        "de": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, Jagdschloss",
+        "en": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, hunting lodge"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Jagdschloss_Schwallungen_20250330_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Jagdschloss_Schwallungen_20250330_0001.jpg/1280px-Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Jagdschloss_Schwallungen_20250330_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5506,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Zillbach, Heinrich-Cotta-Straße, Jagdschloss Schwallungen 20250330 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zillbach,_Heinrich-Cotta-Stra%C3%9Fe,_Jagdschloss_Schwallungen_20250330_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, Jagdschloss",
+      "alt": {
+        "de": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, Jagdschloss",
+        "en": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, hunting lodge"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Torbogen_Schwallungen_20250330_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Torbogen_Schwallungen_20250330_0001.jpg/1280px-Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Torbogen_Schwallungen_20250330_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Zillbach, Heinrich-Cotta-Straße, Torbogen Schwallungen 20250330 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zillbach,_Heinrich-Cotta-Stra%C3%9Fe,_Torbogen_Schwallungen_20250330_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, Torbogen",
+      "alt": {
+        "de": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, Torbogen",
+        "en": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, archway"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Jagdschloss_Schwallungen_20250330_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Jagdschloss_Schwallungen_20250330_0002.jpg/1280px-Zillbach%2C_Heinrich-Cotta-Stra%C3%9Fe%2C_Jagdschloss_Schwallungen_20250330_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7681,
+      "height": 5004,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Zillbach, Heinrich-Cotta-Straße, Jagdschloss Schwallungen 20250330 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zillbach,_Heinrich-Cotta-Stra%C3%9Fe,_Jagdschloss_Schwallungen_20250330_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, Jagdschloss",
+      "alt": {
+        "de": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, Jagdschloss",
+        "en": "Schwallungen: Zillbach, Heinrich-Cotta-Straße, hunting lodge"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Schwallungen",
+      "en": "Schwallungen"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Jagdschloss_Zillbach",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18287749",
+    "osm": "https://www.openstreetmap.org/way/914125610",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Jagdschloss_Zillbach"
+  },
+  "meta": {
+    "key": "Q18287749",
+    "osmIds": [
+      "way/914125610"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

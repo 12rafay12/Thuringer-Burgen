@@ -1,0 +1,178 @@
+{
+  "slug": "roederschloesschen",
+  "osmId": "way/204049116",
+  "wikidataId": "Q19299554",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.768419,
+  "lng": 10.853082,
+  "translations": {
+    "de": {
+      "name": "Röderschlösschen",
+      "description": "Gebäude in Liebenstein im Ilm-Kreis in Thüringen",
+      "summary": "Das Röderschlösschen befindet sich in Liebenstein im Ilm-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/R%C3%B6derschl%C3%B6sschen",
+        "revision": "203334243",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Röderschlösschen",
+      "description": "building in Liebenstein, Germany",
+      "summary": "The Röderschlösschen is located in Liebenstein in the Ilm-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/R%C3%B6derschl%C3%B6sschen",
+        "revision": "203334243",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/R%C3%B6derschl%C3%B6sschen_Liebenstein.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/R%C3%B6derschl%C3%B6sschen_Liebenstein.JPG/1280px-R%C3%B6derschl%C3%B6sschen_Liebenstein.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Röderschlösschen Liebenstein.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%B6derschl%C3%B6sschen_Liebenstein.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Röderschlösschen in Liebenstein (Thüringen).",
+      "alt": {
+        "de": "Das Röderschlösschen in Liebenstein (Thüringen)",
+        "en": "The Röderschlösschen in Liebenstein (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/R%C3%B6derschl%C3%B6sschen_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/R%C3%B6derschl%C3%B6sschen_1.jpg/1280px-R%C3%B6derschl%C3%B6sschen_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 2201,
+      "thumbWidth": 1280,
+      "thumbHeight": 863,
+      "commonsTitle": "File:Röderschlösschen 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%B6derschl%C3%B6sschen_1.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Röderschlösschen",
+      "alt": {
+        "de": "Röderschlösschen",
+        "en": "Röderschlösschen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/R%C3%B6derschl%C3%B6%C3%9Fchen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/R%C3%B6derschl%C3%B6%C3%9Fchen.jpg/1280px-R%C3%B6derschl%C3%B6%C3%9Fchen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 2448,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Röderschlößchen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%B6derschl%C3%B6%C3%9Fchen.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "kastelo Röderschlößchen en Liebenstein",
+      "alt": {
+        "de": "Röderschlösschen in Liebenstein",
+        "en": "Röderschlösschen in Liebenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/R%C3%B6derschl%C3%B6sschen_Liebenstein_12-2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/R%C3%B6derschl%C3%B6sschen_Liebenstein_12-2020.jpg/1280px-R%C3%B6derschl%C3%B6sschen_Liebenstein_12-2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3006,
+      "height": 2302,
+      "thumbWidth": 1280,
+      "thumbHeight": 980,
+      "commonsTitle": "File:Röderschlösschen Liebenstein 12-2020.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%B6derschl%C3%B6sschen_Liebenstein_12-2020.jpg",
+      "author": "JBecker2024",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:JBecker2024&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Röderschlösschen mit sanierter Fassade und Bauwerksbeleuchtung im Jahr 2020",
+      "alt": {
+        "de": "Röderschlösschen mit sanierter Fassade und Bauwerksbeleuchtung im Jahr 2020",
+        "en": "Röderschlösschen with renovated façade and building illumination in 2020"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/R%C3%B6derschl%C3%B6sschen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/R%C3%B6derschl%C3%B6sschen.jpg/1280px-R%C3%B6derschl%C3%B6sschen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2807,
+      "height": 1748,
+      "thumbWidth": 1280,
+      "thumbHeight": 797,
+      "commonsTitle": "File:Röderschlösschen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%B6derschl%C3%B6sschen.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Röderschlösschen",
+      "alt": {
+        "de": "Röderschlösschen",
+        "en": "Röderschlösschen"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Geratal",
+      "en": "Geratal"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/R%C3%B6derschl%C3%B6sschen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q19299554",
+    "osm": "https://www.openstreetmap.org/way/204049116",
+    "commons": "https://commons.wikimedia.org/wiki/Category:R%C3%B6derschl%C3%B6sschen"
+  },
+  "meta": {
+    "key": "Q19299554",
+    "osmIds": [
+      "way/204049116"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

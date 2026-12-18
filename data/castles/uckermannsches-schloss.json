@@ -1,0 +1,68 @@
+{
+  "slug": "uckermannsches-schloss",
+  "osmId": "way/218370673",
+  "wikidataId": null,
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.370373,
+  "lng": 11.005419,
+  "translations": {
+    "de": {
+      "name": "Uckermannsches Schloss",
+      "description": "Schloss in Kyffhäuserland, Thüringen",
+      "summary": "Das Uckermannsche Schloss, heute meist „Altes Schloss“ genannt, gehört zum Gut Bendeleben in Bendeleben (Kyffhäuserland). Es entstand zwischen 1763 und 1768 als Fachwerkbau auf dem Gelände von ehemals fünf Edelhöfen. Bauherr war Johann Jacob von Uckermann (1718 bis 1781), Kaufmann, Geheimer Rat und Generalpostintendant. Als Heereslieferant im Siebenjährigen Krieg hatte er ein großes Vermögen gemacht. 1770 erhob ihn Landgraf Friedrich II. von Hessen-Kassel in den Reichsfreiherrenstand. Zur barocken Anlage gehören Wirtschaftsbauten, ein Gasthof, eine Brauerei, eine Mühle, eine Ziegelbrennerei und ein Lustgarten nach französischem Vorbild mit Orangerie. Die Anlage wird seit Jahrzehnten denkmalgerecht saniert.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Deutsche Stiftung Denkmalschutz: Gut Bendeleben; Wikipedia: Gut Bendeleben.",
+        "url": "https://www.denkmalschutz.de/denkmal/gut-bendeleben.html",
+        "references": [
+          "https://www.denkmalschutz.de/denkmal/gut-bendeleben.html",
+          "https://de.wikipedia.org/wiki/Gut_Bendeleben"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Uckermannsches Schloss",
+      "description": "Palace in Kyffhäuserland, Thuringia",
+      "summary": "The Uckermann Palace, today usually called the “Old Palace”, belongs to Gut Bendeleben in Bendeleben (Kyffhäuserland). It was built between 1763 and 1768 as a half-timbered building on the site of five former noble estates. The client was Johann Jacob von Uckermann (1718 to 1781), a merchant, privy councillor and postmaster general. He had made a large fortune as an army supplier in the Seven Years' War. In 1770 Landgrave Friedrich II of Hesse-Kassel raised him to the rank of imperial baron. The Baroque complex includes farm buildings, an inn, a brewery, a mill, a brickworks and a French-style pleasure garden with an orangery. The complex has been restored in keeping with its listed status for decades.",
+      "source": {
+        "label": "Researched by Claude from: Deutsche Stiftung Denkmalschutz: Gut Bendeleben; Wikipedia: Gut Bendeleben.",
+        "url": "https://www.denkmalschutz.de/denkmal/gut-bendeleben.html",
+        "references": [
+          "https://www.denkmalschutz.de/denkmal/gut-bendeleben.html",
+          "https://de.wikipedia.org/wiki/Gut_Bendeleben"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kyffhäuserland",
+      "en": "Kyffhäuserland"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/way/218370673",
+    "commons": null
+  },
+  "meta": {
+    "key": "way/218370673",
+    "osmIds": [
+      "way/218370673"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

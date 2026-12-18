@@ -1,0 +1,66 @@
+{
+  "slug": "ehem-turmhuegelburg-der-tempel",
+  "osmId": "node/12228081452",
+  "wikidataId": null,
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.709419,
+  "lng": 12.084849,
+  "translations": {
+    "de": {
+      "name": "ehem. Turmhügelburg \"Der Tempel\"",
+      "description": "Burgruine in Langenwetzendorf, Thüringen",
+      "summary": "Der „Tempel von Hain“ ist eine Wallanlage bei Hain, einem Ortsteil von Langenwetzendorf im Landkreis Greiz. Sie entstand im 12. oder 13. Jahrhundert. Hain liegt am Ostufer der Leubatalsperre in der Nähe von Hohenleuben. Weitere gesicherte Angaben zur Anlage liegen nicht vor.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Hain (Langenwetzendorf).",
+        "url": "https://de.wikipedia.org/wiki/Hain_(Langenwetzendorf)",
+        "references": [
+          "https://de.wikipedia.org/wiki/Hain_(Langenwetzendorf)"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "ehem. Turmhügelburg \"Der Tempel\"",
+      "description": "Castle ruin in Langenwetzendorf, Thuringia",
+      "summary": "The “Temple of Hain” is an earthwork near Hain, a district of Langenwetzendorf in the Greiz district. It dates from the 12th or 13th century. Hain lies on the east shore of the Leuba reservoir near Hohenleuben. No further reliable details of the site are available.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Hain (Langenwetzendorf).",
+        "url": "https://de.wikipedia.org/wiki/Hain_(Langenwetzendorf)",
+        "references": [
+          "https://de.wikipedia.org/wiki/Hain_(Langenwetzendorf)"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Langenwetzendorf",
+      "en": "Langenwetzendorf"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/node/12228081452",
+    "commons": null
+  },
+  "meta": {
+    "key": "node/12228081452",
+    "osmIds": [
+      "node/12228081452"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

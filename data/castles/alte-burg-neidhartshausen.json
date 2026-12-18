@@ -1,0 +1,66 @@
+{
+  "slug": "alte-burg-neidhartshausen",
+  "osmId": "node/4742698980",
+  "wikidataId": null,
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.678207,
+  "lng": 10.135535,
+  "translations": {
+    "de": {
+      "name": "Alte Burg (Neidhartshausen)",
+      "description": "Burgruine in Dermbach, Thüringen",
+      "summary": "Die Alte Burg bei Neidhartshausen, auch Oberhaus genannt, war eine Spornburg auf dem Rücken des Neuberges. Das ovale Burggelände liegt auf einem schmalen, nach Nordosten reichenden Sporn und war nach Süden durch einen Graben gesichert. Dahinter liegt ein etwa 15 m breiter Wall, dazu kommen ein weiterer Wall und ein weiterer Graben. Als Besitzer werden die Herren von Neidhartshausen genannt, die 1116 erwähnt sind und 1268 ausstarben. Die Anlage ist eine Burgstelle ohne erhaltene Bauten.",
+      "source": {
+        "label": "Recherchiert von Claude aus: alleburgen.de: Burg Neidhardtshausen.",
+        "url": "https://www.alleburgen.de/bd.php?id=7773",
+        "references": [
+          "https://www.alleburgen.de/bd.php?id=7773"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Alte Burg (Neidhartshausen)",
+      "description": "Castle ruin in Dermbach, Thuringia",
+      "summary": "The Alte Burg near Neidhartshausen, also called Oberhaus, was a spur castle on the ridge of the Neuberg. The oval castle site lies on a narrow spur pointing north-east and was protected to the south by a ditch. Behind it lies a rampart about 15 m wide, followed by a second rampart and a second ditch. The lords of Neidhartshausen, first mentioned in 1116 and extinct by 1268, are named as its owners. Today it is a castle site with no standing buildings.",
+      "source": {
+        "label": "Researched by Claude from: alleburgen.de: Burg Neidhardtshausen.",
+        "url": "https://www.alleburgen.de/bd.php?id=7773",
+        "references": [
+          "https://www.alleburgen.de/bd.php?id=7773"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Dermbach",
+      "en": "Dermbach"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/node/4742698980",
+    "commons": null
+  },
+  "meta": {
+    "key": "node/4742698980",
+    "osmIds": [
+      "node/4742698980"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

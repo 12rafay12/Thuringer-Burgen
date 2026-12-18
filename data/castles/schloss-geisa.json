@@ -1,0 +1,217 @@
+{
+  "slug": "schloss-geisa",
+  "osmId": "way/400556967",
+  "wikidataId": "Q18630541",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.712997,
+  "lng": 9.950082,
+  "translations": {
+    "de": {
+      "name": "Schloss Geisa",
+      "description": "Schloss in Geisa in der Rhön",
+      "summary": "Das Schloss Geisa steht in der Landstadt Geisa in der Rhön im Wartburgkreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Geisa",
+        "revision": "253897526",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Geisa",
+      "description": "palace in Geisa in the Rhön",
+      "summary": "Schloss Geisa stands in the rural town of Geisa in the Rhön in the Wartburgkreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Geisa",
+        "revision": "253897526",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Schlossplatz_4_Geisa_20190421_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Schlossplatz_4_Geisa_20190421_001.jpg/1280px-Schlossplatz_4_Geisa_20190421_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schlossplatz 4 Geisa 20190421 001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossplatz_4_Geisa_20190421_001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Geisa, Schlossplatz 4",
+      "alt": {
+        "de": "Geisa, Schlossplatz 4",
+        "en": "Geisa, Schlossplatz 4"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Schlossplatz_6%2C_Nebengeb%C3%A4ude_Geisa_20250321_0005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Schlossplatz_6%2C_Nebengeb%C3%A4ude_Geisa_20250321_0005.jpg/1280px-Schlossplatz_6%2C_Nebengeb%C3%A4ude_Geisa_20250321_0005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Schlossplatz 6, Nebengebäude Geisa 20250321 0005.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossplatz_6,_Nebengeb%C3%A4ude_Geisa_20250321_0005.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Geisa: Schlossplatz 6, Nebengebäude",
+      "alt": {
+        "de": "Geisa: Schlossplatz 6, Nebengebäude",
+        "en": "Geisa: Schlossplatz 6, outbuilding"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Schlossplatz_6%2C_Nebengeb%C3%A4ude_Geisa_20250321_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Schlossplatz_6%2C_Nebengeb%C3%A4ude_Geisa_20250321_0004.jpg/1280px-Schlossplatz_6%2C_Nebengeb%C3%A4ude_Geisa_20250321_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8383,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 840,
+      "commonsTitle": "File:Schlossplatz 6, Nebengebäude Geisa 20250321 0004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossplatz_6,_Nebengeb%C3%A4ude_Geisa_20250321_0004.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Geisa: Schlossplatz 6, Nebengebäude",
+      "alt": {
+        "de": "Geisa: Schlossplatz 6, Nebengebäude",
+        "en": "Geisa: Schlossplatz 6, outbuilding"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Schlossplatz_6%2C_Nebengeb%C3%A4ude_Geisa_20250321_0008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Schlossplatz_6%2C_Nebengeb%C3%A4ude_Geisa_20250321_0008.jpg/1280px-Schlossplatz_6%2C_Nebengeb%C3%A4ude_Geisa_20250321_0008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8261,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schlossplatz 6, Nebengebäude Geisa 20250321 0008.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossplatz_6,_Nebengeb%C3%A4ude_Geisa_20250321_0008.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Geisa: Schlossplatz 6, Nebengebäude",
+      "alt": {
+        "de": "Geisa: Schlossplatz 6, Nebengebäude",
+        "en": "Geisa: Schlossplatz 6, outbuilding"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Schlossplatz%2C_Mauer_Geisa_20250321_0008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Schlossplatz%2C_Mauer_Geisa_20250321_0008.jpg/1280px-Schlossplatz%2C_Mauer_Geisa_20250321_0008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8261,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schlossplatz, Mauer Geisa 20250321 0008.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossplatz,_Mauer_Geisa_20250321_0008.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Geisa: Schlossplatz, Mauer",
+      "alt": {
+        "de": "Geisa: Schlossplatz, Mauer",
+        "en": "Geisa: Schlossplatz, wall"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Schlossplatz_4%2C_Wappenstein_am_Schloss_Geisa_20250321_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Schlossplatz_4%2C_Wappenstein_am_Schloss_Geisa_20250321_0001.jpg/1280px-Schlossplatz_4%2C_Wappenstein_am_Schloss_Geisa_20250321_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schlossplatz 4, Wappenstein am Schloss Geisa 20250321 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossplatz_4,_Wappenstein_am_Schloss_Geisa_20250321_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Geisa: Schlossplatz 4, Wappenstein am Schloss",
+      "alt": {
+        "de": "Geisa: Schlossplatz 4, Wappenstein am Schloss",
+        "en": "Geisa: Schlossplatz 4, coat-of-arms stone at the palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Schlossplatz_6%2C_Nebengeb%C3%A4ude_Geisa_20250321_0007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Schlossplatz_6%2C_Nebengeb%C3%A4ude_Geisa_20250321_0007.jpg/1280px-Schlossplatz_6%2C_Nebengeb%C3%A4ude_Geisa_20250321_0007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schlossplatz 6, Nebengebäude Geisa 20250321 0007.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossplatz_6,_Nebengeb%C3%A4ude_Geisa_20250321_0007.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Geisa: Schlossplatz 6, Nebengebäude",
+      "alt": {
+        "de": "Geisa: Schlossplatz 6, Nebengebäude",
+        "en": "Geisa: Schlossplatz 6, outbuilding"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Thüringen",
+      "en": "Thuringia"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Geisa",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18630541",
+    "osm": "https://www.openstreetmap.org/way/400556967",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Geisa"
+  },
+  "meta": {
+    "key": "Q18630541",
+    "osmIds": [
+      "way/400556967"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "slug": "burgruine-fischberg",
+  "osmId": null,
+  "wikidataId": "Q1015288",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.6556,
+  "lng": 10.1189,
+  "translations": {
+    "de": {
+      "name": "Burgruine Fischberg",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Fischberg war eine hochmittelalterliche Befestigung im Feldatal auf einem exponierten Berg oberhalb der Orte Klings, Fischbach und Diedorf in der Vorderen Rhön in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Fischberg",
+        "revision": "217819318",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Fischberg Castle",
+      "description": "castle",
+      "summary": "Fischberg Castle was a high medieval fortification in the Felda valley that was sited on an exposed hill above the villages of Klings, Fischbach and Diedorf. Its ruins currently stand in the county of Wartburgkreis (Thuringia) - in the Anterior Rhön, part of a mountain region in central Germany.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Fischberg_Castle",
+        "revision": "1364994558",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/WAK_BURG_FISCHBERG05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/WAK_BURG_FISCHBERG05.jpg/1280px-WAK_BURG_FISCHBERG05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:WAK BURG FISCHBERG05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_BURG_FISCHBERG05.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The Höhn , a hill and stone quarry near Klings. It's the place of Fischberg castle.",
+      "alt": {
+        "de": "Der Höhn, ein Hügel und Steinbruch bei Klings, Burgruine Fischberg",
+        "en": "The Höhn, a hill and stone quarry near Klings, Fischberg Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/WAK_Klings_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/WAK_Klings_15.jpg/1280px-WAK_Klings_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1716,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK Klings 15.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Klings_15.jpg",
+      "author": "Metilsteiner ( talk )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "An der Burg Fischbach auf dem Höhn, Zugang aus Richtung Klings.",
+      "alt": {
+        "de": "An der Burg Fischbach auf dem Höhn, Zugang aus Richtung Klings, Burgruine Fischberg",
+        "en": "At Burg Fischbach on the Höhn, access from the direction of Klings, Fischberg Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/WAK_BURG_FISCHBERG04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/WAK_BURG_FISCHBERG04.jpg/1280px-WAK_BURG_FISCHBERG04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1427,
+      "height": 897,
+      "thumbWidth": 1280,
+      "thumbHeight": 805,
+      "commonsTitle": "File:WAK BURG FISCHBERG04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_BURG_FISCHBERG04.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Picture at the information point - ruines of a building of Fischberg castle (1994).",
+      "alt": {
+        "de": "Ruinenteile der Burg Fischberg zeigt ein Bild am Informationspunkt (1994)",
+        "en": "Picture at the information point - ruines of a building of Fischberg castle (1994)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/WAK_BURG_FISCHBERG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/WAK_BURG_FISCHBERG01.jpg/1280px-WAK_BURG_FISCHBERG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:WAK BURG FISCHBERG01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_BURG_FISCHBERG01.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "About Fischberg Castle.",
+      "alt": {
+        "de": "An der Burg Fischberg",
+        "en": "About Fischberg Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/WAK_BURG_FISCHBERG02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/WAK_BURG_FISCHBERG02.jpg/1280px-WAK_BURG_FISCHBERG02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:WAK BURG FISCHBERG02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_BURG_FISCHBERG02.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Structures in the area of Fischberg castle.",
+      "alt": {
+        "de": "Anlagen im Bereich der Burg Fischberg",
+        "en": "Structures in the area of Fischberg castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/WAK_BURG_FISCHBERG03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/WAK_BURG_FISCHBERG03.jpg/1280px-WAK_BURG_FISCHBERG03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:WAK BURG FISCHBERG03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_BURG_FISCHBERG03.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wall structures at Fischberg castle.",
+      "alt": {
+        "de": "Wallanlagen an der Burg Fischberg",
+        "en": "Wall structures at Fischberg castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/WAK_BURG_FISCHBERG06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/WAK_BURG_FISCHBERG06.jpg/1280px-WAK_BURG_FISCHBERG06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:WAK BURG FISCHBERG06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_BURG_FISCHBERG06.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The Höhn , a hill and stone quarry near Klings. It's the place of Fischberg castle.",
+      "alt": {
+        "de": "Der Höhn, ein Berg und Steinbruchgelände bei Klings, Burgruine Fischberg",
+        "en": "The Höhn, a hill and stone quarry near Klings, Fischberg Castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1100,
+    "location": {
+      "de": "Kaltennordheim",
+      "en": "Kaltennordheim"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Fischberg",
+      "en": "https://en.wikipedia.org/wiki/Fischberg_Castle"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1015288",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Fischberg"
+  },
+  "meta": {
+    "key": "Q1015288",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

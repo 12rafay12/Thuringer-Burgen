@@ -1,0 +1,236 @@
+{
+  "slug": "veste-wachsenburg",
+  "osmId": "way/204234667",
+  "wikidataId": "Q2513057",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.858186,
+  "lng": 10.876243,
+  "translations": {
+    "de": {
+      "name": "Veste Wachsenburg",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Veste Wachsenburg, häufig auch nur kurz Wachsenburg genannt, ist eine zu den Drei Gleichen gehörende mittelalterliche Gipfelburg auf dem Gebiet von Holzhausen, einem Ortsteil der Gemeinde Amt Wachsenburg im Ilm-Kreis in Thüringen, 5 Kilometer westlich von Arnstadt. Im Laufe ihrer Geschichte wechselte die Burg häufig ihren Besitzer, wurde zerstört und häufig um- und ausgebaut: besonders 1900 bis 1913 zur Aufnahme der umfangreichen Wachsenburg-Sammlungen zur Heimat- und Heeresgeschichte. Letztere ging 1946 verloren, das Heimatmuseum musste 1962 schließen. Heute dient die Wachsenburg, wie schon lange, als Ausflugsgaststätte, seit 1966 als Hotel, und sie beherbergt ein kleines, privat geführtes Museum.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Veste_Wachsenburg",
+        "revision": "252897099",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wachsenburg Castle",
+      "description": "Castle in Thuringia, Germany",
+      "summary": "Wachsenburg Castle is a castle in Amt Wachsenburg in the Ilm-Kreis, Thuringia, Germany. It is one of the Drei Gleichen, three hilltop castles east of Gotha. It was originally built in the 10th century. The castle was extensively reconstructed in the 17th and 19th century. The well-preserved castle now houses a museum, a hotel and a restaurant.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Wachsenburg_Castle",
+        "revision": "1344381954",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Wachsenburg-2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Wachsenburg-2010.JPG/1280px-Wachsenburg-2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3599,
+      "height": 2273,
+      "thumbWidth": 1280,
+      "thumbHeight": 808,
+      "commonsTitle": "File:Wachsenburg-2010.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wachsenburg-2010.JPG",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wachsenburg aus Südwest",
+      "alt": {
+        "de": "Wachsenburg aus Südwest",
+        "en": "Wachsenburg from the southwest"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Seebergen_Wachsenburg_Wandersleben_P.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Seebergen_Wachsenburg_Wandersleben_P.jpg/1280px-Seebergen_Wachsenburg_Wandersleben_P.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7060,
+      "height": 2872,
+      "thumbWidth": 1280,
+      "thumbHeight": 521,
+      "commonsTitle": "File:Seebergen Wachsenburg Wandersleben P.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seebergen_Wachsenburg_Wandersleben_P.jpg",
+      "author": "Chris ALC",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Chris_ALC&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wachsenburg u.a. vom Turm der Kirche in Seebergen (D)",
+      "alt": {
+        "de": "Wachsenburg u.a. vom Turm der Kirche in Seebergen (D)",
+        "en": "Wachsenburg among others seen from the tower of the church in Seebergen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Veste_Wachsenburg_2022-10-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Veste_Wachsenburg_2022-10-29.jpg/1280px-Veste_Wachsenburg_2022-10-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5424,
+      "height": 3616,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Veste Wachsenburg 2022-10-29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veste_Wachsenburg_2022-10-29.jpg",
+      "author": "Wilfried Käding",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:WilKa54&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Veste Wachsenburg, eine der Drei Gleichen. In Thüringen zwischen Gotha und Arnstadt",
+      "alt": {
+        "de": "Veste Wachsenburg, eine der Drei Gleichen",
+        "en": "Veste Wachsenburg, one of the Drei Gleichen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/2019.03.31.-07-Amt_Wachsenburg--Veste_Wachsenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2019.03.31.-07-Amt_Wachsenburg--Veste_Wachsenburg.jpg/1280px-2019.03.31.-07-Amt_Wachsenburg--Veste_Wachsenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5200,
+      "height": 2925,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:2019.03.31.-07-Amt Wachsenburg--Veste Wachsenburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019.03.31.-07-Amt_Wachsenburg--Veste_Wachsenburg.jpg",
+      "author": "Eichler, Andreas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Hockei",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wachsenburg Castle. Taken in Amt Wachsenburg, Thuringia, Germany.",
+      "alt": {
+        "de": "Veste Wachsenburg",
+        "en": "Wachsenburg Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/2019.03.31.-08-Amt_Wachsenburg--Veste_Wachsenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2019.03.31.-08-Amt_Wachsenburg--Veste_Wachsenburg.jpg/1280px-2019.03.31.-08-Amt_Wachsenburg--Veste_Wachsenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5200,
+      "height": 2925,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:2019.03.31.-08-Amt Wachsenburg--Veste Wachsenburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019.03.31.-08-Amt_Wachsenburg--Veste_Wachsenburg.jpg",
+      "author": "Eichler, Andreas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Hockei",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wachsenburg Castle. Taken in Amt Wachsenburg, Thuringia, Germany.",
+      "alt": {
+        "de": "Veste Wachsenburg",
+        "en": "Wachsenburg Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/2019.03.31.-09-Amt_Wachsenburg--Veste_Wachsenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2019.03.31.-09-Amt_Wachsenburg--Veste_Wachsenburg.jpg/1280px-2019.03.31.-09-Amt_Wachsenburg--Veste_Wachsenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5200,
+      "height": 2925,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:2019.03.31.-09-Amt Wachsenburg--Veste Wachsenburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019.03.31.-09-Amt_Wachsenburg--Veste_Wachsenburg.jpg",
+      "author": "Eichler, Andreas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Hockei",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wachsenburg Castle. Taken in Amt Wachsenburg, Thuringia, Germany.",
+      "alt": {
+        "de": "Veste Wachsenburg",
+        "en": "Wachsenburg Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Veste_Wachsenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Veste_Wachsenburg.jpg/1280px-Veste_Wachsenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Veste Wachsenburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veste_Wachsenburg.jpg",
+      "author": "JanWolf",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:JanWolf&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Veste Wachsenburg, Wachsenburggemeinde, Holzhausen, Ilmkreis",
+      "alt": {
+        "de": "Veste Wachsenburg, Wachsenburggemeinde, Holzhausen, Ilmkreis",
+        "en": "Veste Wachsenburg, Wachsenburggemeinde, Holzhausen, Ilm district"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 930,
+    "location": {
+      "de": "Amt Wachsenburg",
+      "en": "Amt Wachsenburg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "hotel",
+        "basis": "text"
+      },
+      {
+        "kind": "restaurant",
+        "basis": "text"
+      },
+      {
+        "kind": "museum",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.wachsenburg.com/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Veste_Wachsenburg",
+      "en": "https://en.wikipedia.org/wiki/Wachsenburg_Castle"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2513057",
+    "osm": "https://www.openstreetmap.org/way/204234667",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wachsenburg"
+  },
+  "meta": {
+    "key": "Q2513057",
+    "osmIds": [
+      "way/204234667"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

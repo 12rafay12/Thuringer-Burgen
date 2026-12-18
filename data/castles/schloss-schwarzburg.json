@@ -1,0 +1,228 @@
+{
+  "slug": "schloss-schwarzburg",
+  "osmId": "way/1073860883",
+  "wikidataId": "Q1111717",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.639888,
+  "lng": 11.192636,
+  "translations": {
+    "de": {
+      "name": "Schloss Schwarzburg",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Schwarzburg ist eine barocke, heutzutage größtenteils noch ruinöse Schlossanlage in der Gemeinde Schwarzburg im Landkreis Saalfeld-Rudolstadt, etwa 65 km südöstlich der thüringischen Landeshauptstadt Erfurt am nördlichen Rand des Thüringer Waldes. Auf einem von Nordwesten in das Tal der Schwarza ragenden und zu drei Seiten hin steil abfallenden Bergrücken erbaut, beherrscht das ehemalige Stammhaus der Grafen und späteren Fürsten von Schwarzburg-Rudolstadt die Region. Infolge großflächiger Abbrucharbeiten in der Zeit von 1940 bis 1942 und folgender jahrzehntelanger Vernachlässigung blieben nur wenige Gebäude in ihrer Substanz erhalten, darunter die Ruine des Hauptgebäudes, das Zeughaus und der für die Öffentlichkeit zugängliche Kaisersaal. Schloss Schwarzburg wird seit vielen Jahren mit viel Aufwand saniert und kann mittlerweile für Veranstaltungen genutzt werden.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Schwarzburg",
+        "revision": "263841479",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Schwarzburg",
+      "description": "château in Germany",
+      "summary": "Schloss Schwarzburg is a Baroque palace complex, today still largely in ruins, in the municipality of Schwarzburg in the Saalfeld-Rudolstadt district, about 65 km southeast of the Thuringian state capital Erfurt on the northern edge of the Thuringian Forest. Built on a mountain ridge that projects into the Schwarza valley from the northwest and falls steeply on three sides, the former ancestral seat of the counts and later princes of Schwarzburg-Rudolstadt dominates the region. As a result of extensive demolition work between 1940 and 1942 and subsequent decades of neglect, only a few buildings were preserved in their substance, among them the ruin of the main building, the armoury and the Kaisersaal, which is open to the public. Schloss Schwarzburg has been restored at great expense for many years and can now be used for events.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Schwarzburg",
+        "revision": "263841479",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Schloss_Schwarzburg_mit_Zeughaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Schloss_Schwarzburg_mit_Zeughaus.jpg/1280px-Schloss_Schwarzburg_mit_Zeughaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2541,
+      "height": 1694,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss Schwarzburg mit Zeughaus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Schwarzburg_mit_Zeughaus.jpg",
+      "author": "Hajotthu at German Wikipedia",
+      "authorUrl": "https://en.wikipedia.org/wiki/de:User:Hajotthu",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Zeughaus und Ruine des Schlosses Schwarzburg",
+      "alt": {
+        "de": "Zeughaus und Ruine des Schlosses Schwarzburg",
+        "en": "Armoury and ruin of Schloss Schwarzburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Blick_auf_das_Schlo%C3%9F_Schwarzburg_an_der_Saale_%28SM_6135z%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Blick_auf_das_Schlo%C3%9F_Schwarzburg_an_der_Saale_%28SM_6135z%29.png/1280px-Blick_auf_das_Schlo%C3%9F_Schwarzburg_an_der_Saale_%28SM_6135z%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 9566,
+      "height": 5457,
+      "thumbWidth": 1280,
+      "thumbHeight": 730,
+      "commonsTitle": "File:Blick auf das Schloß Schwarzburg an der Saale (SM 6135z).png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_auf_das_Schlo%C3%9F_Schwarzburg_an_der_Saale_(SM_6135z).png",
+      "author": "Georg Melchior Kraus",
+      "authorUrl": "https://en.wikipedia.org/wiki/en:Georg_Melchior_Kraus",
+      "license": "PDM-owner",
+      "licenseUrl": null,
+      "licenseStatus": "check",
+      "attributionRequired": false,
+      "caption": "landscape · names of cities and villages (SCHWARZBURG) · landscape with tower or castle · names of historical buildings, sites, streets, etc. (SCHLOSS SCHWARZBURG) · dale, valley · geographical names of countries, regions, mountains, rivers, etc. (SCHWARZA) (SCHWARZA)",
+      "alt": {
+        "de": "Landschaft · Namen von Städten und Dörfern (SCHWARZBURG) · Landschaft mit einem Turm oder einer Burg (einem Schloss) ·",
+        "en": "Landscape · names of cities and villages (SCHWARZBURG) · landscape with tower or castle · names of historical"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Schlo%C3%9F_Schwarzburg_an_der_Saale_%28SM_6136z%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Schlo%C3%9F_Schwarzburg_an_der_Saale_%28SM_6136z%29.png/1280px-Schlo%C3%9F_Schwarzburg_an_der_Saale_%28SM_6136z%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8391,
+      "height": 5620,
+      "thumbWidth": 1280,
+      "thumbHeight": 857,
+      "commonsTitle": "File:Schloß Schwarzburg an der Saale (SM 6136z).png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlo%C3%9F_Schwarzburg_an_der_Saale_(SM_6136z).png",
+      "author": "Georg Melchior Kraus",
+      "authorUrl": "https://en.wikipedia.org/wiki/en:Georg_Melchior_Kraus",
+      "license": "PDM-owner",
+      "licenseUrl": null,
+      "licenseStatus": "check",
+      "attributionRequired": false,
+      "caption": "landscape · castle · landscapes with waters, waterscapes, seascapes (in the temperate zone) · geographical names of countries, regions, mountains, rivers, etc. (SAALE) (SAALE) · landscape with tower or castle · names of historical buildings, sites, streets, etc. (SCHLOSS SCHWARZBURG) · dale, valley · river · geographical names of countries, regions, mountains, rivers, etc. (SCHWARZA) (SCHWARZA)",
+      "alt": {
+        "de": "Landschaft · Burg, Schloss · Landschaften mit Gewässern (in der gemäßigten Zone), Seestücke · geographische, Schloss Schwarzburg",
+        "en": "Landscape · castle · landscapes with waters, waterscapes, seascapes (in the temperate zone) · geographical names of, Schloss Schwarzburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Schloss_schwarzburg_april_2026_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Schloss_schwarzburg_april_2026_a.jpg/1280px-Schloss_schwarzburg_april_2026_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss schwarzburg april 2026 a.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_schwarzburg_april_2026_a.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Schwarzburg, April 2026",
+      "alt": {
+        "de": "Schloss Schwarzburg, April 2026",
+        "en": "Schloss Schwarzburg, April 2026"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Schloss_schwarzburg_april_2026_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Schloss_schwarzburg_april_2026_b.jpg/1280px-Schloss_schwarzburg_april_2026_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss schwarzburg april 2026 b.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_schwarzburg_april_2026_b.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Schwarzburg, April 2026",
+      "alt": {
+        "de": "Schloss Schwarzburg, April 2026",
+        "en": "Schloss Schwarzburg, April 2026"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Schloss_schwarzburg_april_2026_c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Schloss_schwarzburg_april_2026_c.jpg/1280px-Schloss_schwarzburg_april_2026_c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss schwarzburg april 2026 c.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_schwarzburg_april_2026_c.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Schwarzburg, April 2026",
+      "alt": {
+        "de": "Schloss Schwarzburg, April 2026",
+        "en": "Schloss Schwarzburg, April 2026"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Schloss_schwarzburg_remise_april_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Schloss_schwarzburg_remise_april_2026.jpg/1280px-Schloss_schwarzburg_remise_april_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss schwarzburg remise april 2026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_schwarzburg_remise_april_2026.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Schwarzburg, Remise, April 2026",
+      "alt": {
+        "de": "Schloss Schwarzburg, Remise, April 2026",
+        "en": "Schloss Schwarzburg, coach house, April 2026"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Schwarzburg",
+      "en": "Schwarzburg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "events",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": "http://www.schloss-schwarzburg.de",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Schwarzburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1111717",
+    "osm": "https://www.openstreetmap.org/way/1073860883",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Schwarzburg"
+  },
+  "meta": {
+    "key": "Q1111717",
+    "osmIds": [
+      "way/1073860883"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

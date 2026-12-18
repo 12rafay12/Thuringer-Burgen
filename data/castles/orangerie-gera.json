@@ -1,0 +1,228 @@
+{
+  "slug": "orangerie-gera",
+  "osmId": "way/28321272",
+  "wikidataId": "Q1757344",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.882947,
+  "lng": 12.07061,
+  "translations": {
+    "de": {
+      "name": "Orangerie Gera",
+      "description": "Kulturdenkmal in Gera",
+      "summary": "Die Orangerie ist ein Barockbauwerk in Gera. Sie bildet den westlichen Abschluss des Küchengartens im Stadtteil Untermhaus. Seit 1972 beherbergt sie die Kunstsammlung Gera, dessen Fundament sie bildet. Diese nutzt seit 1991 auch das Otto-Dix-Haus als zweites Ausstellungsgebäude.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Orangerie_(Gera)",
+        "revision": "253908895",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Orangerie",
+      "description": "Gera",
+      "summary": "The Orangerie is a Baroque building in Gera. It forms the western end of the Küchengarten in the district of Untermhaus. Since 1972 it has housed the Kunstsammlung Gera, of which it forms the foundation. Since 1991 the collection has also used the Otto-Dix-Haus as a second exhibition building.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Orangerie_(Gera)",
+        "revision": "253908895",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Orangerie_in_Gera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Orangerie_in_Gera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1280,
+      "height": 782,
+      "thumbWidth": 1280,
+      "thumbHeight": 782,
+      "commonsTitle": "File:Orangerie in Gera.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orangerie_in_Gera.jpg",
+      "author": "Christian",
+      "authorUrl": "https://www.flickr.com/photos/33162801@N03",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Orangery in Gera",
+      "alt": {
+        "de": "Orangerie in Gera",
+        "en": "Orangery in Gera"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Gera_Orangerie_Magnolia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Gera_Orangerie_Magnolia.jpg/1280px-Gera_Orangerie_Magnolia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3233,
+      "height": 2473,
+      "thumbWidth": 1280,
+      "thumbHeight": 979,
+      "commonsTitle": "File:Gera Orangerie Magnolia.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gera_Orangerie_Magnolia.jpg",
+      "author": "Palauenc05",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Palauenc05",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Magnolia tree in full blossom, Orangerie, Gera (Germany)",
+      "alt": {
+        "de": "Magnolienbaum in voller Blüte, Orangerie, Gera (Deutschland)",
+        "en": "Magnolia tree in full blossom, Orangerie, Gera (Germany)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Gera_K%C3%BCchengartenallee_2013-10_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Gera_K%C3%BCchengartenallee_2013-10_3.JPG/1280px-Gera_K%C3%BCchengartenallee_2013-10_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Gera Küchengartenallee 2013-10 3.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gera_K%C3%BCchengartenallee_2013-10_3.JPG",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Cultural heritage ensemble Küchengartenallee in Gera, Germany, in October 2013; view towards Orangery",
+      "alt": {
+        "de": "Denkmalensemble Küchengartenallee in Gera, Deutschland, im Oktober 2013; Blickrichtung zur Orangerie",
+        "en": "Cultural heritage ensemble Küchengartenallee in Gera, Germany, in October 2013; view towards Orangery"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Gera_K%C3%BCchengartenallee_2013-10_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Gera_K%C3%BCchengartenallee_2013-10_4.JPG/1280px-Gera_K%C3%BCchengartenallee_2013-10_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Gera Küchengartenallee 2013-10 4.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gera_K%C3%BCchengartenallee_2013-10_4.JPG",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Cultural heritage ensemble Küchengartenallee in Gera, Germany, in October 2013; view towards Orangery",
+      "alt": {
+        "de": "Denkmalensemble Küchengartenallee in Gera, Deutschland, im Oktober 2013; Blickrichtung zur Orangerie",
+        "en": "Cultural heritage ensemble Küchengartenallee in Gera, Germany, in October 2013; view towards Orangery"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Gera_K%C3%BCchengartenallee_2013-10_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Gera_K%C3%BCchengartenallee_2013-10_5.JPG/1280px-Gera_K%C3%BCchengartenallee_2013-10_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Gera Küchengartenallee 2013-10 5.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gera_K%C3%BCchengartenallee_2013-10_5.JPG",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Cultural heritage ensemble Küchengartenallee in Gera, Germany, in October 2013; view towards Orangery",
+      "alt": {
+        "de": "Denkmalensemble Küchengartenallee in Gera, Deutschland, im Oktober 2013; Blickrichtung zur Orangerie",
+        "en": "Cultural heritage ensemble Küchengartenallee in Gera, Germany, in October 2013; view towards Orangery"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Gera_Orangerie_2013-10-22_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Gera_Orangerie_2013-10-22_01.JPG/1280px-Gera_Orangerie_2013-10-22_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Gera Orangerie 2013-10-22 01.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gera_Orangerie_2013-10-22_01.JPG",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Küchengarten and Orangery in Gera, Germany, in October 2013",
+      "alt": {
+        "de": "Küchengarten und Orangerie in Gera, Deutschland, im Oktober 2013",
+        "en": "Küchengarten and Orangery in Gera, Germany, in October 2013"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Gera_Orangerie_2013-10-22_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Gera_Orangerie_2013-10-22_03.JPG/1280px-Gera_Orangerie_2013-10-22_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Gera Orangerie 2013-10-22 03.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gera_Orangerie_2013-10-22_03.JPG",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Küchengarten and Orangery in Gera, Germany, in October 2013",
+      "alt": {
+        "de": "Küchengarten und Orangerie in Gera, Deutschland, im Oktober 2013",
+        "en": "Küchengarten and Orangery in Gera, Germany, in October 2013"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Gera",
+      "en": "Gera"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://gera.de/sixcms/detail.php?id=15559&_nav_id1=10267&_nav_id2=10273",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Orangerie_(Gera)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1757344",
+    "osm": "https://www.openstreetmap.org/way/28321272",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Orangerie_(Gera)"
+  },
+  "meta": {
+    "key": "Q1757344",
+    "osmIds": [
+      "way/28321272"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "wallanlage-baier",
+  "osmId": "node/10226073872",
+  "wikidataId": null,
+  "type": "wallanlage",
+  "condition": "ruin",
+  "lat": 50.746224,
+  "lng": 10.103191,
+  "translations": {
+    "de": {
+      "name": "Wallanlage Baier",
+      "description": "Wallanlage in Dermbach, Thüringen",
+      "summary": "Die Wallanlage auf dem Baier liegt bei Dermbach im Wartburgkreis. Sie wird zusammen mit den Anlagen auf der Hessenkuppe, dem Umpfen, der Diesburg bei Aschenhausen, dem Arzberg bei Geisa, dem Horn bei Urnshausen und der Alten Mark bei Erbenhausen als Teil eines ausgedehnten keltischen Befestigungssystems in der Rhön genannt. Am Baier befinden sich außerdem bedeutende Basaltblockmeere, die als Geotop erfasst sind. Genaue Angaben zu Aufbau und Alter der Wallanlage liegen hier nicht vor.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Fischbach/Rhön; Wikipedia: Liste der Geotope im Wartburgkreis.",
+        "url": "https://de.wikipedia.org/wiki/Fischbach/Rh%C3%B6n",
+        "references": [
+          "https://de.wikipedia.org/wiki/Fischbach/Rh%C3%B6n",
+          "https://de.wikipedia.org/wiki/Liste_der_Geotope_im_Wartburgkreis"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Wallanlage Baier",
+      "description": "Earthwork in Dermbach, Thuringia",
+      "summary": "The earthwork on the Baier lies near Dermbach in the Wartburgkreis. Together with the sites on the Hessenkuppe, the Umpfen, the Diesburg near Aschenhausen, the Arzberg near Geisa, the Horn near Urnshausen and the Alte Mark near Erbenhausen, it is named as part of an extensive Celtic system of fortifications in the Rhön. The Baier also has significant basalt block fields, which are recorded as a geotope. No detailed information on the structure or age of the earthwork is available here.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Fischbach/Rhön; Wikipedia: Liste der Geotope im Wartburgkreis.",
+        "url": "https://de.wikipedia.org/wiki/Fischbach/Rh%C3%B6n",
+        "references": [
+          "https://de.wikipedia.org/wiki/Fischbach/Rh%C3%B6n",
+          "https://de.wikipedia.org/wiki/Liste_der_Geotope_im_Wartburgkreis"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Dermbach",
+      "en": "Dermbach"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/node/10226073872",
+    "commons": null
+  },
+  "meta": {
+    "key": "node/10226073872",
+    "osmIds": [
+      "node/10226073872"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

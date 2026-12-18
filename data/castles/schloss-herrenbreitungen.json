@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-herrenbreitungen",
+  "osmId": "way/190904373",
+  "wikidataId": "Q1614014",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.759515,
+  "lng": 10.338372,
+  "translations": {
+    "de": {
+      "name": "Schloss Herrenbreitungen",
+      "description": "Schloss in Breitungen/Werra",
+      "summary": "Das Schloss Breitungen ist eine frühere Burg- und Schlossanlage im historischen Ortsteil Herrenbreitungen der Gemeinde Breitungen/Werra im heutigen Landkreis Schmalkalden-Meiningen in Thüringen. Gemeinsam mit der markanten Basilika in unmittelbarer Nachbarschaft prägt das Renaissanceschloss das Ortsbild von Breitungen; der 28 Meter hohe Turm der Basilika gilt als Wahrzeichen der Gemeinde.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Breitungen",
+        "revision": "261234308",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Breitungen Castle",
+      "description": "Castle in Breitungen / Werra, Germany",
+      "summary": "Schloss Breitungen is a former castle and palace complex in the historic district of Herrenbreitungen of the municipality of Breitungen/Werra in today's Schmalkalden-Meiningen district in Thuringia. Together with the striking basilica in the immediate neighbourhood, the Renaissance palace shapes the townscape of Breitungen; the 28-metre-high tower of the basilica is regarded as the landmark of the municipality.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Breitungen",
+        "revision": "261234308",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/SM_Basilika_Herrenbreitungen_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/SM_Basilika_Herrenbreitungen_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1175,
+      "height": 881,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:SM Basilika Herrenbreitungen 4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SM_Basilika_Herrenbreitungen_4.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The basilica in Herrenbreitungen.",
+      "alt": {
+        "de": "Die Basilika in Herrenbreitungen",
+        "en": "The basilica in Herrenbreitungen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Schlossmauer%2C_von_Osten_Breitungen_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Schlossmauer%2C_von_Osten_Breitungen_20250316_0001.jpg/1280px-Schlossmauer%2C_von_Osten_Breitungen_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8257,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schlossmauer, von Osten Breitungen 20250316 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossmauer,_von_Osten_Breitungen_20250316_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Breitungen/Werra: Schlossmauer, von Osten",
+      "alt": {
+        "de": "Breitungen/Werra: Schlossmauer, von Osten, Schloss Herrenbreitungen",
+        "en": "Breitungen/Werra: palace wall, from the east"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Schloss%2C_von_Osten_Breitungen_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Schloss%2C_von_Osten_Breitungen_20250316_0001.jpg/1280px-Schloss%2C_von_Osten_Breitungen_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss, von Osten Breitungen 20250316 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_von_Osten_Breitungen_20250316_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Breitungen/Werra: Schloss, von Osten",
+      "alt": {
+        "de": "Breitungen/Werra: Schloss, von Osten, Schloss Herrenbreitungen",
+        "en": "Breitungen/Werra: palace, from the east"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Schloss%2C_von_S%C3%BCden_Breitungen_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Schloss%2C_von_S%C3%BCden_Breitungen_20250316_0001.jpg/1280px-Schloss%2C_von_S%C3%BCden_Breitungen_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7704,
+      "height": 5019,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Schloss, von Süden Breitungen 20250316 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_von_S%C3%BCden_Breitungen_20250316_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Breitungen/Werra: Schloss, von Süden",
+      "alt": {
+        "de": "Breitungen/Werra: Schloss, von Süden, Schloss Herrenbreitungen",
+        "en": "Breitungen/Werra: palace, from the south"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Schloss%2C_von_S%C3%BCden_Breitungen_20250316_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Schloss%2C_von_S%C3%BCden_Breitungen_20250316_0004.jpg/1280px-Schloss%2C_von_S%C3%BCden_Breitungen_20250316_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7704,
+      "height": 5019,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Schloss, von Süden Breitungen 20250316 0004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_von_S%C3%BCden_Breitungen_20250316_0004.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Breitungen/Werra: Schloss, von Süden",
+      "alt": {
+        "de": "Breitungen/Werra: Schloss, von Süden, Schloss Herrenbreitungen",
+        "en": "Breitungen/Werra: palace, from the south"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Schlosshof%2C_von_S%C3%BCden_Breitungen_20250316_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Schlosshof%2C_von_S%C3%BCden_Breitungen_20250316_0002.jpg/1280px-Schlosshof%2C_von_S%C3%BCden_Breitungen_20250316_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7704,
+      "height": 5019,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Schlosshof, von Süden Breitungen 20250316 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlosshof,_von_S%C3%BCden_Breitungen_20250316_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Breitungen/Werra: Schlosshof, von Süden",
+      "alt": {
+        "de": "Breitungen/Werra: Schlosshof, von Süden, Schloss Herrenbreitungen",
+        "en": "Breitungen/Werra: palace courtyard, from the south"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Schlosstpr%2C_Richtung_S%C3%BCden_Breitungen_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Schlosstpr%2C_Richtung_S%C3%BCden_Breitungen_20250316_0001.jpg/1280px-Schlosstpr%2C_Richtung_S%C3%BCden_Breitungen_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7688,
+      "height": 5009,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Schlosstpr, Richtung Süden Breitungen 20250316 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlosstpr,_Richtung_S%C3%BCden_Breitungen_20250316_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Breitungen/Werra: Schlosstpr, Richtung Süden",
+      "alt": {
+        "de": "Breitungen/Werra: Schlosstpr, Richtung Süden, Schloss Herrenbreitungen",
+        "en": "Breitungen/Werra: palace gate, looking south"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Breitungen/Werra",
+      "en": "Breitungen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Breitungen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1614014",
+    "osm": "https://www.openstreetmap.org/way/190904373",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Herrenbreitungen"
+  },
+  "meta": {
+    "key": "Q1614014",
+    "osmIds": [
+      "way/190904373"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "slug": "schloss-molsdorf",
+  "osmId": "relation/225181",
+  "wikidataId": "Q2242445",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.900728,
+  "lng": 10.961261,
+  "translations": {
+    "de": {
+      "name": "Schloss Molsdorf",
+      "description": "Schloss in Erfurt, Deutschland",
+      "summary": "Schloss Molsdorf ist ein Barockschloss in Molsdorf, einem Ortsteil von Erfurt. Es liegt unweit des Autobahnkreuzes Erfurt, etwa 12 Kilometer südlich der Stadt und wird als eines der schönsten Barock-Schlösser Thüringens angesehen. Das Schloss gehört heute der Stiftung Thüringer Schlösser und Gärten. In einigen Räumen des Erdgeschosses befindet sich eine gastronomische Einrichtung.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Molsdorf",
+        "revision": "272273461",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Molsdorf",
+      "description": "château in Erfurt, Germany",
+      "summary": "Schloss Molsdorf is a Baroque palace in Molsdorf, now part of Erfurt, the capital of Thuringia, Germany. The palace, around 12 kilometers south of the city, is regarded as one of the most Baroque palaces of the state. It belongs to the Stiftung Thüringer Schlösser und Gärten.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Schloss_Molsdorf",
+        "revision": "1365366111",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0018.jpg/1280px-Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Molsdorf, Schlossplatz 6, Schloss von Westen Erfurt 20250501 0018.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Molsdorf,_Schlossplatz_6,_Schloss_von_Westen_Erfurt_20250501_0018.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt: Molsdorf, Schlossplatz 6, Schloss von Westen",
+      "alt": {
+        "de": "Erfurt: Molsdorf, Schlossplatz 6, Schloss von Westen",
+        "en": "Erfurt: Molsdorf, Schlossplatz 6, palace from the west"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Molsdorf%2C_Schlossplatz_6%2C_Schloss%2C_von_Osten_Erfurt_20250501_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Molsdorf%2C_Schlossplatz_6%2C_Schloss%2C_von_Osten_Erfurt_20250501_0003.jpg/1280px-Molsdorf%2C_Schlossplatz_6%2C_Schloss%2C_von_Osten_Erfurt_20250501_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Molsdorf, Schlossplatz 6, Schloss, von Osten Erfurt 20250501 0003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Molsdorf,_Schlossplatz_6,_Schloss,_von_Osten_Erfurt_20250501_0003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt: Molsdorf, Schlossplatz 6, Schloss, von Osten",
+      "alt": {
+        "de": "Erfurt: Molsdorf, Schlossplatz 6, Schloss, von Osten",
+        "en": "Erfurt: Molsdorf, Schlossplatz 6, palace from the east"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0016.jpg/1280px-Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8292,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Molsdorf, Schlossplatz 6, Schloss von Westen Erfurt 20250501 0016.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Molsdorf,_Schlossplatz_6,_Schloss_von_Westen_Erfurt_20250501_0016.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt: Molsdorf, Schlossplatz 6, Schloss von Westen",
+      "alt": {
+        "de": "Erfurt: Molsdorf, Schlossplatz 6, Schloss von Westen",
+        "en": "Erfurt: Molsdorf, Schlossplatz 6, palace from the west"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0004.jpg/1280px-Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8257,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Molsdorf, Schlossplatz 6, Schloss von Westen Erfurt 20250501 0004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Molsdorf,_Schlossplatz_6,_Schloss_von_Westen_Erfurt_20250501_0004.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt: Molsdorf, Schlossplatz 6, Schloss von Westen",
+      "alt": {
+        "de": "Erfurt: Molsdorf, Schlossplatz 6, Schloss von Westen",
+        "en": "Erfurt: Molsdorf, Schlossplatz 6, palace from the west"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0009.jpg/1280px-Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8257,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Molsdorf, Schlossplatz 6, Schloss von Westen Erfurt 20250501 0009.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Molsdorf,_Schlossplatz_6,_Schloss_von_Westen_Erfurt_20250501_0009.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt: Molsdorf, Schlossplatz 6, Schloss von Westen",
+      "alt": {
+        "de": "Erfurt: Molsdorf, Schlossplatz 6, Schloss von Westen",
+        "en": "Erfurt: Molsdorf, Schlossplatz 6, palace from the west"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0020.jpg/1280px-Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8257,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Molsdorf, Schlossplatz 6, Schloss von Westen Erfurt 20250501 0020.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Molsdorf,_Schlossplatz_6,_Schloss_von_Westen_Erfurt_20250501_0020.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt: Molsdorf, Schlossplatz 6, Schloss von Westen",
+      "alt": {
+        "de": "Erfurt: Molsdorf, Schlossplatz 6, Schloss von Westen",
+        "en": "Erfurt: Molsdorf, Schlossplatz 6, palace from the west"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0022.jpg/1280px-Molsdorf%2C_Schlossplatz_6%2C_Schloss_von_Westen_Erfurt_20250501_0022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8257,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Molsdorf, Schlossplatz 6, Schloss von Westen Erfurt 20250501 0022.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Molsdorf,_Schlossplatz_6,_Schloss_von_Westen_Erfurt_20250501_0022.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt: Molsdorf, Schlossplatz 6, Schloss von Westen",
+      "alt": {
+        "de": "Erfurt: Molsdorf, Schlossplatz 6, Schloss von Westen",
+        "en": "Erfurt: Molsdorf, Schlossplatz 6, palace from the west"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1600,
+    "location": {
+      "de": "Erfurt",
+      "en": "Erfurt"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "restaurant",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Molsdorf",
+      "en": "https://en.wikipedia.org/wiki/Schloss_Molsdorf"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2242445",
+    "osm": "https://www.openstreetmap.org/relation/225181",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Molsdorf"
+  },
+  "meta": {
+    "key": "Q2242445",
+    "osmIds": [
+      "relation/225181"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

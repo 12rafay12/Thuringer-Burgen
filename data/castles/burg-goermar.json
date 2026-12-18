@@ -1,0 +1,60 @@
+{
+  "slug": "burg-goermar",
+  "osmId": null,
+  "wikidataId": "Q19276054",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.21228,
+  "lng": 10.48188,
+  "translations": {
+    "de": {
+      "name": "Burg Görmar",
+      "description": "abgegangene Burg im Ortsteil Görmar der Kreisstadt Mühlhausen in Thüringen",
+      "summary": "Der Standort der abgegangenen Burg Görmar befindet sich im Ortsteil Görmar der Kreisstadt Mühlhausen im Unstrut-Hainich-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_G%C3%B6rmar",
+        "revision": "216601765",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Görmar",
+      "description": "lost castle in the Görmar district of the district town of Mühlhausen in Thuringia",
+      "summary": "The site of the lost Burg Görmar is located in the district of Görmar of the district town of Mühlhausen in the Unstrut-Hainich-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_G%C3%B6rmar",
+        "revision": "216601765",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Mühlhausen/Thüringen",
+      "en": "Mühlhausen/Thuringia"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_G%C3%B6rmar",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q19276054",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q19276054",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

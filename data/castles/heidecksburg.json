@@ -1,0 +1,232 @@
+{
+  "slug": "heidecksburg",
+  "osmId": "way/548127065",
+  "wikidataId": "Q316382",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.722999,
+  "lng": 11.339506,
+  "translations": {
+    "de": {
+      "name": "Heidecksburg",
+      "description": "Schloss in Deutschland",
+      "summary": "Schloss Heidecksburg ist das ehemalige Residenzschloss der Fürsten von Schwarzburg-Rudolstadt im thüringischen Rudolstadt und liegt, das Stadtbild beherrschend, rund 60 Meter über dem Altstadtkern. Heute sind im Schloss das Thüringer Landesmuseum Heidecksburg und das Thüringer Staatsarchiv Rudolstadt untergebracht.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Heidecksburg",
+        "revision": "270598366",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Heidecksburg",
+      "description": "castle",
+      "summary": "Heidecksburg is a Baroque palace in Rudolstadt, Thuringia, Germany. The palace served as the residence of the princes to Schwarzburg-Rudolstadt. It is located prominently approximately 60 m above the old town. After a fire in 1735 and its reconstruction, it has remained intact, including during World War II.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Heidecksburg",
+        "revision": "1334239604",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Residenzschloss_Heidecksburg_Rudolstadt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Residenzschloss_Heidecksburg_Rudolstadt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 800,
+      "height": 573,
+      "thumbWidth": 1280,
+      "thumbHeight": 917,
+      "commonsTitle": "File:Residenzschloss Heidecksburg Rudolstadt.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Residenzschloss_Heidecksburg_Rudolstadt.jpg",
+      "author": "Friedrich Schiller Archiv / Foto: Andreas Fiedler",
+      "authorUrl": "http://www.friedrich-schiller-archiv.de",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Residenzschloss Heidecksburg in Rudolstadt ist eines der prachtvollsten Barockschlösser in Thüringen. Ein Blick von der Alten Straße.",
+      "alt": {
+        "de": "Das Residenzschloss Heidecksburg in Rudolstadt ist eines der prachtvollsten Barockschlösser in Thüringen",
+        "en": "Heidecksburg Residence Palace in Rudolstadt is one of the most magnificent Baroque palaces in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Blick_vom_Kulmturm_in_Th%C3%BCringen._2H1A5801WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Blick_vom_Kulmturm_in_Th%C3%BCringen._2H1A5801WI.jpg/1280px-Blick_vom_Kulmturm_in_Th%C3%BCringen._2H1A5801WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Blick vom Kulmturm in Thüringen. 2H1A5801WI.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_vom_Kulmturm_in_Th%C3%BCringen._2H1A5801WI.jpg",
+      "author": "Kora27",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Kora27",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick vom Kulmturm in Thüringen. Landschaftsschutzgebiet 49 „Kulm“. Saalfeld/Thüringen.",
+      "alt": {
+        "de": "Blick vom Kulmturm in Thüringen, Heidecksburg",
+        "en": "View from the Kulmturm in Thuringia, Heidecksburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Heidecksburg_rudolstadt_nordwestansicht_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Heidecksburg_rudolstadt_nordwestansicht_2025.jpg/1280px-Heidecksburg_rudolstadt_nordwestansicht_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Heidecksburg rudolstadt nordwestansicht 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heidecksburg_rudolstadt_nordwestansicht_2025.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Heidecksburg Nordwestansicht 2025",
+      "alt": {
+        "de": "Heidecksburg Nordwestansicht 2025",
+        "en": "Heidecksburg northwest view 2025"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Heidecksburg_rudolstadt_rudolstaedter_hain_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Heidecksburg_rudolstadt_rudolstaedter_hain_2025.jpg/1280px-Heidecksburg_rudolstadt_rudolstaedter_hain_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Heidecksburg rudolstadt rudolstaedter hain 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heidecksburg_rudolstadt_rudolstaedter_hain_2025.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Heidecksburg aus Richtung Rudolstädter Hain 2025",
+      "alt": {
+        "de": "Heidecksburg aus Richtung Rudolstädter Hain 2025",
+        "en": "Heidecksburg from the direction of the Rudolstädter Hain 2025"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Heidecksburg_rudolstadt_nordwestseite_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Heidecksburg_rudolstadt_nordwestseite_2025.jpg/1280px-Heidecksburg_rudolstadt_nordwestseite_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Heidecksburg rudolstadt nordwestseite 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heidecksburg_rudolstadt_nordwestseite_2025.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Heidecksburg Nordwestseite 2025",
+      "alt": {
+        "de": "Heidecksburg Nordwestseite 2025",
+        "en": "Heidecksburg northwest side 2025"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Heidecksburg_rudolstadt_june_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Heidecksburg_rudolstadt_june_2025.jpg/1280px-Heidecksburg_rudolstadt_june_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Heidecksburg rudolstadt june 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heidecksburg_rudolstadt_june_2025.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Heidecksburg in Rudolstadt 2025",
+      "alt": {
+        "de": "Heidecksburg in Rudolstadt 2025",
+        "en": "Heidecksburg in Rudolstadt 2025"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/F._W._Jankovsk%C3%BD_-_Landscape_with_a_Castle_-_O_2117_-_Slovak_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/F._W._Jankovsk%C3%BD_-_Landscape_with_a_Castle_-_O_2117_-_Slovak_National_Gallery.jpg/1280px-F._W._Jankovsk%C3%BD_-_Landscape_with_a_Castle_-_O_2117_-_Slovak_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5000,
+      "height": 4046,
+      "thumbWidth": 1280,
+      "thumbHeight": 1036,
+      "commonsTitle": "File:F. W. Jankovský - Landscape with a Castle - O 2117 - Slovak National Gallery.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F._W._Jankovsk%C3%BD_-_Landscape_with_a_Castle_-_O_2117_-_Slovak_National_Gallery.jpg",
+      "author": "Johann Wilhelm Jankowski",
+      "authorUrl": "https://www.wikidata.org/wiki/Q22250167",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Heidecksburg in Rudolstadt, Germany",
+      "alt": {
+        "de": "Heidecksburg in Rudolstadt, Germany",
+        "en": "Heidecksburg in Rudolstadt, Germany"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Rudolstadt",
+      "en": "Rudolstadt"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      },
+      {
+        "kind": "archive",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": "http://www.heidecksburg.de/cms/pages/de/startseite.php",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Heidecksburg",
+      "en": "https://en.wikipedia.org/wiki/Heidecksburg"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q316382",
+    "osm": "https://www.openstreetmap.org/way/548127065",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Heidecksburg"
+  },
+  "meta": {
+    "key": "Q316382",
+    "osmIds": [
+      "way/548127065"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

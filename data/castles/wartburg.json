@@ -1,0 +1,228 @@
+{
+  "slug": "wartburg",
+  "osmId": "node/2272817622",
+  "wikidataId": "Q151545",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.965902,
+  "lng": 10.306314,
+  "translations": {
+    "de": {
+      "name": "Wartburg",
+      "description": "Burg über der Stadt Eisenach in Thüringen, Deutschland",
+      "summary": "Die Wartburg ist eine Burg bei Eisenach, im nordwestlichen Thüringer Wald in Thüringen. Ihr Name ist wahrscheinlich von Warte, also Wach(t)-, Wächterburg abgeleitet. Der Burgberg weist mit 411 m ü. NHN noch einmal eine Höhe auf wie der etwa 3 km südlich gelegene Kamm des Thüringer Waldes mit dem Rennsteig. Unterhalb der Wartburg im nördlich gelegenen Hörseltal verlief die Via Regia. Erstmals genannt wurde die Wartburg 1080 in Brunos Abhandlung zum Sachsenkrieg „De bello Saxonico“.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wartburg",
+        "revision": "270045500",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wartburg",
+      "description": "castle in Eisenach, Germany",
+      "summary": "The Wartburg is a castle originally built in the Middle Ages. At an elevation of 410 metres (1,350 ft) in the state of Thuringia, Germany, it is situated on a southwest-facing precipice and overlooks the town of Eisenach to the north. It was the home of St. Elisabeth of Hungary, the place where Martin Luther translated the New Testament of the Bible into German, the site of the Wartburg festival of 1817 and the supposed setting for the possibly legendary Sängerkrieg. It was an important inspiration for Ludwig II when he decided to build Neuschwanstein Castle.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Wartburg",
+        "revision": "1372473335",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Thuringia_Eisenach_asv2020-07_img23_Wartburg_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Thuringia_Eisenach_asv2020-07_img23_Wartburg_Castle.jpg/1280px-Thuringia_Eisenach_asv2020-07_img23_Wartburg_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7616,
+      "height": 4284,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Thuringia Eisenach asv2020-07 img23 Wartburg Castle.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuringia_Eisenach_asv2020-07_img23_Wartburg_Castle.jpg",
+      "author": "A.Savin",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:A.Savin",
+      "license": "FAL",
+      "licenseUrl": "http://artlibre.org/licence/lal/en",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Close view of Wartburg Castle in Eisenach (Thuringia, Germany)",
+      "alt": {
+        "de": "Außenansicht der Wartburg in Eisenach (Thüringen, Deutschland)",
+        "en": "Close view of Wartburg Castle in Eisenach (Thuringia, Germany)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Flucht_von_der_Wartburg_-_Lebendes_Bild_mit_Kronprinzessin_Viktoria_von_Schweden_als_Heilige_Elisabeth_-_LABW_-_Generallandesarchiv_Karlsruhe_69_Baden%2C_Sammlung_1995_F_I_Nr._156%2C_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Flucht_von_der_Wartburg_-_Lebendes_Bild_mit_Kronprinzessin_Viktoria_von_Schweden_als_Heilige_Elisabeth_-_LABW_-_Generallandesarchiv_Karlsruhe_69_Baden%2C_Sammlung_1995_F_I_Nr._156%2C_5.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5436,
+      "height": 3604,
+      "thumbWidth": 1280,
+      "thumbHeight": 849,
+      "commonsTitle": "File:Flucht von der Wartburg - Lebendes Bild mit Kronprinzessin Viktoria von Schweden als Heilige Elisabeth - LABW - Generallandesarchiv Karlsruhe 69 Baden, Sammlung 1995 F I Nr. 156, 5.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flucht_von_der_Wartburg_-_Lebendes_Bild_mit_Kronprinzessin_Viktoria_von_Schweden_als_Heilige_Elisabeth_-_LABW_-_Generallandesarchiv_Karlsruhe_69_Baden,_Sammlung_1995_F_I_Nr._156,_5.jpg",
+      "author": "Jaeger, Johannes, Stockholm",
+      "authorUrl": null,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Flucht von der Wartburg - Lebendes Bild mit Kronprinzessin Viktoria von Schweden als Heilige Elisabeth",
+      "alt": {
+        "de": "Flucht von der Wartburg - Lebendes Bild mit Kronprinzessin Viktoria von Schweden als Heilige Elisabeth",
+        "en": "Flight from the Wartburg: tableau vivant with Crown Princess Victoria of Sweden as Saint Elizabeth"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Ankunft_auf_der_Wartburg_-_Lebendes_Bild_mit_Kronprinzessin_Viktoria_von_Schweden_als_Heilige_Elisabeth_und_Kronprinz_Gustav_von_Schweden_als_Landgraf_-_LABW_-_Generallandesarchiv_Karlsruhe_69_Baden%2C_Sammlung_1995_F_I_Nr._156%2C_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Ankunft_auf_der_Wartburg_-_Lebendes_Bild_mit_Kronprinzessin_Viktoria_von_Schweden_als_Heilige_Elisabeth_und_Kronprinz_Gustav_von_Schweden_als_Landgraf_-_LABW_-_Generallandesarchiv_Karlsruhe_69_Baden%2C_Sammlung_1995_F_I_Nr._156%2C_2.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5416,
+      "height": 3612,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Ankunft auf der Wartburg - Lebendes Bild mit Kronprinzessin Viktoria von Schweden als Heilige Elisabeth und Kronprinz Gustav von Schweden als Landgraf - LABW - Generallandesarchiv Karlsruhe 69 Baden, Sammlung 1995 F I Nr. 156, 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ankunft_auf_der_Wartburg_-_Lebendes_Bild_mit_Kronprinzessin_Viktoria_von_Schweden_als_Heilige_Elisabeth_und_Kronprinz_Gustav_von_Schweden_als_Landgraf_-_LABW_-_Generallandesarchiv_Karlsruhe_69_Baden,_Sammlung_1995_F_I_Nr._156,_2.jpg",
+      "author": "Jaeger, Johannes, Stockholm",
+      "authorUrl": null,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ankunft auf der Wartburg - Lebendes Bild mit Kronprinzessin Viktoria von Schweden als Heilige Elisabeth und Kronprinz Gustav von Schweden als Landgraf Ludwig IV. von Thüringen",
+      "alt": {
+        "de": "Ankunft auf der Wartburg - Lebendes Bild mit Kronprinzessin Viktoria von Schweden als Heilige Elisabeth und Kronprinz",
+        "en": "Arrival at the Wartburg: tableau vivant with Crown Princess Victoria of Sweden as Saint Elizabeth"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Recueil._Voyage_en_Allemagne%2C_d%27Eisenach_%C3%A0_Cologne_-_btv1b84329456_%2802_of_40%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Recueil._Voyage_en_Allemagne%2C_d%27Eisenach_%C3%A0_Cologne_-_btv1b84329456_%2802_of_40%29.jpg/1280px-Recueil._Voyage_en_Allemagne%2C_d%27Eisenach_%C3%A0_Cologne_-_btv1b84329456_%2802_of_40%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5072,
+      "height": 3758,
+      "thumbWidth": 1280,
+      "thumbHeight": 948,
+      "commonsTitle": "File:Recueil. Voyage en Allemagne, d'Eisenach à Cologne - btv1b84329456 (02 of 40).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Recueil._Voyage_en_Allemagne,_d%27Eisenach_%C3%A0_Cologne_-_btv1b84329456_(02_of_40).jpg",
+      "author": null,
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Sujet : Wartburg (Allemagne) Cobourg (Allemagne) Nuremberg (Allemagne) Rothenburg ob der Tauber (Allemagne) Heidelberg (Allemagne) Rhin, Vallée du (Allemagne) Cologne (Allemagne) -- Dom Sankt Peter und Maria Paysages -- 1870-1913 Vues d'architecture -- 1870-1913 Langue : allemand",
+      "alt": {
+        "de": "Bild von Wartburg",
+        "en": "Picture of Wartburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Die_Wartburg_in_Th%C3%BCringen%2C_RP-P-1907-2566.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Die_Wartburg_in_Th%C3%BCringen%2C_RP-P-1907-2566.jpg/1280px-Die_Wartburg_in_Th%C3%BCringen%2C_RP-P-1907-2566.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4706,
+      "height": 6202,
+      "thumbWidth": 1280,
+      "thumbHeight": 1687,
+      "commonsTitle": "File:Die Wartburg in Thüringen, RP-P-1907-2566.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Die_Wartburg_in_Th%C3%BCringen,_RP-P-1907-2566.jpg",
+      "author": "Rijksmuseum",
+      "authorUrl": null,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Identificatie Titel(s): Ontwerp voor een fontein en een gezicht op de Wartburg Lüdwig's Brunnen (titel op object) Die Wartburg in Thüringen (titel op object) Album aangeboden aan Lodewijk I van Beieren (serietitel) König-Ludwigs Album (serietitel op object) Objecttype: prent Objectnummer: RP-P-1907-2566 Opschriften / Merken: verzamelaarsmerk, verso, gestempeld: Lugt 2228, blindstempel, recto, gepreegd: ‘Piloty&Loehle, KGL Bayer priv. Kunstanstalt München’, octrooivermelding, recto, gedrukt: ‘Mit gesetzl Schutze gegen Nachbildung’ Vervaardiging Vervaardiger: prentmaker: Carl Federle (vermeld op object), naar tekening van: Joh. Leeb (vermeld op object), naar tekening van: Hugo von Ritgen (vermeld op object), uitgever: Piloty & Löhle (vermeld op object) Plaats vervaardiging: München Datering: 1850 - 1859 Materiaal en Techniek Fysieke kenmerken: lithografie in zwart en goud met toonblok in beige, op chine collé Materiaal: papier chine collé Techniek: toonlithografie Afmetingen: blad: hoogte 595 mm × breedte 443 mm Toelichting: Prent afkomstig uit de serie 'Album Seiner Majestät des Königs Ludwig I. von Bayern', verschenen in verschillende afleveringen. De prenten gaan terug op het album dat Lodewijk I van Beieren op 9 oktober 1850 kreeg overhandigd van verschillende kunstenaars. Onderwerp Wat: ornamental fountain, castle, landscape with tower or castle Waar: Wartburg Verwerving en rechten: Verwerving: aankoop 1907 Copyright: Publiek domein",
+      "alt": {
+        "de": "Bild von Wartburg",
+        "en": "Picture of Wartburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/%22Wartburg_von_S%C3%BCd-West%22_-_LABW_-_Generallandesarchiv_Karlsruhe_S_Thomas_Kellner_K_81%2C_24_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/%22Wartburg_von_S%C3%BCd-West%22_-_LABW_-_Generallandesarchiv_Karlsruhe_S_Thomas_Kellner_K_81%2C_24_%284%29.jpg/1280px-%22Wartburg_von_S%C3%BCd-West%22_-_LABW_-_Generallandesarchiv_Karlsruhe_S_Thomas_Kellner_K_81%2C_24_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4666,
+      "height": 3829,
+      "thumbWidth": 1280,
+      "thumbHeight": 1050,
+      "commonsTitle": "File:\"Wartburg von Süd-West\" - LABW - Generallandesarchiv Karlsruhe S Thomas Kellner K 81, 24 (4).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Wartburg_von_S%C3%BCd-West%22_-_LABW_-_Generallandesarchiv_Karlsruhe_S_Thomas_Kellner_K_81,_24_(4).jpg",
+      "author": "Künstler: F[riedrich] Fennel (1872-1926), Kassel. Verlag von Carl Vietor, Hofbuchhandlung, Kassel.",
+      "authorUrl": null,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "\"Wartburg von Süd-West\"",
+      "alt": {
+        "de": "\"Wartburg von Süd-West\"",
+        "en": "“Wartburg from the southwest”"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/%22Wartburg_von_S%C3%BCd-Ost%22_-_LABW_-_Generallandesarchiv_Karlsruhe_S_Thomas_Kellner_K_81%2C_24_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/%22Wartburg_von_S%C3%BCd-Ost%22_-_LABW_-_Generallandesarchiv_Karlsruhe_S_Thomas_Kellner_K_81%2C_24_%281%29.jpg/1280px-%22Wartburg_von_S%C3%BCd-Ost%22_-_LABW_-_Generallandesarchiv_Karlsruhe_S_Thomas_Kellner_K_81%2C_24_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4643,
+      "height": 3710,
+      "thumbWidth": 1280,
+      "thumbHeight": 1023,
+      "commonsTitle": "File:\"Wartburg von Süd-Ost\" - LABW - Generallandesarchiv Karlsruhe S Thomas Kellner K 81, 24 (1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Wartburg_von_S%C3%BCd-Ost%22_-_LABW_-_Generallandesarchiv_Karlsruhe_S_Thomas_Kellner_K_81,_24_(1).jpg",
+      "author": "Künstler: F[riedrich] Fennel (1872-1926), Kassel. Verlag von Carl Vietor, Hofbuchhandlung, Kassel.",
+      "authorUrl": null,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "\"Wartburg von Süd-Ost\"",
+      "alt": {
+        "de": "\"Wartburg von Süd-Ost\"",
+        "en": "“Wartburg from the southeast”"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1067,
+    "location": {
+      "de": "Eisenach",
+      "en": "Eisenach"
+    },
+    "heritage": [
+      {
+        "de": "UNESCO-Welterbe",
+        "en": "World Heritage Site"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "wikidata"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.wartburg.de/de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wartburg",
+      "en": "https://en.wikipedia.org/wiki/Wartburg"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q151545",
+    "osm": "https://www.openstreetmap.org/node/2272817622",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wartburg_Castle"
+  },
+  "meta": {
+    "key": "Q151545",
+    "osmIds": [
+      "node/2272817622"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "slug": "burg-camburg",
+  "osmId": "way/204358330",
+  "wikidataId": "Q1011307",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.052485,
+  "lng": 11.711316,
+  "translations": {
+    "de": {
+      "name": "Burg Camburg",
+      "description": "Burgruine in Dornburg-Camburg, Saale-Holzland-Kreis, Thüringen",
+      "summary": "Die Burg Camburg ist die Ruine einer Höhenburg im gleichnamigen Camburg, einem Ortsteil der an der Saale gelegenen Kleinstadt Dornburg-Camburg im Saale-Holzland-Kreis in Thüringen, etwa 20 km nördlich von Jena auf halber Strecke nach Naumburg.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Camburg",
+        "revision": "271838790",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Camburg",
+      "description": "castle in Dornburg-Camburg, Thuringia, Germany",
+      "summary": "Burg Camburg is the ruin of a hilltop castle in the town of Camburg of the same name, a district of the small town of Dornburg-Camburg on the Saale in the Saale-Holzland-Kreis in Thuringia, about 20 km north of Jena, halfway to Naumburg.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Camburg",
+        "revision": "271838790",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Camburg_Burg_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Camburg_Burg_1.jpg/1280px-Camburg_Burg_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Camburg Burg 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camburg_Burg_1.jpg",
+      "author": "Mewes at German Wikipedia ( Original text: de:Benutzer:Mewes )",
+      "authorUrl": "https://en.wikipedia.org/wiki/de:User:Mewes",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burg Camburg",
+      "alt": {
+        "de": "Burg Camburg",
+        "en": "Burg Camburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Camburg_2016-12-06_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Camburg_2016-12-06_01.jpg/1280px-Camburg_2016-12-06_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Camburg 2016-12-06 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camburg_2016-12-06_01.jpg",
+      "author": "(c) Gabriele Köhler",
+      "authorUrl": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2016 in Camburg",
+      "alt": {
+        "de": "Bild von Burg Camburg",
+        "en": "Picture of Burg Camburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Camburg_2016-12-06_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Camburg_2016-12-06_09.jpg/1280px-Camburg_2016-12-06_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Camburg 2016-12-06 09.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camburg_2016-12-06_09.jpg",
+      "author": "(c) Gabriele Köhler",
+      "authorUrl": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2016 in Camburg",
+      "alt": {
+        "de": "Bild von Burg Camburg",
+        "en": "Picture of Burg Camburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Burg_Camburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Burg_Camburg.jpg/1280px-Burg_Camburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burg Camburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Camburg.jpg",
+      "author": "Camburgwehrtsich",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Camburgwehrtsich&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Burg Camburg",
+      "alt": {
+        "de": "Die Burg Camburg",
+        "en": "Die Burg Camburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Camburg_an_der_Saale_im_Abendlicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Camburg_an_der_Saale_im_Abendlicht.jpg/1280px-Camburg_an_der_Saale_im_Abendlicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4709,
+      "height": 1912,
+      "thumbWidth": 1280,
+      "thumbHeight": 520,
+      "commonsTitle": "File:Camburg an der Saale im Abendlicht.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camburg_an_der_Saale_im_Abendlicht.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Camburg an der Saale im Abendlicht",
+      "alt": {
+        "de": "Camburg an der Saale im Abendlicht",
+        "en": "Camburg on the Saale in the evening light"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Burg_Camburg-02-Burggeb%C3%A4ude.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Burg_Camburg-02-Burggeb%C3%A4ude.jpg/1280px-Burg_Camburg-02-Burggeb%C3%A4ude.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Camburg-02-Burggebäude.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Camburg-02-Burggeb%C3%A4ude.jpg",
+      "author": "Muck",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Muck50",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Camburg; Burggebäude vom Burgtor aus gesehen",
+      "alt": {
+        "de": "Burg Camburg; Burggebäude vom Burgtor aus gesehen",
+        "en": "Burg Camburg: castle building seen from the castle gate"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Burg_Camburg-03-Infotafel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Burg_Camburg-03-Infotafel.jpg/1280px-Burg_Camburg-03-Infotafel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4213,
+      "height": 3159,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Camburg-03-Infotafel.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Camburg-03-Infotafel.jpg",
+      "author": "Muck",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Muck50",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Informationstafel unterhalb der Burg Camburg",
+      "alt": {
+        "de": "Informationstafel unterhalb der Burg Camburg",
+        "en": "Information board below Burg Camburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Dornburg-Camburg",
+      "en": "Dornburg-Camburg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Camburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1011307",
+    "osm": "https://www.openstreetmap.org/way/204358330",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Camburg"
+  },
+  "meta": {
+    "key": "Q1011307",
+    "osmIds": [
+      "way/204358330"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

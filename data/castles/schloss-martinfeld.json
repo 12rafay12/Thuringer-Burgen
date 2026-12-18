@@ -1,0 +1,156 @@
+{
+  "slug": "schloss-martinfeld",
+  "osmId": "way/331311974",
+  "wikidataId": "Q2242357",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.287045,
+  "lng": 10.17978,
+  "translations": {
+    "de": {
+      "name": "Schloss Martinfeld",
+      "description": "Schloss im Eichsfeld",
+      "summary": "Das Schloss Martinfeld befindet sich in der Ortschaft Martinfeld im Eichsfeld.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Martinfeld",
+        "revision": "260331484",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Martinfeld Castle",
+      "description": "renaissance castle in Thuringia, Germany",
+      "summary": "Schloss Martinfeld is located in the village of Martinfeld in the Eichsfeld.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Martinfeld",
+        "revision": "260331484",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/SchlossMartinfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/SchlossMartinfeld.jpg/1280px-SchlossMartinfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2736,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:SchlossMartinfeld.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SchlossMartinfeld.jpg",
+      "author": "Kresspahl",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Kresspahl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Renaissance manor Martinfeld in Thuringia, built 1611",
+      "alt": {
+        "de": "Renaissance-Herrenhaus Martinfeld in Thüringen, erbaut 1611",
+        "en": "Renaissance manor Martinfeld in Thuringia, built 1611"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/S%C3%BCdeichsfeld-Radweg_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/S%C3%BCdeichsfeld-Radweg_22.jpg/1280px-S%C3%BCdeichsfeld-Radweg_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3616,
+      "height": 2344,
+      "thumbWidth": 1280,
+      "thumbHeight": 830,
+      "commonsTitle": "File:Südeichsfeld-Radweg 22.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%BCdeichsfeld-Radweg_22.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Martinfeld und Ibenkuppe vom Südeichsfeld-Radweg gesehen",
+      "alt": {
+        "de": "Martinfeld und Ibenkuppe vom Südeichsfeld-Radweg gesehen",
+        "en": "Martinfeld and Ibenkuppe seen from the Südeichsfeld cycle path"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/PortalSchlossMartinfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/PortalSchlossMartinfeld.jpg/1280px-PortalSchlossMartinfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2736,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:PortalSchlossMartinfeld.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PortalSchlossMartinfeld.jpg",
+      "author": "Kresspahl",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Kresspahl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Portal of Martinfeld Castle in Martinfeld (Eichsfeld) built 1611 with Bodungen family CoA",
+      "alt": {
+        "de": "Portal von Schloss Martinfeld in Martinfeld (Eichsfeld), erbaut 1611, mit Wappen der Familie von Bodungen",
+        "en": "Portal of Martinfeld Castle in Martinfeld (Eichsfeld) built 1611 with Bodungen family CoA"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Schloss_Martinfeld_im_Eichsfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Schloss_Martinfeld_im_Eichsfeld.jpg/1280px-Schloss_Martinfeld_im_Eichsfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1745,
+      "height": 1404,
+      "thumbWidth": 1280,
+      "thumbHeight": 1030,
+      "commonsTitle": "File:Schloss Martinfeld im Eichsfeld.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Martinfeld_im_Eichsfeld.jpg",
+      "author": "Barbara Arand",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Nadar13a",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Martinfeld befindet sich in der Ortschaft Martinfeld im Eichsfeld Es wird als Jugendgästehaus genutzt",
+      "alt": {
+        "de": "Schloss Martinfeld befindet sich in der Ortschaft Martinfeld im Eichsfeld Es wird als Jugendgästehaus genutzt",
+        "en": "Schloss Martinfeld is in the village of Martinfeld in the Eichsfeld and is used as a youth guesthouse"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1611,
+    "location": {
+      "de": "Martinfeld",
+      "en": "Martinfeld"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Martinfeld",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2242357",
+    "osm": "https://www.openstreetmap.org/way/331311974",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Martinfeld_Castle"
+  },
+  "meta": {
+    "key": "Q2242357",
+    "osmIds": [
+      "way/331311974"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "slug": "st-bartholomaei-dornheim",
+  "osmId": "way/264646994",
+  "wikidataId": "Q15129219",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.835124,
+  "lng": 10.991098,
+  "translations": {
+    "de": {
+      "name": "St. Bartholomäi (Dornheim)",
+      "description": "Kirchengebäude in Dornheim, Ilm-Kreis, Thüringen, Deutschland",
+      "summary": "Die evangelische Kirche St. Bartholomäi ist die Dorfkirche der Gemeinde Dornheim im Ilm-Kreis in Thüringen. Sie gehört zum Evangelisch-Lutherischen Kirchengemeindeverband Elxleben-Witzleben im Kirchenkreis Gotha der Evangelischen Kirche in Mitteldeutschland.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/St._Bartholom%C3%A4i_(Dornheim)",
+        "revision": "265881739",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Bach-Kirche Dornheim",
+      "description": "church building in Germany",
+      "summary": "The Evangelical church of St. Bartholomäi is the village church of the municipality of Dornheim in the Ilm-Kreis in Thuringia. It belongs to the Evangelical Lutheran parish association Elxleben-Witzleben in the Gotha church district of the Evangelical Church in Central Germany.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/St._Bartholom%C3%A4i_(Dornheim)",
+        "revision": "265881739",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Kirche_Dornheim.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Kirche_Dornheim.JPG/1280px-Kirche_Dornheim.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Kirche Dornheim.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirche_Dornheim.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Kirche von Dornheim (Ilm-Kreis, Thüringen, Deutschland)",
+      "alt": {
+        "de": "Die Kirche von Dornheim (Ilm-Kreis, Thüringen, Deutschland)",
+        "en": "The church of Dornheim (Ilm district, Thuringia, Germany)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/St._Bartholom%C3%A4i_in_Dornheim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/St._Bartholom%C3%A4i_in_Dornheim.jpg/1280px-St._Bartholom%C3%A4i_in_Dornheim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5424,
+      "height": 3616,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:St. Bartholomäi in Dornheim.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Bartholom%C3%A4i_in_Dornheim.jpg",
+      "author": "Wilfried Käding",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:WilKa54&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Traukirche von Joh. Seb. Bach (St. Bartholomäi) in Dornheim bei Arnstadt",
+      "alt": {
+        "de": "Bild von St. Bartholomäi (Dornheim)",
+        "en": "Picture of Bach-Kirche Dornheim"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Dornheim_Th%C3%BCringen_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Dornheim_Th%C3%BCringen_-_3.jpg/1280px-Dornheim_Th%C3%BCringen_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4128,
+      "height": 3096,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Dornheim Thüringen - 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornheim_Th%C3%BCringen_-_3.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Eingang zur Kirche in Dornheim, Thüringen",
+      "alt": {
+        "de": "Eingang zur Kirche in Dornheim, Thüringen",
+        "en": "Entrance to the church in Dornheim, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Kirche_Dornheim_Modell.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Kirche_Dornheim_Modell.JPG/1280px-Kirche_Dornheim_Modell.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Kirche Dornheim Modell.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirche_Dornheim_Modell.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Church in Dornheim (Thüringen) in Thuringia",
+      "alt": {
+        "de": "Kirche (Modell) in Dornheim (Thüringen) bei Arnstadt in Thüringen",
+        "en": "Church in Dornheim (Thüringen) in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Schild_Durchgang_zur_Traukirche_von_Johann_Sebastian_Bach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Schild_Durchgang_zur_Traukirche_von_Johann_Sebastian_Bach.jpg/1280px-Schild_Durchgang_zur_Traukirche_von_Johann_Sebastian_Bach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3872,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 857,
+      "commonsTitle": "File:Schild Durchgang zur Traukirche von Johann Sebastian Bach.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schild_Durchgang_zur_Traukirche_von_Johann_Sebastian_Bach.jpg",
+      "author": "http://www.bachueberbach.de",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:BachUeberBach&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schild Durchgang zur Traukirche von Johann Sebastian Bach",
+      "alt": {
+        "de": "Schild Durchgang zur Traukirche von Johann Sebastian Bach, St. Bartholomäi (Dornheim)",
+        "en": "Sign at the passage to the church where Johann Sebastian Bach was married, Bach-Kirche Dornheim"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Traukirche_von_Johann_Sebastian_Bach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Traukirche_von_Johann_Sebastian_Bach.jpg/1280px-Traukirche_von_Johann_Sebastian_Bach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3872,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 857,
+      "commonsTitle": "File:Traukirche von Johann Sebastian Bach.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traukirche_von_Johann_Sebastian_Bach.jpg",
+      "author": "http://www.bachueberbach.de",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:BachUeberBach&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Traukirche von Johann Sebastian Bach",
+      "alt": {
+        "de": "Traukirche von Johann Sebastian Bach, St. Bartholomäi (Dornheim)",
+        "en": "The church where Johann Sebastian Bach was married, Bach-Kirche Dornheim"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kirchhof_mit_Traukirche_von_Johann_Sebastian_Bach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Kirchhof_mit_Traukirche_von_Johann_Sebastian_Bach.jpg/1280px-Kirchhof_mit_Traukirche_von_Johann_Sebastian_Bach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3872,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 857,
+      "commonsTitle": "File:Kirchhof mit Traukirche von Johann Sebastian Bach.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirchhof_mit_Traukirche_von_Johann_Sebastian_Bach.jpg",
+      "author": "http://www.bachueberbach.de",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:BachUeberBach&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kirchhof mit Traukirche von Johann Sebastian Bach",
+      "alt": {
+        "de": "Kirchhof mit Traukirche von Johann Sebastian Bach, St. Bartholomäi (Dornheim)",
+        "en": "Churchyard with the church where Johann Sebastian Bach was married, Bach-Kirche Dornheim"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Dornheim",
+      "en": "Dornheim"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "church",
+        "basis": "wikidata"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/St._Bartholom%C3%A4i_(Dornheim)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15129219",
+    "osm": "https://www.openstreetmap.org/way/264646994",
+    "commons": "https://commons.wikimedia.org/wiki/Category:St._Bartholom%C3%A4i_(Dornheim)"
+  },
+  "meta": {
+    "key": "Q15129219",
+    "osmIds": [
+      "way/264646994"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

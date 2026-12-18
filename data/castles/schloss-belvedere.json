@@ -1,0 +1,62 @@
+{
+  "slug": "schloss-belvedere",
+  "osmId": "way/180361739",
+  "wikidataId": null,
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.94828,
+  "lng": 11.349093,
+  "translations": {
+    "de": {
+      "name": "Schloss Belvedere",
+      "description": "Schloss in Weimar, Thüringen",
+      "summary": "Das Schloss Belvedere ist die ehemalige Sommerresidenz der Herzöge und Großherzöge von Sachsen-Weimar-Eisenach in der thüringischen Stadt Weimar. Die Einflügelanlage wurde 1724–1748 durch Herzog Ernst August I. von Gottfried Heinrich Krohne im Rokokostil erbaut. Hervorzuheben sind der Graue Salon, der Westpavillon und der Festsaal. Als Teil des Ensembles Klassisches Weimar wurde das Schloss 1998 in die UNESCO-Welterbeliste eingeschrieben.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Belvedere_(Weimar)",
+        "revision": "271514062",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Schloss Belvedere",
+      "description": "Palace in Weimar, Thuringia",
+      "summary": "The Baroque palace Schloss Belvedere on the outskirts of Weimar, is a pleasure-house (Lustschloss) built for house-parties, built in 1724–1732 to designs of Johann August Richter and Gottfried Heinrich Krohne for Ernst August, Duke of Saxe-Weimar. The corps de logis is flanked by symmetrical pavilions. Today it houses part of the art collections of Weimar, with porcelains and faience, furniture and paintings of the eighteenth century. As the summer residence, its gardens, laid out in the French style in 1728–1748, were an essential amenity. A wing of the Orangery in the Schlosspark contains a collection of historical carriages.\nAfter 1811, much of the outer gardens was altered to conform to the English landscape garden style, as an Englischer Garten, for Grand Duke Carl Friedrich, who died at Belvedere in 1853.  The enriched collection of exotic plants was published as Hortus Belvedereanus in 1820.\nBecause of its testimony to the cultural influence of Weimar during the height of Weimar Classicism in the late 18th and early 19th centuries, the Schloss Belvedere was inscribed on the UNESCO World Heritage List in 1998 as part of the Classical Weimar site.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Schloss_Belvedere%2C_Weimar",
+        "revision": "1365740044",
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Weimar",
+      "en": "Weimar"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": "https://www.klassik-stiftung.de/einrichtungen/schloesser-und-gaerten/schloss-und-park-belvedere/",
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/way/180361739",
+    "commons": null
+  },
+  "meta": {
+    "key": "way/180361739",
+    "osmIds": [
+      "way/180361739"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-ludwigsburg-rudolstadt",
+  "osmId": "way/1046390624",
+  "wikidataId": "Q2242258",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.722696,
+  "lng": 11.343148,
+  "translations": {
+    "de": {
+      "name": "Schloss Ludwigsburg (Rudolstadt)",
+      "description": "Schloss in Deutschland",
+      "summary": "Schloss Ludwigsburg ist ein dreiflügeliges Stadtschloss im thüringischen Rudolstadt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Ludwigsburg_(Rudolstadt)",
+        "revision": "256717545",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Ludwigsburg (Rudolstadt)",
+      "description": "building in Germany",
+      "summary": "Schloss Ludwigsburg is a three-wing town palace in the Thuringian town of Rudolstadt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Ludwigsburg_(Rudolstadt)",
+        "revision": "256717545",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Schlossludwigsburg_rudolstadt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Schlossludwigsburg_rudolstadt.JPG/1280px-Schlossludwigsburg_rudolstadt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 1944,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schlossludwigsburg rudolstadt.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossludwigsburg_rudolstadt.JPG",
+      "author": "Z thomas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Z_thomas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick von der Heidecksburg auf die Ludwigsburg in Rudolstadt; Sitz des Landesrechnungshof",
+      "alt": {
+        "de": "Blick von der Heidecksburg auf die Ludwigsburg in Rudolstadt; Sitz des Landesrechnungshof",
+        "en": "View from the Heidecksburg to the Ludwigsburg in Rudolstadt, seat of the state audit office"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Burgstr1_rudolstadt1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Burgstr1_rudolstadt1.JPG/1280px-Burgstr1_rudolstadt1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burgstr1 rudolstadt1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgstr1_rudolstadt1.JPG",
+      "author": "Z thomas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Z_thomas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Ludwigsburg in Rudolstadt in der Burgstraße 1, Sitz des Landrechnungshofes",
+      "alt": {
+        "de": "Schloss Ludwigsburg in Rudolstadt in der Burgstraße 1, Sitz des Landrechnungshofes",
+        "en": "Schloss Ludwigsburg in Rudolstadt, Burgstraße 1, seat of the state audit office"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Burgstr1_rudolstadt2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Burgstr1_rudolstadt2.JPG/1280px-Burgstr1_rudolstadt2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burgstr1 rudolstadt2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgstr1_rudolstadt2.JPG",
+      "author": "Z thomas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Z_thomas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Ludwigsburg in Rudolstadt in der Burgstraße 1, Sitz des Landrechnungshofes",
+      "alt": {
+        "de": "Schloss Ludwigsburg in Rudolstadt in der Burgstraße 1, Sitz des Landrechnungshofes",
+        "en": "Schloss Ludwigsburg in Rudolstadt, Burgstraße 1, seat of the state audit office"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Schlossludwigsburg_rudolstadt_debrastra%C3%9Fe.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Schlossludwigsburg_rudolstadt_debrastra%C3%9Fe.JPG/1280px-Schlossludwigsburg_rudolstadt_debrastra%C3%9Fe.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schlossludwigsburg rudolstadt debrastraße.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossludwigsburg_rudolstadt_debrastra%C3%9Fe.JPG",
+      "author": "Z thomas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Z_thomas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Ludwigsburg in Rudolstadt; Sitz des Landesrechnungshofes; Ansicht zur Debrastraße",
+      "alt": {
+        "de": "Schloss Ludwigsburg in Rudolstadt; Sitz des Landesrechnungshofes; Ansicht zur Debrastraße",
+        "en": "Schloss Ludwigsburg in Rudolstadt, seat of the state audit office, view towards Debrastraße"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Schlossludwigsburg_rudolstadt_debrastra%C3%9Fe2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Schlossludwigsburg_rudolstadt_debrastra%C3%9Fe2.JPG/1280px-Schlossludwigsburg_rudolstadt_debrastra%C3%9Fe2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schlossludwigsburg rudolstadt debrastraße2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossludwigsburg_rudolstadt_debrastra%C3%9Fe2.JPG",
+      "author": "Z thomas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Z_thomas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Ludwigsburg in Rudolstadt; Sitz des Landesrechnungshofes; Ansicht zur Debrastraße",
+      "alt": {
+        "de": "Schloss Ludwigsburg in Rudolstadt; Sitz des Landesrechnungshofes; Ansicht zur Debrastraße",
+        "en": "Schloss Ludwigsburg in Rudolstadt, seat of the state audit office, view towards Debrastraße"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Schlossludwigsburg_rudolstadt4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Schlossludwigsburg_rudolstadt4.JPG/1280px-Schlossludwigsburg_rudolstadt4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schlossludwigsburg rudolstadt4.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossludwigsburg_rudolstadt4.JPG",
+      "author": "Z thomas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Z_thomas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Ludwigsburg in Rudolstadt; Sitz des Landesrechnungshofes",
+      "alt": {
+        "de": "Schloss Ludwigsburg in Rudolstadt; Sitz des Landesrechnungshofes",
+        "en": "Schloss Ludwigsburg in Rudolstadt, seat of the state audit office"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Schlossludwigsburg_rudolstadt3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Schlossludwigsburg_rudolstadt3.JPG/1280px-Schlossludwigsburg_rudolstadt3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schlossludwigsburg rudolstadt3.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossludwigsburg_rudolstadt3.JPG",
+      "author": "Z thomas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Z_thomas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Ludwigsburg in Rudolstadt; Sitz des Landesrechnungshofes",
+      "alt": {
+        "de": "Schloss Ludwigsburg in Rudolstadt; Sitz des Landesrechnungshofes",
+        "en": "Schloss Ludwigsburg in Rudolstadt, seat of the state audit office"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Rudolstadt",
+      "en": "Rudolstadt"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.rudolstadt.de/tourismus/entdecken-erleben/stadtschloss-ludwigsburg",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Ludwigsburg_(Rudolstadt)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2242258",
+    "osm": "https://www.openstreetmap.org/way/1046390624",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Ludwigsburg_(Rudolstadt)"
+  },
+  "meta": {
+    "key": "Q2242258",
+    "osmIds": [
+      "way/1046390624"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

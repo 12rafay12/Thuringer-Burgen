@@ -1,0 +1,222 @@
+{
+  "slug": "jagdschloss-paulinzella",
+  "osmId": "way/91231196",
+  "wikidataId": "Q15115657",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.702518,
+  "lng": 11.104187,
+  "translations": {
+    "de": {
+      "name": "Jagdschloss Paulinzella",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Jagdschloss Paulinzella liegt in Paulinzella im Landkreis Saalfeld-Rudolstadt in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Jagdschloss_Paulinzella",
+        "revision": "256717556",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Jagdschloss Paulinzella",
+      "description": "palace in Germany",
+      "summary": "The Jagdschloss Paulinzella is located in Paulinzella in the Saalfeld-Rudolstadt district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Jagdschloss_Paulinzella",
+        "revision": "256717556",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Jagdschloss_Paulinzella%2C_frontal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Jagdschloss_Paulinzella%2C_frontal.JPG/1280px-Jagdschloss_Paulinzella%2C_frontal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4303,
+      "height": 2121,
+      "thumbWidth": 1280,
+      "thumbHeight": 631,
+      "commonsTitle": "File:Jagdschloss Paulinzella, frontal.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jagdschloss_Paulinzella,_frontal.JPG",
+      "author": "Gmünder",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Gm%C3%BCnder",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Jagdschloss Paulinzella frontal",
+      "alt": {
+        "de": "Jagdschloss Paulinzella frontal",
+        "en": "Hunting lodge Paulinzella, front view"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Paulinzella_2011-04-20_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Paulinzella_2011-04-20_05.jpg/1280px-Paulinzella_2011-04-20_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4912,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Paulinzella 2011-04-20 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paulinzella_2011-04-20_05.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2011 in Paulinzella",
+      "alt": {
+        "de": "Bild von Jagdschloss Paulinzella",
+        "en": "Picture of Jagdschloss Paulinzella"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Paulinzella_2011-04-20_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Paulinzella_2011-04-20_46.jpg/1280px-Paulinzella_2011-04-20_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4912,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Paulinzella 2011-04-20 46.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paulinzella_2011-04-20_46.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2011 in Paulinzella",
+      "alt": {
+        "de": "Bild von Jagdschloss Paulinzella",
+        "en": "Picture of Jagdschloss Paulinzella"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Jagdschloss_mit_Geh%C3%B6ft_von_Norden.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Jagdschloss_mit_Geh%C3%B6ft_von_Norden.JPG/1280px-Jagdschloss_mit_Geh%C3%B6ft_von_Norden.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4869,
+      "height": 2159,
+      "thumbWidth": 1280,
+      "thumbHeight": 568,
+      "commonsTitle": "File:Jagdschloss mit Gehöft von Norden.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jagdschloss_mit_Geh%C3%B6ft_von_Norden.JPG",
+      "author": "Gmünder",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Gm%C3%BCnder",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Jagdschloss Paulinzella mit Gehöft von Norden",
+      "alt": {
+        "de": "Jagdschloss Paulinzella mit Gehöft von Norden",
+        "en": "Hunting lodge Paulinzella with farmstead from the north"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Paulinzella_-_Jagdschloss_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Paulinzella_-_Jagdschloss_1.jpg/1280px-Paulinzella_-_Jagdschloss_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Paulinzella - Jagdschloss 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paulinzella_-_Jagdschloss_1.jpg",
+      "author": "Wolfgang Sauber",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Xenophon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Paulinzella ( Thuringia ). Hunting castle ( 1623 ).",
+      "alt": {
+        "de": "Paulinzella ( Thüringen )",
+        "en": "Paulinzella ( Thuringia )"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Jagdschloss_Paulinzella%2C_r%C3%BCckw%C3%A4rtige_Anischt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Jagdschloss_Paulinzella%2C_r%C3%BCckw%C3%A4rtige_Anischt.JPG/1280px-Jagdschloss_Paulinzella%2C_r%C3%BCckw%C3%A4rtige_Anischt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3865,
+      "height": 2888,
+      "thumbWidth": 1280,
+      "thumbHeight": 956,
+      "commonsTitle": "File:Jagdschloss Paulinzella, rückwärtige Anischt.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jagdschloss_Paulinzella,_r%C3%BCckw%C3%A4rtige_Anischt.JPG",
+      "author": "Gmünder",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Gm%C3%BCnder",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Jagdschloss Paulinzella, Rückwärtige Ansicht von der hauptstraße kommend",
+      "alt": {
+        "de": "Jagdschloss Paulinzella, Rückwärtige Ansicht von der hauptstraße kommend",
+        "en": "Hunting lodge Paulinzella, rear view coming from the main road"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Paulinzella_2011-04-20_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Paulinzella_2011-04-20_45.jpg/1280px-Paulinzella_2011-04-20_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 4912,
+      "thumbWidth": 1280,
+      "thumbHeight": 1926,
+      "commonsTitle": "File:Paulinzella 2011-04-20 45.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paulinzella_2011-04-20_45.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2011 in Paulinzella",
+      "alt": {
+        "de": "Bild von Jagdschloss Paulinzella",
+        "en": "Picture of Jagdschloss Paulinzella"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Königsee",
+      "en": "Königsee"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.museum-paulinzella.de/klosterensemble/jagdschloss/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Jagdschloss_Paulinzella",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15115657",
+    "osm": "https://www.openstreetmap.org/way/91231196",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Jagdschloss_Paulinzella"
+  },
+  "meta": {
+    "key": "Q15115657",
+    "osmIds": [
+      "way/91231196"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

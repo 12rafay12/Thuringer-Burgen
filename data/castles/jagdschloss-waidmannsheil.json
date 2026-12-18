@@ -1,0 +1,85 @@
+{
+  "slug": "jagdschloss-waidmannsheil",
+  "osmId": "way/265281913",
+  "wikidataId": "Q18626115",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.453329,
+  "lng": 11.700011,
+  "translations": {
+    "de": {
+      "name": "Jagdschloss Waidmannsheil",
+      "description": "Schlossbau in Saaldorf, Bad Lobenstein, Thüringen",
+      "summary": "Das Jagdschloss Waidmannsheil ist ein Schlossbau in Saaldorf, einem Ortsteil der Stadt Bad Lobenstein im Saale-Orla-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Jagdschloss_Waidmannsheil",
+        "revision": "247233170",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Jagdschloss Waidmannsheil",
+      "description": "hunting lodge in Saaldorf, Bad Lobenstein, Thuringia, Germany",
+      "summary": "The Jagdschloss Waidmannsheil is a palace building in Saaldorf, a district of the town of Bad Lobenstein in the Saale-Orla-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Jagdschloss_Waidmannsheil",
+        "revision": "247233170",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Jagdschloss_Waidmannsheil2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Jagdschloss_Waidmannsheil2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 580,
+      "height": 372,
+      "thumbWidth": 1280,
+      "thumbHeight": 821,
+      "commonsTitle": "File:Jagdschloss Waidmannsheil2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jagdschloss_Waidmannsheil2.jpg",
+      "author": "Verlag: P. König, Lobenstein",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Jagdschloss Waidmannsheil",
+      "alt": {
+        "de": "Jagdschloss Waidmannsheil",
+        "en": "Hunting lodge Waidmannsheil"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Saaldorf",
+      "en": "Saaldorf"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Jagdschloss_Waidmannsheil",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18626115",
+    "osm": "https://www.openstreetmap.org/way/265281913",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Jagdschloss_Waidmannsheil"
+  },
+  "meta": {
+    "key": "Q18626115",
+    "osmIds": [
+      "way/265281913"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

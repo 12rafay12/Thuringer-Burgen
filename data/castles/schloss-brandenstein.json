@@ -1,0 +1,217 @@
+{
+  "slug": "schloss-brandenstein",
+  "osmId": "way/91858444",
+  "wikidataId": "Q2240366",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.669353,
+  "lng": 11.55602,
+  "translations": {
+    "de": {
+      "name": "Schloss Brandenstein",
+      "description": "Schloss in Deutschland",
+      "summary": "Schloss Brandenstein, auch bekannt als Burg Brandenstein, steht auf einem Zechsteinriff im Ortsteil Brandenstein der Stadt Ranis im Saale-Orla-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Brandenstein",
+        "revision": "270213896",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Brandenstein",
+      "description": "castle",
+      "summary": "Schloss Brandenstein, also known as Burg Brandenstein, stands on a Zechstein reef in the district of Brandenstein of the town of Ranis in the Saale-Orla-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Brandenstein",
+        "revision": "270213896",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/SchlossBrandensteinFrontApril13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/SchlossBrandensteinFrontApril13.jpg/1280px-SchlossBrandensteinFrontApril13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2342,
+      "height": 2127,
+      "thumbWidth": 1280,
+      "thumbHeight": 1162,
+      "commonsTitle": "File:SchlossBrandensteinFrontApril13.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SchlossBrandensteinFrontApril13.jpg",
+      "author": "Huuuuh",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Huuuuh&amp;action=edit&amp;redlink=1",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Brandenstein: Frontansicht im April 2013",
+      "alt": {
+        "de": "Schloss Brandenstein: Frontansicht im April 2013",
+        "en": "Schloss Brandenstein: front view in April 2013"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/140608_Schloss_Brandenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/140608_Schloss_Brandenstein.jpg/1280px-140608_Schloss_Brandenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:140608 Schloss Brandenstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:140608_Schloss_Brandenstein.jpg",
+      "author": "Ansgar Koreng",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Code",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Baroque castle Brandenstein in Thuringia, Germany.",
+      "alt": {
+        "de": "Das Barockschloss Brandenstein in Thüringen",
+        "en": "Baroque castle Brandenstein in Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/2009-06-18_08-42-17_Brandenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2009-06-18_08-42-17_Brandenstein.jpg/1280px-2009-06-18_08-42-17_Brandenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5248,
+      "height": 1484,
+      "thumbWidth": 1280,
+      "thumbHeight": 362,
+      "commonsTitle": "File:2009-06-18 08-42-17 Brandenstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009-06-18_08-42-17_Brandenstein.jpg",
+      "author": "B80",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:B80&amp;action=edit&amp;redlink=1",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schriftzug \"Leni Fleischer-Schule\" über Schlossportal Brandenstein",
+      "alt": {
+        "de": "Schriftzug \"Leni Fleischer-Schule\" über Schlossportal Brandenstein",
+        "en": "“Leni Fleischer-Schule” lettering above the palace portal of Brandenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/2015_Burg_Brandenstein_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/2015_Burg_Brandenstein_01.jpg/1280px-2015_Burg_Brandenstein_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4467,
+      "height": 3059,
+      "thumbWidth": 1280,
+      "thumbHeight": 877,
+      "commonsTitle": "File:2015 Burg Brandenstein 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Burg_Brandenstein_01.jpg",
+      "author": "Derzno",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Derzno",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Brandenstein, Ranis",
+      "alt": {
+        "de": "Schloss Brandenstein, Ranis",
+        "en": "Schloss Brandenstein, Ranis"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Brandenstein_von_Ranis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Brandenstein_von_Ranis.jpg/1280px-Brandenstein_von_Ranis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4347,
+      "height": 2953,
+      "thumbWidth": 1280,
+      "thumbHeight": 870,
+      "commonsTitle": "File:Brandenstein von Ranis.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brandenstein_von_Ranis.jpg",
+      "author": "Bromley1",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Bromley1&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick auf Schloss Brandenstein von Ranis her",
+      "alt": {
+        "de": "Blick auf Schloss Brandenstein von Ranis her",
+        "en": "View of Schloss Brandenstein from the direction of Ranis"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Brandenstein_Hof_1990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Brandenstein_Hof_1990.jpg/1280px-Brandenstein_Hof_1990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4334,
+      "height": 2920,
+      "thumbWidth": 1280,
+      "thumbHeight": 862,
+      "commonsTitle": "File:Brandenstein Hof 1990.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brandenstein_Hof_1990.jpg",
+      "author": "Bromley1",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Bromley1&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Der Hof von Schloss Brandenstein vom Eingang her fotographiert",
+      "alt": {
+        "de": "Der Hof von Schloss Brandenstein vom Eingang her fotographiert",
+        "en": "The courtyard of Schloss Brandenstein photographed from the entrance"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Brandenstein_vom_Hof_1990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Brandenstein_vom_Hof_1990.jpg/1280px-Brandenstein_vom_Hof_1990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4299,
+      "height": 2869,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Brandenstein vom Hof 1990.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brandenstein_vom_Hof_1990.jpg",
+      "author": "Bromley1",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Bromley1&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Brandenstein vom Hof her fotographiert 1990",
+      "alt": {
+        "de": "Schloss Brandenstein vom Hof her fotographiert 1990",
+        "en": "Schloss Brandenstein photographed from the courtyard in 1990"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1289,
+    "location": {
+      "de": "Ranis",
+      "en": "Ranis"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": "https://www.schloss-brandenstein.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Brandenstein",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2240366",
+    "osm": "https://www.openstreetmap.org/way/91858444",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Brandenstein"
+  },
+  "meta": {
+    "key": "Q2240366",
+    "osmIds": [
+      "way/91858444"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "slug": "schloss-elisabethenburg",
+  "osmId": "relation/538739",
+  "wikidataId": "Q2240814",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.570534,
+  "lng": 10.412528,
+  "translations": {
+    "de": {
+      "name": "Schloss Elisabethenburg",
+      "description": "Schloss in Meiningen, Deutschland",
+      "summary": "Das Schloss Elisabethenburg ist die ehemalige Residenz der Herzöge von Sachsen-Meiningen am Schlossplatz in der thüringischen Stadt Meiningen. Der Barockbau befindet sich am nordwestlichen Rand der historischen Altstadt von Meiningen im Schlosspark direkt an der Werra und beherbergt heute die Meininger Museen mit dem Max-Reger-Archiv, das Stadtarchiv, den Konzertsaal „Johannes Brahms“ in der Schlosskirche, ein Restaurant, ein Turmcafé, die Stadtverwaltung und die Trauungsräume des Standesamtes. Das Schloss Elisabethenburg inklusive Schlosspark und Marstall gehört zu den neun Schlössern, die als „Thüringische Residenzenlandschaft“ einen Antrag zum UNESCO-Welterbe stellen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Elisabethenburg",
+        "revision": "262318006",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Elisabethenburg Palace",
+      "description": "castle in city of Meiningen, Germany",
+      "summary": "Elisabethenburg Palace is a Baroque palace located on the northwestern edge of Meiningen in Germany. Until 1918 it was the residence of the Dukes of Saxe-Meiningen. The castle now houses the Meininger Museum as well as the Max Reger archives, the Thuringian State Archives, the Max Reger music school, the Johannes Brahms concert hall, a restaurant, the tower Cafe, and the ceremonial rooms of the Meinigen City Council and Registry Office.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Elisabethenburg_Palace",
+        "revision": "1364383756",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Meiningen_Elisabethenburg_2012_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Meiningen_Elisabethenburg_2012_1.jpg/1280px-Meiningen_Elisabethenburg_2012_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4034,
+      "height": 2596,
+      "thumbWidth": 1280,
+      "thumbHeight": 824,
+      "commonsTitle": "File:Meiningen Elisabethenburg 2012 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meiningen_Elisabethenburg_2012_1.jpg",
+      "author": "Photo: Andreas Praefcke",
+      "authorUrl": null,
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Meiningen, Schloss Elisabethenburg",
+      "alt": {
+        "de": "Meiningen, Schloss Elisabethenburg",
+        "en": "Meiningen, Schloss Elisabethenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Meiningen_10_ges.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Meiningen_10_ges.jpg/1280px-Meiningen_10_ges.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 9668,
+      "height": 3666,
+      "thumbWidth": 1280,
+      "thumbHeight": 485,
+      "commonsTitle": "File:Meiningen 10 ges.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meiningen_10_ges.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Wappenrelief am Erker des Bibrabaus der Elisabethenburg in Meiningen mit den Wappen des Herzogtums Sachsen (links), der Landgrafschaft Thüringen (rechts) und dem wettinischen Gesamtwappen (Mitte) mit folgender Inschrift: Fideliter et constanter (links) – Virtute et fidelitate (rechts) [Treu und beständig – mit Kraft und Treue].",
+      "alt": {
+        "de": "Wappenrelief am Erker des Bibrabaus der Elisabethenburg in Meiningen mit den Wappen des Herzogtums Sachsen (links), der",
+        "en": "Coat-of-arms relief on the oriel of the Bibra building of the Elisabethenburg in Meiningen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/AaIMG_1115_Meiningen_Elisabethenburg_R%C3%BCckseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/AaIMG_1115_Meiningen_Elisabethenburg_R%C3%BCckseite.jpg/1280px-AaIMG_1115_Meiningen_Elisabethenburg_R%C3%BCckseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3776,
+      "thumbWidth": 1280,
+      "thumbHeight": 932,
+      "commonsTitle": "File:AaIMG 1115 Meiningen Elisabethenburg Rückseite.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AaIMG_1115_Meiningen_Elisabethenburg_R%C3%BCckseite.jpg",
+      "author": "Xocolatl ( talk ) 20:59, 14 May 2019 (UTC)",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Xocolatl&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "in Meiningen",
+      "alt": {
+        "de": "Bild von Schloss Elisabethenburg",
+        "en": "Picture of Elisabethenburg Palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/AaIMG_1235_Meiningen_Schlosshof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/AaIMG_1235_Meiningen_Schlosshof.jpg/1280px-AaIMG_1235_Meiningen_Schlosshof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:AaIMG 1235 Meiningen Schlosshof.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AaIMG_1235_Meiningen_Schlosshof.jpg",
+      "author": "Xocolatl",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Xocolatl&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Elisabethenburg",
+      "alt": {
+        "de": "Elisabethenburg",
+        "en": "Elisabethenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/AaIMG_1233_Meiningen_Elisabethenburg_ohne_Brunnen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/AaIMG_1233_Meiningen_Elisabethenburg_ohne_Brunnen.jpg/1280px-AaIMG_1233_Meiningen_Elisabethenburg_ohne_Brunnen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 2887,
+      "thumbWidth": 1280,
+      "thumbHeight": 713,
+      "commonsTitle": "File:AaIMG 1233 Meiningen Elisabethenburg ohne Brunnen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AaIMG_1233_Meiningen_Elisabethenburg_ohne_Brunnen.jpg",
+      "author": "Xocolatl",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Xocolatl&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Elisabethenburg Meiningen ohne Brunnen",
+      "alt": {
+        "de": "Elisabethenburg Meiningen ohne Brunnen",
+        "en": "Elisabethenburg Meiningen without the fountain"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Meiningen_Hochwasser_1981-03_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Meiningen_Hochwasser_1981-03_11.jpg/1280px-Meiningen_Hochwasser_1981-03_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Meiningen Hochwasser 1981-03 11.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meiningen_Hochwasser_1981-03_11.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hochwasser Meiningen, 1981",
+      "alt": {
+        "de": "Hochwasser Meiningen, 1981, Schloss Elisabethenburg",
+        "en": "Flood in Meiningen, 1981, Elisabethenburg Palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Meiningen%2C_Schloss_Elisabethenburg_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Meiningen%2C_Schloss_Elisabethenburg_10.jpg/1280px-Meiningen%2C_Schloss_Elisabethenburg_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Meiningen, Schloss Elisabethenburg 10.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meiningen,_Schloss_Elisabethenburg_10.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Wappen am Schloss Elisabethenburg in Meiningen, Thüringen",
+      "alt": {
+        "de": "Wappen am Schloss Elisabethenburg in Meiningen, Thüringen",
+        "en": "Coat of arms at Schloss Elisabethenburg in Meiningen, Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1692,
+    "location": {
+      "de": "Meiningen",
+      "en": "Meiningen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      },
+      {
+        "kind": "archive",
+        "basis": "text"
+      },
+      {
+        "kind": "events",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Elisabethenburg",
+      "en": "https://en.wikipedia.org/wiki/Elisabethenburg_Palace"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2240814",
+    "osm": "https://www.openstreetmap.org/relation/538739",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Elisabethenburg"
+  },
+  "meta": {
+    "key": "Q2240814",
+    "osmIds": [
+      "relation/538739"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "zimmerburg",
+  "osmId": "node/11292742114",
+  "wikidataId": null,
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.95026,
+  "lng": 10.33281,
+  "translations": {
+    "de": {
+      "name": "Zimmerburg",
+      "description": "Burg in Eisenach, Thüringen",
+      "summary": "Die Zimmerburg liegt etwa 3,5 km südlich von Eisenach, unweit des Großen Drachensteins. Die frei zugängliche Burgstelle gilt als vermutlich hochmittelalterliche Turmburg oder Warte. Der Burghügel ist im Norden, Westen und Osten durch einen steilen Hang geschützt, im Süden ist ein flacher Graben zu erkennen. Die Anlage überwachte die unmittelbar vorbeiführende Weinstraße, eine der hochmittelalterlichen Handelsstraßen über die Höhen des Thüringer Waldes.",
+      "source": {
+        "label": "Recherchiert von Claude aus: alleburgen.de: Burg Zimmerburg.",
+        "url": "https://www.alleburgen.de/bd.php?id=7447",
+        "references": [
+          "https://www.alleburgen.de/bd.php?id=7447"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Zimmerburg",
+      "description": "Castle in Eisenach, Thuringia",
+      "summary": "The Zimmerburg lies about 3.5 km south of Eisenach, not far from the Großer Drachenstein. The freely accessible castle site is thought to be a high medieval tower castle or watchtower. The castle mound is protected by a steep slope to the north, west and east, and a shallow ditch is visible to the south. The castle watched over the Weinstraße running right past it, one of the high medieval trade roads over the heights of the Thuringian Forest.",
+      "source": {
+        "label": "Researched by Claude from: alleburgen.de: Burg Zimmerburg.",
+        "url": "https://www.alleburgen.de/bd.php?id=7447",
+        "references": [
+          "https://www.alleburgen.de/bd.php?id=7447"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Eisenach",
+      "en": "Eisenach"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/node/11292742114",
+    "commons": null
+  },
+  "meta": {
+    "key": "node/11292742114",
+    "osmIds": [
+      "node/11292742114"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

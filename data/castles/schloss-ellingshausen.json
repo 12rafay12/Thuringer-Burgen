@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-ellingshausen",
+  "osmId": "node/12460581293",
+  "wikidataId": "Q111148737",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.546821,
+  "lng": 10.473174,
+  "translations": {
+    "de": {
+      "name": "Schloss Ellingshausen",
+      "description": "Schloss in Ellingshausen, Thüringen",
+      "summary": "Ellingshausen ist eine Gemeinde im Landkreis Schmalkalden-Meiningen im fränkisch geprägten Süden von Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Ellingshausen",
+        "revision": "261799343",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Castle Ellingshausen",
+      "description": "Palace in Ellingshausen, Thuringia",
+      "summary": "Ellingshausen is a municipality in the Schmalkalden-Meiningen district in the Franconian-influenced south of Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Ellingshausen",
+        "revision": "261799343",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Ellingshausen_1993-03-31_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Ellingshausen_1993-03-31_05.jpg/1280px-Ellingshausen_1993-03-31_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2784,
+      "height": 3588,
+      "thumbWidth": 1280,
+      "thumbHeight": 1650,
+      "commonsTitle": "File:Ellingshausen 1993-03-31 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ellingshausen_1993-03-31_05.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ellingshausen, 1993",
+      "alt": {
+        "de": "Ellingshausen, 1993",
+        "en": "Ellingshausen, 1993"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Schloss_1%2C_Schloss%2C_Ostseite_Ellingshausen_20250316_0011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Schloss_1%2C_Schloss%2C_Ostseite_Ellingshausen_20250316_0011.jpg/1280px-Schloss_1%2C_Schloss%2C_Ostseite_Ellingshausen_20250316_0011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7650,
+      "height": 4984,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Schloss 1, Schloss, Ostseite Ellingshausen 20250316 0011.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_1,_Schloss,_Ostseite_Ellingshausen_20250316_0011.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ellingshausen: Schloss 1, Schloss, Ostseite",
+      "alt": {
+        "de": "Ellingshausen: Schloss 1, Schloss, Ostseite",
+        "en": "Ellingshausen: Schloss 1, palace, east side"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Schloss_1%2C_Schloss%2C_Ostseite_Ellingshausen_20250316_0012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Schloss_1%2C_Schloss%2C_Ostseite_Ellingshausen_20250316_0012.jpg/1280px-Schloss_1%2C_Schloss%2C_Ostseite_Ellingshausen_20250316_0012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7633,
+      "height": 4973,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Schloss 1, Schloss, Ostseite Ellingshausen 20250316 0012.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_1,_Schloss,_Ostseite_Ellingshausen_20250316_0012.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ellingshausen: Schloss 1, Schloss, Ostseite",
+      "alt": {
+        "de": "Ellingshausen: Schloss 1, Schloss, Ostseite",
+        "en": "Ellingshausen: Schloss 1, palace, east side"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Schloss_1%2C_Schloss%2C_Westseite_Ellingshausen_20250316_0008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Schloss_1%2C_Schloss%2C_Westseite_Ellingshausen_20250316_0008.jpg/1280px-Schloss_1%2C_Schloss%2C_Westseite_Ellingshausen_20250316_0008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7626,
+      "height": 4968,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Schloss 1, Schloss, Westseite Ellingshausen 20250316 0008.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_1,_Schloss,_Westseite_Ellingshausen_20250316_0008.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ellingshausen: Schloss 1, Schloss, Westseite",
+      "alt": {
+        "de": "Ellingshausen: Schloss 1, Schloss, Westseite",
+        "en": "Ellingshausen: Schloss 1, palace, west side"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Schloss_1%2C_Einfriedung_Ellingshausen_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Schloss_1%2C_Einfriedung_Ellingshausen_20250316_0001.jpg/1280px-Schloss_1%2C_Einfriedung_Ellingshausen_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7553,
+      "height": 4921,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Schloss 1, Einfriedung Ellingshausen 20250316 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_1,_Einfriedung_Ellingshausen_20250316_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ellingshausen: Schloss 1, Einfriedung",
+      "alt": {
+        "de": "Ellingshausen: Schloss 1, Einfriedung",
+        "en": "Ellingshausen: Schloss 1, enclosure"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Schloss_1%2C_Schloss%2C_Ostseite_Ellingshausen_20250316_0010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Schloss_1%2C_Schloss%2C_Ostseite_Ellingshausen_20250316_0010.jpg/1280px-Schloss_1%2C_Schloss%2C_Ostseite_Ellingshausen_20250316_0010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7553,
+      "height": 4921,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Schloss 1, Schloss, Ostseite Ellingshausen 20250316 0010.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_1,_Schloss,_Ostseite_Ellingshausen_20250316_0010.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ellingshausen: Schloss 1, Schloss, Ostseite",
+      "alt": {
+        "de": "Ellingshausen: Schloss 1, Schloss, Ostseite",
+        "en": "Ellingshausen: Schloss 1, palace, east side"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Schloss_1%2C_Schloss%2C_Westseite_Ellingshausen_20250316_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Schloss_1%2C_Schloss%2C_Westseite_Ellingshausen_20250316_0004.jpg/1280px-Schloss_1%2C_Schloss%2C_Westseite_Ellingshausen_20250316_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7553,
+      "height": 4921,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Schloss 1, Schloss, Westseite Ellingshausen 20250316 0004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_1,_Schloss,_Westseite_Ellingshausen_20250316_0004.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ellingshausen: Schloss 1, Schloss, Westseite",
+      "alt": {
+        "de": "Ellingshausen: Schloss 1, Schloss, Westseite",
+        "en": "Ellingshausen: Schloss 1, palace, west side"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Ellingshausen",
+      "en": "Ellingshausen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Ellingshausen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q111148737",
+    "osm": "https://www.openstreetmap.org/node/12460581293",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Ellingshausen"
+  },
+  "meta": {
+    "key": "Q111148737",
+    "osmIds": [
+      "node/12460581293"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

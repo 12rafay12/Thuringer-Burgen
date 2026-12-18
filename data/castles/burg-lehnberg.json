@@ -1,0 +1,85 @@
+{
+  "slug": "burg-lehnberg",
+  "osmId": "node/8019630054",
+  "wikidataId": "Q19276069",
+  "type": "burg",
+  "condition": "site",
+  "lat": 51.562276,
+  "lng": 10.878083,
+  "translations": {
+    "de": {
+      "name": "Burg Lehnberg",
+      "description": "Ehemalige Burg in Thüringen",
+      "summary": "Die Burg Lehnberg lag in der Gemarkung Herrmannsacker im Landkreis Nordhausen in Thüringen. Von der abgegangenen Höhenburg oder vom Burgwall sind kaum noch Spuren zu sehen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Lehnberg",
+        "revision": "231366525",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Lehnberg castle",
+      "description": "castle ruin in Nordhausen district, Germany",
+      "summary": "Burg Lehnberg was located in the Herrmannsacker area in the Nordhausen district in Thuringia. Hardly any traces of the lost hilltop castle or ringwork can still be seen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Lehnberg",
+        "revision": "231366525",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Allzunah-Burgen_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Allzunah-Burgen_Gel%C3%A4ndemodell.jpg/1280px-Allzunah-Burgen_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 1080,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Allzunah-Burgen Geländemodell.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allzunah-Burgen_Gel%C3%A4ndemodell.jpg",
+      "author": "GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0",
+      "authorUrl": null,
+      "license": "dl-de/by-2-0",
+      "licenseUrl": "https://www.govdata.de/dl-de/by-2-0",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Digitales Geländemodell, Auflösung 0,5 m, 3D Ansicht, Rohdaten: © GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0, https://www.geoportal-th.de/de-de/Downloadbereiche/Download-Offene-Geodaten-Thüringen/Download-Höhendaten",
+      "alt": {
+        "de": "Ansicht von Burg Lehnberg",
+        "en": "View of Lehnberg castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Landkreis Nordhausen",
+      "en": "Nordhausen"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Lehnberg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q19276069",
+    "osm": "https://www.openstreetmap.org/node/8019630054",
+    "commons": null
+  },
+  "meta": {
+    "key": "Q19276069",
+    "osmIds": [
+      "node/8019630054"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "wasserburg-keula",
+  "osmId": "way/204536687",
+  "wikidataId": "Q1526319",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.331502,
+  "lng": 10.52726,
+  "translations": {
+    "de": {
+      "name": "Wasserburg Keula",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Wasserburg Keula ist der Rest einer Wasserburg bei etwa 300 m über NN in der Brauhausgasse am Westrand des Ortsteils Keula der Gemeinde Helbedündorf im Kyffhäuserkreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Keula",
+        "revision": "271735684",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wasserburg Keula",
+      "description": "castle",
+      "summary": "The Wasserburg Keula is the remnant of a moated castle at about 300 m above sea level in Brauhausgasse on the western edge of the district of Keula of the municipality of Helbedündorf in the Kyffhäuserkreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Keula",
+        "revision": "271735684",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": 900,
+    "location": {
+      "de": "Helbedündorf",
+      "en": "Helbedündorf"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wasserburg_Keula",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1526319",
+    "osm": "https://www.openstreetmap.org/way/204536687",
+    "commons": null
+  },
+  "meta": {
+    "key": "Q1526319",
+    "osmIds": [
+      "way/204536687"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

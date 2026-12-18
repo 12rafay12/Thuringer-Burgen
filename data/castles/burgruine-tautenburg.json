@@ -1,0 +1,217 @@
+{
+  "slug": "burgruine-tautenburg",
+  "osmId": "way/204359442",
+  "wikidataId": "Q1015545",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.990534,
+  "lng": 11.716019,
+  "translations": {
+    "de": {
+      "name": "Burgruine Tautenburg",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burgruine Tautenburg ist die Ruine einer Spornburg auf 272 m ü. NN etwa elf Kilometer nordöstlich von Jena inmitten des Tautenburger Forstes auf einem kleinen Bergsporn, um den sich die gleichnamige Gemeinde Tautenburg U-förmig herumgelegt hat.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Tautenburg",
+        "revision": "256357571",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Tautenburg",
+      "description": "castle ruin",
+      "summary": "The Burgruine Tautenburg is the ruin of a spur castle at 272 m above sea level about eleven kilometres northeast of Jena, in the middle of the Tautenburg Forest on a small rocky spur around which the municipality of Tautenburg, which bears the same name, curves in a U shape.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Tautenburg",
+        "revision": "256357571",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Tautenburg4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Tautenburg4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 800,
+      "height": 652,
+      "thumbWidth": 1280,
+      "thumbHeight": 1043,
+      "commonsTitle": "File:Tautenburg4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tautenburg4.jpg",
+      "author": "Mewes at German Wikipedia",
+      "authorUrl": "https://en.wikipedia.org/wiki/de:User:Mewes",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Tautenburg, eigenes Foto von 2001 public domain Mewes 09:24, 13. Feb 2005 (CET)",
+      "alt": {
+        "de": "Ansicht von Burgruine Tautenburg",
+        "en": "View of Burg Tautenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Tautenburg_2015-04-20_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Tautenburg_2015-04-20_01.jpg/1280px-Tautenburg_2015-04-20_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4912,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Tautenburg 2015-04-20 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tautenburg_2015-04-20_01.jpg",
+      "author": "(c) Gabriele Köhler",
+      "authorUrl": null,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tautenburg 2015",
+      "alt": {
+        "de": "Tautenburg 2015",
+        "en": "Tautenburg 2015"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Tautenburg_2015-04-20_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tautenburg_2015-04-20_03.jpg/1280px-Tautenburg_2015-04-20_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4912,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Tautenburg 2015-04-20 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tautenburg_2015-04-20_03.jpg",
+      "author": "(c) Gabriele Köhler",
+      "authorUrl": null,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tautenburg 2015",
+      "alt": {
+        "de": "Tautenburg 2015",
+        "en": "Tautenburg 2015"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Tautenburg_2015-04-20_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Tautenburg_2015-04-20_02.jpg/1280px-Tautenburg_2015-04-20_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4912,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Tautenburg 2015-04-20 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tautenburg_2015-04-20_02.jpg",
+      "author": "(c) Gabriele Köhler",
+      "authorUrl": null,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tautenburg 2015",
+      "alt": {
+        "de": "Tautenburg 2015",
+        "en": "Tautenburg 2015"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tautenburg_2015-04-20_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tautenburg_2015-04-20_04.jpg/1280px-Tautenburg_2015-04-20_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4912,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Tautenburg 2015-04-20 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tautenburg_2015-04-20_04.jpg",
+      "author": "(c) Gabriele Köhler",
+      "authorUrl": null,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tautenburg 2015",
+      "alt": {
+        "de": "Tautenburg 2015",
+        "en": "Tautenburg 2015"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Tautenburg_2015-04-20_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tautenburg_2015-04-20_05.jpg/1280px-Tautenburg_2015-04-20_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4912,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Tautenburg 2015-04-20 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tautenburg_2015-04-20_05.jpg",
+      "author": "(c) Gabriele Köhler",
+      "authorUrl": null,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tautenburg 2015",
+      "alt": {
+        "de": "Tautenburg 2015",
+        "en": "Tautenburg 2015"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Tautenburg_2021-07-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Tautenburg_2021-07-10.jpg/1280px-Tautenburg_2021-07-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4094,
+      "height": 1651,
+      "thumbWidth": 1280,
+      "thumbHeight": 516,
+      "commonsTitle": "File:Tautenburg 2021-07-10.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tautenburg_2021-07-10.jpg",
+      "author": "Albrecht Köhler",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Arjoopy",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tautenburg 2021",
+      "alt": {
+        "de": "Tautenburg 2021",
+        "en": "Tautenburg 2021"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1100,
+    "location": {
+      "de": "Tautenburg",
+      "en": "Tautenburg"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Tautenburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1015545",
+    "osm": "https://www.openstreetmap.org/way/204359442",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Tautenburg"
+  },
+  "meta": {
+    "key": "Q1015545",
+    "osmIds": [
+      "way/204359442"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

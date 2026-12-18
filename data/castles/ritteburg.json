@@ -1,0 +1,127 @@
+{
+  "slug": "ritteburg",
+  "osmId": null,
+  "wikidataId": "Q1271933",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.345,
+  "lng": 11.3261,
+  "translations": {
+    "de": {
+      "name": "Ritteburg",
+      "description": "Dorf, Ortsteil von Kalbsrieth,Thüringen, Deutschland",
+      "summary": "Ritteburg ist ein Ortsteil der Gemeinde Kalbsrieth im Kyffhäuserkreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Ritteburg",
+        "revision": "263244164",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Ritteburg",
+      "description": "human settleent in Germany",
+      "summary": "Ritteburg is a district of the municipality of Kalbsrieth in the Kyffhäuserkreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Ritteburg",
+        "revision": "263244164",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ritteburg_St._Jakobus_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Ritteburg_St._Jakobus_01.jpg/1280px-Ritteburg_St._Jakobus_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3400,
+      "thumbWidth": 1280,
+      "thumbHeight": 1088,
+      "commonsTitle": "File:Ritteburg St. Jakobus 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ritteburg_St._Jakobus_01.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dorfkirche St. Jakobus (Ritteburg) von Süden",
+      "alt": {
+        "de": "Dorfkirche St. Jakobus (Ritteburg) von Süden",
+        "en": "Village church of St. Jakobus (Ritteburg) from the south"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/RitteburgM%C3%BChle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/RitteburgM%C3%BChle.jpg/1280px-RitteburgM%C3%BChle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4196,
+      "height": 3167,
+      "thumbWidth": 1280,
+      "thumbHeight": 966,
+      "commonsTitle": "File:RitteburgMühle.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RitteburgM%C3%BChle.jpg",
+      "author": "Global Fish",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Global_Fish&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ritteburg, Gemeinde Kalbsrieth, denkmalgeschützte Mühle",
+      "alt": {
+        "de": "Ritteburg, Gemeinde Kalbsrieth, denkmalgeschützte Mühle",
+        "en": "Ritteburg, municipality of Kalbsrieth, listed mill"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bete_und_Arbeite.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bete_und_Arbeite.JPG/1280px-Bete_und_Arbeite.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2816,
+      "height": 2112,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Bete und Arbeite.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bete_und_Arbeite.JPG",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Inscription on a house in Ritteburg, Thuringia, Germany",
+      "alt": {
+        "de": "Inschrift an einem Haus in Ritteburg, Thüringen",
+        "en": "Inscription on a house in Ritteburg, Thuringia, Germany"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kalbsrieth",
+      "en": "Kalbsrieth"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Ritteburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1271933",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Ritteburg"
+  },
+  "meta": {
+    "key": "Q1271933",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

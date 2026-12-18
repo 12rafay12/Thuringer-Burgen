@@ -1,0 +1,60 @@
+{
+  "slug": "oberwall-ruedigershagen",
+  "osmId": null,
+  "wikidataId": "Q66314298",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.344722,
+  "lng": 10.443333,
+  "translations": {
+    "de": {
+      "name": "Oberwall Rüdigershagen",
+      "description": "abgegangene Burg in Rüdigershagen in Niederorschel im Landkreis Eichsfeld in Thüringen",
+      "summary": "Der Oberwall, auch Oberburg genannt ist eine abgegangene mittelalterliche Burg in Rüdigershagen in der Gemeinde Niederorschel im Landkreis Eichsfeld in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Oberwall_R%C3%BCdigershagen",
+        "revision": "240767961",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Rüdigershagen Upper Rampart",
+      "description": "lost castle in Rüdigershagen in Niederorschel in the Eichsfeld district in Thuringia",
+      "summary": "The Oberwall, also called Oberburg, is a lost medieval castle in Rüdigershagen in the municipality of Niederorschel in the Eichsfeld district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Oberwall_R%C3%BCdigershagen",
+        "revision": "240767961",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Niederorschel",
+      "en": "Niederorschel"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Oberwall_R%C3%BCdigershagen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q66314298",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q66314298",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

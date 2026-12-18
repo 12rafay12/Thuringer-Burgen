@@ -1,0 +1,83 @@
+{
+  "slug": "burg-muehlhausen-thueringen",
+  "osmId": null,
+  "wikidataId": "Q15108256",
+  "type": "burg",
+  "condition": "site",
+  "lat": 51.21507,
+  "lng": 10.463684,
+  "translations": {
+    "de": {
+      "name": "Burg Mühlhausen/Thüringen",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Mühlhausen ist eine abgegangene Befestigungsanlage der Stadt Mühlhausen im heutigen Unstrut-Hainich-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_M%C3%BChlhausen%2FTh%C3%BCringen",
+        "revision": "272822386",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Mühlhausen/Thüringen",
+      "description": "castle in Thuringia, Germany",
+      "summary": "Burg Mühlhausen is a lost fortification of the town of Mühlhausen in today's Unstrut-Hainich-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_M%C3%BChlhausen%2FTh%C3%BCringen",
+        "revision": "272822386",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Burg_M%C3%BChlhausen%2C_Burgruine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Burg_M%C3%BChlhausen%2C_Burgruine.jpg/1280px-Burg_M%C3%BChlhausen%2C_Burgruine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1913,
+      "height": 1702,
+      "thumbWidth": 1280,
+      "thumbHeight": 1139,
+      "commonsTitle": "File:Burg Mühlhausen, Burgruine.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_M%C3%BChlhausen,_Burgruine.jpg",
+      "author": "Restaurieren-tischlern.de",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Restaurieren-tischlern.de&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castel Mühlhausen Thuringia",
+      "alt": {
+        "de": "Burg Mühlhausen, Thüringen, Burg Mühlhausen/Thüringen",
+        "en": "Mühlhausen castle, Thuringia, Burg Mühlhausen/Thüringen"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Mühlhausen/Thüringen",
+      "en": "Mühlhausen/Thuringia"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_M%C3%BChlhausen%2FTh%C3%BCringen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15108256",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q15108256",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

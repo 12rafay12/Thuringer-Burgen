@@ -1,0 +1,151 @@
+{
+  "slug": "burg-friedenland",
+  "osmId": "node/8022027205",
+  "wikidataId": "Q19276047",
+  "type": "burg",
+  "condition": "site",
+  "lat": 51.558928,
+  "lng": 10.884682,
+  "translations": {
+    "de": {
+      "name": "Burg Friedenland",
+      "description": "abgegangene Burg bei Herrmannsacker im Landkreis Nordhausen in Thüringen",
+      "summary": "Von der Burg Friedenland sind kaum noch Spuren der Höhenburg oder von dem Burgwall im Forst nördlich von Herrmannsacker im Landkreis Nordhausen in Thüringen zu finden.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Friedenland",
+        "revision": "231364822",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Friedenland castle",
+      "description": "castle ruin in Harz, Germany",
+      "summary": "Hardly any traces of the hilltop castle or the ringwork of Burg Friedenland can still be found in the forest north of Herrmannsacker in the Nordhausen district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Friedenland",
+        "revision": "231364822",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Friedenland_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Friedenland_1.jpg/1280px-Friedenland_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Friedenland 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Friedenland_1.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick auf den oberen Schuttkegel",
+      "alt": {
+        "de": "Blick auf den oberen Schuttkegel, Burg Friedenland",
+        "en": "View of the upper scree cone, Friedenland castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Friedenland_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Friedenland_2.jpg/1280px-Friedenland_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Friedenland 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Friedenland_2.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick von der Burgruine Schadewald",
+      "alt": {
+        "de": "Blick von der Burgruine Schadewald, Burg Friedenland",
+        "en": "View from the Schadewald castle ruin, Friedenland castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Friedenland_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Friedenland_3.jpg/1280px-Friedenland_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Friedenland 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Friedenland_3.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Der obere Schutthügel",
+      "alt": {
+        "de": "Der obere Schutthügel, Burg Friedenland",
+        "en": "The upper rubble mound, Friedenland castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Friedenland_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Friedenland_4.jpg/1280px-Friedenland_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Friedenland 4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Friedenland_4.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schutthügel",
+      "alt": {
+        "de": "Schutthügel, Burg Friedenland",
+        "en": "Rubble mound, Friedenland castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Harztor",
+      "en": "Harztor"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Friedenland",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q19276047",
+    "osm": "https://www.openstreetmap.org/node/8022027205",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Friedenland"
+  },
+  "meta": {
+    "key": "Q19276047",
+    "osmIds": [
+      "node/8022027205"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-apolda",
+  "osmId": "way/1204144281",
+  "wikidataId": "Q15127543",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.021824,
+  "lng": 11.513901,
+  "translations": {
+    "de": {
+      "name": "Schloss Apolda",
+      "description": "Schloss in Thüringen",
+      "summary": "Das Schloss Apolda befindet sich in der Stadt Apolda Landkreis Weimarer Land in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Apolda",
+        "revision": "264045187",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss",
+      "description": "palace in Thuringia",
+      "summary": "Schloss Apolda is located in the town of Apolda in the Weimarer Land district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Apolda",
+        "revision": "264045187",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Apolda_Schloss07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Apolda_Schloss07.jpg/1280px-Apolda_Schloss07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Apolda Schloss07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apolda_Schloss07.jpg",
+      "author": "Vucks",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Vucks&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Apolda - Gesamtansicht",
+      "alt": {
+        "de": "Schloss Apolda - Gesamtansicht",
+        "en": "Schloss Apolda, overall view"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Apolda_historische_Pflasterung_am_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Apolda_historische_Pflasterung_am_Schloss.jpg/1280px-Apolda_historische_Pflasterung_am_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 2252,
+      "thumbWidth": 1280,
+      "thumbHeight": 721,
+      "commonsTitle": "File:Apolda historische Pflasterung am Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apolda_historische_Pflasterung_am_Schloss.jpg",
+      "author": "Gdsidd",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Gdsidd&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Apolda historische Pflasterung am Schloss",
+      "alt": {
+        "de": "Apolda historische Pflasterung am Schloss",
+        "en": "Historic paving at the palace in Apolda"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/ApoldaSchlo%C3%9F2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/ApoldaSchlo%C3%9F2.JPG/1280px-ApoldaSchlo%C3%9F2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3582,
+      "height": 2545,
+      "thumbWidth": 1280,
+      "thumbHeight": 909,
+      "commonsTitle": "File:ApoldaSchloß2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ApoldaSchlo%C3%9F2.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Apolda castle (Weimarer Land district, Thuringia)",
+      "alt": {
+        "de": "Schloß Apolda",
+        "en": "Apolda castle (Weimarer Land district, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/ApoldaSchlo%C3%9F3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/ApoldaSchlo%C3%9F3.JPG/1280px-ApoldaSchlo%C3%9F3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3522,
+      "height": 2624,
+      "thumbWidth": 1280,
+      "thumbHeight": 954,
+      "commonsTitle": "File:ApoldaSchloß3.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ApoldaSchlo%C3%9F3.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Apolda castle (Weimarer Land district, Thuringia)",
+      "alt": {
+        "de": "Schloß Apolda",
+        "en": "Apolda castle (Weimarer Land district, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/ApoldaSchlo%C3%9F1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/ApoldaSchlo%C3%9F1.JPG/1280px-ApoldaSchlo%C3%9F1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3511,
+      "height": 2693,
+      "thumbWidth": 1280,
+      "thumbHeight": 982,
+      "commonsTitle": "File:ApoldaSchloß1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ApoldaSchlo%C3%9F1.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Apolda castle (Weimarer Land district, Thuringia)",
+      "alt": {
+        "de": "Schloß Apolda",
+        "en": "Apolda castle (Weimarer Land district, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Apolda_Schloss01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Apolda_Schloss01.jpg/1280px-Apolda_Schloss01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 2448,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Apolda Schloss01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apolda_Schloss01.jpg",
+      "author": "NatiSythen",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Stadt Apolda - Schloss, Ansicht vom Parkplatz",
+      "alt": {
+        "de": "Stadt Apolda - Schloss, Ansicht vom Parkplatz",
+        "en": "Apolda town palace, view from the car park"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Apolda_Schloss02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Apolda_Schloss02.jpg/1280px-Apolda_Schloss02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 2448,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Apolda Schloss02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apolda_Schloss02.jpg",
+      "author": "NatiSythen",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Stadt Apolda - Schloss, Mauerreste am Parkplatz",
+      "alt": {
+        "de": "Stadt Apolda - Schloss, Mauerreste am Parkplatz",
+        "en": "Apolda town palace, wall remains at the car park"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Apolda",
+      "en": "Apolda"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Apolda",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15127543",
+    "osm": "https://www.openstreetmap.org/way/1204144281",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_(Apolda)"
+  },
+  "meta": {
+    "key": "Q15127543",
+    "osmIds": [
+      "way/1204144281"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

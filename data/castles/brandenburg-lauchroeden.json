@@ -1,0 +1,222 @@
+{
+  "slug": "brandenburg-lauchroeden",
+  "osmId": "way/55941361",
+  "wikidataId": "Q2175213",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.994093,
+  "lng": 10.172087,
+  "translations": {
+    "de": {
+      "name": "Brandenburg (Lauchröden)",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Ruine Brandenburg ist eine Burgruine nahe der Ortschaft Lauchröden, einem Ortsteil von Gerstungen im Wartburgkreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Brandenburg_(Lauchr%C3%B6den)",
+        "revision": "270710933",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgruine Brandenburg",
+      "description": "Brandenburg castle ruin",
+      "summary": "The Brandenburg ruin is a castle ruin near the village of Lauchröden, a district of Gerstungen in the Wartburgkreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Brandenburg_(Lauchr%C3%B6den)",
+        "revision": "270710933",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/R-Brandenburg_sued.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/R-Brandenburg_sued.JPG/1280px-R-Brandenburg_sued.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3008,
+      "height": 2000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:R-Brandenburg sued.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:R-Brandenburg_sued.JPG",
+      "author": "Marcus Kircher",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:MKir_13",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "ruin Brandenburg, Thuringia, Germany, view from south",
+      "alt": {
+        "de": "Ruine Brandenburg, Thüringen, Deutschland von Süden",
+        "en": "Ruin Brandenburg, Thuringia, Germany, view from south"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Lauchr%C3%B6den_Brandenburgverein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Lauchr%C3%B6den_Brandenburgverein.jpg/1280px-Lauchr%C3%B6den_Brandenburgverein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6816,
+      "height": 4464,
+      "thumbWidth": 1280,
+      "thumbHeight": 838,
+      "commonsTitle": "File:Lauchröden Brandenburgverein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lauchr%C3%B6den_Brandenburgverein.jpg",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "In ungezählten Arbeitseinsätzen hat der Brandenburgverein in Lauchröden die Burgruine wieder zu einer Touristenattraktion gemacht. Viele Vereinsmitglieder sind auch bei den Mittelalterfesten beteiligt, wenn in der Ruine für einige Tage im Sommer Schaukämpfe und Zeltlager vor der Kulisse der Burgruine stattfinden.",
+      "alt": {
+        "de": "In ungezählten Arbeitseinsätzen hat der Brandenburgverein in Lauchröden die Burgruine wieder zu einer",
+        "en": "The Brandenburgverein in Lauchröden has restored the castle ruin in countless work days"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Lauchr%C3%B6den_Nebelfelder_%C3%BCber_der_Werra_bis_nach_Herleshausen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Lauchr%C3%B6den_Nebelfelder_%C3%BCber_der_Werra_bis_nach_Herleshausen.jpg/1280px-Lauchr%C3%B6den_Nebelfelder_%C3%BCber_der_Werra_bis_nach_Herleshausen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6816,
+      "height": 4464,
+      "thumbWidth": 1280,
+      "thumbHeight": 838,
+      "commonsTitle": "File:Lauchröden Nebelfelder über der Werra bis nach Herleshausen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lauchr%C3%B6den_Nebelfelder_%C3%BCber_der_Werra_bis_nach_Herleshausen.jpg",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Werraue unter der Ruine Brandenburg an einem Morgen im Spätsommer 1997. Dichte Nebelfelder verhüllen das Flusstal bis in die hessische Nachbargemeinde Herleshausen.",
+      "alt": {
+        "de": "Die Werraue unter der Ruine Brandenburg an einem Morgen im Spätsommer 1997. Dichte Nebelfelder verhüllen das Flusstal",
+        "en": "The Werra meadows below the Brandenburg ruin on a late summer morning in 1997, dense fog covering the river valley"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Ruine_Brandenburg_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Ruine_Brandenburg_3.jpg/1280px-Ruine_Brandenburg_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5488,
+      "height": 3662,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Ruine Brandenburg 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruine_Brandenburg_3.jpg",
+      "author": "Jojoo64",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Jojoo64&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Brandenburg bei Lauchröden, Gerstungen, von Süden gesehen.",
+      "alt": {
+        "de": "Burgruine Brandenburg bei Lauchröden, Gerstungen, von Süden gesehen",
+        "en": "Brandenburg castle ruin near Lauchröden, Gerstungen, seen from the south"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Ruine_Brandenburg_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Ruine_Brandenburg_2.jpg/1280px-Ruine_Brandenburg_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5488,
+      "height": 3662,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Ruine Brandenburg 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruine_Brandenburg_2.jpg",
+      "author": "Jojoo64",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Jojoo64&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Brandenburg bei Lauchröden, Gerstungen, von Süden gesehen.",
+      "alt": {
+        "de": "Burgruine Brandenburg bei Lauchröden, Gerstungen, von Süden gesehen",
+        "en": "Brandenburg castle ruin near Lauchröden, Gerstungen, seen from the south"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Ruine_Brandenburg_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Ruine_Brandenburg_1.jpg/1280px-Ruine_Brandenburg_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5488,
+      "height": 3662,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Ruine Brandenburg 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruine_Brandenburg_1.jpg",
+      "author": "Jojoo64",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Jojoo64&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Brandenburg bei Lauchröden, Gerstungen, von Süden gesehen.",
+      "alt": {
+        "de": "Burgruine Brandenburg bei Lauchröden, Gerstungen, von Süden gesehen",
+        "en": "Brandenburg castle ruin near Lauchröden, Gerstungen, seen from the south"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ruine_Brandenburg_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ruine_Brandenburg_4.jpg/1280px-Ruine_Brandenburg_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5488,
+      "height": 3662,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Ruine Brandenburg 4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruine_Brandenburg_4.jpg",
+      "author": "Jojoo64",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Jojoo64&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Brandenburg bei Lauchröden, Gerstungen, von Süden gesehen.",
+      "alt": {
+        "de": "Burgruine Brandenburg bei Lauchröden, Gerstungen, von Süden gesehen",
+        "en": "Brandenburg castle ruin near Lauchröden, Gerstungen, seen from the south"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1138,
+    "location": {
+      "de": "Gerstungen",
+      "en": "Gerstungen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://die-brandenburg.de",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Brandenburg_(Lauchr%C3%B6den)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2175213",
+    "osm": "https://www.openstreetmap.org/way/55941361",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burgruine_Brandenburg"
+  },
+  "meta": {
+    "key": "Q2175213",
+    "osmIds": [
+      "way/55941361"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

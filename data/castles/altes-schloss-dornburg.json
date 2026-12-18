@@ -1,0 +1,223 @@
+{
+  "slug": "altes-schloss-dornburg",
+  "osmId": "way/1374442040",
+  "wikidataId": "Q79025431",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.007235,
+  "lng": 11.669074,
+  "translations": {
+    "de": {
+      "name": "Altes Schloss Dornburg",
+      "description": "Schloss in Dornburg, Thüringen",
+      "summary": "Das Alte Schloss ist das nördlichste und älteste der drei Dornburger Schlösser über der Saale. Es wurde bis 1522 wahrscheinlich auf den Grundmauern einer 1451 im Sächsischen Bruderkrieg schwer beschädigten Ministerialburg gebaut. Von 1562 bis 1573 ließ Herzog Johann Friedrich II. von Sachsen es erweitern. Im Dreißigjährigen Krieg wurden Stadt und Schloss geplündert. Dreimal war es Witwensitz wettinischer Fürstinnen. Nach 1717 verlor es seine Bedeutung und war ab 1750 unter anderem Spinnerei, Textilfabrik und Schule. Nach 1945 diente es zeitweise als Altersheim. 1995 ging es an die Stiftung Thüringer Schlösser und Gärten. Seit 2004 nutzt die Universität Jena es als Begegnungsstätte.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Dornburger Schlösser. Nicht geprüft.",
+        "url": "https://de.wikipedia.org/wiki/Dornburger_Schl%C3%B6sser",
+        "references": [
+          "https://de.wikipedia.org/wiki/Dornburger_Schl%C3%B6sser"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Altes Schloss Dornburg",
+      "description": "palace in Dornburg, Thuringia, Germany",
+      "summary": "The Altes Schloss (Old Palace) is the northernmost and oldest of the three Dornburg palaces above the Saale. By 1522 it was built, probably on the foundations of a ministerial castle badly damaged in 1451 in the Saxon Fraternal War. From 1562 to 1573 Duke Johann Friedrich II of Saxony had it extended. In the Thirty Years' War the town and palace were plundered. Three times it was the widow's seat of princesses of the House of Wettin. After 1717 it lost its importance, and from 1750 it served as a spinning mill, a textile factory and a school, among other uses. After 1945 it was at times an old people's home. In 1995 it passed to the Stiftung Thüringer Schlösser und Gärten. Since 2004 the University of Jena has used it as a meeting place.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Dornburger Schlösser. Not reviewed.",
+        "url": "https://de.wikipedia.org/wiki/Dornburger_Schl%C3%B6sser",
+        "references": [
+          "https://de.wikipedia.org/wiki/Dornburger_Schl%C3%B6sser"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Kulturdenkmal_Dornburg_Saale_Dornburger_Schl%C3%B6sser_Altes_Schloss_Th%C3%BCringen_Foto_2008_Wolfgang_Pehlemann_IMG_0098.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Kulturdenkmal_Dornburg_Saale_Dornburger_Schl%C3%B6sser_Altes_Schloss_Th%C3%BCringen_Foto_2008_Wolfgang_Pehlemann_IMG_0098.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1200,
+      "height": 900,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Kulturdenkmal Dornburg Saale Dornburger Schlösser Altes Schloss Thüringen Foto 2008 Wolfgang Pehlemann IMG 0098.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kulturdenkmal_Dornburg_Saale_Dornburger_Schl%C3%B6sser_Altes_Schloss_Th%C3%BCringen_Foto_2008_Wolfgang_Pehlemann_IMG_0098.jpg",
+      "author": "Wolfgang Pehlemann",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Wolfgang_Pehlemann",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kulturdenkmal Dornburg Saale Dornburger Schlösser Altes Schloss Thüringen Foto 2008 Wolfgang Pehlemann IMG 0098",
+      "alt": {
+        "de": "Ansicht von Altes Schloss Dornburg",
+        "en": "View of Altes Schloss Dornburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Dornburger_Schloesser_Altes_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Dornburger_Schloesser_Altes_Schloss.jpg/1280px-Dornburger_Schloesser_Altes_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7258,
+      "height": 4839,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Dornburger Schloesser Altes Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornburger_Schloesser_Altes_Schloss.jpg",
+      "author": "Mario Binar",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Sojabrot",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The old castle Dornburg",
+      "alt": {
+        "de": "Das alte Schloss Dornburg",
+        "en": "The old castle Dornburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Dornburg_Altes_Schloss_2022CF_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Dornburg_Altes_Schloss_2022CF_02.jpg/1280px-Dornburg_Altes_Schloss_2022CF_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6192,
+      "height": 4128,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Dornburg Altes Schloss 2022CF 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornburg_Altes_Schloss_2022CF_02.jpg",
+      "author": "Clemensfranz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Clemensfranz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dornburg in Thüringen. Das Schloss ist Teil der Dornburger Schlösser.",
+      "alt": {
+        "de": "Dornburg in Thüringen",
+        "en": "Dornburg in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Dornburg_Altes_Schloss_2022CF_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Dornburg_Altes_Schloss_2022CF_01.jpg/1280px-Dornburg_Altes_Schloss_2022CF_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6192,
+      "height": 4128,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Dornburg Altes Schloss 2022CF 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornburg_Altes_Schloss_2022CF_01.jpg",
+      "author": "Clemensfranz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Clemensfranz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dornburg in Thüringen. Das Schloss ist Teil der Dornburger Schlösser.",
+      "alt": {
+        "de": "Dornburg in Thüringen",
+        "en": "Dornburg in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Dornburg_-_Altes_Schlo%C3%9F_und_Bahnhof.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Dornburg_-_Altes_Schlo%C3%9F_und_Bahnhof.JPG/1280px-Dornburg_-_Altes_Schlo%C3%9F_und_Bahnhof.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Dornburg - Altes Schloß und Bahnhof.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornburg_-_Altes_Schlo%C3%9F_und_Bahnhof.JPG",
+      "author": "Ximeg",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ximeg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The old Castle in en:Dornburg",
+      "alt": {
+        "de": "Altes Schloss in de:Dornburg",
+        "en": "The old Castle in en:Dornburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/2024DornburgerSchloesserAltesSchloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2024DornburgerSchloesserAltesSchloss.jpg/1280px-2024DornburgerSchloesserAltesSchloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3484,
+      "height": 2323,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:2024DornburgerSchloesserAltesSchloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024DornburgerSchloesserAltesSchloss.jpg",
+      "author": "Stefan Oemisch",
+      "authorUrl": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dornburger Schlösser: Altes Schloss",
+      "alt": {
+        "de": "Dornburger Schlösser: Altes Schloss",
+        "en": "Dornburg Palaces: Altes Schloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/DornburgAltSchl.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/DornburgAltSchl.JPG/1280px-DornburgAltSchl.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2864,
+      "height": 2144,
+      "thumbWidth": 1280,
+      "thumbHeight": 958,
+      "commonsTitle": "File:DornburgAltSchl.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DornburgAltSchl.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Old castle of Dornburg/Saale (Dornburg-Camburg, district of Saale-Holzland-kreis, Thuringia)",
+      "alt": {
+        "de": "Altes Schloß von Dornburg/Saale",
+        "en": "Old castle of Dornburg/Saale (Dornburg-Camburg, district of Saale-Holzland-kreis, Thuringia)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Dornburg-Camburg",
+      "en": "Dornburg-Camburg"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Dornburger_Schl%C3%B6sser",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q79025431",
+    "osm": "https://www.openstreetmap.org/way/1374442040",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Dornburger_Schl%C3%B6sser%2C_Altes_Schloss"
+  },
+  "meta": {
+    "key": "Q79025431",
+    "osmIds": [
+      "way/1374442040"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": [
+      "Q79024909"
+    ]
+  }
+}

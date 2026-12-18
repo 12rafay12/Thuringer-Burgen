@@ -1,0 +1,222 @@
+{
+  "slug": "villa-pflugensberg",
+  "osmId": "way/42383040",
+  "wikidataId": "Q18029189",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.973156,
+  "lng": 10.328266,
+  "translations": {
+    "de": {
+      "name": "Villa Pflugensberg",
+      "description": "Ehemalige Fabrikantenvilla in Eisenach, Thüringen",
+      "summary": "Die Villa auf dem Pflugensberg ist eine denkmalgeschützte Villa im Zentrum der Stadt Eisenach in Thüringen. Bis 2008 war sie Sitz des Landeskirchenamtes der Evangelisch-Lutherischen Kirche in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Villa_Pflugensberg",
+        "revision": "267181203",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Villa Pflugensberg",
+      "description": "former manufacturer's villa in Eisenach, Thuringia",
+      "summary": "The Villa auf dem Pflugensberg is a listed villa in the centre of the town of Eisenach in Thuringia. Until 2008 it was the seat of the Landeskirchenamt of the Evangelical Lutheran Church in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Villa_Pflugensberg",
+        "revision": "267181203",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Eisenach_Germany_Haus-Pflugensberg-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Eisenach_Germany_Haus-Pflugensberg-02.jpg/1280px-Eisenach_Germany_Haus-Pflugensberg-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4988,
+      "height": 3563,
+      "thumbWidth": 1280,
+      "thumbHeight": 914,
+      "commonsTitle": "File:Eisenach Germany Haus-Pflugensberg-02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenach_Germany_Haus-Pflugensberg-02.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Cccefalon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenach, Germany: Landhaus Pflugensberg. The manor in the style of a castle was built 1889-1892 by Ludwig Neher and Aage von Kauffmann and Max Bertram (Park extension) for Friedrich Eduard von Eichel-Streiber. After refurbishment in 1921 headquarters of the Protestant-Lutheran National Church of Thuringia.",
+      "alt": {
+        "de": "Eisenach, Germany: Landhaus Pflugensberg",
+        "en": "Eisenach, Germany: country house Pflugensberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Eisenach_Germany_Haus-Pflugensberg-02a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Eisenach_Germany_Haus-Pflugensberg-02a.jpg/1280px-Eisenach_Germany_Haus-Pflugensberg-02a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4988,
+      "height": 3563,
+      "thumbWidth": 1280,
+      "thumbHeight": 914,
+      "commonsTitle": "File:Eisenach Germany Haus-Pflugensberg-02a.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenach_Germany_Haus-Pflugensberg-02a.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Cccefalon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenach, Germany: Landhaus Pflugensberg. The manor in the style of a castle was built 1889-1892 by Ludwig Neher and Aage von Kauffmann and Max Bertram (Park extension) for Friedrich Eduard von Eichel-Streiber. After refurbishment in 1921 headquarters of the Protestant-Lutheran National Church of Thuringia.",
+      "alt": {
+        "de": "Eisenach, Germany: Landhaus Pflugensberg",
+        "en": "Eisenach, Germany: country house Pflugensberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Eisenach_Germany_Haus-Pflugensberg-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Eisenach_Germany_Haus-Pflugensberg-05.jpg/1280px-Eisenach_Germany_Haus-Pflugensberg-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4791,
+      "height": 3702,
+      "thumbWidth": 1280,
+      "thumbHeight": 989,
+      "commonsTitle": "File:Eisenach Germany Haus-Pflugensberg-05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenach_Germany_Haus-Pflugensberg-05.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Cccefalon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenach, Germany: Landhaus Pflugensberg. The manor in the style of a castle was built 1889-1892 by Ludwig Neher and Aage von Kauffmann and Max Bertram (Park extension) for Friedrich Eduard von Eichel-Streiber. After refurbishment in 1921 headquarters of the Protestant-Lutheran National Church of Thuringia.",
+      "alt": {
+        "de": "Eisenach, Germany: Landhaus Pflugensberg",
+        "en": "Eisenach, Germany: country house Pflugensberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Eisenach_Germany_Haus-Pflugensberg-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Eisenach_Germany_Haus-Pflugensberg-01.jpg/1280px-Eisenach_Germany_Haus-Pflugensberg-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4361,
+      "height": 3370,
+      "thumbWidth": 1280,
+      "thumbHeight": 989,
+      "commonsTitle": "File:Eisenach Germany Haus-Pflugensberg-01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenach_Germany_Haus-Pflugensberg-01.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Cccefalon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenach, Germany: Landhaus Pflugensberg. The manor in the style of a castle was built 1889-1892 by Ludwig Neher and Aage von Kauffmann and Max Bertram (Park extension) for Friedrich Eduard von Eichel-Streiber. After refurbishment in 1921 headquarters of the Protestant-Lutheran National Church of Thuringia.",
+      "alt": {
+        "de": "Eisenach, Germany: Landhaus Pflugensberg",
+        "en": "Eisenach, Germany: country house Pflugensberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Eisenach_Germany_Haus-Pflugensberg-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Eisenach_Germany_Haus-Pflugensberg-03.jpg/1280px-Eisenach_Germany_Haus-Pflugensberg-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4096,
+      "height": 2834,
+      "thumbWidth": 1280,
+      "thumbHeight": 886,
+      "commonsTitle": "File:Eisenach Germany Haus-Pflugensberg-03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenach_Germany_Haus-Pflugensberg-03.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Cccefalon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenach, Germany: Landhaus Pflugensberg. The manor in the style of a castle was built 1889-1892 by Ludwig Neher and Aage von Kauffmann and Max Bertram (Park extension) for Friedrich Eduard von Eichel-Streiber. After refurbishment in 1921 headquarters of the Protestant-Lutheran National Church of Thuringia.",
+      "alt": {
+        "de": "Eisenach, Germany: Landhaus Pflugensberg",
+        "en": "Eisenach, Germany: country house Pflugensberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Eisenach_Germany_Haus-Pflugensberg-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Eisenach_Germany_Haus-Pflugensberg-04.jpg/1280px-Eisenach_Germany_Haus-Pflugensberg-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2865,
+      "height": 4298,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:Eisenach Germany Haus-Pflugensberg-04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenach_Germany_Haus-Pflugensberg-04.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Cccefalon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenach, Germany: Landhaus Pflugensberg. The manor in the style of a castle was built 1889-1892 by Ludwig Neher and Aage von Kauffmann and Max Bertram (Park extension) for Friedrich Eduard von Eichel-Streiber. After refurbishment in 1921 headquarters of the Protestant-Lutheran National Church of Thuringia.",
+      "alt": {
+        "de": "Eisenach, Germany: Landhaus Pflugensberg",
+        "en": "Eisenach, Germany: country house Pflugensberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Eisenach%2C_die_Schmelzerstra%C3%9Fe%2C_Blick_zur_Villa_Pfungsberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Eisenach%2C_die_Schmelzerstra%C3%9Fe%2C_Blick_zur_Villa_Pfungsberg.jpg/1280px-Eisenach%2C_die_Schmelzerstra%C3%9Fe%2C_Blick_zur_Villa_Pfungsberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4134,
+      "height": 2631,
+      "thumbWidth": 1280,
+      "thumbHeight": 815,
+      "commonsTitle": "File:Eisenach, die Schmelzerstraße, Blick zur Villa Pfungsberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenach,_die_Schmelzerstra%C3%9Fe,_Blick_zur_Villa_Pfungsberg.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenach, the Schmelzerstraße, view to the villa Pflugensberg",
+      "alt": {
+        "de": "Eisenach, die Schmelzerstraße, Blick zur Villa Pflugensberg",
+        "en": "Eisenach, the Schmelzerstraße, view to the villa Pflugensberg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Eisenach",
+      "en": "Eisenach"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Villa_Pflugensberg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18029189",
+    "osm": "https://www.openstreetmap.org/way/42383040",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Landhaus_Pflugensberg"
+  },
+  "meta": {
+    "key": "Q18029189",
+    "osmIds": [
+      "way/42383040"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

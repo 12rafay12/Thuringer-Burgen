@@ -1,0 +1,223 @@
+{
+  "slug": "schloss-tenneberg",
+  "osmId": "relation/2742496",
+  "wikidataId": "Q1691948",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.895445,
+  "lng": 10.552156,
+  "translations": {
+    "de": {
+      "name": "Schloss Tenneberg",
+      "description": "Schloss in Waltershausen, Thüringen, Deutschland",
+      "summary": "Das Schloss Tenneberg ist der Rest einer mittelalterlichen Spornburganlage der Thüringer Landgrafen, die durch mehrfache Umbauten als Jagdschloss und Nebenresidenz der Gothaer Herzöge diente und gegenwärtig als Museum genutzt wird. Das Schloss befindet sich am Nordrand des Thüringer Waldes in der Stadt Waltershausen, im Landkreis Gotha in Thüringen. Das Museum im Schloss bietet seit 2007 Dauerausstellungen zu den Themen: Stadtgeschichte, Volkskunde, bürgerliches Wohnen, die Geschichte der Waltershäuser Puppen- und Spielzeugindustrie sowie der Architektur der Barockräume.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Tenneberg",
+        "revision": "266799913",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Tenneberg",
+      "description": "building in Waltershausen (Germany)",
+      "summary": "Schloss Tenneberg is the remnant of a medieval spur castle complex of the Thuringian landgraves which, after several conversions, served as a hunting lodge and secondary residence of the dukes of Gotha and is currently used as a museum. The palace is located on the northern edge of the Thuringian Forest in the town of Waltershausen in the Gotha district in Thuringia. Since 2007 the museum in the palace has offered permanent exhibitions on the topics of town history, folklore, bourgeois living, the history of the Waltershausen doll and toy industry, and the architecture of the Baroque rooms.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Tenneberg",
+        "revision": "266799913",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Waltershausen_Schloss_Tenneberg_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Waltershausen_Schloss_Tenneberg_1900.jpg/1280px-Waltershausen_Schloss_Tenneberg_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3492,
+      "height": 2546,
+      "thumbWidth": 1280,
+      "thumbHeight": 933,
+      "commonsTitle": "File:Waltershausen Schloss Tenneberg 1900.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waltershausen_Schloss_Tenneberg_1900.jpg",
+      "author": "Unknown author Unknown author",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Waltershausen Schloss Tenneberg",
+      "alt": {
+        "de": "Waltershausen Schloss Tenneberg",
+        "en": "Waltershausen, Schloss Tenneberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Tenneberg-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tenneberg-1.JPG/1280px-Tenneberg-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4288,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Tenneberg-1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tenneberg-1.JPG",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Tenneberg",
+      "alt": {
+        "de": "Schloss Tenneberg",
+        "en": "Schloss Tenneberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Tenneberg-3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Tenneberg-3.JPG/1280px-Tenneberg-3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4288,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Tenneberg-3.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tenneberg-3.JPG",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Tenneberg, Hof",
+      "alt": {
+        "de": "Schloss Tenneberg, Hof",
+        "en": "Schloss Tenneberg, courtyard"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Schloss_Tenneberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Schloss_Tenneberg.jpg/1280px-Schloss_Tenneberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Tenneberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Tenneberg.jpg",
+      "author": "TomHeß",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:TomHe%C3%9F&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Vorderansicht Schloss Tenneberg",
+      "alt": {
+        "de": "Vorderansicht Schloss Tenneberg",
+        "en": "Front view of Schloss Tenneberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Schloss_Tenneberg_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Schloss_Tenneberg_2.jpg/1280px-Schloss_Tenneberg_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Tenneberg 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Tenneberg_2.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Tenneberg in Thüringen",
+      "alt": {
+        "de": "Schloss Tenneberg in Thüringen",
+        "en": "Schloss Tenneberg in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Schloss_Tenneberg_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Schloss_Tenneberg_1.jpg/1280px-Schloss_Tenneberg_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Tenneberg 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Tenneberg_1.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Tenneberg in Thüringen",
+      "alt": {
+        "de": "Schloss Tenneberg in Thüringen",
+        "en": "Schloss Tenneberg in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Schloss_Tenneberg_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Schloss_Tenneberg_3.jpg/1280px-Schloss_Tenneberg_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Tenneberg 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Tenneberg_3.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Tenneberg in Thüringen",
+      "alt": {
+        "de": "Schloss Tenneberg in Thüringen",
+        "en": "Schloss Tenneberg in Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Waltershausen",
+      "en": "Waltershausen"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Tenneberg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1691948",
+    "osm": "https://www.openstreetmap.org/relation/2742496",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Tenneberg"
+  },
+  "meta": {
+    "key": "Q1691948",
+    "osmIds": [
+      "relation/2742496"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

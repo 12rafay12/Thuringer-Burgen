@@ -1,0 +1,60 @@
+{
+  "slug": "wasserburg-schwarza",
+  "osmId": null,
+  "wikidataId": "Q18334867",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.62027,
+  "lng": 10.532755,
+  "translations": {
+    "de": {
+      "name": "Wasserburg Schwarza",
+      "description": "abgegangene Wasserburg in Schwarza im heutigen Landkreis Schmalkalden-Meiningen in Thüringen",
+      "summary": "Die Wasserburg Schwarza ist eine abgegangene Wasserburg in Schwarza im heutigen Landkreis Schmalkalden-Meiningen in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Schwarza",
+        "revision": "245890357",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wasserburg Schwarza",
+      "description": "lost moated castle in Schwarza in today's Schmalkalden-Meiningen district in Thuringia",
+      "summary": "The Wasserburg Schwarza is a lost moated castle in Schwarza in today's Schmalkalden-Meiningen district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Schwarza",
+        "revision": "245890357",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Schwarza",
+      "en": "Schwarza"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wasserburg_Schwarza",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18334867",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q18334867",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

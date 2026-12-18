@@ -1,0 +1,125 @@
+{
+  "slug": "schloss-goldacker",
+  "osmId": "node/611649160",
+  "wikidataId": "Q31190340",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.108074,
+  "lng": 10.508083,
+  "translations": {
+    "de": {
+      "name": "Schloss Goldacker",
+      "description": "Schloss in Unstrut-Hainich, Thüringen",
+      "summary": "Das Schloss Goldacker steht in Weberstedt im Unstrut-Hainich-Kreis. Bis 1392 gehörten Ort und Rittergut den Herren von Weberstedt, danach bis 1945 den Herren von Goldacker. Die Familie Goldacker verließ Weberstedt 1945 fluchtartig, das Gebäude wurde enteignet. Ab dem 1. September 1946 war darin eine Zentralschule untergebracht. Nach 1990 drohte es zu verfallen und wurde mit Fördermitteln grundlegend saniert. Danach gab es dort eine Gastwirtschaft und ein Heimatmuseum. Seit 2014 beherbergt es das Gesundheits- und Tagungszentrum Meilenstein mit Praxen, Seminarräumen, Gästezimmern und Restaurant. Hinter dem Schloss liegt ein Park mit altem Baumbestand.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Weberstedt (Abschnitt Schloss Goldacker und Schlosspark).",
+        "url": "https://de.wikipedia.org/wiki/Weberstedt",
+        "references": [
+          "https://de.wikipedia.org/wiki/Weberstedt"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Schloss Goldacker",
+      "description": "Palace in Unstrut-Hainich, Thuringia",
+      "summary": "Schloss Goldacker stands in Weberstedt in the Unstrut-Hainich district. Until 1392 the village and manor belonged to the Lords of Weberstedt, and after that until 1945 to the Lords of Goldacker. The Goldacker family fled Weberstedt in 1945 and the building was expropriated. From 1 September 1946 it housed a central school. After 1990 it threatened to fall into ruin and was thoroughly renovated with public funding. It then held an inn and a local history museum. Since 2014 it has housed the Meilenstein health and conference centre with medical practices, seminar rooms, guest rooms and a restaurant. Behind the palace lies a park with old trees.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Weberstedt (Abschnitt Schloss Goldacker und Schlosspark).",
+        "url": "https://de.wikipedia.org/wiki/Weberstedt",
+        "references": [
+          "https://de.wikipedia.org/wiki/Weberstedt"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Weberstedt-Schloss-1-CTH.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Weberstedt-Schloss-1-CTH.JPG/1280px-Weberstedt-Schloss-1-CTH.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2049,
+      "height": 1420,
+      "thumbWidth": 1280,
+      "thumbHeight": 887,
+      "commonsTitle": "File:Weberstedt-Schloss-1-CTH.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weberstedt-Schloss-1-CTH.JPG",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Weberstedt, Schloss",
+      "alt": {
+        "de": "Weberstedt, Schloss, Schloss Goldacker",
+        "en": "Weberstedt, palace, Schloss Goldacker"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Weberstedt-Schloss-2-CTH.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Weberstedt-Schloss-2-CTH.JPG/1280px-Weberstedt-Schloss-2-CTH.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2144,
+      "height": 1424,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Weberstedt-Schloss-2-CTH.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weberstedt-Schloss-2-CTH.JPG",
+      "author": "CTHOE",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:CTHOE",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Weberstedt, Schloss",
+      "alt": {
+        "de": "Weberstedt, Schloss, Schloss Goldacker",
+        "en": "Weberstedt, palace, Schloss Goldacker"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Unstrut-Hainich",
+      "en": "Unstrut-Hainich"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "hotel",
+        "basis": "text"
+      },
+      {
+        "kind": "restaurant",
+        "basis": "text"
+      },
+      {
+        "kind": "health",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": "http://www.hotel-goldacker.de/",
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q31190340",
+    "osm": "https://www.openstreetmap.org/node/611649160",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Goldacker"
+  },
+  "meta": {
+    "key": "Q31190340",
+    "osmIds": [
+      "node/611649160"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

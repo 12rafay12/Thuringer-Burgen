@@ -1,0 +1,222 @@
+{
+  "slug": "burgruine-osterburg",
+  "osmId": "way/60778648",
+  "wikidataId": "Q16318693",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.520741,
+  "lng": 10.595007,
+  "translations": {
+    "de": {
+      "name": "Burgruine Osterburg",
+      "description": "Burgruine bei Themar im Landkreis Hildburghausen, Deutschland",
+      "summary": "Die Burgruine Osterburg ist eine mittelalterliche Burgruine in der Gemarkung Henfstädt bei Themar im Landkreis Hildburghausen in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Osterburg_(Henfst%C3%A4dt)",
+        "revision": "271837522",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Osterburg castle ruin",
+      "description": "Castle ruins near Themar in the Hildburghausen district, Germany",
+      "summary": "The Burgruine Osterburg is a medieval castle ruin in the Henfstädt area near Themar in the Hildburghausen district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Osterburg_(Henfst%C3%A4dt)",
+        "revision": "271837522",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Henfst%C3%A4dt%2C_HBN_-_Osterburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Henfst%C3%A4dt%2C_HBN_-_Osterburg.jpg/1280px-Henfst%C3%A4dt%2C_HBN_-_Osterburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Henfstädt, HBN - Osterburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henfst%C3%A4dt,_HBN_-_Osterburg.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ostmauer",
+      "alt": {
+        "de": "Ostmauer, Burgruine Osterburg",
+        "en": "East wall, Osterburg castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Osterburg_-_Brunnen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Osterburg_-_Brunnen.jpg/1280px-Osterburg_-_Brunnen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3888,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Osterburg - Brunnen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osterburg_-_Brunnen.jpg",
+      "author": "Rainer Kunze",
+      "authorUrl": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Osterburg - Brunnen",
+      "alt": {
+        "de": "Osterburg - Brunnen",
+        "en": "Osterburg: well"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Osterburg_-_S%C3%BCdostecke_der_Kernburg-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Osterburg_-_S%C3%BCdostecke_der_Kernburg-001.jpg/1280px-Osterburg_-_S%C3%BCdostecke_der_Kernburg-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3888,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Osterburg - Südostecke der Kernburg-001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osterburg_-_S%C3%BCdostecke_der_Kernburg-001.jpg",
+      "author": "Rainer Kunze",
+      "authorUrl": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Osterburg - Südostecke der Kernburg",
+      "alt": {
+        "de": "Osterburg - Südostecke der Kernburg",
+        "en": "Osterburg: southeast corner of the main castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Henfst%C3%A4dt_1995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Henfst%C3%A4dt_1995.jpg/1280px-Henfst%C3%A4dt_1995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2856,
+      "height": 4392,
+      "thumbWidth": 1280,
+      "thumbHeight": 1968,
+      "commonsTitle": "File:Henfstädt 1995.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henfst%C3%A4dt_1995.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Henfstädt, 1995",
+      "alt": {
+        "de": "Henfstädt, 1995, Burgruine Osterburg",
+        "en": "Henfstädt, 1995, Osterburg castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Burgruine_Osterburg_%28Henfst%C3%A4dt%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Burgruine_Osterburg_%28Henfst%C3%A4dt%29.JPG/1280px-Burgruine_Osterburg_%28Henfst%C3%A4dt%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2816,
+      "height": 1880,
+      "thumbWidth": 1280,
+      "thumbHeight": 855,
+      "commonsTitle": "File:Burgruine Osterburg (Henfstädt).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Osterburg_(Henfst%C3%A4dt).JPG",
+      "author": "Marcin-Janek",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Marcin-Janek&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Bild zeigt die Burgruine Osterburg in Henfstädt",
+      "alt": {
+        "de": "Das Bild zeigt die Burgruine Osterburg in Henfstädt",
+        "en": "The picture shows the Osterburg castle ruin in Henfstädt"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Osterburg_-_Bergfried_%282011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Osterburg_-_Bergfried_%282011%29.jpg/1280px-Osterburg_-_Bergfried_%282011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:Osterburg - Bergfried (2011).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osterburg_-_Bergfried_(2011).jpg",
+      "author": "Rainer Kunze",
+      "authorUrl": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Osterburg (Henfstädt) Bergfried 2011",
+      "alt": {
+        "de": "Burgruine Osterburg (Henfstädt) Bergfried 2011",
+        "en": "Osterburg castle ruin (Henfstädt), keep, 2011"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Osterburg_-_%C3%B6stliche_Umfassungsmauer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Osterburg_-_%C3%B6stliche_Umfassungsmauer.jpg/1280px-Osterburg_-_%C3%B6stliche_Umfassungsmauer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:Osterburg - östliche Umfassungsmauer.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osterburg_-_%C3%B6stliche_Umfassungsmauer.jpg",
+      "author": "Rainer Kunze",
+      "authorUrl": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Osterburg - östliche Umfassungsmauer",
+      "alt": {
+        "de": "Osterburg - östliche Umfassungsmauer",
+        "en": "Osterburg: eastern surrounding wall"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Henfstädt",
+      "en": "Henfstädt"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Osterburg_(Henfst%C3%A4dt)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q16318693",
+    "osm": "https://www.openstreetmap.org/way/60778648",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Osterburg_(Henfst%C3%A4dt)"
+  },
+  "meta": {
+    "key": "Q16318693",
+    "osmIds": [
+      "way/60778648"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

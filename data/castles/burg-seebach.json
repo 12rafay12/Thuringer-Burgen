@@ -1,0 +1,195 @@
+{
+  "slug": "burg-seebach",
+  "osmId": "way/204316179",
+  "wikidataId": "Q1013971",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.163691,
+  "lng": 10.511853,
+  "translations": {
+    "de": {
+      "name": "Burg Seebach",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Seebach, auch Wasserschloss Seebach genannt, ist eine ehemalige Wasserburg im Ortsteil Seebach der Stadt Mühlhausen/Thüringen im Unstrut-Hainich-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Seebach",
+        "revision": "271737392",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wasserschloss Seebach",
+      "description": "castle",
+      "summary": "Burg Seebach, also called Wasserschloss Seebach, is a former moated castle in the district of Seebach of the town of Mühlhausen/Thüringen in the Unstrut-Hainich-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Seebach",
+        "revision": "271737392",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Wasserschloss_Seebach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Wasserschloss_Seebach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 948,
+      "height": 915,
+      "thumbWidth": 1280,
+      "thumbHeight": 1235,
+      "commonsTitle": "File:Wasserschloss Seebach.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserschloss_Seebach.jpg",
+      "author": "Michael Fiegle",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Fiegle",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wasserschloss Seebach von Süden. Steinbau mit aufgesetztem Fachwerkbau, umgeben von Parkanlage, an einem Morgen im Sommer.",
+      "alt": {
+        "de": "Wasserschloss Seebach von Süden",
+        "en": "Wasserschloss Seebach from the south"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/American_homes_and_gardens_%281911%29_%2817970796649%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/American_homes_and_gardens_%281911%29_%2817970796649%29.jpg/1280px-American_homes_and_gardens_%281911%29_%2817970796649%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2856,
+      "height": 1462,
+      "thumbWidth": 1280,
+      "thumbHeight": 655,
+      "commonsTitle": "File:American homes and gardens (1911) (17970796649).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_homes_and_gardens_(1911)_(17970796649).jpg",
+      "author": "Internet Archive Book Images",
+      "authorUrl": "https://www.flickr.com/people/126377022@N07",
+      "license": "No restrictions",
+      "licenseUrl": "https://www.flickr.com/commons/usage/",
+      "licenseStatus": "check",
+      "attributionRequired": false,
+      "caption": "Title : American homes and gardens Identifier : americanhomesgar81911newy ( find matches ) Year : 1905 ( 1900s ) Authors : Subjects : Architecture, Domestic ; Landscape gardening Publisher : New York : Munn and Co Contributing Library : Smithsonian Libraries Digitizing Sponsor : Biodiversity Heritage Library View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view book online to see this illustration in context in a browseable online version of this book. Text Appearing Before Image: Display-room of nesting-box factory enlisting the aid of all. good citizens in putting legal bar- riers against such useless destruction of bird life as the killing of song-birds for food, or the slaughtering of the egret to plume milady's hat, but we have yet to learn that we must restore to the birds by artificial means what our modern systems of cultivation are taking away. In Germany a five-hundred-acre experiment station for the study and preservation of bird life has been estab- lished to show the people how to restore to the feath- ered citizens of the forests the comforts and conve- niences of which modern civilization is gradually robbing them. The federal states of Germany are not only protecting 152 species of birds by law, but are growing nesting-hedges for them; cultivating, pruning, and grafting nesting- bushes ; hollowing out natural nesting - holes; building nesting - boxes in the trees ; fashioning natural and convenient winter feeding-houses; and protecting the birds from their carnivorous enemies. Baron von Berlepsch, who has turned his great ancestral estate at Seebach into an experiment station for bird culture, is the father of the modern science of bird protection, and we may learn much from a study of the methods employed for encouraging bird life at Seebach. Text Appearing After Image: \"The Hessian Food House\"—the standard outdoor dining-room for birds used at Seebach The Old Castle of the Seebach Estate, now used by the Experiment Station for Bird Protection Note About Images Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.",
+      "alt": {
+        "de": "Bild von Burg Seebach",
+        "en": "Picture of Wasserschloss Seebach"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Annual_report_of_the_Secretary_of_the_Board_of_Agriculture%22_%281854-1915%29_%2818744858404%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Annual_report_of_the_Secretary_of_the_Board_of_Agriculture%22_%281854-1915%29_%2818744858404%29.jpg/1280px-Annual_report_of_the_Secretary_of_the_Board_of_Agriculture%22_%281854-1915%29_%2818744858404%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2800,
+      "height": 1752,
+      "thumbWidth": 1280,
+      "thumbHeight": 801,
+      "commonsTitle": "File:Annual report of the Secretary of the Board of Agriculture\" (1854-1915) (18744858404).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annual_report_of_the_Secretary_of_the_Board_of_Agriculture%22_(1854-1915)_(18744858404).jpg",
+      "author": "Internet Archive Book Images",
+      "authorUrl": "https://www.flickr.com/people/126377022@N07",
+      "license": "No restrictions",
+      "licenseUrl": "https://www.flickr.com/commons/usage/",
+      "licenseStatus": "check",
+      "attributionRequired": false,
+      "caption": "Title : Annual report of the Secretary of the Board of Agriculture Identifier : annualreportofse6113mass Year : 1854-1915 ( 1850s ) Authors : Massachusetts. State Board of Agriculture Subjects : Agriculture Publisher : Boston, Mass. : W. White Contributing Library : UMass Amherst Libraries Digitizing Sponsor : UMass Amherst Libraries View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view book online to see this illustration in context in a browseable online version of this book. Text Appearing Before Image: ' Text Appearing After Image: ' Note About Images Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.",
+      "alt": {
+        "de": "Bild von Burg Seebach",
+        "en": "Picture of Wasserschloss Seebach"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Seebach_Wasserschloss_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Seebach_Wasserschloss_1.jpg/1280px-Seebach_Wasserschloss_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2040,
+      "height": 2720,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Seebach Wasserschloss 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seebach_Wasserschloss_1.jpg",
+      "author": "Michael Fiegle at de.wikipedia",
+      "authorUrl": "https://de.wikipedia.org/wiki/User:Michael_Fiegle",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Wasserschloss der Familie von Berlepsch und ein Ausschnitt des seit 1877 angelegten Parks mit dem großen Parkteich. Der Park dient als Lebensraum frei lebender Vögel und zur Pflege kranker Vögel.",
+      "alt": {
+        "de": "Das Wasserschloss der Familie von Berlepsch und ein Ausschnitt des seit 1877 angelegten Parks mit dem großen Parkteich, Burg Seebach",
+        "en": "The moated palace of the von Berlepsch family and part of the park laid out since 1877 with the large park pond, Wasserschloss Seebach"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Bird-lore_%281914%29_%2814568733829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bird-lore_%281914%29_%2814568733829%29.jpg/1280px-Bird-lore_%281914%29_%2814568733829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1804,
+      "height": 2842,
+      "thumbWidth": 1280,
+      "thumbHeight": 2016,
+      "commonsTitle": "File:Bird-lore (1914) (14568733829).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bird-lore_(1914)_(14568733829).jpg",
+      "author": "Internet Archive Book Images",
+      "authorUrl": "https://www.flickr.com/people/126377022@N07",
+      "license": "No restrictions",
+      "licenseUrl": "https://www.flickr.com/commons/usage/",
+      "licenseStatus": "check",
+      "attributionRequired": false,
+      "caption": "Identifier : birdlore16nati ( find matches ) Title : Bird-lore Year : 1899 ( 1890s ) Authors : National Association of Audubon Societies for the Protection of Wild Birds and Animals Subjects : Birds -- Periodicals Birds -- Conservation Periodicals Publisher : New York, National Association of Audubon Societies Contributing Library : American Museum of Natural History Library Digitizing Sponsor : Biodiversity Heritage Library View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view book online to see this illustration in context in a browseable online version of this book. Text Appearing Before Image: f pruningundergrowth and special plantations of shrubbery in such a manner as to pro-duce whorls of side branches at a given point, which, by subsequent pruning,form a natural platform or crotch particularly suited for birds nests to beplaced in. Food in the form of suet and various seeds is provided, in winter, atvarious points on the estate, and is often placed in the shelter of the Hessianfood-house, very similar to the Audubon food-house now being sold in thiscountry. In summer, besides the natural supply of insects, which must belarge in the dense undergrowth and about the pond and brook, groups of shrubsand trees, planted for that purpose, supply a rotation of berries and seedsespecially liked by birds. Owing to the presence of the pond, and the brookrunning through the estate, artificial bird-baths are not much required. Pro-tection from enemies requires constant vigilance in destroying the predatoryquadrupeds, such as weasels, squirrels, polecats and house cats, and such pred- Text Appearing After Image: THE CASTLE FROM THE PARK; ESTATE OF BARON VON BERLEPSCH The trees and shrubs on each side of the vista are filled with birds nests (330) Some Observations on Bird Protection in Germany 331 atory birds as have been found to prey especially on their own kind. Themethods used in carrying out the purposes above stated are given in some detailin the book. In visiting Seebach, the WTiter had in mind, by seeing for himself the resultsof this remarkable experiment, to supplement and make more practical suchknowledge as he had already acquired from reading the book. Unfortunately, Note About Images Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.",
+      "alt": {
+        "de": "Bild von Burg Seebach",
+        "en": "Picture of Wasserschloss Seebach"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Schloss_Seebach_Sammlung_Duncker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Schloss_Seebach_Sammlung_Duncker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1113,
+      "height": 831,
+      "thumbWidth": 1280,
+      "thumbHeight": 956,
+      "commonsTitle": "File:Schloss Seebach Sammlung Duncker.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Seebach_Sammlung_Duncker.jpg",
+      "author": "Alexander Duncker",
+      "authorUrl": "https://en.wikipedia.org/wiki/en:Alexander_Duncker",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Seebach , Kreis Langensalza , Provinz Sachsen",
+      "alt": {
+        "de": "Schloss Seebach, Kreis Langensalza, Provinz Sachsen",
+        "en": "Schloss Seebach, Langensalza district, Province of Saxony"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Weinbergen",
+      "en": "Weinbergen"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": "www.tlug-jena.de/vsw",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Seebach",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1013971",
+    "osm": "https://www.openstreetmap.org/way/204316179",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wasserschloss_Seebach"
+  },
+  "meta": {
+    "key": "Q1013971",
+    "osmIds": [
+      "way/204316179"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

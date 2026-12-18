@@ -1,0 +1,235 @@
+{
+  "slug": "schloss-eisfeld",
+  "osmId": "node/1884439409",
+  "wikidataId": "Q80826577",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.427882,
+  "lng": 10.907519,
+  "translations": {
+    "de": {
+      "name": "Schloss Eisfeld",
+      "description": "Schloss in Eisfeld, Thüringen",
+      "summary": "Das Schloss Eisfeld in Eisfeld ist in seinem Kern eine mittelalterliche Burganlage aus Palas und Bergfried. Sie wurde im 11. und 12. Jahrhundert an der Stelle einer älteren Befestigung errichtet und im Lauf der Jahrhunderte vielfach verändert. Heute befinden sich im Schloss ein Kultursaal, das Standesamt, die Stadtinformation und das Eisfelder Museum. Das Museum besitzt eine der größten Sammlungen zur Geschichte des Thüringer Porzellans von 1760 bis zur Gegenwart. Von hier ging 1992 die Idee zur „Thüringer Porzellanstraße“ aus.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Werratal: Schloss Eisfeld.",
+        "url": "https://www.werratal.de/werratal_kultur/otto-ludwig-museum-eisfeld",
+        "references": [
+          "https://www.werratal.de/werratal_kultur/otto-ludwig-museum-eisfeld"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Castle Eisfeld",
+      "description": "Palace in Eisfeld, Thuringia",
+      "summary": "At its core, Schloss Eisfeld in Eisfeld is a medieval castle made up of a great hall and a keep. It was built in the 11th and 12th centuries on the site of an older fortification and changed many times over the centuries. Today the palace houses a cultural hall, the registry office, the town information centre and the Eisfeld museum. The museum holds one of the largest collections on the history of Thuringian porcelain from 1760 to the present. The idea for the “Thuringian Porcelain Road” came from here in 1992.",
+      "source": {
+        "label": "Researched by Claude from: Werratal: Schloss Eisfeld.",
+        "url": "https://www.werratal.de/werratal_kultur/otto-ludwig-museum-eisfeld",
+        "references": [
+          "https://www.werratal.de/werratal_kultur/otto-ludwig-museum-eisfeld"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Schloss%2C_von_Westen_Eisfeld_20180222_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Schloss%2C_von_Westen_Eisfeld_20180222_001.jpg/1280px-Schloss%2C_von_Westen_Eisfeld_20180222_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5133,
+      "height": 3427,
+      "thumbWidth": 1280,
+      "thumbHeight": 855,
+      "commonsTitle": "File:Schloss, von Westen Eisfeld 20180222 001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_von_Westen_Eisfeld_20180222_001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisfeld, Schloss, von Westen",
+      "alt": {
+        "de": "Eisfeld, Schloss, von Westen",
+        "en": "Eisfeld, palace, from the west"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Eisfeld-Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Eisfeld-Schlo%C3%9F.jpg/1280px-Eisfeld-Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7115,
+      "height": 4002,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Eisfeld-Schloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisfeld-Schlo%C3%9F.jpg",
+      "author": "Störfix",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss und Stadt Eisfeld von Westen",
+      "alt": {
+        "de": "Schloss und Stadt Eisfeld von Westen",
+        "en": "Palace and town of Eisfeld from the west"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Schloss%2C_Innenhof_Eisfeld_20180222_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Schloss%2C_Innenhof_Eisfeld_20180222_001.jpg/1280px-Schloss%2C_Innenhof_Eisfeld_20180222_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schloss, Innenhof Eisfeld 20180222 001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_Innenhof_Eisfeld_20180222_001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisfeld, Schloss, Innenhof",
+      "alt": {
+        "de": "Eisfeld, Schloss, Innenhof",
+        "en": "Eisfeld, palace, inner courtyard"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Schloss%2C_Innenhof_Eisfeld_20180222_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Schloss%2C_Innenhof_Eisfeld_20180222_002.jpg/1280px-Schloss%2C_Innenhof_Eisfeld_20180222_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schloss, Innenhof Eisfeld 20180222 002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_Innenhof_Eisfeld_20180222_002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisfeld, Schloss, Innenhof",
+      "alt": {
+        "de": "Eisfeld, Schloss, Innenhof",
+        "en": "Eisfeld, palace, inner courtyard"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Schloss%2C_Innenhof_Eisfeld_20180222_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Schloss%2C_Innenhof_Eisfeld_20180222_003.jpg/1280px-Schloss%2C_Innenhof_Eisfeld_20180222_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schloss, Innenhof Eisfeld 20180222 003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_Innenhof_Eisfeld_20180222_003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisfeld, Schloss, Innenhof",
+      "alt": {
+        "de": "Eisfeld, Schloss, Innenhof",
+        "en": "Eisfeld, palace, inner courtyard"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Marktplatz_2%2C_von_Westen_Eisfeld_20180222_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Marktplatz_2%2C_von_Westen_Eisfeld_20180222_001.jpg/1280px-Marktplatz_2%2C_von_Westen_Eisfeld_20180222_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Marktplatz 2, von Westen Eisfeld 20180222 001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marktplatz_2,_von_Westen_Eisfeld_20180222_001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisfeld, Marktplatz 2, von Westen",
+      "alt": {
+        "de": "Eisfeld, Marktplatz 2, von Westen",
+        "en": "Eisfeld, Marktplatz 2, from the west"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Marktplatz_2_Eisfeld_20180222_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Marktplatz_2_Eisfeld_20180222_001.jpg/1280px-Marktplatz_2_Eisfeld_20180222_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Marktplatz 2 Eisfeld 20180222 001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marktplatz_2_Eisfeld_20180222_001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisfeld, Marktplatz 2",
+      "alt": {
+        "de": "Eisfeld, Marktplatz 2",
+        "en": "Eisfeld, Marktplatz 2"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Eisfeld",
+      "en": "Eisfeld"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      },
+      {
+        "kind": "events",
+        "basis": "text"
+      },
+      {
+        "kind": "office",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q80826577",
+    "osm": "https://www.openstreetmap.org/node/1884439409",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Eisfeld"
+  },
+  "meta": {
+    "key": "Q80826577",
+    "osmIds": [
+      "node/1884439409"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

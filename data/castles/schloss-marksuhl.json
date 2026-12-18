@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-marksuhl",
+  "osmId": "way/1187596149",
+  "wikidataId": "Q2242351",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.913659,
+  "lng": 10.2036,
+  "translations": {
+    "de": {
+      "name": "Schloss Marksuhl",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Marksuhl befindet sich im Zentrum des westthüringischen Ortes Marksuhl. Es war zunächst als ein Jagd- und Wohnschloss im Baustil der Renaissance errichtet worden. Von 1672 bis 1686 diente es als Residenzschloss des Herzogtums Sachsen-Eisenach. Ab 1741 wurde es nochmals beträchtlich erweitert und wieder als Jagdschloss genutzt. Das Schloss in Marksuhl bildet mit der benachbarten Kirche St. Hubertus das Wahrzeichen der Gemeinde Marksuhl und wird deshalb im Ortswappen zitiert.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Marksuhl",
+        "revision": "272429733",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Marksuhl",
+      "description": "castle in Marksuhl, Germany",
+      "summary": "Schloss Marksuhl is located in the centre of the West Thuringian village of Marksuhl. It was first built as a hunting and residential palace in the Renaissance style. From 1672 to 1686 it served as the residential palace of the Duchy of Saxe-Eisenach. From 1741 it was considerably extended again and used once more as a hunting lodge. Together with the neighbouring church of St. Hubertus, the palace in Marksuhl forms the landmark of the municipality of Marksuhl and is therefore depicted in the village coat of arms.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Marksuhl",
+        "revision": "272429733",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Marksuhl_2000-10-21_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Marksuhl_2000-10-21_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 532,
+      "height": 696,
+      "thumbWidth": 1280,
+      "thumbHeight": 1675,
+      "commonsTitle": "File:Marksuhl 2000-10-21 06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marksuhl_2000-10-21_06.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Marksuhl, 2000",
+      "alt": {
+        "de": "Marksuhl, 2000",
+        "en": "Marksuhl, 2000"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Marksuhl_Bild17.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Marksuhl_Bild17.JPG/1280px-Marksuhl_Bild17.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Marksuhl Bild17.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marksuhl_Bild17.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das denkmalgeschützte Schlossareal von Marksuhl wurde nach 2000 aufwendig saniert, die historische Toranlage wurde wieder aufgebaut und der Innenhof neu gestaltet. Informationstafeln am Eingang informieren zum Projekt und zur Schlossgeschichte.",
+      "alt": {
+        "de": "Das denkmalgeschützte Schlossareal von Marksuhl wurde nach 2000 aufwendig saniert, die historische Toranlage wurde",
+        "en": "The listed palace grounds of Marksuhl were extensively renovated after 2000, the historic gateway was"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Marksuhl_Bild22.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Marksuhl_Bild22.JPG/1280px-Marksuhl_Bild22.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4513,
+      "height": 3262,
+      "thumbWidth": 1280,
+      "thumbHeight": 925,
+      "commonsTitle": "File:Marksuhl Bild22.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marksuhl_Bild22.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das denkmalgeschützte Schlossareal von Marksuhl wurde nach 2000 aufwendig saniert, die historische Toranlage wurde wieder aufgebaut und der Innenhof neu gestaltet. Informationstafeln am Eingang informieren zum Projekt und zur Schlossgeschichte.",
+      "alt": {
+        "de": "Das denkmalgeschützte Schlossareal von Marksuhl wurde nach 2000 aufwendig saniert, die historische Toranlage wurde",
+        "en": "The listed palace grounds of Marksuhl were extensively renovated after 2000, the historic gateway was"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Marksuhl_Bild21.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Marksuhl_Bild21.JPG/1280px-Marksuhl_Bild21.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4513,
+      "height": 3262,
+      "thumbWidth": 1280,
+      "thumbHeight": 925,
+      "commonsTitle": "File:Marksuhl Bild21.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marksuhl_Bild21.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das denkmalgeschützte Schlossareal von Marksuhl wurde nach 2000 aufwendig saniert, die historische Toranlage wurde wieder aufgebaut und der Innenhof neu gestaltet. Informationstafeln am Eingang informieren zum Projekt und zur Schlossgeschichte.",
+      "alt": {
+        "de": "Das denkmalgeschützte Schlossareal von Marksuhl wurde nach 2000 aufwendig saniert, die historische Toranlage wurde",
+        "en": "The listed palace grounds of Marksuhl were extensively renovated after 2000, the historic gateway was"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Marksuhl_Bild20.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Marksuhl_Bild20.JPG/1280px-Marksuhl_Bild20.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4513,
+      "height": 3262,
+      "thumbWidth": 1280,
+      "thumbHeight": 925,
+      "commonsTitle": "File:Marksuhl Bild20.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marksuhl_Bild20.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das denkmalgeschützte Schlossareal von Marksuhl wurde nach 2000 aufwendig saniert, die historische Toranlage wurde wieder aufgebaut und der Innenhof neu gestaltet. Informationstafeln am Eingang informieren zum Projekt und zur Schlossgeschichte. Im generalsanierten Nordflügel des Schlosses befindet sich auch die Marksuhler Bibliothek.",
+      "alt": {
+        "de": "Das denkmalgeschützte Schlossareal von Marksuhl wurde nach 2000 aufwendig saniert, die historische Toranlage wurde",
+        "en": "The listed palace grounds of Marksuhl were extensively renovated after 2000, the historic gateway was"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Marksuhl_Bild18.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Marksuhl_Bild18.JPG/1280px-Marksuhl_Bild18.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4415,
+      "height": 3117,
+      "thumbWidth": 1280,
+      "thumbHeight": 904,
+      "commonsTitle": "File:Marksuhl Bild18.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marksuhl_Bild18.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das denkmalgeschützte Schlossareal von Marksuhl wurde nach 2000 aufwendig saniert, die historische Toranlage wurde wieder aufgebaut und der Innenhof neu gestaltet. Informationstafeln am Eingang informieren zum Projekt und zur Schlossgeschichte.",
+      "alt": {
+        "de": "Das denkmalgeschützte Schlossareal von Marksuhl wurde nach 2000 aufwendig saniert, die historische Toranlage wurde",
+        "en": "The listed palace grounds of Marksuhl were extensively renovated after 2000, the historic gateway was"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Marksuhl_Bild23.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Marksuhl_Bild23.JPG/1280px-Marksuhl_Bild23.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3875,
+      "height": 2622,
+      "thumbWidth": 1280,
+      "thumbHeight": 866,
+      "commonsTitle": "File:Marksuhl Bild23.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marksuhl_Bild23.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das denkmalgeschützte Schlossareal von Marksuhl wurde nach 2000 aufwendig saniert, die historische Toranlage wurde wieder aufgebaut und der Innenhof neu gestaltet. Informationstafeln am Eingang informieren zum Projekt und zur Schlossgeschichte.",
+      "alt": {
+        "de": "Das denkmalgeschützte Schlossareal von Marksuhl wurde nach 2000 aufwendig saniert, die historische Toranlage wurde",
+        "en": "The listed palace grounds of Marksuhl were extensively renovated after 2000, the historic gateway was"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Marksuhl",
+      "en": "Marksuhl"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Marksuhl",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2242351",
+    "osm": "https://www.openstreetmap.org/way/1187596149",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Marksuhl"
+  },
+  "meta": {
+    "key": "Q2242351",
+    "osmIds": [
+      "way/1187596149"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

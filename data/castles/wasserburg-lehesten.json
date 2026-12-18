@@ -1,0 +1,226 @@
+{
+  "slug": "wasserburg-lehesten",
+  "osmId": "way/264762566",
+  "wikidataId": "Q125657614",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.98214,
+  "lng": 11.5792,
+  "translations": {
+    "de": {
+      "name": "Wasserburg Lehesten",
+      "description": "Burg in Lehesten, Saale-Holzland-Kreis, Thüringen",
+      "summary": "Die Wasserburg Lehesten, auch Wasserschloss genannt, steht mitten im Ort Lehesten im Saale-Holzland-Kreis und ist in Privatbesitz. Die Anlage stammt aus dem 14. Jahrhundert und wurde später landwirtschaftlich genutzt. Erhalten sind ein runder Bergfried von etwa 27 Metern Höhe, der um 1307 gebaut wurde, ein Gutshaus von etwa 1550, ein Wohntrakt und eine kleine Gutskapelle neben dem Bergfried. Von den ursprünglich drei Gebäudeflügeln um einen Hof sind nur noch verbaute Teile vorhanden. Der Graben ist fast vollständig verfüllt. Um 1200 nannte sich eine Seitenlinie der Herren von Isserstedt nach der Burg. 1304 wurde sie in der Kirchbergfehde von Erfurt zerstört.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Alle Burgen: Wasserschloss Lehesten (Objekt 7558).",
+        "url": "https://www.alleburgen.de/bd.php?id=7558",
+        "references": [
+          "https://www.alleburgen.de/bd.php?id=7558"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Wasserburg Lehesten",
+      "description": "castle in Lehesten, Saale-Holzland-Kreis, Thuringia",
+      "summary": "Wasserburg Lehesten, also called a moated palace, stands in the middle of the village of Lehesten in the Saale-Holzland district and is privately owned. The complex dates from the 14th century and was later used for farming. What survives is a round keep about 27 metres high built around 1307, a manor house of about 1550, a residential wing and a small estate chapel beside the keep. Of the three original wings around a courtyard only built-over parts remain. The moat is almost completely filled in. Around 1200 a side line of the Lords of Isserstedt named itself after the castle. In 1304 it was destroyed by Erfurt in the Kirchberg feud.",
+      "source": {
+        "label": "Researched by Claude from: Alle Burgen: Wasserschloss Lehesten (Objekt 7558).",
+        "url": "https://www.alleburgen.de/bd.php?id=7558",
+        "references": [
+          "https://www.alleburgen.de/bd.php?id=7558"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Wasserburg_Lehesten.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Wasserburg_Lehesten.JPG/1280px-Wasserburg_Lehesten.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wasserburg Lehesten.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserburg_Lehesten.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Gebäude der ehemaligen Wasserburg Lehesten bei Jena (Thüringen).",
+      "alt": {
+        "de": "Die Gebäude der ehemaligen Wasserburg Lehesten bei Jena (Thüringen)",
+        "en": "The buildings of the former moated castle of Lehesten near Jena (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Lehesten_2016-04-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lehesten_2016-04-28.jpg/1280px-Lehesten_2016-04-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Lehesten 2016-04-28.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lehesten_2016-04-28.jpg",
+      "author": "(c) Gabriele Köhler",
+      "authorUrl": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wasserburg Lehesten",
+      "alt": {
+        "de": "Wasserburg Lehesten",
+        "en": "Wasserburg Lehesten"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Wasserburg_lehesten_b_jena_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Wasserburg_lehesten_b_jena_2025.jpg/1280px-Wasserburg_lehesten_b_jena_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Wasserburg lehesten b jena 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserburg_lehesten_b_jena_2025.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Wasserburg in Lehesten bei Jena 2025",
+      "alt": {
+        "de": "Wasserburg in Lehesten bei Jena 2025",
+        "en": "Wasserburg in Lehesten near Jena, 2025"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Lehesten_%28bei_Jena%29_Kirche_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Lehesten_%28bei_Jena%29_Kirche_01.jpg/1280px-Lehesten_%28bei_Jena%29_Kirche_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4888,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 716,
+      "commonsTitle": "File:Lehesten (bei Jena) Kirche 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lehesten_(bei_Jena)_Kirche_01.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wasserburg und Dorfkirche (ehemals Burgkapelle) in Lehesten (bei Jena) von Süden",
+      "alt": {
+        "de": "Wasserburg und Dorfkirche (ehemals Burgkapelle) in Lehesten (bei Jena) von Süden",
+        "en": "Moated castle and village church (formerly the castle chapel) in Lehesten near Jena from the south"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Lehesten_Turm_2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Lehesten_Turm_2014.JPG/1280px-Lehesten_Turm_2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2848,
+      "height": 4272,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:Lehesten Turm 2014.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lehesten_Turm_2014.JPG",
+      "author": "indeedous",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Indeedous",
+      "license": "Attribution",
+      "licenseUrl": null,
+      "licenseStatus": "check",
+      "attributionRequired": false,
+      "caption": "Der Turm der Wasserburg Lehesten in Juni 2014.",
+      "alt": {
+        "de": "Der Turm der Wasserburg Lehesten in Juni 2014",
+        "en": "The tower of the Lehesten moated castle in June 2014"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Lehesten_2004-03-14_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lehesten_2004-03-14_02.jpg/1280px-Lehesten_2004-03-14_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Lehesten 2004-03-14 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lehesten_2004-03-14_02.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Lehesten 2004",
+      "alt": {
+        "de": "Lehesten 2004",
+        "en": "Lehesten 2004"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Lehesten_2004-03-14_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Lehesten_2004-03-14_12.jpg/1280px-Lehesten_2004-03-14_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Lehesten 2004-03-14 12.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lehesten_2004-03-14_12.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Lehesten 2004",
+      "alt": {
+        "de": "Lehesten 2004",
+        "en": "Lehesten 2004"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Lehesten",
+      "en": "Lehesten"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q125657614",
+    "osm": "https://www.openstreetmap.org/way/264762566",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wasserburg_Lehesten"
+  },
+  "meta": {
+    "key": "Q125657614",
+    "osmIds": [
+      "way/264762566"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

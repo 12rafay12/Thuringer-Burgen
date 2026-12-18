@@ -1,0 +1,62 @@
+{
+  "slug": "fuerstentum-reuss-juengerer-linie",
+  "osmId": "node/282473356",
+  "wikidataId": "Q639100",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.929831,
+  "lng": 12.010666,
+  "translations": {
+    "de": {
+      "name": "Fürstentum Reuß jüngerer Linie",
+      "description": "ehemaliges Fürstentum in Thüringen",
+      "summary": "Das  Fürstentum Reuß jüngerer Linie war ein Kleinstaat im Osten des heutigen Landes Thüringen mit Gera als Landeshauptstadt. Es entstand 1848 mit der Wiedervereinigung der drei reußischen Teilherrschaften der jüngeren Linie Schleiz, Lobenstein-Ebersdorf und Gera.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Reu%C3%9F_j%C3%BCngerer_Linie",
+        "revision": "263173613",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Principality of Reuss-Gera",
+      "description": "German principality (1806–1918)",
+      "summary": "The Principality of Reuss-Gera, officially called the Principality of Reuss Junior Line after 1848, was a sovereign state in modern Germany, ruled by members of the House of Reuss. It was one of the successor states of the Imperial County of Reuss. The Counts Reuss, with their respective capitals and Residenzen at Gera, Schleiz, Lobenstein, Köstritz and Ebersdorf, were all elevated to the title of prince (Fürst) in 1806. Their successor branch heads shared that title, while their cadets were also each titled prince (Prinz). Thus all males of the family were properly \"Prince Heinrich Reuss, J.L.\", without use of a nobiliary particle, although for convenience their branch names remained in colloquial use.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Principality_of_Reuss-Gera",
+        "revision": "1383880469",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": 1806,
+    "location": {
+      "de": "Deutscher Bund",
+      "en": "German Confederation"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Reu%C3%9F_j%C3%BCngerer_Linie",
+      "en": "https://en.wikipedia.org/wiki/Principality_of_Reuss-Gera"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q639100",
+    "osm": "https://www.openstreetmap.org/node/282473356",
+    "commons": null
+  },
+  "meta": {
+    "key": "Q639100",
+    "osmIds": [
+      "node/282473356"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

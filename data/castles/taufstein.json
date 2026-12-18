@@ -1,0 +1,66 @@
+{
+  "slug": "taufstein",
+  "osmId": "node/4742698981",
+  "wikidataId": null,
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.676185,
+  "lng": 10.13289,
+  "translations": {
+    "de": {
+      "name": "Taufstein",
+      "description": "Burg in Dermbach, Thüringen",
+      "summary": "Der Taufstein bei Neidhartshausen ist ein Burgstall am Berghang, etwa 500 m östlich des Ortes. Es handelt sich um eine kleine Herrenburg in Form einer Turmhügelanlage. Erhalten ist der Burghügel mit einem Plateau von etwa 11 × 4,5 m. Im Osten ist der Turmhügel rund 5 bis 6 m hoch. Ein Graben und ein vorgelagerter Wall sichern die Anlage im Norden, Osten und Südosten. Als Erbauer werden vermutlich die Herren von Neidhartshausen angenommen, belegt ist das nicht.",
+      "source": {
+        "label": "Recherchiert von Claude aus: alleburgen.de: Burg Taufstein.",
+        "url": "https://www.alleburgen.de/bd.php?id=7792",
+        "references": [
+          "https://www.alleburgen.de/bd.php?id=7792"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Taufstein",
+      "description": "Castle in Dermbach, Thuringia",
+      "summary": "The Taufstein near Neidhartshausen is a castle site on a hillside about 500 m east of the village. It was a small lord's castle built as a motte, a tower on an artificial mound. The mound survives, with a plateau of about 11 × 4.5 m. On the east side the mound is some 5 to 6 m high. A ditch and an outer rampart protect the site to the north, east and south-east. The lords of Neidhartshausen are presumed to be the builders, but this is not documented.",
+      "source": {
+        "label": "Researched by Claude from: alleburgen.de: Burg Taufstein.",
+        "url": "https://www.alleburgen.de/bd.php?id=7792",
+        "references": [
+          "https://www.alleburgen.de/bd.php?id=7792"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Dermbach",
+      "en": "Dermbach"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/node/4742698981",
+    "commons": null
+  },
+  "meta": {
+    "key": "node/4742698981",
+    "osmIds": [
+      "node/4742698981"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

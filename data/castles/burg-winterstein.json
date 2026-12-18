@@ -1,0 +1,217 @@
+{
+  "slug": "burg-winterstein",
+  "osmId": "way/96758259",
+  "wikidataId": "Q1015594",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.883415,
+  "lng": 10.454706,
+  "translations": {
+    "de": {
+      "name": "Burg Winterstein",
+      "description": "Burgruine in Winterstein, Waltershausen, Landkreis Gotha, Thüringen",
+      "summary": "Die Burgruine Winterstein ist eine ehemalige Wasserburg im Zentrum des Ortsteils Winterstein der Stadt Waltershausen im Landkreis Gotha in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Winterstein_(Waltershausen)",
+        "revision": "235771509",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Winterstein",
+      "description": "castle ruin",
+      "summary": "The Burgruine Winterstein is a former moated castle in the centre of the district of Winterstein of the town of Waltershausen in the Gotha district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Winterstein_(Waltershausen)",
+        "revision": "235771509",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Burg_Winterstein4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Burg_Winterstein4.jpg/1280px-Burg_Winterstein4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1716,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burg Winterstein4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Winterstein4.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "In front of Winterstein castle.",
+      "alt": {
+        "de": "Vor der Burg Winterstein",
+        "en": "In front of Winterstein castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Winterstein_%28WAK%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Winterstein_%28WAK%29_06.jpg/1280px-Winterstein_%28WAK%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7049,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 497,
+      "commonsTitle": "File:Winterstein (WAK) 06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterstein_(WAK)_06.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruine der Wasserburg der Herren von Wangenheim in Winterstein von Westen gesehen und Heimatstube",
+      "alt": {
+        "de": "Ruine der Wasserburg der Herren von Wangenheim in Winterstein von Westen gesehen und Heimatstube",
+        "en": "Ruin of the moated castle of the Lords of Wangenheim in Winterstein seen from the west, and the local history room"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Winterstein_%28WAK%29_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Winterstein_%28WAK%29_07.jpg/1280px-Winterstein_%28WAK%29_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6096,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 574,
+      "commonsTitle": "File:Winterstein (WAK) 07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterstein_(WAK)_07.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruine der Wasserburg der Herren von Wangenheim in Winterstein",
+      "alt": {
+        "de": "Ruine der Wasserburg der Herren von Wangenheim in Winterstein",
+        "en": "Ruin of the moated castle of the Lords of Wangenheim in Winterstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Winterstein_%28WAK%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Winterstein_%28WAK%29_05.jpg/1280px-Winterstein_%28WAK%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5841,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 600,
+      "commonsTitle": "File:Winterstein (WAK) 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterstein_(WAK)_05.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burggraben der Burg Winterstein",
+      "alt": {
+        "de": "Burggraben der Burg Winterstein",
+        "en": "Moat of Burg Winterstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Winterstein_%28WAK%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Winterstein_%28WAK%29_03.jpg/1280px-Winterstein_%28WAK%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Winterstein (WAK) 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterstein_(WAK)_03.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Winterstein und Schloßgarten",
+      "alt": {
+        "de": "Burgruine Winterstein und Schloßgarten",
+        "en": "Winterstein castle ruin and palace garden"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Winterstein_%28WAK%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Winterstein_%28WAK%29_09.jpg/1280px-Winterstein_%28WAK%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Winterstein (WAK) 09.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterstein_(WAK)_09.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Allianzwappen derer von Wangenheim (1552) an der Burgruine Winterstein",
+      "alt": {
+        "de": "Allianzwappen derer von Wangenheim (1552) an der Burgruine Winterstein",
+        "en": "Alliance coat of arms of the von Wangenheim family (1552) at the Winterstein castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Winterstein_%28WAK%29_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Winterstein_%28WAK%29_08.jpg/1280px-Winterstein_%28WAK%29_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Winterstein (WAK) 08.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterstein_(WAK)_08.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Winterstein von Osten",
+      "alt": {
+        "de": "Burgruine Winterstein von Osten",
+        "en": "Winterstein castle ruin from the east"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1307,
+    "location": {
+      "de": "Thüringen",
+      "en": "Thuringia"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Winterstein_(Waltershausen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1015594",
+    "osm": "https://www.openstreetmap.org/way/96758259",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Winterstein"
+  },
+  "meta": {
+    "key": "Q1015594",
+    "osmIds": [
+      "way/96758259"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

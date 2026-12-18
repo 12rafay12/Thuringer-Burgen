@@ -1,0 +1,227 @@
+{
+  "slug": "schloss-windischleuba",
+  "osmId": "way/264740921",
+  "wikidataId": "Q126709454",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.01614,
+  "lng": 12.472437,
+  "translations": {
+    "de": {
+      "name": "Schloss Windischleuba",
+      "description": "SCHLOSS WINDISCHLEUBA | Deutschland | Thüringen | Landkreis Altenburger Land | Windischleuba",
+      "summary": "Das Renaissance-Schloss in Windischleuba im Altenburger Land war früher ein Rittergut und ist seit 1977 eine Jugendherberge. Um 1200 entstand an der Furt durch die Pleiße zum Schutz der Furt und der nahen Stadt Altenburg eine Wasserburg, deren Besitzer den Burggrafen von Meißen lehnspflichtig waren. Als erste Besitzer werden 1244 Heinrich von Kohren und Hugo von Stollberg genannt. Um 1455 baute Hans von der Gabelentz die Burg zu einem Wasserschloss um.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Verwaltungsgemeinschaft Pleißenaue: Renaissance-Schloss, Historischer Dorfrundgang Windischleuba.",
+        "url": "https://www.vg-pleissenaue.de/freizeit-tourismus/ausflugsziele/hdw/schloss.html",
+        "references": [
+          "https://www.vg-pleissenaue.de/freizeit-tourismus/ausflugsziele/hdw/schloss.html"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Windischleuba Castle",
+      "description": "Palace in Windischleuba, Thuringia",
+      "summary": "The Renaissance palace in Windischleuba in the Altenburger Land was formerly a manor estate and has been a youth hostel since 1977. Around 1200 a moated castle was built at the ford over the Pleiße to protect the ford and the nearby town of Altenburg; its owners were vassals of the Burgraves of Meissen. The first owners named, in 1244, are Heinrich von Kohren and Hugo von Stollberg. Around 1455 Hans von der Gabelentz converted the castle into a moated palace.",
+      "source": {
+        "label": "Researched by Claude from: Verwaltungsgemeinschaft Pleißenaue: Renaissance-Schloss, Historischer Dorfrundgang Windischleuba.",
+        "url": "https://www.vg-pleissenaue.de/freizeit-tourismus/ausflugsziele/hdw/schloss.html",
+        "references": [
+          "https://www.vg-pleissenaue.de/freizeit-tourismus/ausflugsziele/hdw/schloss.html"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/WindischleubaSchlo%C3%9FW.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/WindischleubaSchlo%C3%9FW.JPG/1280px-WindischleubaSchlo%C3%9FW.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2864,
+      "height": 2144,
+      "thumbWidth": 1280,
+      "thumbHeight": 958,
+      "commonsTitle": "File:WindischleubaSchloßW.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WindischleubaSchlo%C3%9FW.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "West side of Windischleuba Castle (district of Altenburger Land, Thuringia)",
+      "alt": {
+        "de": "Westseite von Schloß Windischleuba",
+        "en": "West side of Windischleuba Castle (district of Altenburger Land, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/WindischleubaSchlo%C3%9FI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/WindischleubaSchlo%C3%9FI.jpg/1280px-WindischleubaSchlo%C3%9FI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2864,
+      "height": 2144,
+      "thumbWidth": 1280,
+      "thumbHeight": 958,
+      "commonsTitle": "File:WindischleubaSchloßI.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WindischleubaSchlo%C3%9FI.jpg",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Inner courtyard of Windischleuba Castle (district of Altenburger Land, Thuringia)",
+      "alt": {
+        "de": "Innenhof des Schlosses Windischleuba",
+        "en": "Inner courtyard of Windischleuba Castle (district of Altenburger Land, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/WindischleubaSchlo%C3%9Fpark.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/WindischleubaSchlo%C3%9Fpark.JPG/1280px-WindischleubaSchlo%C3%9Fpark.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2864,
+      "height": 2144,
+      "thumbWidth": 1280,
+      "thumbHeight": 958,
+      "commonsTitle": "File:WindischleubaSchloßpark.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WindischleubaSchlo%C3%9Fpark.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "In the gardens of Windischleuba Castle (district of Altenburger Land, Thuringia)",
+      "alt": {
+        "de": "Im Schloßpark Windischleuba",
+        "en": "In the gardens of Windischleuba Castle (district of Altenburger Land, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/WindischleubaSchlo%C3%9FSO.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/WindischleubaSchlo%C3%9FSO.JPG/1280px-WindischleubaSchlo%C3%9FSO.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2864,
+      "height": 2144,
+      "thumbWidth": 1280,
+      "thumbHeight": 958,
+      "commonsTitle": "File:WindischleubaSchloßSO.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WindischleubaSchlo%C3%9FSO.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Windischleuba Castle (district of Altenburger Land, Thuringia) from the south-east",
+      "alt": {
+        "de": "Schloß Windischleuba von Südosten",
+        "en": "Windischleuba Castle (district of Altenburger Land, Thuringia) from the south-east"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/WindischleubaSchlo%C3%9FO.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/WindischleubaSchlo%C3%9FO.JPG/1280px-WindischleubaSchlo%C3%9FO.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2638,
+      "height": 1960,
+      "thumbWidth": 1280,
+      "thumbHeight": 951,
+      "commonsTitle": "File:WindischleubaSchloßO.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WindischleubaSchlo%C3%9FO.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "East side of Windischleuba Castle (district of Altenburger Land, Thuringia",
+      "alt": {
+        "de": "Ostseite von Schloß Windischleuba",
+        "en": "East side of Windischleuba Castle (district of Altenburger Land, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Saxonia_Museum_fuer_saechsische_Vaterlandskunde_V_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Saxonia_Museum_fuer_saechsische_Vaterlandskunde_V_46.jpg/1280px-Saxonia_Museum_fuer_saechsische_Vaterlandskunde_V_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2426,
+      "height": 1843,
+      "thumbWidth": 1280,
+      "thumbHeight": 972,
+      "commonsTitle": "File:Saxonia Museum fuer saechsische Vaterlandskunde V 46.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saxonia_Museum_fuer_saechsische_Vaterlandskunde_V_46.jpg",
+      "author": "Museum für saechsische Vaterlandskunde",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": null,
+      "alt": {
+        "de": "Bild von Schloss Windischleuba",
+        "en": "Picture of Windischleuba Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/1024_M%C3%BCnchhausen_Wasserschlo%C3%9F_Windischleuba-1252.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/1024_M%C3%BCnchhausen_Wasserschlo%C3%9F_Windischleuba-1252.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1024,
+      "height": 683,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:1024 Münchhausen Wasserschloß Windischleuba-1252.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1024_M%C3%BCnchhausen_Wasserschlo%C3%9F_Windischleuba-1252.jpg",
+      "author": "Hedwig Storch",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Hedwig_Storch",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Münchhausen Wasserschloß Windischleuba: Blick auf die Südseite",
+      "alt": {
+        "de": "Münchhausen Wasserschloß Windischleuba: Blick auf die Südseite",
+        "en": "Münchhausen moated palace Windischleuba: view of the south side"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Windischleuba",
+      "en": "Windischleuba"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "hostel",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q126709454",
+    "osm": "https://www.openstreetmap.org/way/264740921",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Windischleuba"
+  },
+  "meta": {
+    "key": "Q126709454",
+    "osmIds": [
+      "way/264740921"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

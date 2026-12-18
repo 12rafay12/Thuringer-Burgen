@@ -1,0 +1,222 @@
+{
+  "slug": "burg-normannstein",
+  "osmId": "way/36117815",
+  "wikidataId": "Q1013350",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.140533,
+  "lng": 10.237644,
+  "translations": {
+    "de": {
+      "name": "Burg Normannstein",
+      "description": "Burgruine in Treffurt, Thüringen, Deutschland",
+      "summary": "Die Burg Normannstein ist die gut erhaltene Ruine einer Spornburg auf 290 m ü. NHN oberhalb der thüringischen Stadt Treffurt an der Werra, unmittelbar an der Landesgrenze zu Hessen gelegen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Normannstein",
+        "revision": "263004762",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Castle Normannstein",
+      "description": "Ruin in Treffurt, Thuringia, Germany",
+      "summary": "Burg Normannstein is the well-preserved ruin of a spur castle at 290 m above sea level (NHN) above the Thuringian town of Treffurt on the Werra, directly on the state border with Hesse.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Normannstein",
+        "revision": "263004762",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Burg_Normannstein_Treffurt_Suedansicht_werra_2008_zoom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Burg_Normannstein_Treffurt_Suedansicht_werra_2008_zoom.jpg/1280px-Burg_Normannstein_Treffurt_Suedansicht_werra_2008_zoom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1785,
+      "height": 1318,
+      "thumbWidth": 1280,
+      "thumbHeight": 945,
+      "commonsTitle": "File:Burg Normannstein Treffurt Suedansicht werra 2008 zoom.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Normannstein_Treffurt_Suedansicht_werra_2008_zoom.jpg",
+      "author": "Dnkyvirtual",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Dnkyvirtual",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Normannstein Treffurt Südansicht",
+      "alt": {
+        "de": "Burg Normannstein Treffurt Südansicht",
+        "en": "Burg Normannstein, Treffurt, south view"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/%281997%29_Treffurt%2C_Normannstein_Bild6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%281997%29_Treffurt%2C_Normannstein_Bild6.jpg/1280px-%281997%29_Treffurt%2C_Normannstein_Bild6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6832,
+      "height": 4464,
+      "thumbWidth": 1280,
+      "thumbHeight": 836,
+      "commonsTitle": "File:(1997) Treffurt, Normannstein Bild6.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(1997)_Treffurt,_Normannstein_Bild6.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Fußweg von der Burg Normannstein zur Adolfburg und Töpferberg.",
+      "alt": {
+        "de": "Fußweg von der Burg Normannstein zur Adolfburg und Töpferberg",
+        "en": "Footpath from Burg Normannstein to the Adolfburg and Töpferberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Burg_Normannstein_bei_Treffurt_2018-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Burg_Normannstein_bei_Treffurt_2018-001.jpg/1280px-Burg_Normannstein_bei_Treffurt_2018-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Normannstein bei Treffurt 2018-001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Normannstein_bei_Treffurt_2018-001.jpg",
+      "author": "curiously_unique",
+      "authorUrl": null,
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Normannstein, Treffurt",
+      "alt": {
+        "de": "Normannstein, Treffurt",
+        "en": "Normannstein, Treffurt"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Burg_Normanstein%2C_Ansicht_vom_Mainzer_Hof_Treffurt_20250223_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Burg_Normanstein%2C_Ansicht_vom_Mainzer_Hof_Treffurt_20250223_0001.jpg/1280px-Burg_Normanstein%2C_Ansicht_vom_Mainzer_Hof_Treffurt_20250223_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3558,
+      "height": 2372,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burg Normanstein, Ansicht vom Mainzer Hof Treffurt 20250223 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Normanstein,_Ansicht_vom_Mainzer_Hof_Treffurt_20250223_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Treffurt: Burg Normanstein, Ansicht vom Mainzer Hof",
+      "alt": {
+        "de": "Treffurt: Burg Normanstein, Ansicht vom Mainzer Hof, Burg Normannstein",
+        "en": "Treffurt: Burg Normannstein, view from the Mainzer Hof"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Blick_auf_den_Burghof_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Blick_auf_den_Burghof_-_panoramio.jpg/1280px-Blick_auf_den_Burghof_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 2448,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Blick auf den Burghof - panoramio.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_auf_den_Burghof_-_panoramio.jpg",
+      "author": "schierschwender",
+      "authorUrl": "https://web.archive.org/web/20161017004302/http://www.panoramio.com/user/5482524?with_photo_id=47262416",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick auf den Burghof",
+      "alt": {
+        "de": "Blick auf den Burghof, Burg Normannstein",
+        "en": "View of the castle courtyard, Castle Normannstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Castle_Normannstein_in_Treffurt%2C_Thuringia_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Castle_Normannstein_in_Treffurt%2C_Thuringia_6.jpg/1280px-Castle_Normannstein_in_Treffurt%2C_Thuringia_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3082,
+      "height": 2311,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Castle Normannstein in Treffurt, Thuringia 6.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Normannstein_in_Treffurt,_Thuringia_6.jpg",
+      "author": "Nemracc",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Nemracc",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Normannstein in Treffurt, Thüringen Treppe und Aufzug in den Ruinen des Knappengebäudes.",
+      "alt": {
+        "de": "Burg Normannstein in Treffurt, ThüringenTreppe und Aufzug in den Ruinen des Knappengebäudes",
+        "en": "Burg Normannstein in Treffurt, Thuringia: stairs and lift in the ruins of the squires' building"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Treffurt_1994-04-23_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Treffurt_1994-04-23_03.jpg/1280px-Treffurt_1994-04-23_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2839,
+      "height": 4354,
+      "thumbWidth": 1280,
+      "thumbHeight": 1963,
+      "commonsTitle": "File:Treffurt 1994-04-23 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Treffurt_1994-04-23_03.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Treffurt, 1994",
+      "alt": {
+        "de": "Treffurt, 1994, Burg Normannstein",
+        "en": "Treffurt, 1994, Castle Normannstein"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Treffurt",
+      "en": "Treffurt"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://ritterburg-normannstein.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Normannstein",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1013350",
+    "osm": "https://www.openstreetmap.org/way/36117815",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Normannstein"
+  },
+  "meta": {
+    "key": "Q1013350",
+    "osmIds": [
+      "way/36117815"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

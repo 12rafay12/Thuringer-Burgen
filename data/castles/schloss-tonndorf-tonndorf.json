@@ -1,0 +1,219 @@
+{
+  "slug": "schloss-tonndorf-tonndorf",
+  "osmId": "way/912373279",
+  "wikidataId": "Q115675340",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.894347,
+  "lng": 11.210691,
+  "translations": {
+    "de": {
+      "name": "Schloss Tonndorf",
+      "description": "Schloss in Tonndorf, Thüringen",
+      "summary": "Tonndorf ist eine Gemeinde im Südwesten des Landkreises Weimarer Land und Teil der Verwaltungsgemeinschaft Kranichfeld.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Tonndorf_(Th%C3%BCringen)",
+        "revision": "271037700",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Castle Tonndorf",
+      "description": "Palace in Tonndorf, Thuringia",
+      "summary": "Tonndorf is a municipality in the southwest of the Weimarer Land district and part of the Kranichfeld administrative community.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Tonndorf_(Th%C3%BCringen)",
+        "revision": "271037700",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Schloss_Tonndorf_20210214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Schloss_Tonndorf_20210214.jpg/1280px-Schloss_Tonndorf_20210214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3388,
+      "height": 1905,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Schloss Tonndorf 20210214.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Tonndorf_20210214.jpg",
+      "author": "Thomas doerfer",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thomas_doerfer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Tonndorf",
+      "alt": {
+        "de": "Schloss Tonndorf",
+        "en": "Schloss Tonndorf"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Schloss_Tonndorf_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Schloss_Tonndorf_2012.JPG/1280px-Schloss_Tonndorf_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Tonndorf 2012.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Tonndorf_2012.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle Tonndorf (Thüringen) in Thuringia",
+      "alt": {
+        "de": "Schloss Tonndorf (Thüringen)",
+        "en": "Castle Tonndorf (Thüringen) in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Tonndorf_2012-07-22_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Tonndorf_2012-07-22_01.jpg/1280px-Tonndorf_2012-07-22_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Tonndorf 2012-07-22 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tonndorf_2012-07-22_01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2012 in Tonndorf",
+      "alt": {
+        "de": "Bild von Schloss Tonndorf",
+        "en": "Picture of Castle Tonndorf"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Tonndorf_1995-05-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Tonndorf_1995-05-01_01.jpg/1280px-Tonndorf_1995-05-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2783,
+      "height": 4048,
+      "thumbWidth": 1280,
+      "thumbHeight": 1862,
+      "commonsTitle": "File:Tonndorf 1995-05-01 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tonndorf_1995-05-01_01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tonndorf, 1995",
+      "alt": {
+        "de": "Tonndorf, 1995",
+        "en": "Tonndorf, 1995"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/19850705021NR_Tonndorf_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/19850705021NR_Tonndorf_Schlo%C3%9F.jpg/1280px-19850705021NR_Tonndorf_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2752,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 1395,
+      "commonsTitle": "File:19850705021NR Tonndorf Schloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:19850705021NR_Tonndorf_Schlo%C3%9F.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "05.07.1985 5301 [99438] Tonndorf: Schloß Tonndorf (GMP: 50.894311,11.210597). Derzeit Altersheim. Fünfeckige Anlage, runder Bergfried und Teile der Gebäude aus dem 12. Jh. Wesentliche Bauphase nach 1680 unter Kurmainzer Herrschaft. Um 1900 Reko. Inschrift und Wappen über dem Portal zum Schlosshof: TRECENTIS ANNIS OPPIGNORATA SATRAPIA TONDORFF RESTITVITVR ANSELMI REGENTIS IVRIBVS (\"Die durch dreihundert Jahre verpfändete Statthalterschaft Tonndorf kehrt in den rechtmässigen Besitz des Fürsten Anselmus zurück.\") Addiert man die gross gedruckten Buchstaben in ihrer Bedeutung als römische Ziffern, ergibt sich die Jahreszahl der Inschrift (sog. Chronogramm). Die darüber dargestellten Wappen sind die des Mainzer Regenten sowie der Stadt Erfurt (Erfurter Rad mit sechs Speichen). [F19850704A68.jpg]19850705021NR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Tonndorf",
+        "en": "Picture of Castle Tonndorf"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/19850705025NR_Tonndorf_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/19850705025NR_Tonndorf_Schlo%C3%9F.jpg/1280px-19850705025NR_Tonndorf_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2346,
+      "height": 2904,
+      "thumbWidth": 1280,
+      "thumbHeight": 1584,
+      "commonsTitle": "File:19850705025NR Tonndorf Schloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:19850705025NR_Tonndorf_Schlo%C3%9F.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "05.07.1985 5301 [99438] Tonndorf: Schloß Tonndorf (GMP: 50.894311,11.210597). Derzeit Altersheim. Fünfeckige Anlage, runder Bergfried und Teile der Gebäude aus dem 12. Jh. Wesentliche Bauphase nach 1680 unter Kurmainzer Herrschaft. Um 1900 Rekonstruktion. [F19850704A70.jpg]19850705025NR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Tonndorf",
+        "en": "Picture of Castle Tonndorf"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/19850705016NR_Tonndorf_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/19850705016NR_Tonndorf_Schlo%C3%9F.jpg/1280px-19850705016NR_Tonndorf_Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2295,
+      "height": 2948,
+      "thumbWidth": 1280,
+      "thumbHeight": 1644,
+      "commonsTitle": "File:19850705016NR Tonndorf Schloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:19850705016NR_Tonndorf_Schlo%C3%9F.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "05.07.1985 DDR 5301 [99438] Tonndorf: Schloß Tonndorf (GMP: 50.894311,11.210597). Erstmals urkundlich erwähnt wird die Burg 1201 in einem Urkundenbuch des Klosters Paulinzella. Historiker nehmen an, dass die zur Zeit der Renaissance zum Schloß ausgebaute Burg schon zur Zeit Heinrich I. während des Waffenstillstandes mit Ungarn (924-933) zum Schutz der alten Handelsstraße, die von Erfurt nach Böhmen führte, angelegt wurde. Die Kriegswirren des II. WK sehen das Schloß als Lazarett, unter Besetzung durch amerikanische, dann sowjetische Truppen und schließlich als Unterbringung für ca. 100 Umsiedler. 1947 übernimmt die Sozialversicherungsanstalt Thüringen das Schloß und richtet hier eine Silikose- und Tuberkuloseheilanstalt ein. Ab 1968 Alten- und Pflegeheim. [F19850704A66.jpg]19850705016NR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Schloss Tonndorf",
+        "en": "Picture of Castle Tonndorf"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Tonndorf",
+      "en": "Tonndorf"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": "https://www.schloss-tonndorf.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Tonndorf_(Th%C3%BCringen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q115675340",
+    "osm": "https://www.openstreetmap.org/way/912373279",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Tonndorf"
+  },
+  "meta": {
+    "key": "Q115675340",
+    "osmIds": [
+      "way/912373279"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": [
+      "way/249628328"
+    ]
+  }
+}

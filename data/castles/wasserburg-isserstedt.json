@@ -1,0 +1,154 @@
+{
+  "slug": "wasserburg-isserstedt",
+  "osmId": null,
+  "wikidataId": "Q2550834",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.9597,
+  "lng": 11.5242,
+  "translations": {
+    "de": {
+      "name": "Wasserburg Isserstedt",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Wasserburg Isserstedt ist eine abgegangene Wasserburg am südöstlichen Rand des Jenaer Stadtteils Isserstedt in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Isserstedt",
+        "revision": "241597998",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wasserburg Isserstedt",
+      "description": "castle in Thuringia, Germany",
+      "summary": "The Wasserburg Isserstedt is a lost moated castle on the southeastern edge of the Jena district of Isserstedt in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Isserstedt",
+        "revision": "241597998",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Graben_und_Plateau_Wasserburg_Isserstedt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Graben_und_Plateau_Wasserburg_Isserstedt.JPG/1280px-Graben_und_Plateau_Wasserburg_Isserstedt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Graben und Plateau Wasserburg Isserstedt.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Graben_und_Plateau_Wasserburg_Isserstedt.JPG",
+      "author": "Claudia Sadewasser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Xerini",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Graben und Plateau Wasserburg Isserstedt",
+      "alt": {
+        "de": "Graben und Plateau Wasserburg Isserstedt",
+        "en": "Ditch and plateau, Wasserburg Isserstedt"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Burggartenweg_Wasserburg_Isserstedt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Burggartenweg_Wasserburg_Isserstedt.JPG/1280px-Burggartenweg_Wasserburg_Isserstedt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burggartenweg Wasserburg Isserstedt.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burggartenweg_Wasserburg_Isserstedt.JPG",
+      "author": "Claudia Sadewasser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Xerini",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burggartenweg Wasserburg Isserstedt",
+      "alt": {
+        "de": "Burggartenweg Wasserburg Isserstedt",
+        "en": "Burggartenweg, Wasserburg Isserstedt"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Behauener_Stein_Wasserburg_Isserstedt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Behauener_Stein_Wasserburg_Isserstedt.JPG/1280px-Behauener_Stein_Wasserburg_Isserstedt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Behauener Stein Wasserburg Isserstedt.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Behauener_Stein_Wasserburg_Isserstedt.JPG",
+      "author": "Claudia Sadewasser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Xerini",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Behauener Stein Wasserburg Isserstedt",
+      "alt": {
+        "de": "Behauener Stein Wasserburg Isserstedt",
+        "en": "Hewn stone, Wasserburg Isserstedt"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Graben_Wasserburg_Isserstedt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Graben_Wasserburg_Isserstedt.JPG/1280px-Graben_Wasserburg_Isserstedt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Graben Wasserburg Isserstedt.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Graben_Wasserburg_Isserstedt.JPG",
+      "author": "Claudia Sadewasser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Xerini",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Graben Wasserburg Isserstedt",
+      "alt": {
+        "de": "Graben Wasserburg Isserstedt",
+        "en": "Ditch, Wasserburg Isserstedt"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Jena",
+      "en": "Jena"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wasserburg_Isserstedt",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2550834",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wasserburg_Isserstedt"
+  },
+  "meta": {
+    "key": "Q2550834",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

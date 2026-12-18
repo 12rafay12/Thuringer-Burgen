@@ -1,0 +1,217 @@
+{
+  "slug": "burgruine-schauenforst",
+  "osmId": "way/204533550",
+  "wikidataId": "Q1015501",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.785449,
+  "lng": 11.44294,
+  "translations": {
+    "de": {
+      "name": "Burgruine Schauenforst",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burgruine Schauenforst ist die Ruine einer mittelalterlichen Höhenburg nahe Rödelwitz, einem Ortsteil der Gemeinde Uhlstädt-Kirchhasel, im Landkreis Saalfeld-Rudolstadt in Ostthüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Schauenforst",
+        "revision": "234753284",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Castle ruin Schauenforst",
+      "description": "castle ruin",
+      "summary": "The Burgruine Schauenforst is the ruin of a medieval hilltop castle near Rödelwitz, a district of the municipality of Uhlstädt-Kirchhasel, in the Saalfeld-Rudolstadt district in East Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Schauenforst",
+        "revision": "234753284",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Schauenforst2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Schauenforst2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 438,
+      "thumbWidth": 1280,
+      "thumbHeight": 1869,
+      "commonsTitle": "File:Schauenforst2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schauenforst2.jpg",
+      "author": "Carmen Lippelt",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Schauenforst bei Rödelwitz",
+      "alt": {
+        "de": "Burgruine Schauenforst bei Rödelwitz",
+        "en": "Schauenforst castle ruin near Rödelwitz"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Burgruine_schauenforst_march_2025_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Burgruine_schauenforst_march_2025_a.jpg/1280px-Burgruine_schauenforst_march_2025_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burgruine schauenforst march 2025 a.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_schauenforst_march_2025_a.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burgruine Schauenforst bei Rödelwitz 2025",
+      "alt": {
+        "de": "Burgruine Schauenforst bei Rödelwitz 2025",
+        "en": "Schauenforst castle ruin near Rödelwitz, 2025"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Burgruine_schauenforst_march_2025_c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Burgruine_schauenforst_march_2025_c.jpg/1280px-Burgruine_schauenforst_march_2025_c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burgruine schauenforst march 2025 c.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_schauenforst_march_2025_c.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burgruine Schauenforst bei Rödelwitz 2025",
+      "alt": {
+        "de": "Burgruine Schauenforst bei Rödelwitz 2025",
+        "en": "Schauenforst castle ruin near Rödelwitz, 2025"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Burgruine_schauenforst_march_2025_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Burgruine_schauenforst_march_2025_b.jpg/1280px-Burgruine_schauenforst_march_2025_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burgruine schauenforst march 2025 b.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_schauenforst_march_2025_b.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burgruine Schauenforst bei Rödelwitz 2025",
+      "alt": {
+        "de": "Burgruine Schauenforst bei Rödelwitz 2025",
+        "en": "Schauenforst castle ruin near Rödelwitz, 2025"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Schauenforst_2015-04-24_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Schauenforst_2015-04-24_01.jpg/1280px-Schauenforst_2015-04-24_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schauenforst 2015-04-24 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schauenforst_2015-04-24_01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schauenforst 2015",
+      "alt": {
+        "de": "Schauenforst 2015",
+        "en": "Schauenforst 2015"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Schauenforst_2015-04-24_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Schauenforst_2015-04-24_02.jpg/1280px-Schauenforst_2015-04-24_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3456,
+      "height": 4608,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Schauenforst 2015-04-24 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schauenforst_2015-04-24_02.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schauenforst 2015",
+      "alt": {
+        "de": "Schauenforst 2015",
+        "en": "Schauenforst 2015"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Schauenforst_2014-10-31_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Schauenforst_2014-10-31_03.jpg/1280px-Schauenforst_2014-10-31_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schauenforst 2014-10-31 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schauenforst_2014-10-31_03.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2014 in Rödelwitz",
+      "alt": {
+        "de": "Bild von Burgruine Schauenforst",
+        "en": "Picture of Castle ruin Schauenforst"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Uhlstädt-Kirchhasel",
+      "en": "Uhlstädt-Kirchhasel"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Schauenforst",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1015501",
+    "osm": "https://www.openstreetmap.org/way/204533550",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burgruine_Schauenforst"
+  },
+  "meta": {
+    "key": "Q1015501",
+    "osmIds": [
+      "way/204533550"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "slug": "raubschloss-graefenroda",
+  "osmId": "way/103436190",
+  "wikidataId": "Q2133030",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.719716,
+  "lng": 10.796635,
+  "translations": {
+    "de": {
+      "name": "Raubschloss (Gräfenroda)",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Das Raubschloss war eine hochmittelalterliche Befestigungsanlage bei Gräfenroda auf dem westlichen Bergsporn des Arlesberges, auch Alte Burg genannt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Raubschloss_(Gr%C3%A4fenroda)",
+        "revision": "258172356",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Raubschloss",
+      "description": "human settlement in Germany",
+      "summary": "The Raubschloss was a High Medieval fortification near Gräfenroda on the western rocky spur of the Arlesberg, also called Alte Burg.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Raubschloss_(Gr%C3%A4fenroda)",
+        "revision": "258172356",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/D%C3%B6rrberg%2C_IK%2C_Raubschlo%C3%9F%2C_Ringmauer_an_der_Steilseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/D%C3%B6rrberg%2C_IK%2C_Raubschlo%C3%9F%2C_Ringmauer_an_der_Steilseite.jpg/1280px-D%C3%B6rrberg%2C_IK%2C_Raubschlo%C3%9F%2C_Ringmauer_an_der_Steilseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Dörrberg, IK, Raubschloß, Ringmauer an der Steilseite.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:D%C3%B6rrberg,_IK,_Raubschlo%C3%9F,_Ringmauer_an_der_Steilseite.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ringmauer am Steilabhang",
+      "alt": {
+        "de": "Ringmauer am Steilabhang, Raubschloss (Gräfenroda)",
+        "en": "Ring wall on the steep slope, Raubschloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/D%C3%B6rrberg_Raubritterburg_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/D%C3%B6rrberg_Raubritterburg_1.jpg/1280px-D%C3%B6rrberg_Raubritterburg_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2832,
+      "height": 2128,
+      "thumbWidth": 1280,
+      "thumbHeight": 962,
+      "commonsTitle": "File:Dörrberg Raubritterburg 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:D%C3%B6rrberg_Raubritterburg_1.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruine der Raubritterburg in Dörrberg bei Gräfenroda (Deutschland).",
+      "alt": {
+        "de": "Ruine der Raubritterburg in Dörrberg bei Gräfenroda (Deutschland)",
+        "en": "Ruin of the robber-baron castle in Dörrberg near Gräfenroda (Germany), Raubschloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Ritterburg_D%C3%B6rrberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ritterburg_D%C3%B6rrberg.jpg/1280px-Ritterburg_D%C3%B6rrberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2832,
+      "height": 2128,
+      "thumbWidth": 1280,
+      "thumbHeight": 962,
+      "commonsTitle": "File:Ritterburg Dörrberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ritterburg_D%C3%B6rrberg.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Grundriß der ehemaligen Raubritterburg in Dörrberg bei Gräfenroda (Deutschland).",
+      "alt": {
+        "de": "Grundriß der ehemaligen Raubritterburg in Dörrberg bei Gräfenroda (Deutschland)",
+        "en": "Floor plan of the former robber-baron castle in Dörrberg near Gräfenroda (Germany), Raubschloss"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Raubschloss_%28Gr%C3%A4fenroda%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Raubschloss_%28Gr%C3%A4fenroda%29_2.jpg/1280px-Raubschloss_%28Gr%C3%A4fenroda%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2832,
+      "height": 2128,
+      "thumbWidth": 1280,
+      "thumbHeight": 962,
+      "commonsTitle": "File:Raubschloss (Gräfenroda) 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raubschloss_(Gr%C3%A4fenroda)_2.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Raubschloss (Gräfenroda)",
+      "alt": {
+        "de": "Raubschloss (Gräfenroda)",
+        "en": "Raubschloss (Gräfenroda)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Raubschloss_%28Gr%C3%A4fenroda%29_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Raubschloss_%28Gr%C3%A4fenroda%29_4.jpg/1280px-Raubschloss_%28Gr%C3%A4fenroda%29_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2832,
+      "height": 2128,
+      "thumbWidth": 1280,
+      "thumbHeight": 962,
+      "commonsTitle": "File:Raubschloss (Gräfenroda) 4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raubschloss_(Gr%C3%A4fenroda)_4.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Raubschloss (Gräfenroda)",
+      "alt": {
+        "de": "Raubschloss (Gräfenroda)",
+        "en": "Raubschloss (Gräfenroda)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Raubschloss_%28Gr%C3%A4fenroda%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Raubschloss_%28Gr%C3%A4fenroda%29_3.jpg/1280px-Raubschloss_%28Gr%C3%A4fenroda%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2832,
+      "height": 2128,
+      "thumbWidth": 1280,
+      "thumbHeight": 962,
+      "commonsTitle": "File:Raubschloss (Gräfenroda) 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raubschloss_(Gr%C3%A4fenroda)_3.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Raubschloss (Gräfenroda)Raubschloss (Gräfenroda)",
+      "alt": {
+        "de": "Raubschloss (Gräfenroda)Raubschloss (Gräfenroda)",
+        "en": "Raubschloss (Gräfenroda)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Raubschloss_%28Gr%C3%A4fenroda%29_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Raubschloss_%28Gr%C3%A4fenroda%29_5.jpg/1280px-Raubschloss_%28Gr%C3%A4fenroda%29_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2832,
+      "height": 2128,
+      "thumbWidth": 1280,
+      "thumbHeight": 962,
+      "commonsTitle": "File:Raubschloss (Gräfenroda) 5.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raubschloss_(Gr%C3%A4fenroda)_5.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Raubschloss (Gräfenroda)",
+      "alt": {
+        "de": "Raubschloss (Gräfenroda)",
+        "en": "Raubschloss (Gräfenroda)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Gräfenroda",
+      "en": "Gräfenroda"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Raubschloss_(Gr%C3%A4fenroda)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2133030",
+    "osm": "https://www.openstreetmap.org/way/103436190",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Raubschloss_(Gr%C3%A4fenroda)"
+  },
+  "meta": {
+    "key": "Q2133030",
+    "osmIds": [
+      "way/103436190"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

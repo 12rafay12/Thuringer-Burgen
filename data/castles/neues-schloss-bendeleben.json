@@ -1,0 +1,155 @@
+{
+  "slug": "neues-schloss-bendeleben",
+  "osmId": "way/203808790",
+  "wikidataId": "Q115675417",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.370474,
+  "lng": 11.002706,
+  "translations": {
+    "de": {
+      "name": "Neues Schloss Bendeleben",
+      "description": "Schloss in Kyffhäuserland, Thüringen",
+      "summary": "Das Neue Schloss gehört zum Gut Bendeleben in Bendeleben (Kyffhäuserland). Es wurde 1860/61 westlich des Gutshofes nach Plänen des Braunschweiger Baurats Brake gebaut. Bauherr war die Familie von Krause. Der Kaufmann Wilhelm Hugo Krause aus Braunschweig hatte das Rittergut 1849 von der Familie von Uckermann gekauft. 1946 wurde Wilhelm von Krause entschädigungslos enteignet. Nach 1991 kam die Familie von Arnim als Alteigentümerin zurück.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Gut Bendeleben.",
+        "url": "https://de.wikipedia.org/wiki/Gut_Bendeleben",
+        "references": [
+          "https://de.wikipedia.org/wiki/Gut_Bendeleben"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Neues Schloss Bendeleben",
+      "description": "Palace in Kyffhäuserland, Thuringia",
+      "summary": "The New Palace belongs to Gut Bendeleben in Bendeleben (Kyffhäuserland). It was built in 1860/61 west of the manor yard to plans by the Brunswick building councillor Brake. The client was the von Krause family. The merchant Wilhelm Hugo Krause of Brunswick had bought the estate from the von Uckermann family in 1849. In 1946 Wilhelm von Krause was expropriated without compensation. After 1991 the von Arnim family returned as former owners.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Gut Bendeleben.",
+        "url": "https://de.wikipedia.org/wiki/Gut_Bendeleben",
+        "references": [
+          "https://de.wikipedia.org/wiki/Gut_Bendeleben"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Bendeleben_Neues_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bendeleben_Neues_Schloss.JPG/1280px-Bendeleben_Neues_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Bendeleben Neues Schloss.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bendeleben_Neues_Schloss.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "New Castle in Bendeleben / Thuringia",
+      "alt": {
+        "de": "Neues Schloss in Bendeleben / Thüringen",
+        "en": "New Castle in Bendeleben / Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Bendeleben%2C_das_Neue_Schloss-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bendeleben%2C_das_Neue_Schloss-1.jpg/1280px-Bendeleben%2C_das_Neue_Schloss-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5085,
+      "height": 3215,
+      "thumbWidth": 1280,
+      "thumbHeight": 809,
+      "commonsTitle": "File:Bendeleben, das Neue Schloss-1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bendeleben,_das_Neue_Schloss-1.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bendeleben, the new castle",
+      "alt": {
+        "de": "Bendeleben, das Neue Schloss",
+        "en": "Bendeleben, the new castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Bendeleben%2C_Teich_im_Schlosspark_und_Neues_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Bendeleben%2C_Teich_im_Schlosspark_und_Neues_Schloss.jpg/1280px-Bendeleben%2C_Teich_im_Schlosspark_und_Neues_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5031,
+      "height": 3310,
+      "thumbWidth": 1280,
+      "thumbHeight": 842,
+      "commonsTitle": "File:Bendeleben, Teich im Schlosspark und Neues Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bendeleben,_Teich_im_Schlosspark_und_Neues_Schloss.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bendeleben, pond in the castle park and new castle",
+      "alt": {
+        "de": "Bendeleben, Teich im Schlosspark und Neues Schloss",
+        "en": "Bendeleben, pond in the castle park and new castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Bendeleben%2C_das_Neue_Schloss-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Bendeleben%2C_das_Neue_Schloss-2.jpg/1280px-Bendeleben%2C_das_Neue_Schloss-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3177,
+      "height": 5183,
+      "thumbWidth": 1280,
+      "thumbHeight": 2088,
+      "commonsTitle": "File:Bendeleben, das Neue Schloss-2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bendeleben,_das_Neue_Schloss-2.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bendeleben, the new castle",
+      "alt": {
+        "de": "Bendeleben, das Neue Schloss",
+        "en": "Bendeleben, the new castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kyffhäuserland",
+      "en": "Kyffhäuserland"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q115675417",
+    "osm": "https://www.openstreetmap.org/way/203808790",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Neues_Schloss_Bendeleben"
+  },
+  "meta": {
+    "key": "Q115675417",
+    "osmIds": [
+      "way/203808790"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

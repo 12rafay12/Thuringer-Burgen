@@ -1,0 +1,222 @@
+{
+  "slug": "graues-schloss",
+  "osmId": "way/204364802",
+  "wikidataId": "Q1543801",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.078066,
+  "lng": 10.331753,
+  "translations": {
+    "de": {
+      "name": "Graues Schloss",
+      "description": "Schloss in Mihla, Amt Creuzburg, Wartburgkreis, Thüringen",
+      "summary": "Das Graue Schloss ist ein ehemaliges Wohnschloss, das auf den Grundmauern einer mittelalterlichen Wasserburg am Ufer der Werra bei Mihla im Wartburgkreis in Thüringen erbaut wurde. Seine baulichen Reste befinden sich auf 190 Meter Höhe im Westen der historischen Ortslage von Mihla, unmittelbar am Ufer der Werra und dem hier einmündenden Flüsschen Lauterbach.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Graues_Schloss_(Mihla)",
+        "revision": "263379791",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Grey Castle",
+      "description": "Castle in Mihla, Thuringia, Germany",
+      "summary": "The Graue Schloss is a former residential palace built on the foundation walls of a medieval moated castle on the bank of the Werra near Mihla in the Wartburgkreis in Thuringia. Its structural remains are located at an altitude of 190 metres in the west of the historic village area of Mihla, directly on the bank of the Werra and the small river Lauterbach that flows into it here.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Graues_Schloss_(Mihla)",
+        "revision": "263379791",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/WAK_MIHLA_GRAUES_SCHLOSS2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/WAK_MIHLA_GRAUES_SCHLOSS2.jpg/1280px-WAK_MIHLA_GRAUES_SCHLOSS2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:WAK MIHLA GRAUES SCHLOSS2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_MIHLA_GRAUES_SCHLOSS2.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The castle Graues Schloss in Mihla",
+      "alt": {
+        "de": "Das Graue Schloss in Mihla",
+        "en": "The castle Graues Schloss in Mihla, Grey Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Mihla%2C_Graues_Schloss_Amt_Creuzburg_20250223_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Mihla%2C_Graues_Schloss_Amt_Creuzburg_20250223_0001.jpg/1280px-Mihla%2C_Graues_Schloss_Amt_Creuzburg_20250223_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7916,
+      "height": 5157,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Mihla, Graues Schloss Amt Creuzburg 20250223 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mihla,_Graues_Schloss_Amt_Creuzburg_20250223_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Amt Creuzburg: Mihla, Graues Schloss",
+      "alt": {
+        "de": "Amt Creuzburg: Mihla, Graues Schloss",
+        "en": "Amt Creuzburg: Mihla, Graues Schloss, Grey Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Mihla_Graues_Schloss_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Mihla_Graues_Schloss_01.JPG/1280px-Mihla_Graues_Schloss_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4934,
+      "height": 3262,
+      "thumbWidth": 1280,
+      "thumbHeight": 846,
+      "commonsTitle": "File:Mihla Graues Schloss 01.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mihla_Graues_Schloss_01.JPG",
+      "author": "J.-H. Janßen",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:J.-H._Jan%C3%9Fen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The Grey Castle ( Graues Schloss ) in Mihla , Wartburgkreis , Thuringia , Germany . The listed cultural heritage monument is used as a hotel and restaurant.",
+      "alt": {
+        "de": "Das Graue Schloss in Mihla, Wartburgkreis, Thüringen, Deutschland",
+        "en": "The Grey Castle (Graues Schloss) in Mihla, Wartburgkreis, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Mihla_Graues_Schloss_09.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Mihla_Graues_Schloss_09.JPG/1280px-Mihla_Graues_Schloss_09.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4927,
+      "height": 3515,
+      "thumbWidth": 1280,
+      "thumbHeight": 913,
+      "commonsTitle": "File:Mihla Graues Schloss 09.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mihla_Graues_Schloss_09.JPG",
+      "author": "J.-H. Janßen",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:J.-H._Jan%C3%9Fen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The Grey Castle ( Graues Schloss ) in Mihla , Wartburgkreis , Thuringia , Germany . The listed cultural heritage monument is used as a hotel and restaurant.",
+      "alt": {
+        "de": "Das Graue Schloss in Mihla, Wartburgkreis, Thüringen, Deutschland",
+        "en": "The Grey Castle (Graues Schloss) in Mihla, Wartburgkreis, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Mihla_Graues_Schloss_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Mihla_Graues_Schloss_06.JPG/1280px-Mihla_Graues_Schloss_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4874,
+      "height": 2824,
+      "thumbWidth": 1280,
+      "thumbHeight": 742,
+      "commonsTitle": "File:Mihla Graues Schloss 06.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mihla_Graues_Schloss_06.JPG",
+      "author": "J.-H. Janßen",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:J.-H._Jan%C3%9Fen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The Grey Castle ( Graues Schloss ) in Mihla , Wartburgkreis , Thuringia , Germany . The listed cultural heritage monument is used as a hotel and restaurant.",
+      "alt": {
+        "de": "Das Graue Schloss in Mihla, Wartburgkreis, Thüringen, Deutschland",
+        "en": "The Grey Castle (Graues Schloss) in Mihla, Wartburgkreis, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Mihla_Graues_Schloss_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Mihla_Graues_Schloss_04.JPG/1280px-Mihla_Graues_Schloss_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3240,
+      "height": 4528,
+      "thumbWidth": 1280,
+      "thumbHeight": 1789,
+      "commonsTitle": "File:Mihla Graues Schloss 04.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mihla_Graues_Schloss_04.JPG",
+      "author": "J.-H. Janßen",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:J.-H._Jan%C3%9Fen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The Grey Castle ( Graues Schloss ) in Mihla , Wartburgkreis , Thuringia , Germany . The listed cultural heritage monument is used as a hotel and restaurant.",
+      "alt": {
+        "de": "Das Graue Schloss in Mihla, Wartburgkreis, Thüringen, Deutschland",
+        "en": "The Grey Castle (Graues Schloss) in Mihla, Wartburgkreis, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Mihla_Graues_Schloss_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Mihla_Graues_Schloss_03.JPG/1280px-Mihla_Graues_Schloss_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3222,
+      "height": 4574,
+      "thumbWidth": 1280,
+      "thumbHeight": 1817,
+      "commonsTitle": "File:Mihla Graues Schloss 03.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mihla_Graues_Schloss_03.JPG",
+      "author": "J.-H. Janßen",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:J.-H._Jan%C3%9Fen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Stair tower of Grey Castle ( Graues Schloss ) in Mihla , Wartburgkreis , Thuringia , Germany . The listed cultural heritage monument is used as a hotel and restaurant.",
+      "alt": {
+        "de": "Treppenturm des Grauen Schlosses in Mihla, Wartburgkreis, Thüringen, Deutschland",
+        "en": "Stair tower of Grey Castle (Graues Schloss) in Mihla, Wartburgkreis, Thuringia, Germany"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1536,
+    "location": {
+      "de": "Amt Creuzburg",
+      "en": "Amt Creuzburg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Graues_Schloss_(Mihla)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1543801",
+    "osm": "https://www.openstreetmap.org/way/204364802",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Graues_Schloss"
+  },
+  "meta": {
+    "key": "Q1543801",
+    "osmIds": [
+      "way/204364802"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

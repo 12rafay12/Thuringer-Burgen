@@ -1,0 +1,11 @@
+{
+  "note": "Castles shown as cards on the home page, in this order. The first one is shown large. Only castles whose hero image has a clear licence (licenseStatus 'ok') belong here. Edit by hand; the slugs must exist in data/castles/.",
+  "slugs": [
+    "veste-heldburg",
+    "schloss-friedenstein",
+    "schloss-sondershausen",
+    "schloss-altenstein",
+    "leuchtenburg-seitenroda",
+    "veste-wachsenburg"
+  ]
+}

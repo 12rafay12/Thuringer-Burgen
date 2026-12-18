@@ -1,0 +1,222 @@
+{
+  "slug": "burg-hanstein",
+  "osmId": "relation/7760866",
+  "wikidataId": "Q883888",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.339474,
+  "lng": 9.94043,
+  "translations": {
+    "de": {
+      "name": "Burg Hanstein",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burg Hanstein ist eine Burgruine bei Bornhagen im thüringischen Landkreis Eichsfeld und gilt als eine der größten Burgruinen Mitteldeutschlands.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Hanstein",
+        "revision": "270591186",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Hanstein Castle",
+      "description": "castle",
+      "summary": "Hanstein Castle is a ruined castle in Central Germany near Bornhagen in the Eichsfeld, situated above the river Werra in Thuringia. The name of the nobles von Hansteins, most notable Fritz Huschke von Hanstein, derived from the castle.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Hanstein_Castle",
+        "revision": "1338918156",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Burg_Hanstein_2022-05-28_b.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Burg_Hanstein_2022-05-28_b.JPG/1280px-Burg_Hanstein_2022-05-28_b.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Hanstein 2022-05-28 b.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Hanstein_2022-05-28_b.JPG",
+      "author": "Baummapper",
+      "authorUrl": "http://de.wikipedia.org/wiki/Benutzer:Baummapper",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Burg Hanstein , eine Teilruine bei Bornhagen im Landkreis Eichsfeld , Thüringen, Deutschland. Blick von Südosten, mit Gebäuden des Ortsteils Rimbach .",
+      "alt": {
+        "de": "Die Burg Hanstein, eine Teilruine bei Bornhagen im Landkreis Eichsfeld, Thüringen, Deutschland",
+        "en": "Burg Hanstein, a partial ruin near Bornhagen in the Eichsfeld district, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Castle_Hanstein_%2835979803751%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Castle_Hanstein_%2835979803751%29.jpg/1280px-Castle_Hanstein_%2835979803751%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 10791,
+      "height": 3162,
+      "thumbWidth": 1280,
+      "thumbHeight": 375,
+      "commonsTitle": "File:Castle Hanstein (35979803751).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Hanstein_(35979803751).jpg",
+      "author": "Magnus Hagdorn from UK",
+      "authorUrl": "https://www.flickr.com/people/43405950@N07",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle Hanstein",
+      "alt": {
+        "de": "Burg Hanstein",
+        "en": "Castle Hanstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Burg_Hanstein_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Burg_Hanstein_09.jpg/1280px-Burg_Hanstein_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7532,
+      "height": 4849,
+      "thumbWidth": 1280,
+      "thumbHeight": 824,
+      "commonsTitle": "File:Burg Hanstein 09.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Hanstein_09.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Hanstein, Blick vom Nordturm nach Süden",
+      "alt": {
+        "de": "Burgruine Hanstein, Blick vom Nordturm nach Süden",
+        "en": "Hanstein castle ruin, view from the north tower to the south"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Burg_Hanstein_Bornhagen_20220303_0196.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Burg_Hanstein_Bornhagen_20220303_0196.jpg/1280px-Burg_Hanstein_Bornhagen_20220303_0196.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5879,
+      "height": 3912,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Burg Hanstein Bornhagen 20220303 0196.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Hanstein_Bornhagen_20220303_0196.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bornhagen: Burg Hanstein",
+      "alt": {
+        "de": "Bornhagen: Burg Hanstein",
+        "en": "Bornhagen: Burg Hanstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Burg_Hanstein_Bornhagen_20220303_0208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Burg_Hanstein_Bornhagen_20220303_0208.jpg/1280px-Burg_Hanstein_Bornhagen_20220303_0208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5879,
+      "height": 3912,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Burg Hanstein Bornhagen 20220303 0208.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Hanstein_Bornhagen_20220303_0208.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bornhagen: Burg Hanstein",
+      "alt": {
+        "de": "Bornhagen: Burg Hanstein",
+        "en": "Bornhagen: Burg Hanstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Burg_Hanstein_Bornhagen_20220303_0201.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Burg_Hanstein_Bornhagen_20220303_0201.jpg/1280px-Burg_Hanstein_Bornhagen_20220303_0201.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5879,
+      "height": 3912,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Burg Hanstein Bornhagen 20220303 0201.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Hanstein_Bornhagen_20220303_0201.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bornhagen: Burg Hanstein",
+      "alt": {
+        "de": "Bornhagen: Burg Hanstein",
+        "en": "Bornhagen: Burg Hanstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Burg_Hanstein_Bornhagen_20220303_0204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Burg_Hanstein_Bornhagen_20220303_0204.jpg/1280px-Burg_Hanstein_Bornhagen_20220303_0204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5879,
+      "height": 3912,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Burg Hanstein Bornhagen 20220303 0204.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Hanstein_Bornhagen_20220303_0204.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bornhagen: Burg Hanstein",
+      "alt": {
+        "de": "Bornhagen: Burg Hanstein",
+        "en": "Bornhagen: Burg Hanstein"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bornhagen",
+      "en": "Bornhagen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": "http://www.burgruine-hanstein.de",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Hanstein",
+      "en": "https://en.wikipedia.org/wiki/Hanstein_Castle"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q883888",
+    "osm": "https://www.openstreetmap.org/relation/7760866",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Hanstein"
+  },
+  "meta": {
+    "key": "Q883888",
+    "osmIds": [
+      "relation/7760866"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

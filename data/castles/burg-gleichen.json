@@ -1,0 +1,222 @@
+{
+  "slug": "burg-gleichen",
+  "osmId": "way/204232390",
+  "wikidataId": "Q315148",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.880488,
+  "lng": 10.838916,
+  "translations": {
+    "de": {
+      "name": "Burg Gleichen",
+      "description": "Burgruine im Landkreis Gotha in Thüringen",
+      "summary": "Die Burg Gleichen ist eine mittelalterliche Burgruine in Thüringen in der Flur von Wandersleben bei Gotha. Sie zählt zum Burgenensemble der Drei Gleichen und gehört heute der Stiftung Thüringer Schlösser und Gärten.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Gleichen",
+        "revision": "271652919",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Castle Gleichen",
+      "description": "castle ruin in Germany",
+      "summary": "Burg Gleichen is a medieval castle ruin in Thuringia, in the Wandersleben area near Gotha. It is part of the castle ensemble of the Drei Gleichen and today belongs to the Stiftung Thüringer Schlösser und Gärten.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Gleichen",
+        "revision": "271652919",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Burg_Gleichen_2_%28Luftaufnahme_durch_Hexacopter%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Burg_Gleichen_2_%28Luftaufnahme_durch_Hexacopter%29.png/1280px-Burg_Gleichen_2_%28Luftaufnahme_durch_Hexacopter%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 1080,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Burg Gleichen 2 (Luftaufnahme durch Hexacopter).png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Gleichen_2_(Luftaufnahme_durch_Hexacopter).png",
+      "author": "Zerbie",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Zerbie&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Gleichen aufgenommen von Süden durch meinen Hexacopter",
+      "alt": {
+        "de": "Burg Gleichen aufgenommen von Süden durch meinen Hexacopter",
+        "en": "Burg Gleichen from the south, photographed with a hexacopter"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Burg_Gleichen_und_Kaffberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Burg_Gleichen_und_Kaffberg.jpg/1280px-Burg_Gleichen_und_Kaffberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Gleichen und Kaffberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Gleichen_und_Kaffberg.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Gleichen kaj Kaffberg",
+      "alt": {
+        "de": "Burg Gleichen und Kaffberg",
+        "en": "Burg Gleichen and Kaffberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Burg_Gleichen_%28von_Holzhausen_aus%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Burg_Gleichen_%28von_Holzhausen_aus%29.jpg/1280px-Burg_Gleichen_%28von_Holzhausen_aus%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Gleichen (von Holzhausen aus).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Gleichen_(von_Holzhausen_aus).jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "kastelo Gleichen",
+      "alt": {
+        "de": "Burg Gleichen",
+        "en": "Burg Gleichen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Blick_zur_Burg_Gleichen_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Blick_zur_Burg_Gleichen_-_panoramio.jpg/1280px-Blick_zur_Burg_Gleichen_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4912,
+      "height": 2760,
+      "thumbWidth": 1280,
+      "thumbHeight": 719,
+      "commonsTitle": "File:Blick zur Burg Gleichen - panoramio.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_zur_Burg_Gleichen_-_panoramio.jpg",
+      "author": "Tobias Luksch",
+      "authorUrl": "https://web.archive.org/web/20161020111542/http://www.panoramio.com/user/2472099?with_photo_id=53756767",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick zur Burg Gleichen",
+      "alt": {
+        "de": "Blick zur Burg Gleichen",
+        "en": "View towards Burg Gleichen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Blick_von_der_M%C3%BChlburg_zur_Burg_Gleichen_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Blick_von_der_M%C3%BChlburg_zur_Burg_Gleichen_-_panoramio.jpg/1280px-Blick_von_der_M%C3%BChlburg_zur_Burg_Gleichen_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4912,
+      "height": 2760,
+      "thumbWidth": 1280,
+      "thumbHeight": 719,
+      "commonsTitle": "File:Blick von der Mühlburg zur Burg Gleichen - panoramio.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_von_der_M%C3%BChlburg_zur_Burg_Gleichen_-_panoramio.jpg",
+      "author": "Tobias Luksch",
+      "authorUrl": "https://web.archive.org/web/20161021131700/http://www.panoramio.com/user/2472099?with_photo_id=53756785",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick von der Mühlburg zur Burg Gleichen",
+      "alt": {
+        "de": "Blick von der Mühlburg zur Burg Gleichen",
+        "en": "View from the Mühlburg to Burg Gleichen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Burg_Gleichen_ca_1985.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Burg_Gleichen_ca_1985.jpg/1280px-Burg_Gleichen_ca_1985.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4368,
+      "height": 2772,
+      "thumbWidth": 1280,
+      "thumbHeight": 812,
+      "commonsTitle": "File:Burg Gleichen ca 1985.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Gleichen_ca_1985.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Gleichen, um 1985",
+      "alt": {
+        "de": "Burg Gleichen, um 1985",
+        "en": "Burg Gleichen, around 1985"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Burg_Gleichen3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Burg_Gleichen3.JPG/1280px-Burg_Gleichen3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Gleichen3.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Gleichen3.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick von Südwesten auf die Burg Gleichen bei Wandersleben (Thüringen).",
+      "alt": {
+        "de": "Blick von Südwesten auf die Burg Gleichen bei Wandersleben (Thüringen)",
+        "en": "View from the southwest of Burg Gleichen near Wandersleben (Thuringia)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1001,
+    "location": {
+      "de": "Drei Gleichen",
+      "en": "Drei Gleichen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Gleichen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q315148",
+    "osm": "https://www.openstreetmap.org/way/204232390",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Gleichen"
+  },
+  "meta": {
+    "key": "Q315148",
+    "osmIds": [
+      "way/204232390"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

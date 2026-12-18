@@ -1,0 +1,215 @@
+{
+  "slug": "burgruine-rusteberg",
+  "osmId": null,
+  "wikidataId": "Q1015496",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.3862,
+  "lng": 10.0034,
+  "translations": {
+    "de": {
+      "name": "Burgruine Rusteberg",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burgruine Rusteberg, auch Rustenberg genannt, ist eine verfallene Gipfelburg auf einem isolierten Berggipfel zwischen den Gemeinden Marth und Rustenfelde im Landkreis Eichsfeld in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Rusteberg",
+        "revision": "271888362",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgruine Rusteberg",
+      "description": "castle",
+      "summary": "The Burgruine Rusteberg, also called Rustenberg, is a ruined summit castle on an isolated mountain peak between the municipalities of Marth and Rustenfelde in the Eichsfeld district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Rusteberg",
+        "revision": "271888362",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Merian_1646_Das_Veste_Ampt_und_Berghaus_Ruestenberg_im_Eychsfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Merian_1646_Das_Veste_Ampt_und_Berghaus_Ruestenberg_im_Eychsfeld.jpg/1280px-Merian_1646_Das_Veste_Ampt_und_Berghaus_Ruestenberg_im_Eychsfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2276,
+      "height": 1989,
+      "thumbWidth": 1280,
+      "thumbHeight": 1119,
+      "commonsTitle": "File:Merian 1646 Das Veste Ampt und Berghaus Ruestenberg im Eychsfeld.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merian_1646_Das_Veste_Ampt_und_Berghaus_Ruestenberg_im_Eychsfeld.jpg",
+      "author": "Merian, Matthäus",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Das Veste Ampt und Berghaus Rüstenberg im Eÿchsfeldt",
+      "alt": {
+        "de": "Das Veste Ampt und Berghaus Rüstenberg im Eÿchsfeldt, Burgruine Rusteberg",
+        "en": "The fortified office and mountain house Rüstenberg in the Eichsfeld, Burgruine Rusteberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Wanderung_zum_Rusteberg_%2833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Wanderung_zum_Rusteberg_%2833%29.jpg/1280px-Wanderung_zum_Rusteberg_%2833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wanderung zum Rusteberg (33).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wanderung_zum_Rusteberg_(33).jpg",
+      "author": "AnDerLinde",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:AnDerLinde&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Mauerreste der Hauptburg der Rusteburg (in nördlicher Richtung)",
+      "alt": {
+        "de": "Mauerreste der Hauptburg der Rusteburg (in nördlicher Richtung), Burgruine Rusteberg",
+        "en": "Wall remains of the main castle of the Rusteburg, looking north, Burgruine Rusteberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Rusteberg_Kapelle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Rusteberg_Kapelle.jpg/1280px-Rusteberg_Kapelle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3044,
+      "height": 2172,
+      "thumbWidth": 1280,
+      "thumbHeight": 913,
+      "commonsTitle": "File:Rusteberg Kapelle.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rusteberg_Kapelle.jpg",
+      "author": "Jan Stubenitzky ( Dehio )",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Dehio",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruined chapel of Rusteberg castle",
+      "alt": {
+        "de": "Burgkapellenruine St. Michaelis auf dem Rusteberg, 15. Jh., Rundturm und Eingangsfront in den 1840er Jahren aus",
+        "en": "Ruined chapel of Rusteberg castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/De_Merian_Mainz_Trier_K%C3%B6ln_035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/De_Merian_Mainz_Trier_K%C3%B6ln_035.jpg/1280px-De_Merian_Mainz_Trier_K%C3%B6ln_035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2340,
+      "height": 3371,
+      "thumbWidth": 1280,
+      "thumbHeight": 1844,
+      "commonsTitle": "File:De Merian Mainz Trier Köln 035.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Merian_Mainz_Trier_K%C3%B6ln_035.jpg",
+      "author": "Martin Zeiller",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": null,
+      "alt": {
+        "de": "Bild von Burgruine Rusteberg",
+        "en": "Picture of Burgruine Rusteberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Rusteberg._Fr%C3%BCheres_Schloss_289.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Rusteberg._Fr%C3%BCheres_Schloss_289.jpg/1280px-Rusteberg._Fr%C3%BCheres_Schloss_289.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2286,
+      "height": 1841,
+      "thumbWidth": 1280,
+      "thumbHeight": 1031,
+      "commonsTitle": "File:Rusteberg. Früheres Schloss 289.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rusteberg._Fr%C3%BCheres_Schloss_289.jpg",
+      "author": "Walter Rassow (1873–1915) (Nachruf erschien im Zentralblatt der Bauverwaltung, Nr. 74 vom 13. September 1916, S.491f)",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Abb. 289: Rusteberg. Früheres Schloss. Planskizze zur Angabe der vorhandenen Mauereste",
+      "alt": {
+        "de": "Bild von Burgruine Rusteberg",
+        "en": "Picture of Burgruine Rusteberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/DUVAL_Rusteberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/DUVAL_Rusteberg.jpg/1280px-DUVAL_Rusteberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2216,
+      "height": 1387,
+      "thumbWidth": 1280,
+      "thumbHeight": 801,
+      "commonsTitle": "File:DUVAL Rusteberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DUVAL_Rusteberg.jpg",
+      "author": "Carl Duval",
+      "authorUrl": "https://www.wikidata.org/wiki/Q1037521",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "A view of Rusteberg castle.",
+      "alt": {
+        "de": "Ansicht der Burg Rusteberg",
+        "en": "A view of Rusteberg castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Burgruine_Rusteberg_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Burgruine_Rusteberg_Gel%C3%A4ndemodell.jpg/1280px-Burgruine_Rusteberg_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 1080,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Burgruine Rusteberg Geländemodell.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Rusteberg_Gel%C3%A4ndemodell.jpg",
+      "author": "GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0",
+      "authorUrl": null,
+      "license": "dl-de/by-2-0",
+      "licenseUrl": "https://www.govdata.de/dl-de/by-2-0",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Digitales Geländemodell, Auflösung 0,5 m, 3D Ansicht, Rohdaten: © GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0, https://www.geoportal-th.de/de-de/Downloadbereiche/Download-Offene-Geodaten-Thüringen/Download-Höhendaten",
+      "alt": {
+        "de": "Bild von Burgruine Rusteberg",
+        "en": "Picture of Burgruine Rusteberg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Marth",
+      "en": "Marth"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Rusteberg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1015496",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burgruine_Rusteberg"
+  },
+  "meta": {
+    "key": "Q1015496",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

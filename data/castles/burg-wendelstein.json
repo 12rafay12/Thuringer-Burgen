@@ -1,0 +1,223 @@
+{
+  "slug": "burg-wendelstein",
+  "osmId": "way/262520525",
+  "wikidataId": "Q1014540",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.829101,
+  "lng": 10.023308,
+  "translations": {
+    "de": {
+      "name": "Burg Wendelstein",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Wendelstein ist eine im Mittelalter errichtete Burg in der Stadt Vacha im Wartburgkreis in Thüringen. In der Burganlage wurde 1986 ein Stadtmuseum eingerichtet. Überregionale Bedeutung hat vor allem die darin präsentierte Puppensammlung im Obergeschoss.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Wendelstein",
+        "revision": "260147409",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Wendelstein",
+      "description": "castle",
+      "summary": "Burg Wendelstein is a castle built in the Middle Ages in the town of Vacha in the Wartburgkreis in Thuringia. A town museum was set up in the castle complex in 1986. Of particular national significance is the doll collection presented on the upper floor.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Wendelstein",
+        "revision": "260147409",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Burg_Wendelstein_2010-12-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Burg_Wendelstein_2010-12-02.jpg/1280px-Burg_Wendelstein_2010-12-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7000,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 731,
+      "commonsTitle": "File:Burg Wendelstein 2010-12-02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Wendelstein_2010-12-02.jpg",
+      "author": "HarryCane",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:HarryCane&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Wendelstein in Vacha, Wartburgkreis (Thüringen/ Deutschland), Kirchplatz Ecke Untertor",
+      "alt": {
+        "de": "Burg Wendelstein in Vacha, Wartburgkreis (Thüringen/ Deutschland), Kirchplatz Ecke Untertor",
+        "en": "Burg Wendelstein in Vacha, Wartburgkreis (Thuringia), Kirchplatz at the corner of Untertor"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Untertor_8a%2C_Burg_Wendelstein_Vacha_20241227_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Untertor_8a%2C_Burg_Wendelstein_Vacha_20241227_0001.jpg/1280px-Untertor_8a%2C_Burg_Wendelstein_Vacha_20241227_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8367,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 842,
+      "commonsTitle": "File:Untertor 8a, Burg Wendelstein Vacha 20241227 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Untertor_8a,_Burg_Wendelstein_Vacha_20241227_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Vacha: Untertor 8a, Burg Wendelstein",
+      "alt": {
+        "de": "Vacha: Untertor 8a, Burg Wendelstein",
+        "en": "Vacha: Untertor 8a, Burg Wendelstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Untertor_8a%2C_Burg_Wendelstein_Vacha_20241227_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Untertor_8a%2C_Burg_Wendelstein_Vacha_20241227_0002.jpg/1280px-Untertor_8a%2C_Burg_Wendelstein_Vacha_20241227_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8367,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 842,
+      "commonsTitle": "File:Untertor 8a, Burg Wendelstein Vacha 20241227 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Untertor_8a,_Burg_Wendelstein_Vacha_20241227_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Vacha: Untertor 8a, Burg Wendelstein",
+      "alt": {
+        "de": "Vacha: Untertor 8a, Burg Wendelstein",
+        "en": "Vacha: Untertor 8a, Burg Wendelstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Untertor_8a_Vacha_20180302_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Untertor_8a_Vacha_20180302_002.jpg/1280px-Untertor_8a_Vacha_20180302_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Untertor 8a Vacha 20180302 002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Untertor_8a_Vacha_20180302_002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Vacha, Untertor 8a",
+      "alt": {
+        "de": "Vacha, Untertor 8a, Burg Wendelstein",
+        "en": "Vacha, Untertor 8a, Burg Wendelstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Untertor_8a%2C_Burg_Wendelstein%2C_Bergfried_Vacha_20241227_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Untertor_8a%2C_Burg_Wendelstein%2C_Bergfried_Vacha_20241227_0001.jpg/1280px-Untertor_8a%2C_Burg_Wendelstein%2C_Bergfried_Vacha_20241227_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5178,
+      "height": 7872,
+      "thumbWidth": 1280,
+      "thumbHeight": 1946,
+      "commonsTitle": "File:Untertor 8a, Burg Wendelstein, Bergfried Vacha 20241227 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Untertor_8a,_Burg_Wendelstein,_Bergfried_Vacha_20241227_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Vacha: Untertor 8a, Burg Wendelstein, Bergfried",
+      "alt": {
+        "de": "Vacha: Untertor 8a, Burg Wendelstein, Bergfried",
+        "en": "Vacha: Untertor 8a, Burg Wendelstein, keep"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Untertor_8a_Vacha_20180302_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Untertor_8a_Vacha_20180302_003.jpg/1280px-Untertor_8a_Vacha_20180302_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4016,
+      "height": 6016,
+      "thumbWidth": 1280,
+      "thumbHeight": 1917,
+      "commonsTitle": "File:Untertor 8a Vacha 20180302 003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Untertor_8a_Vacha_20180302_003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Vacha, Untertor 8a",
+      "alt": {
+        "de": "Vacha, Untertor 8a, Burg Wendelstein",
+        "en": "Vacha, Untertor 8a, Burg Wendelstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/WendelsteinCastle-Vacha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/WendelsteinCastle-Vacha.jpg/1280px-WendelsteinCastle-Vacha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 2448,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WendelsteinCastle-Vacha.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WendelsteinCastle-Vacha.jpg",
+      "author": "Pufacz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Pufacz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Widok na zamek Wendelstein w Vacha",
+      "alt": {
+        "de": "Blick auf die Burg Wendelstein in Vacha",
+        "en": "View of Burg Wendelstein in Vacha"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1260,
+    "location": {
+      "de": "Vacha",
+      "en": "Vacha"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Wendelstein",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1014540",
+    "osm": "https://www.openstreetmap.org/way/262520525",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Wendelstein"
+  },
+  "meta": {
+    "key": "Q1014540",
+    "osmIds": [
+      "way/262520525"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

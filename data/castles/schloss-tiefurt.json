@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-tiefurt",
+  "osmId": "way/64220359",
+  "wikidataId": "Q466847",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.994119,
+  "lng": 11.363651,
+  "translations": {
+    "de": {
+      "name": "Schloss Tiefurt",
+      "description": "Schloss in Weimar, Thüringen",
+      "summary": "Schloss Tiefurt ist ein kleines Landschloss an der Ilm im Ortsteil Tiefurt der Stadt Weimar, etwa vier Kilometer östlich des Stadtzentrums gelegen. Das Schloss war Sommersitz der Herzogin Anna Amalia von Sachsen-Weimar-Eisenach. Zusammen mit dem Schlosspark Tiefurt gehört es seit 1998 als Teil des Ensembles „Klassisches Weimar“ zum UNESCO-Weltkulturerbe. Schloss Tiefurt hat den Denkmalsbereich Denkmalensemble Schloss und Park Tiefurt: Sachgesamtheit nach § 2 Abs. 1 ThDSchG; Geltungsbereich: innerhalb Robert-Blum-Straße – Denstedter Straße – nördlicher Geländekante – Ortslage Tiefurt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Tiefurt",
+        "revision": "264534846",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Tiefurt House",
+      "description": "a small stately home on the Ilm in the Tiefurt quarter of Weimar, Thuringia, Germany",
+      "summary": "Tiefurt House is a small stately home on the Ilm river in the Tiefurt quarter of Weimar, about 4 km east of the city centre. It was the summer residence of duchess Anna Amalia of Brunswick-Wolfenbüttel. Because of its importance as a centre of culture during the Weimar Classicism movement of the late 18th and early 19th centuries, the Tiefurt House was inscribed on the UNESCO World Heritage List in 1998 as part of the Classical Weimar site.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Tiefurt_House",
+        "revision": "1365740891",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Schloss_Tiefurt_Weimar_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Schloss_Tiefurt_Weimar_2015.jpg/1280px-Schloss_Tiefurt_Weimar_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2900,
+      "height": 1989,
+      "thumbWidth": 1280,
+      "thumbHeight": 878,
+      "commonsTitle": "File:Schloss Tiefurt Weimar 2015.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Tiefurt_Weimar_2015.jpg",
+      "author": "Felix König",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Felix_Koenig",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tiefurt House in Tiefurt, district of Weimar , Thuringia.",
+      "alt": {
+        "de": "Schloss Tiefurt in Tiefurt, Stadtteil von Weimar, Thüringen",
+        "en": "Tiefurt House in Tiefurt, district of Weimar, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Tiefurt_Schloss_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Tiefurt_Schloss_%2811%29.jpg/1280px-Tiefurt_Schloss_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Tiefurt Schloss (11).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiefurt_Schloss_(11).jpg",
+      "author": "Bradsills",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Bradsills&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Tiefurt",
+      "alt": {
+        "de": "Schloss Tiefurt",
+        "en": "Schloss Tiefurt"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Schlo%C3%9F_Tiefurt_2023_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Schlo%C3%9F_Tiefurt_2023_001.jpg/1280px-Schlo%C3%9F_Tiefurt_2023_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloß Tiefurt 2023 001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlo%C3%9F_Tiefurt_2023_001.jpg",
+      "author": "Sebastian Wallroth",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Sebastian_Wallroth",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloß Tiefurt 2023",
+      "alt": {
+        "de": "Schloß Tiefurt 2023",
+        "en": "Schloß Tiefurt 2023"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Schlo%C3%9F_Tiefurt_2023_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Schlo%C3%9F_Tiefurt_2023_003.jpg/1280px-Schlo%C3%9F_Tiefurt_2023_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloß Tiefurt 2023 003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlo%C3%9F_Tiefurt_2023_003.jpg",
+      "author": "Sebastian Wallroth",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Sebastian_Wallroth",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloß Tiefurt 2023",
+      "alt": {
+        "de": "Schloß Tiefurt 2023",
+        "en": "Schloß Tiefurt 2023"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Schlo%C3%9F_Tiefurt_2023_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Schlo%C3%9F_Tiefurt_2023_002.jpg/1280px-Schlo%C3%9F_Tiefurt_2023_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloß Tiefurt 2023 002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlo%C3%9F_Tiefurt_2023_002.jpg",
+      "author": "Sebastian Wallroth",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Sebastian_Wallroth",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloß Tiefurt 2023",
+      "alt": {
+        "de": "Schloß Tiefurt 2023",
+        "en": "Schloß Tiefurt 2023"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Schlo%C3%9F_Tiefurt_2023_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Schlo%C3%9F_Tiefurt_2023_004.jpg/1280px-Schlo%C3%9F_Tiefurt_2023_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloß Tiefurt 2023 004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlo%C3%9F_Tiefurt_2023_004.jpg",
+      "author": "Sebastian Wallroth",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Sebastian_Wallroth",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloß Tiefurt 2023",
+      "alt": {
+        "de": "Schloß Tiefurt 2023",
+        "en": "Schloß Tiefurt 2023"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Weimar%2C_Schlo%C3%9F_Tiefurt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Weimar%2C_Schlo%C3%9F_Tiefurt.JPG/1280px-Weimar%2C_Schlo%C3%9F_Tiefurt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Weimar, Schloß Tiefurt.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weimar,_Schlo%C3%9F_Tiefurt.JPG",
+      "author": "MichaelWE",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:MichaelWE&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "1775-76 Umbau zum herzogl. Landhaus, 1781-1806 Sommersitz unter Herzogin Anna-Amalia, 1821-28 um- und neugestaltet von Architekt Clemens Wenzeslaus Coudray, ab 1907/08 museal genutzt",
+      "alt": {
+        "de": "Bild von Schloss Tiefurt",
+        "en": "Picture of Tiefurt House"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Weimar",
+      "en": "Weimar"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.klassik-stiftung.de/schloss-und-park-tiefurt",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Tiefurt",
+      "en": "https://en.wikipedia.org/wiki/Tiefurt_House"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q466847",
+    "osm": "https://www.openstreetmap.org/way/64220359",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Tiefurt"
+  },
+  "meta": {
+    "key": "Q466847",
+    "osmIds": [
+      "way/64220359"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "slug": "burgruine-birkenstein",
+  "osmId": null,
+  "wikidataId": "Q1015252",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.3544,
+  "lng": 10.336,
+  "translations": {
+    "de": {
+      "name": "Burgruine Birkenstein",
+      "description": "Burgruine in Deutschland",
+      "summary": "Als Burgruine Birkenstein werden Reste von Höhenburgen auf dem Höhenzug Dün im thüringischen Eichsfeldkreis angesprochen. Die 1256 erstmals urkundlich erwähnte Burg wurde im 13. Jahrhundert an das Kurfürstentum Mainz verkauft. Im Ergebnis der Feldforschung wurde in den 1970er-Jahren eine als „Birkenstein II“ bezeichnete Burgstelle, kaum 300 Meter von der Hauptburg entfernt, vom Museum für Ur- und Frühgeschichte Weimar untersucht.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Birkenstein_(Eichsfeld)",
+        "revision": "272370262",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgruine Birkenstein",
+      "description": "castle ruin",
+      "summary": "The remains of hilltop castles on the Dün ridge in the Thuringian Eichsfeld district are referred to as Burgruine Birkenstein. The castle, first mentioned in documents in 1256, was sold to the Electorate of Mainz in the 13th century. As a result of fieldwork, a castle site designated \"Birkenstein II\", barely 300 metres from the main castle, was investigated by the Museum für Ur- und Frühgeschichte Weimar in the 1970s.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Birkenstein_(Eichsfeld)",
+        "revision": "272370262",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Burgruine_Birkenstein_%28Eichsfeld%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Burgruine_Birkenstein_%28Eichsfeld%29.JPG/1280px-Burgruine_Birkenstein_%28Eichsfeld%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burgruine Birkenstein (Eichsfeld).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Birkenstein_(Eichsfeld).JPG",
+      "author": "Die Ziegler",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Die_Ziegler&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine mit Hochwald bewachsen",
+      "alt": {
+        "de": "Burgruine mit Hochwald bewachsen, Burgruine Birkenstein",
+        "en": "Castle ruin overgrown with tall forest, Burgruine Birkenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/BirkensteinI_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/BirkensteinI_%281%29.jpg/1280px-BirkensteinI_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:BirkensteinI (1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BirkensteinI_(1).jpg",
+      "author": "AlteSchlösser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:AlteSchl%C3%B6sser&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Äußerer Wall an der Burgstelle Birkenstein auf der Plateauseite",
+      "alt": {
+        "de": "Äußerer Wall an der Burgstelle Birkenstein auf der Plateauseite",
+        "en": "Outer rampart at the Birkenstein castle site on the plateau side"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/BirkensteinI_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/BirkensteinI_%282%29.jpg/1280px-BirkensteinI_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:BirkensteinI (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BirkensteinI_(2).jpg",
+      "author": "AlteSchlösser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:AlteSchl%C3%B6sser&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick vom Außenwall über den Graben zur Burgstelle Birkenstein",
+      "alt": {
+        "de": "Blick vom Außenwall über den Graben zur Burgstelle Birkenstein",
+        "en": "View from the outer rampart across the ditch to the Birkenstein castle site"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/BirkensteinI_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/BirkensteinI_%284%29.jpg/1280px-BirkensteinI_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:BirkensteinI (4).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BirkensteinI_(4).jpg",
+      "author": "AlteSchlösser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:AlteSchl%C3%B6sser&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Innenfläche der Burgstelle Birkenstein",
+      "alt": {
+        "de": "Innenfläche der Burgstelle Birkenstein",
+        "en": "Interior of the Birkenstein castle site"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/BirkensteinI_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/BirkensteinI_%283%29.jpg/1280px-BirkensteinI_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:BirkensteinI (3).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BirkensteinI_(3).jpg",
+      "author": "AlteSchlösser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:AlteSchl%C3%B6sser&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Graben der Burgstelle Birkenstein",
+      "alt": {
+        "de": "Graben der Burgstelle Birkenstein",
+        "en": "Ditch of the Birkenstein castle site"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/BirkensteinI_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/BirkensteinI_%288%29.jpg/1280px-BirkensteinI_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:BirkensteinI (8).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BirkensteinI_(8).jpg",
+      "author": "AlteSchlösser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:AlteSchl%C3%B6sser&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Grabenanlage der Burgstelle Birkenstein",
+      "alt": {
+        "de": "Grabenanlage der Burgstelle Birkenstein",
+        "en": "Ditch system of the Birkenstein castle site"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Leinefelde-Worbis",
+      "en": "Leinefelde-Worbis"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Birkenstein_(Eichsfeld)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1015252",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burgruine_Birkenstein_(Eichsfeld)"
+  },
+  "meta": {
+    "key": "Q1015252",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "slug": "habichtsburg",
+  "osmId": null,
+  "wikidataId": "Q1566885",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.5866,
+  "lng": 10.3924,
+  "translations": {
+    "de": {
+      "name": "Habichtsburg",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Habichtsburg, früher Habesburg genannt, war eine mittelalterliche Felsenburg auf einem Felssporn etwa 40 Meter über dem Grund der Haßfurtschlucht westlich der Stadt Meiningen. Sie bildete mit der Stadt und dem nördlichen Stadtteil Walldorf im Zeitraum von 1008 bis 1542 eine Exklave des Hochstifts Würzburg und besaß bereits zu ihrer Entstehungszeit eine große strategische Bedeutung.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Habichtsburg",
+        "revision": "268885556",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Habichtsburg",
+      "description": "castle",
+      "summary": "The Habichtsburg, formerly called Habesburg, was a medieval rock castle on a rocky spur about 40 metres above the floor of the Haßfurtschlucht west of the town of Meiningen. Together with the town and the northern district of Walldorf, it formed an exclave of the Hochstift Würzburg from 1008 to 1542 and was already of great strategic importance at the time it was built.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Habichtsburg",
+        "revision": "268885556",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Habichtsburg-002.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Habichtsburg-002.JPG/1280px-Habichtsburg-002.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1772,
+      "height": 1181,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Habichtsburg-002.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Habichtsburg-002.JPG",
+      "author": "MacElch (Rainer Kunze)",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Halsgraben",
+      "alt": {
+        "de": "Halsgraben, Habichtsburg",
+        "en": "Neck ditch, Habichtsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Habichtsburg_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Habichtsburg_Gel%C3%A4ndemodell.jpg/1280px-Habichtsburg_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 1080,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Habichtsburg Geländemodell.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Habichtsburg_Gel%C3%A4ndemodell.jpg",
+      "author": "GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0",
+      "authorUrl": null,
+      "license": "dl-de/by-2-0",
+      "licenseUrl": "https://www.govdata.de/dl-de/by-2-0",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Digitales Geländemodell, Auflösung 0,5 m, 3D Ansicht, Rohdaten: © GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0, https://www.geoportal-th.de/de-de/Downloadbereiche/Download-Offene-Geodaten-Thüringen/Download-Höhendaten",
+      "alt": {
+        "de": "Bild von Habichtsburg",
+        "en": "Picture of Habichtsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Habichtsburg-004.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Habichtsburg-004.JPG/1280px-Habichtsburg-004.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1772,
+      "height": 1180,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Habichtsburg-004.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Habichtsburg-004.JPG",
+      "author": "MacElch (Rainer Kunze)",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Innenseite des Bergfrieds",
+      "alt": {
+        "de": "Innenseite des Bergfrieds, Habichtsburg",
+        "en": "Inside of the keep, Habichtsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Habichtsburg-005.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Habichtsburg-005.JPG/1280px-Habichtsburg-005.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1772,
+      "height": 1181,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Habichtsburg-005.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Habichtsburg-005.JPG",
+      "author": "MacElch (Rainer Kunze)",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Felsenkammer",
+      "alt": {
+        "de": "Felsenkammer, Habichtsburg",
+        "en": "Rock chamber, Habichtsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Habichtsburg-006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Habichtsburg-006.JPG/1280px-Habichtsburg-006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1772,
+      "height": 1181,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Habichtsburg-006.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Habichtsburg-006.JPG",
+      "author": "MacElch (Rainer Kunze)",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Treppen aus dem 19. Jahrhundert",
+      "alt": {
+        "de": "Treppen aus dem 19. Jahrhundert, Habichtsburg",
+        "en": "Stairs from the 19th century, Habichtsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Habichtsburg-003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Habichtsburg-003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1181,
+      "height": 1772,
+      "thumbWidth": 1280,
+      "thumbHeight": 1921,
+      "commonsTitle": "File:Habichtsburg-003.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Habichtsburg-003.JPG",
+      "author": "MacElch (Rainer Kunze)",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruine des Bergfrieds",
+      "alt": {
+        "de": "Ruine des Bergfrieds, Habichtsburg",
+        "en": "Ruin of the keep, Habichtsburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Meiningen",
+      "en": "Meiningen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Habichtsburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1566885",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Habichtsburg"
+  },
+  "meta": {
+    "key": "Q1566885",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

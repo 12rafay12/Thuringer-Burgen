@@ -1,0 +1,83 @@
+{
+  "slug": "schnabelsburg",
+  "osmId": null,
+  "wikidataId": "Q41375400",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.53445,
+  "lng": 10.765857,
+  "translations": {
+    "de": {
+      "name": "Schnabelsburg",
+      "description": "abgegangene Spornburg bei Salza-Obersalza im Landkreis Nordhausen in Thüringen",
+      "summary": "Die Schnabelsburg ist eine abgegangene Spornburg bei Salza-Obersalza im Landkreis Nordhausen in Thüringen. Ab 1366 ließen die Hohnsteiner Grafen die Burg auf einer niedrigen aus dem Kohnstein vorspringenden Bergnase errichten. Bereits 1368 wurde die Snabilsburg oder auch Snabiborg zerstört.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schnabelsburg",
+        "revision": "242892382",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schnabelsburg",
+      "description": "lost spur castle near Salza-Obersalza in the Nordhausen district in Thuringia",
+      "summary": "The Schnabelsburg is a lost spur castle near Salza-Obersalza in the Nordhausen district in Thuringia. From 1366 the counts of Hohnstein had the castle built on a low promontory projecting from the Kohnstein. As early as 1368 the Snabilsburg, or Snabiborg, was destroyed.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schnabelsburg",
+        "revision": "242892382",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Kohnstein_Nordhausen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Kohnstein_Nordhausen.JPG/1280px-Kohnstein_Nordhausen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5047,
+      "height": 2651,
+      "thumbWidth": 1280,
+      "thumbHeight": 672,
+      "commonsTitle": "File:Kohnstein Nordhausen.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kohnstein_Nordhausen.JPG",
+      "author": "Vincent Eisfeld",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Vincent_Eisfeld",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Der Kohnstein bei Nordhausen",
+      "alt": {
+        "de": "Der Kohnstein bei Nordhausen, Schnabelsburg",
+        "en": "The Kohnstein near Nordhausen, Schnabelsburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Nordhausen",
+      "en": "Nordhausen"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schnabelsburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q41375400",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q41375400",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

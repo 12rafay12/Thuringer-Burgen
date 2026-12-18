@@ -1,0 +1,228 @@
+{
+  "slug": "wittumspalais",
+  "osmId": "way/198265034",
+  "wikidataId": "Q1730975",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.97977,
+  "lng": 11.326685,
+  "translations": {
+    "de": {
+      "name": "Wittumspalais",
+      "description": "Stadtpalais in Weimar",
+      "summary": "Das Wittumspalais ist ein von der Klassik Stiftung Weimar betriebenes Museum in Weimar. Das Gebäude war langjähriger Witwensitz von Herzogin Anna Amalia und bildete zu ihren Lebzeiten ein Zentrum des gesellschaftlichen und literarischen Lebens in Weimar. Es liegt zwischen Theaterplatz, Schillerstraße, dem Zeughof und der Geleitstraße. Die von dort am Franziskanerkloster vorbeiführende Zugangsstraße mitten in der Altstadt heißt Am Palais.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wittumspalais_(Weimar)",
+        "revision": "264334916",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wittumspalais",
+      "description": "building in Weimar, Germany",
+      "summary": "The Wittumspalais is a museum in Weimar run by the Klassik Stiftung Weimar. For many years the building was the widow's seat of Duchess Anna Amalia and, during her lifetime, formed a centre of social and literary life in Weimar. It lies between Theaterplatz, Schillerstraße, the Zeughof and Geleitstraße. The access street leading there past the Franciscan monastery in the middle of the old town is called Am Palais.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wittumspalais_(Weimar)",
+        "revision": "264334916",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Weimar_Wittumspalais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Weimar_Wittumspalais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 682,
+      "height": 511,
+      "thumbWidth": 1280,
+      "thumbHeight": 959,
+      "commonsTitle": "File:Weimar Wittumspalais.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weimar_Wittumspalais.jpg",
+      "author": "Markv at Dutch Wikipedia",
+      "authorUrl": "https://en.wikipedia.org/wiki/nl:User:Markv",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wittumspalais te Weimar.",
+      "alt": {
+        "de": "Wittumspalais in Weimar",
+        "en": "Wittumspalais te Weimar"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Weimar_0200_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Weimar_0200_34.jpg/1280px-Weimar_0200_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6960,
+      "height": 4640,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Weimar 0200 34.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weimar_0200_34.jpg",
+      "author": "FrDr",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:FrDr&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wittumspalais Weimar",
+      "alt": {
+        "de": "Wittumspalais Weimar",
+        "en": "Wittumspalais Weimar"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Weimar_0200_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Weimar_0200_35.jpg/1280px-Weimar_0200_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6960,
+      "height": 4640,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Weimar 0200 35.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weimar_0200_35.jpg",
+      "author": "FrDr",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:FrDr&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wittumspalais Weimar",
+      "alt": {
+        "de": "Wittumspalais Weimar",
+        "en": "Wittumspalais Weimar"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Weimar_0200_36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Weimar_0200_36.jpg/1280px-Weimar_0200_36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6960,
+      "height": 4640,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Weimar 0200 36.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weimar_0200_36.jpg",
+      "author": "FrDr",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:FrDr&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wittumspalais Weimar",
+      "alt": {
+        "de": "Wittumspalais Weimar",
+        "en": "Wittumspalais Weimar"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Weimar_0200_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Weimar_0200_38.jpg/1280px-Weimar_0200_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6960,
+      "height": 4640,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Weimar 0200 38.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weimar_0200_38.jpg",
+      "author": "FrDr",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:FrDr&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wittumspalais Weimar",
+      "alt": {
+        "de": "Wittumspalais Weimar",
+        "en": "Wittumspalais Weimar"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Weimar_0200_37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Weimar_0200_37.jpg/1280px-Weimar_0200_37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6960,
+      "height": 4640,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Weimar 0200 37.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weimar_0200_37.jpg",
+      "author": "FrDr",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:FrDr&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wittumspalais Weimar",
+      "alt": {
+        "de": "Wittumspalais Weimar",
+        "en": "Wittumspalais Weimar"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Weimar_0200_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Weimar_0200_39.jpg/1280px-Weimar_0200_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6960,
+      "height": 4640,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Weimar 0200 39.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weimar_0200_39.jpg",
+      "author": "FrDr",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:FrDr&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wittumspalais Weimar",
+      "alt": {
+        "de": "Wittumspalais Weimar",
+        "en": "Wittumspalais Weimar"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Weimar",
+      "en": "Weimar"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wittumspalais_(Weimar)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1730975",
+    "osm": "https://www.openstreetmap.org/way/198265034",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wittumspalais_(Weimar)"
+  },
+  "meta": {
+    "key": "Q1730975",
+    "osmIds": [
+      "way/198265034"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

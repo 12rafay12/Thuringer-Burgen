@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-gluecksburg",
+  "osmId": "way/78080375",
+  "wikidataId": "Q2241209",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.397563,
+  "lng": 10.540519,
+  "translations": {
+    "de": {
+      "name": "Schloss Glücksburg",
+      "description": "Gebäude in Römhild, Thüringen, Deutschland",
+      "summary": "Die Glücksburg ist ein im 18. Jahrhundert vollendetes Schloss mit zwei Innenhöfen. Es befindet sich im nördlichen Teil der Altstadt von Römhild, Griebelstraße 28.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Gl%C3%BCcksburg_(R%C3%B6mhild)",
+        "revision": "271913739",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Glücksburg",
+      "description": "building in Römhild, Thuringia, Germany",
+      "summary": "The Glücksburg is a palace completed in the 18th century with two inner courtyards. It is located in the northern part of the old town of Römhild, Griebelstraße 28.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Gl%C3%BCcksburg_(R%C3%B6mhild)",
+        "revision": "271913739",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Schloss_Gl%C3%BCcksburg_Aussenhof.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Schloss_Gl%C3%BCcksburg_Aussenhof.JPG/1280px-Schloss_Gl%C3%BCcksburg_Aussenhof.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3934,
+      "height": 2129,
+      "thumbWidth": 1280,
+      "thumbHeight": 693,
+      "commonsTitle": "File:Schloss Glücksburg Aussenhof.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Gl%C3%BCcksburg_Aussenhof.JPG",
+      "author": "KD81",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:KD81&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Glücksburg Aussenhof",
+      "alt": {
+        "de": "Schloss Glücksburg Aussenhof",
+        "en": "Schloss Glücksburg, outer courtyard"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Denkmal_f%C3%BCr_Rektor_Jung_im_Schlossgarten_R%C3%B6mhild.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Denkmal_f%C3%BCr_Rektor_Jung_im_Schlossgarten_R%C3%B6mhild.jpg/1280px-Denkmal_f%C3%BCr_Rektor_Jung_im_Schlossgarten_R%C3%B6mhild.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2482,
+      "height": 4353,
+      "thumbWidth": 1280,
+      "thumbHeight": 2245,
+      "commonsTitle": "File:Denkmal für Rektor Jung im Schlossgarten Römhild.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denkmal_f%C3%BCr_Rektor_Jung_im_Schlossgarten_R%C3%B6mhild.jpg",
+      "author": "Stephan van Helden",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Plozessor",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "This image shows a thuringian cultural monument . It is part of the monument list from Römhild.",
+      "alt": {
+        "de": "Dieses Bild zeigt ein thüringisches Baudenkmal.Es ist Teil der Denkmalliste von Römhild, Schloss Glücksburg",
+        "en": "This image shows a thuringian cultural monument.It is part of the monument list from Römhild, Schloss Glücksburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Schloss%2C_n%C3%B6rdlicher_Innenhof_R%C3%B6mhild_20250304_0005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Schloss%2C_n%C3%B6rdlicher_Innenhof_R%C3%B6mhild_20250304_0005.jpg/1280px-Schloss%2C_n%C3%B6rdlicher_Innenhof_R%C3%B6mhild_20250304_0005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Schloss, nördlicher Innenhof Römhild 20250304 0005.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_n%C3%B6rdlicher_Innenhof_R%C3%B6mhild_20250304_0005.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Römhild: Schloss, nördlicher Innenhof",
+      "alt": {
+        "de": "Römhild: Schloss, nördlicher Innenhof, Schloss Glücksburg",
+        "en": "Römhild: palace, northern inner courtyard, Schloss Glücksburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Schloss%2C_s%C3%BCdlicher_Innenhof_R%C3%B6mhild_20250304_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Schloss%2C_s%C3%BCdlicher_Innenhof_R%C3%B6mhild_20250304_0003.jpg/1280px-Schloss%2C_s%C3%BCdlicher_Innenhof_R%C3%B6mhild_20250304_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Schloss, südlicher Innenhof Römhild 20250304 0003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_s%C3%BCdlicher_Innenhof_R%C3%B6mhild_20250304_0003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Römhild: Schloss, südlicher Innenhof",
+      "alt": {
+        "de": "Römhild: Schloss, südlicher Innenhof, Schloss Glücksburg",
+        "en": "Römhild: palace, southern inner courtyard, Schloss Glücksburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Schloss%2C_s%C3%BCdlicher_Innenhof_R%C3%B6mhild_20250304_0009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Schloss%2C_s%C3%BCdlicher_Innenhof_R%C3%B6mhild_20250304_0009.jpg/1280px-Schloss%2C_s%C3%BCdlicher_Innenhof_R%C3%B6mhild_20250304_0009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Schloss, südlicher Innenhof Römhild 20250304 0009.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_s%C3%BCdlicher_Innenhof_R%C3%B6mhild_20250304_0009.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Römhild: Schloss, südlicher Innenhof",
+      "alt": {
+        "de": "Römhild: Schloss, südlicher Innenhof, Schloss Glücksburg",
+        "en": "Römhild: palace, southern inner courtyard, Schloss Glücksburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Schloss%2C_n%C3%B6rdlicher_Innenhof_R%C3%B6mhild_20250304_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Schloss%2C_n%C3%B6rdlicher_Innenhof_R%C3%B6mhild_20250304_0001.jpg/1280px-Schloss%2C_n%C3%B6rdlicher_Innenhof_R%C3%B6mhild_20250304_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8434,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 835,
+      "commonsTitle": "File:Schloss, nördlicher Innenhof Römhild 20250304 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_n%C3%B6rdlicher_Innenhof_R%C3%B6mhild_20250304_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Römhild: Schloss, nördlicher Innenhof",
+      "alt": {
+        "de": "Römhild: Schloss, nördlicher Innenhof, Schloss Glücksburg",
+        "en": "Römhild: palace, northern inner courtyard, Schloss Glücksburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Schloss%2C_n%C3%B6rdlicher_Innenhof_R%C3%B6mhild_20250304_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Schloss%2C_n%C3%B6rdlicher_Innenhof_R%C3%B6mhild_20250304_0003.jpg/1280px-Schloss%2C_n%C3%B6rdlicher_Innenhof_R%C3%B6mhild_20250304_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8434,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 835,
+      "commonsTitle": "File:Schloss, nördlicher Innenhof Römhild 20250304 0003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss,_n%C3%B6rdlicher_Innenhof_R%C3%B6mhild_20250304_0003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Römhild: Schloss, nördlicher Innenhof",
+      "alt": {
+        "de": "Römhild: Schloss, nördlicher Innenhof, Schloss Glücksburg",
+        "en": "Römhild: palace, northern inner courtyard, Schloss Glücksburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Römhild",
+      "en": "Römhild"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.stadt-roemhild.de/kultur-freizeit/museum-schloss-gluecksburg",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Gl%C3%BCcksburg_(R%C3%B6mhild)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2241209",
+    "osm": "https://www.openstreetmap.org/way/78080375",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Gl%C3%BCcksburg_(R%C3%B6mhild)"
+  },
+  "meta": {
+    "key": "Q2241209",
+    "osmIds": [
+      "way/78080375"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

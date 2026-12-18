@@ -1,0 +1,224 @@
+{
+  "slug": "jagdschloss-froehliche-wiederkunft",
+  "osmId": "way/443952953",
+  "wikidataId": "Q1678348",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.787849,
+  "lng": 11.71011,
+  "translations": {
+    "de": {
+      "name": "Jagdschloss Fröhliche Wiederkunft",
+      "description": "Schloss in Trockenborn-Wolfersdorf, Saale-Holzland-Kreis, Thüringen",
+      "summary": "Das Jagdschloss Fröhliche Wiederkunft in Wolfersdorf bei Stadtroda in Thüringen ist ein 1548 bis 1550 von Nikolaus Gromann im Auftrag von Kurfürst Johann Friedrich dem Großmütigen erbautes ehemaliges Jagdschloss. Es steht auf einer Insel in einem kleinen See inmitten des Ortes.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Jagdschloss_Fr%C3%B6hliche_Wiederkunft",
+        "revision": "269893556",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Fröhliche Wiederkunft",
+      "description": "palace in Trockenborn-Wolfersdorf, Saale-Holzland-Kreis, Thuringia",
+      "summary": "The Jagdschloss Fröhliche Wiederkunft in Wolfersdorf near Stadtroda in Thuringia is a former hunting lodge built from 1548 to 1550 by Nikolaus Gromann on behalf of Elector John Frederick the Magnanimous. It stands on an island in a small lake in the middle of the village.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Jagdschloss_Fr%C3%B6hliche_Wiederkunft",
+        "revision": "269893556",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Schloss_Wolfersdorf2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Schloss_Wolfersdorf2.JPG/1280px-Schloss_Wolfersdorf2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Wolfersdorf2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wolfersdorf2.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Schloss Fröhliche Wiederkunft in Wolfersdorf (Thüringen).",
+      "alt": {
+        "de": "Das Schloss Fröhliche Wiederkunft in Wolfersdorf (Thüringen)",
+        "en": "Schloss Fröhliche Wiederkunft in Wolfersdorf (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Trockenborn_Wolfersdorf_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Trockenborn_Wolfersdorf_01.jpg/1280px-Trockenborn_Wolfersdorf_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5223,
+      "height": 2049,
+      "thumbWidth": 1280,
+      "thumbHeight": 502,
+      "commonsTitle": "File:Trockenborn Wolfersdorf 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trockenborn_Wolfersdorf_01.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Jagdschloss Fröhliche Wiederkunft in Wolfersdorf 2015",
+      "alt": {
+        "de": "Jagdschloss Fröhliche Wiederkunft in Wolfersdorf 2015",
+        "en": "Hunting lodge Fröhliche Wiederkunft in Wolfersdorf 2015"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Wolfersdorf_%28Trockenborn-Wolfersdorf%29%2C_Schloss_Fr%C3%B6hliche_Wiederkunft%2C_der_Schlossteich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Wolfersdorf_%28Trockenborn-Wolfersdorf%29%2C_Schloss_Fr%C3%B6hliche_Wiederkunft%2C_der_Schlossteich.jpg/1280px-Wolfersdorf_%28Trockenborn-Wolfersdorf%29%2C_Schloss_Fr%C3%B6hliche_Wiederkunft%2C_der_Schlossteich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Wolfersdorf (Trockenborn-Wolfersdorf), Schloss Fröhliche Wiederkunft, der Schlossteich.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wolfersdorf_(Trockenborn-Wolfersdorf),_Schloss_Fr%C3%B6hliche_Wiederkunft,_der_Schlossteich.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wolfersdorf (Trockenborn-Wolfersdorf), castle Fröhliche Wiederkunft, the castle pond",
+      "alt": {
+        "de": "Wolfersdorf (Trockenborn-Wolfersdorf), Schloss Fröhliche Wiederkunft, der Schlossteich",
+        "en": "Wolfersdorf (Trockenborn-Wolfersdorf), castle Fröhliche Wiederkunft, the castle pond"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Wolfersdorf_%28Trockenborn-Wolfersdorf%29%2C_Blick_%C3%BCber_den_Schlossteich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Wolfersdorf_%28Trockenborn-Wolfersdorf%29%2C_Blick_%C3%BCber_den_Schlossteich.jpg/1280px-Wolfersdorf_%28Trockenborn-Wolfersdorf%29%2C_Blick_%C3%BCber_den_Schlossteich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Wolfersdorf (Trockenborn-Wolfersdorf), Blick über den Schlossteich.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wolfersdorf_(Trockenborn-Wolfersdorf),_Blick_%C3%BCber_den_Schlossteich.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wolfersdorf (Trockenborn-Wolfersdorf), view across the castle pond",
+      "alt": {
+        "de": "Wolfersdorf (Trockenborn-Wolfersdorf), Blick über den Schlossteich, Jagdschloss Fröhliche Wiederkunft",
+        "en": "Wolfersdorf (Trockenborn-Wolfersdorf), view across the castle pond, Schloss Fröhliche Wiederkunft"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Wolfersdorf_%28Trockenborn-Wolfersdorf%29%2C_das_Schloss_Fr%C3%B6hliche_Wiederkunft-7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Wolfersdorf_%28Trockenborn-Wolfersdorf%29%2C_das_Schloss_Fr%C3%B6hliche_Wiederkunft-7.jpg/1280px-Wolfersdorf_%28Trockenborn-Wolfersdorf%29%2C_das_Schloss_Fr%C3%B6hliche_Wiederkunft-7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5080,
+      "height": 3440,
+      "thumbWidth": 1280,
+      "thumbHeight": 867,
+      "commonsTitle": "File:Wolfersdorf (Trockenborn-Wolfersdorf), das Schloss Fröhliche Wiederkunft-7.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wolfersdorf_(Trockenborn-Wolfersdorf),_das_Schloss_Fr%C3%B6hliche_Wiederkunft-7.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wolfersdorf (Trockenborn-Wolfersdorf), the castle \"Fröhliche Wiederkunft\"",
+      "alt": {
+        "de": "Wolfersdorf (Trockenborn-Wolfersdorf), das Schloss Fröhliche Wiederkunft",
+        "en": "Wolfersdorf (Trockenborn-Wolfersdorf), the castle \"Fröhliche Wiederkunft\""
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Wolfersdorf_%28Trockenborn-Wolfersdorf%29%2C_das_Schloss_Fr%C3%B6hliche_Wiederkunft-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Wolfersdorf_%28Trockenborn-Wolfersdorf%29%2C_das_Schloss_Fr%C3%B6hliche_Wiederkunft-3.jpg/1280px-Wolfersdorf_%28Trockenborn-Wolfersdorf%29%2C_das_Schloss_Fr%C3%B6hliche_Wiederkunft-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4961,
+      "height": 3441,
+      "thumbWidth": 1280,
+      "thumbHeight": 888,
+      "commonsTitle": "File:Wolfersdorf (Trockenborn-Wolfersdorf), das Schloss Fröhliche Wiederkunft-3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wolfersdorf_(Trockenborn-Wolfersdorf),_das_Schloss_Fr%C3%B6hliche_Wiederkunft-3.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wolfersdorf (Trockenborn-Wolfersdorf), the castle \"Fröhliche Wiederkunft\"",
+      "alt": {
+        "de": "Wolfersdorf (Trockenborn-Wolfersdorf), das Schloss Fröhliche Wiederkunft",
+        "en": "Wolfersdorf (Trockenborn-Wolfersdorf), the castle \"Fröhliche Wiederkunft\""
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Trockenborn_Wolfersdorf_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Trockenborn_Wolfersdorf_02.jpg/1280px-Trockenborn_Wolfersdorf_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4943,
+      "height": 2234,
+      "thumbWidth": 1280,
+      "thumbHeight": 578,
+      "commonsTitle": "File:Trockenborn Wolfersdorf 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trockenborn_Wolfersdorf_02.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Jagdschloss Fröhliche Wiederkunft in Wolfersdorf 2018",
+      "alt": {
+        "de": "Jagdschloss Fröhliche Wiederkunft in Wolfersdorf 2018",
+        "en": "Hunting lodge Fröhliche Wiederkunft in Wolfersdorf 2018"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Trockenborn-Wolfersdorf",
+      "en": "Trockenborn-Wolfersdorf"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": "http://www.urlaubsland-thueringen.de/schloesser-burgen/wasserschloss-wolfersdorf.html",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Jagdschloss_Fr%C3%B6hliche_Wiederkunft",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1678348",
+    "osm": "https://www.openstreetmap.org/way/443952953",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Fr%C3%B6hliche_Wiederkunft"
+  },
+  "meta": {
+    "key": "Q1678348",
+    "osmIds": [
+      "way/443952953"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": [
+      "way/180061293"
+    ]
+  }
+}

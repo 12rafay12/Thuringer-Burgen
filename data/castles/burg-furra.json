@@ -1,0 +1,222 @@
+{
+  "slug": "burg-furra",
+  "osmId": "way/198217676",
+  "wikidataId": "Q1011881",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.392226,
+  "lng": 10.797716,
+  "translations": {
+    "de": {
+      "name": "Burg Furra",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burg Furra, auch Burg Großfurra, veraltet Wuor oder im Volksmund Schloss genannt, entstand aus einer Wasserburg in der Mitte des heutigen Ortsteils Großfurra der Stadt Sondershausen im Kyffhäuserkreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Furra",
+        "revision": "272762385",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Großfurra",
+      "description": "castle",
+      "summary": "Burg Furra, also called Burg Großfurra, formerly known as Wuor and colloquially as Schloss, developed from a moated castle in the middle of today's district of Großfurra of the town of Sondershausen in the Kyffhäuserkreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Furra",
+        "revision": "272762385",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Gro%C3%9Ffurra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Gro%C3%9Ffurra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 320,
+      "height": 240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Großfurra.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Ffurra.jpg",
+      "author": "Wudu3",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wudu3&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Grossfurra, Sondershausen, Thüringen",
+      "alt": {
+        "de": "Burg Grossfurra, Sondershausen, Thüringen",
+        "en": "Burg Großfurra, Sondershausen, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Gro%C3%9Ffurra_Burg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gro%C3%9Ffurra_Burg_02.jpg/1280px-Gro%C3%9Ffurra_Burg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 2900,
+      "thumbWidth": 1280,
+      "thumbHeight": 928,
+      "commonsTitle": "File:Großfurra Burg 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Ffurra_Burg_02.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Herrenhaus und Bergfried der Burg Großfurra, Ostansicht",
+      "alt": {
+        "de": "Herrenhaus und Bergfried der Burg Großfurra, Ostansicht",
+        "en": "Manor house and keep of Burg Großfurra, east view"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Gro%C3%9FfurraBurg1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Gro%C3%9FfurraBurg1.JPG/1280px-Gro%C3%9FfurraBurg1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:GroßfurraBurg1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9FfurraBurg1.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Grossfurra castle (Sondershausen, district: Kyffhäuserkreis, Thuringia)",
+      "alt": {
+        "de": "Burg Großfurra (Stadt Sondershausen)",
+        "en": "Grossfurra castle (Sondershausen, district: Kyffhäuserkreis, Thuringia), Burg Großfurra"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Gro%C3%9Ffurra_Burg_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Gro%C3%9Ffurra_Burg_03.jpg/1280px-Gro%C3%9Ffurra_Burg_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 4096,
+      "thumbWidth": 1280,
+      "thumbHeight": 1437,
+      "commonsTitle": "File:Großfurra Burg 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Ffurra_Burg_03.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Großfurra, Nordgiebel mit Turmuhr",
+      "alt": {
+        "de": "Burg Großfurra, Nordgiebel mit Turmuhr",
+        "en": "Burg Großfurra, north gable with tower clock"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Gro%C3%9Ffurra_Burg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Gro%C3%9Ffurra_Burg_01.jpg/1280px-Gro%C3%9Ffurra_Burg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2600,
+      "thumbWidth": 1280,
+      "thumbHeight": 912,
+      "commonsTitle": "File:Großfurra Burg 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Ffurra_Burg_01.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Großfurra, Kernburg der Ritter von Furra und später im von Wurmbschen Familienverband [ 1 ]",
+      "alt": {
+        "de": "Burg Großfurra, Kernburg der Ritter von Furra und später im von Wurmbschen Familienverband",
+        "en": "Burg Großfurra, main castle of the Knights of Furra and later of the von Wurmb family association"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Gro%C3%9Ffurra_Burg_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Gro%C3%9Ffurra_Burg_05.jpg/1280px-Gro%C3%9Ffurra_Burg_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2400,
+      "thumbWidth": 1280,
+      "thumbHeight": 842,
+      "commonsTitle": "File:Großfurra Burg 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Ffurra_Burg_05.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "ehemaliges Hofrittergut der Burg Großfurra, Lindenplatz 8",
+      "alt": {
+        "de": "Ehemaliges Hofrittergut der Burg Großfurra, Lindenplatz 8",
+        "en": "Former manorial estate of Burg Großfurra, Lindenplatz 8"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Gro%C3%9FfurraBurg2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Gro%C3%9FfurraBurg2.JPG/1280px-Gro%C3%9FfurraBurg2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3437,
+      "height": 2702,
+      "thumbWidth": 1280,
+      "thumbHeight": 1006,
+      "commonsTitle": "File:GroßfurraBurg2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9FfurraBurg2.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Grossfurra castle (Sondershausen, district: Kyffhäuserkreis, Thuringia)",
+      "alt": {
+        "de": "Burg Großfurra (Stadt Sondershausen)",
+        "en": "Grossfurra castle (Sondershausen, district: Kyffhäuserkreis, Thuringia), Burg Großfurra"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1100,
+    "location": {
+      "de": "Sondershausen",
+      "en": "Sondershausen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Furra",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1011881",
+    "osm": "https://www.openstreetmap.org/way/198217676",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Gro%C3%9Ffurra"
+  },
+  "meta": {
+    "key": "Q1011881",
+    "osmIds": [
+      "way/198217676"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

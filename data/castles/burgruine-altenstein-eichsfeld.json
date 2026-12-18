@@ -1,0 +1,220 @@
+{
+  "slug": "burgruine-altenstein-eichsfeld",
+  "osmId": null,
+  "wikidataId": "Q1015237",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.2855,
+  "lng": 10.0567,
+  "translations": {
+    "de": {
+      "name": "Burgruine Altenstein (Eichsfeld)",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burgruine Altenstein ist eine mittelalterliche Burgruine in der Gemarkung Asbach-Sickenberg im Landkreis Eichsfeld in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Altenstein_(Eichsfeld)",
+        "revision": "272849134",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgruine Altenstein",
+      "description": "castle ruin",
+      "summary": "The Burgruine Altenstein is a medieval castle ruin in the Asbach-Sickenberg area in the Eichsfeld district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Altenstein_(Eichsfeld)",
+        "revision": "272849134",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ruine_Altenstein2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ruine_Altenstein2.JPG/1280px-Ruine_Altenstein2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Ruine Altenstein2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruine_Altenstein2.JPG",
+      "author": "Trimberg",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Trimberg&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruine Altenstein",
+      "alt": {
+        "de": "Ruine Altenstein",
+        "en": "Altenstein ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/FFH-Gebiet_%E2%80%9EStein-Rachelsberg-Gobert%E2%80%9C_im_th%C3%BCringischen_Landkreis_Eichsfeld_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/FFH-Gebiet_%E2%80%9EStein-Rachelsberg-Gobert%E2%80%9C_im_th%C3%BCringischen_Landkreis_Eichsfeld_%283%29.jpg/1280px-FFH-Gebiet_%E2%80%9EStein-Rachelsberg-Gobert%E2%80%9C_im_th%C3%BCringischen_Landkreis_Eichsfeld_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 2752,
+      "thumbWidth": 1280,
+      "thumbHeight": 719,
+      "commonsTitle": "File:FFH-Gebiet „Stein-Rachelsberg-Gobert“ im thüringischen Landkreis Eichsfeld (3).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FFH-Gebiet_%E2%80%9EStein-Rachelsberg-Gobert%E2%80%9C_im_th%C3%BCringischen_Landkreis_Eichsfeld_(3).jpg",
+      "author": "Heinz K. S.",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Heinz_K._S.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Ruine der Höhenburg liegt auf einem kleinen, nach Südwesten gerichtetem Bergsporn, über dem oberen Tal des Alten Hainsbaches, einem Zufluss der Werra. Die im Dreißigjährigen Krieg zerstörte Burg wurde im Jahr 1329 erstmals urkundlich erwähnt. Durch den im Nachkriegsdeutschland unzugänglichem Bereich führt der Premiumwanderweg P 16. Der Bereich befindet sich im: Flora-Fauna-Habitat-Gebiet 4726-320 „Stein-Rachelsberg-Gobert“ EU-Vogelschutzgebiet 4626-420 „Werrabergland südwestlich Uder“, Naturpark „Eichsfeld-Hainich-Werratal“ und Landschaftsschutzgebiet „Obereichsfeld“.",
+      "alt": {
+        "de": "Die Ruine der Höhenburg liegt auf einem kleinen, nach Südwesten gerichtetem Bergsporn, über dem oberen Tal des Alten, Burgruine Altenstein (Eichsfeld)",
+        "en": "The ruin of the hill castle lies on a small spur facing southwest, above the upper valley, Burgruine Altenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/FFH-Gebiet_%E2%80%9EStein-Rachelsberg-Gobert%E2%80%9C_im_th%C3%BCringischen_Landkreis_Eichsfeld_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/FFH-Gebiet_%E2%80%9EStein-Rachelsberg-Gobert%E2%80%9C_im_th%C3%BCringischen_Landkreis_Eichsfeld_%284%29.jpg/1280px-FFH-Gebiet_%E2%80%9EStein-Rachelsberg-Gobert%E2%80%9C_im_th%C3%BCringischen_Landkreis_Eichsfeld_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4896,
+      "height": 2752,
+      "thumbWidth": 1280,
+      "thumbHeight": 719,
+      "commonsTitle": "File:FFH-Gebiet „Stein-Rachelsberg-Gobert“ im thüringischen Landkreis Eichsfeld (4).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FFH-Gebiet_%E2%80%9EStein-Rachelsberg-Gobert%E2%80%9C_im_th%C3%BCringischen_Landkreis_Eichsfeld_(4).jpg",
+      "author": "Heinz K. S.",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Heinz_K._S.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Asbach ist ein Ortsteil der Gemeinde Asbach-Sickenberg in der Verwaltungsgemeinschaft Uder im Landkreis Eichsfeld. Der Bereich um die Ruine Altenstein befindet sich im: Flora-Fauna-Habitat-Gebiet 4726-320 „Stein-Rachelsberg-Gobert“ EU-Vogelschutzgebiet 4626-420 „Werrabergland südwestlich Uder“, Naturpark „Eichsfeld-Hainich-Werratal“ und Landschaftsschutzgebiet „Obereichsfeld“",
+      "alt": {
+        "de": "Asbach ist ein Ortsteil der Gemeinde Asbach-Sickenberg in der Verwaltungsgemeinschaft Uder im Landkreis Eichsfeld",
+        "en": "Asbach is a district of the municipality of Asbach-Sickenberg in the Uder administrative community, Eichsfeld district, Burgruine Altenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Ruine_Altenstein1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ruine_Altenstein1.JPG/1280px-Ruine_Altenstein1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Ruine Altenstein1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruine_Altenstein1.JPG",
+      "author": "Trimberg",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Trimberg&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruine Altenstein",
+      "alt": {
+        "de": "Ruine Altenstein",
+        "en": "Altenstein ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Blick_zum_Altenstein.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Blick_zum_Altenstein.JPG/1280px-Blick_zum_Altenstein.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Blick zum Altenstein.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_zum_Altenstein.JPG",
+      "author": "Trimberg",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Trimberg&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick vom Tal des Hainsbaches zum Altenstein (dahinter das Plateau des Rachelsberges)",
+      "alt": {
+        "de": "Blick vom Tal des Hainsbaches zum Altenstein (dahinter das Plateau des Rachelsberges)",
+        "en": "View from the Hainsbach valley to the Altenstein (the plateau of the Rachelsberg behind it)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Altenstein_Rastplatz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Altenstein_Rastplatz.JPG/1280px-Altenstein_Rastplatz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Altenstein Rastplatz.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altenstein_Rastplatz.JPG",
+      "author": "Trimberg",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Trimberg&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Rastplatz bei der Ruine Altenstein (im Hintergrund der Kahlenberg)",
+      "alt": {
+        "de": "Rastplatz bei der Ruine Altenstein (im Hintergrund der Kahlenberg)",
+        "en": "Rest area at the Altenstein ruin (the Kahlenberg in the background)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Schleensteinsche_Karte_Blatt_10_Asbach-Altenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Schleensteinsche_Karte_Blatt_10_Asbach-Altenstein.jpg/1280px-Schleensteinsche_Karte_Blatt_10_Asbach-Altenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2052,
+      "height": 608,
+      "thumbWidth": 1280,
+      "thumbHeight": 379,
+      "commonsTitle": "File:Schleensteinsche Karte Blatt 10 Asbach-Altenstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schleensteinsche_Karte_Blatt_10_Asbach-Altenstein.jpg",
+      "author": "Johann Georg Schleenstein",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Ausschnitt aus der Schleenstein'schen Karte Blatt 10, Eschwege, Landesaufnahme der Landgrafschaft Hessen von Johann Georg Schleenstein (Aufgenommen und bearbeitet 1705-1715), Maßstab 1:52629",
+      "alt": {
+        "de": "Ausschnitt aus der Schleenstein'schen Karte Blatt 10, Eschwege, Landesaufnahme der Landgrafschaft Hessen von Johann, Burgruine Altenstein (Eichsfeld)",
+        "en": "Detail from the Schleenstein map, sheet 10, Eschwege, survey of the Landgraviate of Hesse, Burgruine Altenstein"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Asbach-Sickenberg",
+      "en": "Asbach-Sickenberg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Altenstein_(Eichsfeld)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1015237",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burgruine_Altenstein_(Eichsfeld)"
+  },
+  "meta": {
+    "key": "Q1015237",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

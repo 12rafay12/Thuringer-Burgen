@@ -1,0 +1,60 @@
+{
+  "slug": "burg-auma",
+  "osmId": null,
+  "wikidataId": "Q15790323",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.699,
+  "lng": 11.8994,
+  "translations": {
+    "de": {
+      "name": "Burg Auma",
+      "description": "Burg in Deutschland",
+      "summary": "Die Burg Auma ist eine abgegangene Spornburg direkt östlich der Liebfrauenkirche im Ortsteil Auma im Landkreis Greiz in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Auma",
+        "revision": "247624408",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Auma",
+      "description": "castle in Germany",
+      "summary": "Burg Auma is a lost spur castle directly east of the Liebfrauenkirche in the district of Auma in the Greiz district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Auma",
+        "revision": "247624408",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Auma-Weidatal",
+      "en": "Auma-Weidatal"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Auma",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15790323",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q15790323",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

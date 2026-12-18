@@ -1,0 +1,228 @@
+{
+  "slug": "dorfkirche-vachdorf",
+  "osmId": "way/264586849",
+  "wikidataId": "Q86461593",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.525921,
+  "lng": 10.537297,
+  "translations": {
+    "de": {
+      "name": "Dorfkirche Vachdorf",
+      "description": "Evangelische Dorfkirche in Vachdorf im Pfarrbereich Vachdorf im Kirchenkreis Meiningen der EKMD",
+      "summary": "Die denkmalgeschützte evangelisch-lutherische Trinitatiskirche steht in Vachdorf, einer Gemeinde im Landkreis Schmalkalden-Meiningen von Thüringen. Die Kirchengemeinde Vachdorf gehört zum Pfarrbereich Obermaßfeld-Vachdorf im Kirchenkreis Meiningen der Evangelischen Kirche in Mitteldeutschland.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Trinitatiskirche_(Vachdorf)",
+        "revision": "263966576",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Protestant Church (Vachdorf)",
+      "description": "Evangelical village church in Vachdorf in the Vachdorf parish area in the Meiningen church district of the EKMD",
+      "summary": "The listed Evangelical Lutheran Trinitatiskirche stands in Vachdorf, a municipality in the Schmalkalden-Meiningen district of Thuringia. The parish of Vachdorf belongs to the Obermaßfeld-Vachdorf parish area in the Meiningen church district of the Evangelical Church in Central Germany.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Trinitatiskirche_(Vachdorf)",
+        "revision": "263966576",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Vachdorf%2C_Kirchenburganlage-021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Vachdorf%2C_Kirchenburganlage-021.jpg/1280px-Vachdorf%2C_Kirchenburganlage-021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 4928,
+      "thumbWidth": 1280,
+      "thumbHeight": 1933,
+      "commonsTitle": "File:Vachdorf, Kirchenburganlage-021.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vachdorf,_Kirchenburganlage-021.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Vachdorf, Kirchenburganlage",
+      "alt": {
+        "de": "Vachdorf, Kirchenburganlage",
+        "en": "Vachdorf, fortified church complex"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Kirchgasse%2C_Kirchenburg%2C_Kriegerdenkmal_Vachdorf_20250309_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Kirchgasse%2C_Kirchenburg%2C_Kriegerdenkmal_Vachdorf_20250309_0002.jpg/1280px-Kirchgasse%2C_Kirchenburg%2C_Kriegerdenkmal_Vachdorf_20250309_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Kirchgasse, Kirchenburg, Kriegerdenkmal Vachdorf 20250309 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirchgasse,_Kirchenburg,_Kriegerdenkmal_Vachdorf_20250309_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Vachdorf: Kirchgasse, Kirchenburg, Kriegerdenkmal",
+      "alt": {
+        "de": "Vachdorf: Kirchgasse, Kirchenburg, Kriegerdenkmal",
+        "en": "Vachdorf: Kirchgasse, fortified church, war memorial"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Kirchgasse%2C_Kirchenburg%2C_n%C3%B6rdliche_Zwingermauer_Vachdorf_20250309_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Kirchgasse%2C_Kirchenburg%2C_n%C3%B6rdliche_Zwingermauer_Vachdorf_20250309_0003.jpg/1280px-Kirchgasse%2C_Kirchenburg%2C_n%C3%B6rdliche_Zwingermauer_Vachdorf_20250309_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Kirchgasse, Kirchenburg, nördliche Zwingermauer Vachdorf 20250309 0003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirchgasse,_Kirchenburg,_n%C3%B6rdliche_Zwingermauer_Vachdorf_20250309_0003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Vachdorf: Kirchgasse, Kirchenburg, nördliche Zwingermauer",
+      "alt": {
+        "de": "Vachdorf: Kirchgasse, Kirchenburg, nördliche Zwingermauer",
+        "en": "Vachdorf: Kirchgasse, fortified church, northern outer wall"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Kirchgasse%2C_Kirchenburg%2C_Torhaus_Vachdorf_20250309_0008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Kirchgasse%2C_Kirchenburg%2C_Torhaus_Vachdorf_20250309_0008.jpg/1280px-Kirchgasse%2C_Kirchenburg%2C_Torhaus_Vachdorf_20250309_0008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Kirchgasse, Kirchenburg, Torhaus Vachdorf 20250309 0008.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirchgasse,_Kirchenburg,_Torhaus_Vachdorf_20250309_0008.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Vachdorf: Kirchgasse, Kirchenburg, Torhaus",
+      "alt": {
+        "de": "Vachdorf: Kirchgasse, Kirchenburg, Torhaus",
+        "en": "Vachdorf: Kirchgasse, fortified church, gatehouse"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Kirchgasse%2C_Kirchenburg%2C_n%C3%B6rdliche_Gaden_Vachdorf_20250309_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Kirchgasse%2C_Kirchenburg%2C_n%C3%B6rdliche_Gaden_Vachdorf_20250309_0002.jpg/1280px-Kirchgasse%2C_Kirchenburg%2C_n%C3%B6rdliche_Gaden_Vachdorf_20250309_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8418,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 837,
+      "commonsTitle": "File:Kirchgasse, Kirchenburg, nördliche Gaden Vachdorf 20250309 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirchgasse,_Kirchenburg,_n%C3%B6rdliche_Gaden_Vachdorf_20250309_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Vachdorf: Kirchgasse, Kirchenburg, nördliche Gaden",
+      "alt": {
+        "de": "Vachdorf: Kirchgasse, Kirchenburg, nördliche Gaden",
+        "en": "Vachdorf: Kirchgasse, fortified church, northern storage chambers"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Kirchgasse%2C_Kirchenburg%2C_n%C3%B6rdliche_Zwingermauer_Vachdorf_20250309_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Kirchgasse%2C_Kirchenburg%2C_n%C3%B6rdliche_Zwingermauer_Vachdorf_20250309_0002.jpg/1280px-Kirchgasse%2C_Kirchenburg%2C_n%C3%B6rdliche_Zwingermauer_Vachdorf_20250309_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8409,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 838,
+      "commonsTitle": "File:Kirchgasse, Kirchenburg, nördliche Zwingermauer Vachdorf 20250309 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirchgasse,_Kirchenburg,_n%C3%B6rdliche_Zwingermauer_Vachdorf_20250309_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Vachdorf: Kirchgasse, Kirchenburg, nördliche Zwingermauer",
+      "alt": {
+        "de": "Vachdorf: Kirchgasse, Kirchenburg, nördliche Zwingermauer",
+        "en": "Vachdorf: Kirchgasse, fortified church, northern outer wall"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Kirchgasse%2C_Kirchenburg%2C_%C3%B6stliche_Gaden_Vachdorf_20250309_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Kirchgasse%2C_Kirchenburg%2C_%C3%B6stliche_Gaden_Vachdorf_20250309_0003.jpg/1280px-Kirchgasse%2C_Kirchenburg%2C_%C3%B6stliche_Gaden_Vachdorf_20250309_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8350,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 844,
+      "commonsTitle": "File:Kirchgasse, Kirchenburg, östliche Gaden Vachdorf 20250309 0003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirchgasse,_Kirchenburg,_%C3%B6stliche_Gaden_Vachdorf_20250309_0003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Vachdorf: Kirchgasse, Kirchenburg, östliche Gaden",
+      "alt": {
+        "de": "Vachdorf: Kirchgasse, Kirchenburg, östliche Gaden",
+        "en": "Vachdorf: Kirchgasse, fortified church, eastern storage chambers"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Vachdorf",
+      "en": "Vachdorf"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "church",
+        "basis": "wikidata"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Trinitatiskirche_(Vachdorf)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q86461593",
+    "osm": "https://www.openstreetmap.org/way/264586849",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Kirchenburg_Vachdorf"
+  },
+  "meta": {
+    "key": "Q86461593",
+    "osmIds": [
+      "way/264586849"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

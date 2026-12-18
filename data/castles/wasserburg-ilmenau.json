@@ -1,0 +1,60 @@
+{
+  "slug": "wasserburg-ilmenau",
+  "osmId": null,
+  "wikidataId": "Q15134415",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.68755,
+  "lng": 10.91399,
+  "translations": {
+    "de": {
+      "name": "Wasserburg Ilmenau",
+      "description": "abgegangene Wasserburg in Ilmenau, Thüringen, Deutschland",
+      "summary": "Die Wasserburg Ilmenau ist eine abgegangene Wasserburg mitten in der Stadt Ilmenau im Ilm-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_(Ilmenau)",
+        "revision": "222505888",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wasserburg Ilmenau",
+      "description": "lost moated castle in Ilmenau, Thuringia, Germany",
+      "summary": "The Wasserburg Ilmenau is a lost moated castle in the middle of the town of Ilmenau in the Ilm-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_(Ilmenau)",
+        "revision": "222505888",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Ilmenau",
+      "en": "Ilmenau"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wasserburg_(Ilmenau)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15134415",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q15134415",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

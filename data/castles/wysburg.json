@@ -1,0 +1,217 @@
+{
+  "slug": "wysburg",
+  "osmId": "way/160202119",
+  "wikidataId": "Q1252560",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.574779,
+  "lng": 11.608446,
+  "translations": {
+    "de": {
+      "name": "Wysburg",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Wysburg auch Hohenwaldsburg, Obere Walsburg, Altes Schloss, Hunnenburg genannt, ist die Ruine einer Höhenburg bei Remptendorf im Saale-Orla-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wysburg",
+        "revision": "256808846",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wysburg",
+      "description": "castle",
+      "summary": "The Wysburg, also called Hohenwaldsburg, Obere Walsburg, Altes Schloss or Hunnenburg, is the ruin of a hilltop castle near Remptendorf in the Saale-Orla-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wysburg",
+        "revision": "256808846",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ruine_Wysburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Ruine_Wysburg.jpg/1280px-Ruine_Wysburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 2448,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Ruine Wysburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruine_Wysburg.jpg",
+      "author": "Michael Leßmann",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:BeoFerguson&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruine der Wysburg (ca. 3km südlich des Hohenwartestausees, Thüringen)",
+      "alt": {
+        "de": "Ruine der Wysburg (ca. 3km südlich des Hohenwartestausees, Thüringen)",
+        "en": "Ruin of the Wysburg (about 3 km south of the Hohenwarte reservoir, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Wysburg_Ruine-20180816-RM-141016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Wysburg_Ruine-20180816-RM-141016.jpg/1280px-Wysburg_Ruine-20180816-RM-141016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3436,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Wysburg Ruine-20180816-RM-141016.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wysburg_Ruine-20180816-RM-141016.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruin of Wysburg Castle in Thuringia",
+      "alt": {
+        "de": "Ruine der Wysburg in Thüringen",
+        "en": "Ruin of Wysburg Castle in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Wysburg_Ruine-20180816-RM-141139.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Wysburg_Ruine-20180816-RM-141139.jpg/1280px-Wysburg_Ruine-20180816-RM-141139.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wysburg Ruine-20180816-RM-141139.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wysburg_Ruine-20180816-RM-141139.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruin of Wysburg Castle in Thuringia",
+      "alt": {
+        "de": "Ruine der Wysburg in Thüringen",
+        "en": "Ruin of Wysburg Castle in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Wysburg_Ruine-20180816-RM-141154.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Wysburg_Ruine-20180816-RM-141154.jpg/1280px-Wysburg_Ruine-20180816-RM-141154.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wysburg Ruine-20180816-RM-141154.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wysburg_Ruine-20180816-RM-141154.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruin of Wysburg Castle in Thuringia",
+      "alt": {
+        "de": "Ruine der Wysburg in Thüringen",
+        "en": "Ruin of Wysburg Castle in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Wysburg_Ruine-20180816-RM-141330.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Wysburg_Ruine-20180816-RM-141330.jpg/1280px-Wysburg_Ruine-20180816-RM-141330.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wysburg Ruine-20180816-RM-141330.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wysburg_Ruine-20180816-RM-141330.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruin of Wysburg Castle in Thuringia",
+      "alt": {
+        "de": "Ruine der Wysburg in Thüringen",
+        "en": "Ruin of Wysburg Castle in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Wysburg_Ruine-20180816-RM-141343.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Wysburg_Ruine-20180816-RM-141343.jpg/1280px-Wysburg_Ruine-20180816-RM-141343.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wysburg Ruine-20180816-RM-141343.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wysburg_Ruine-20180816-RM-141343.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruin of Wysburg Castle in Thuringia",
+      "alt": {
+        "de": "Ruine der Wysburg in Thüringen",
+        "en": "Ruin of Wysburg Castle in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Wysburg_Ruine-20180816-RM-141712.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Wysburg_Ruine-20180816-RM-141712.jpg/1280px-Wysburg_Ruine-20180816-RM-141712.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3719,
+      "thumbWidth": 1280,
+      "thumbHeight": 918,
+      "commonsTitle": "File:Wysburg Ruine-20180816-RM-141712.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wysburg_Ruine-20180816-RM-141712.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruin of Wysburg Castle in Thuringia",
+      "alt": {
+        "de": "Ruine der Wysburg in Thüringen",
+        "en": "Ruin of Wysburg Castle in Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1000,
+    "location": {
+      "de": "Remptendorf",
+      "en": "Remptendorf"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wysburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1252560",
+    "osm": "https://www.openstreetmap.org/way/160202119",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wysburg"
+  },
+  "meta": {
+    "key": "Q1252560",
+    "osmIds": [
+      "way/160202119"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

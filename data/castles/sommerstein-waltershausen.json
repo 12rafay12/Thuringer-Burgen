@@ -1,0 +1,83 @@
+{
+  "slug": "sommerstein-waltershausen",
+  "osmId": null,
+  "wikidataId": "Q2300613",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.8768,
+  "lng": 10.4524,
+  "translations": {
+    "de": {
+      "name": "Sommerstein",
+      "description": "abgegangene Burg in Waltershausen, Thüringen, Deutschland",
+      "summary": "Die Burg Sommerstein, allgemein Sommerstein genannt, ist eine abgegangene Niederungsburg am südlichen Rand des Ortsteils Winterstein der Stadt Waltershausen im Landkreis Gotha in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Sommerstein_(Waltershausen)",
+        "revision": "216849729",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgstelle Sommerstein",
+      "description": "lost castle in Waltershausen, Thuringia, Germany",
+      "summary": "Burg Sommerstein, generally called Sommerstein, is a lost lowland castle on the southern edge of the district of Winterstein of the town of Waltershausen in the Gotha district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Sommerstein_(Waltershausen)",
+        "revision": "216849729",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Winterstein_Sommerstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Winterstein_Sommerstein.jpg/1280px-Winterstein_Sommerstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Winterstein Sommerstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterstein_Sommerstein.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The Sommerstein castle near Winterstein village.",
+      "alt": {
+        "de": "Die Burg Sommerstein bei dem Dorf Winterstein",
+        "en": "The Sommerstein castle near Winterstein village"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Waltershausen",
+      "en": "Waltershausen"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Sommerstein_(Waltershausen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2300613",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burgstelle_Sommerstein_(Emsetal)"
+  },
+  "meta": {
+    "key": "Q2300613",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

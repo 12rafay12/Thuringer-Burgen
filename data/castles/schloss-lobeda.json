@@ -1,0 +1,228 @@
+{
+  "slug": "schloss-lobeda",
+  "osmId": "way/259740170",
+  "wikidataId": "Q84610813",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.894397,
+  "lng": 11.608415,
+  "translations": {
+    "de": {
+      "name": "Schloss Lobeda",
+      "description": "Kulturdenkmal in Jena",
+      "summary": "Das Schloss Lobeda steht am Rand der historischen Altstadt von Lobeda, einem Stadtteil von Jena. Es geht auf einen der beiden abgabefreien Freihöfe zurück, die 1436 und um 1470 in Lobeda entstanden. Ab 1471 siedelte sich die Familie von Lunderstedt hier an und gründete das Haus Lobeda als Vorläufer des heutigen Schlosses. Bis in die 1990er Jahre galt das Schloss als die frühere Untere Lobdeburg. Diese Gleichsetzung wurde 2010 in Frage gestellt.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Lobeda.",
+        "url": "https://de.wikipedia.org/wiki/Lobeda",
+        "references": [
+          "https://de.wikipedia.org/wiki/Lobeda"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Schloss Lobeda",
+      "description": "cultural monument in Jena",
+      "summary": "Schloss Lobeda stands on the edge of the historic old town of Lobeda, a district of Jena. It goes back to one of the two tax-exempt free estates (Freihöfe) that arose in Lobeda in 1436 and around 1470. From 1471 the von Lunderstedt family settled here and founded the Haus Lobeda as the forerunner of the present palace. Until the 1990s the palace was regarded as the former Lower Lobdeburg. That identification was challenged in 2010.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Lobeda.",
+        "url": "https://de.wikipedia.org/wiki/Lobeda",
+        "references": [
+          "https://de.wikipedia.org/wiki/Lobeda"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Schloss_Lobeda.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Schloss_Lobeda.JPG/1280px-Schloss_Lobeda.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Lobeda.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Lobeda.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The castle in Jena -Lobeda-Altstadt (Thuringia, Germany)",
+      "alt": {
+        "de": "Das Schloss in Jena-Lobeda-Altstadt (Thüringen)",
+        "en": "The castle in Jena-Lobeda-Altstadt (Thuringia, Germany)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Lobeda%2C_Schloss%2C_Ansichtskarte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Lobeda%2C_Schloss%2C_Ansichtskarte.jpg/1280px-Lobeda%2C_Schloss%2C_Ansichtskarte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2132,
+      "height": 3338,
+      "thumbWidth": 1280,
+      "thumbHeight": 2004,
+      "commonsTitle": "File:Lobeda, Schloss, Ansichtskarte.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lobeda,_Schloss,_Ansichtskarte.jpg",
+      "author": "Paul F. Weber, Leipzig (Druck und photographische Aufnahme)",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "recto: Lobeda i. Thür., Schloß-Eingang verso: Druck u. phot. Aufn. v. Paul F. Weber, Leipzig. / P.F.W. / No. 7 gestempelt: Jena, 27.6.2[.]",
+      "alt": {
+        "de": "Bild von Schloss Lobeda",
+        "en": "Picture of Schloss Lobeda"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Fotothek_df_hauptkatalog_0119106a_Jena-Lobeda%2C_Schloss_gegen_die_%C3%B6stlichen_Saaleh%C3%B6hen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Fotothek_df_hauptkatalog_0119106a_Jena-Lobeda%2C_Schloss_gegen_die_%C3%B6stlichen_Saaleh%C3%B6hen.jpg/1280px-Fotothek_df_hauptkatalog_0119106a_Jena-Lobeda%2C_Schloss_gegen_die_%C3%B6stlichen_Saaleh%C3%B6hen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1176,
+      "thumbWidth": 1280,
+      "thumbHeight": 941,
+      "commonsTitle": "File:Fotothek df hauptkatalog 0119106a Jena-Lobeda, Schloss gegen die östlichen Saalehöhen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fotothek_df_hauptkatalog_0119106a_Jena-Lobeda,_Schloss_gegen_die_%C3%B6stlichen_Saaleh%C3%B6hen.jpg",
+      "author": "Paul Wolff",
+      "authorUrl": "https://www.wikidata.org/wiki/Q2063196",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": null,
+      "alt": {
+        "de": "Bild von Schloss Lobeda",
+        "en": "Picture of Schloss Lobeda"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Fotothek_df_hauptkatalog_0119106b_Jena-Lobeda%2C_Schloss_gegen_die_%C3%B6stlichen_Saaleh%C3%B6hen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Fotothek_df_hauptkatalog_0119106b_Jena-Lobeda%2C_Schloss_gegen_die_%C3%B6stlichen_Saaleh%C3%B6hen.jpg/1280px-Fotothek_df_hauptkatalog_0119106b_Jena-Lobeda%2C_Schloss_gegen_die_%C3%B6stlichen_Saaleh%C3%B6hen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1166,
+      "thumbWidth": 1280,
+      "thumbHeight": 933,
+      "commonsTitle": "File:Fotothek df hauptkatalog 0119106b Jena-Lobeda, Schloss gegen die östlichen Saalehöhen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fotothek_df_hauptkatalog_0119106b_Jena-Lobeda,_Schloss_gegen_die_%C3%B6stlichen_Saaleh%C3%B6hen.jpg",
+      "author": "Paul Wolff",
+      "authorUrl": "https://www.wikidata.org/wiki/Q2063196",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": null,
+      "alt": {
+        "de": "Bild von Schloss Lobeda",
+        "en": "Picture of Schloss Lobeda"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Fotothek_df_hauptkatalog_0119107_Jena-Lobeda%2C_Schloss_und_Saaleh%C3%B6hen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Fotothek_df_hauptkatalog_0119107_Jena-Lobeda%2C_Schloss_und_Saaleh%C3%B6hen.jpg/1280px-Fotothek_df_hauptkatalog_0119107_Jena-Lobeda%2C_Schloss_und_Saaleh%C3%B6hen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1186,
+      "thumbWidth": 1280,
+      "thumbHeight": 949,
+      "commonsTitle": "File:Fotothek df hauptkatalog 0119107 Jena-Lobeda, Schloss und Saalehöhen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fotothek_df_hauptkatalog_0119107_Jena-Lobeda,_Schloss_und_Saaleh%C3%B6hen.jpg",
+      "author": "Paul Wolff",
+      "authorUrl": "https://www.wikidata.org/wiki/Q2063196",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": null,
+      "alt": {
+        "de": "Bild von Schloss Lobeda",
+        "en": "Picture of Schloss Lobeda"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Fotothek_df_hauptkatalog_0119108_Jena-Lobeda%2C_Schloss_gegen_die_%C3%B6stlichen_Saaleh%C3%B6hen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Fotothek_df_hauptkatalog_0119108_Jena-Lobeda%2C_Schloss_gegen_die_%C3%B6stlichen_Saaleh%C3%B6hen.jpg/1280px-Fotothek_df_hauptkatalog_0119108_Jena-Lobeda%2C_Schloss_gegen_die_%C3%B6stlichen_Saaleh%C3%B6hen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1165,
+      "thumbWidth": 1280,
+      "thumbHeight": 932,
+      "commonsTitle": "File:Fotothek df hauptkatalog 0119108 Jena-Lobeda, Schloss gegen die östlichen Saalehöhen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fotothek_df_hauptkatalog_0119108_Jena-Lobeda,_Schloss_gegen_die_%C3%B6stlichen_Saaleh%C3%B6hen.jpg",
+      "author": "Paul Wolff",
+      "authorUrl": "https://www.wikidata.org/wiki/Q2063196",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": null,
+      "alt": {
+        "de": "Bild von Schloss Lobeda",
+        "en": "Picture of Schloss Lobeda"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Fotothek_df_hauptkatalog_0119109_Jena-Lobeda%2C_Schloss_und_Saaleh%C3%B6hen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Fotothek_df_hauptkatalog_0119109_Jena-Lobeda%2C_Schloss_und_Saaleh%C3%B6hen.jpg/1280px-Fotothek_df_hauptkatalog_0119109_Jena-Lobeda%2C_Schloss_und_Saaleh%C3%B6hen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1164,
+      "thumbWidth": 1280,
+      "thumbHeight": 931,
+      "commonsTitle": "File:Fotothek df hauptkatalog 0119109 Jena-Lobeda, Schloss und Saalehöhen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fotothek_df_hauptkatalog_0119109_Jena-Lobeda,_Schloss_und_Saaleh%C3%B6hen.jpg",
+      "author": "Paul Wolff",
+      "authorUrl": "https://www.wikidata.org/wiki/Q2063196",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": null,
+      "alt": {
+        "de": "Bild von Schloss Lobeda",
+        "en": "Picture of Schloss Lobeda"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Jena",
+      "en": "Jena"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q84610813",
+    "osm": "https://www.openstreetmap.org/way/259740170",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Lobeda"
+  },
+  "meta": {
+    "key": "Q84610813",
+    "osmIds": [
+      "way/259740170"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": [
+      "way/604225872"
+    ]
+  }
+}

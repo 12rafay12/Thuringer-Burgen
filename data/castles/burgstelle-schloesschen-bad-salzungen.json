@@ -1,0 +1,83 @@
+{
+  "slug": "burgstelle-schloesschen-bad-salzungen",
+  "osmId": null,
+  "wikidataId": "Q1016014",
+  "type": "schloss",
+  "condition": "site",
+  "lat": 50.8209,
+  "lng": 10.2267,
+  "translations": {
+    "de": {
+      "name": "Burgstelle Schlösschen (Bad Salzungen)",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burg Schlösschen ist eine abgegangene Gipfelburg bisher noch unbestimmter Zeitstellung in Bad Salzungen in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgstelle_Schl%C3%B6sschen_(Bad_Salzungen)",
+        "revision": "216793613",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgstelle Schlösschen",
+      "description": "castle in Bad Salzungen",
+      "summary": "Burg Schlösschen is a lost summit castle of as yet undetermined date in Bad Salzungen in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgstelle_Schl%C3%B6sschen_(Bad_Salzungen)",
+        "revision": "216793613",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/WAK_BASA_Weinberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/WAK_BASA_Weinberg.jpg/1280px-WAK_BASA_Weinberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2308,
+      "height": 1539,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:WAK BASA Weinberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_BASA_Weinberg.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Der Weinberg und die Haadwiesen am rechten Werraufer.",
+      "alt": {
+        "de": "Der Weinberg und die Haadwiesen am rechten Werraufer, Burgstelle Schlösschen (Bad Salzungen)",
+        "en": "The vineyard and the Haadwiesen meadows on the right bank of the Werra, Burgstelle Schlösschen"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Salzungen",
+      "en": "Bad Salzungen"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgstelle_Schl%C3%B6sschen_(Bad_Salzungen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1016014",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q1016014",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

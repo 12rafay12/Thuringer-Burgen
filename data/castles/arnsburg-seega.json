@@ -1,0 +1,222 @@
+{
+  "slug": "arnsburg-seega",
+  "osmId": "way/80444338",
+  "wikidataId": "Q697363",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.318987,
+  "lng": 11.026228,
+  "translations": {
+    "de": {
+      "name": "Arnsburg (Seega)",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Arnsburg, auch Arensburg genannt, ist die Ruine einer Höhenburg auf 293 m ü. NN etwa 1,5 Kilometer südwestlich des Ortes Seega im Kyffhäuserkreis in Thüringen. Sie befindet sich auf einem Hang über dem Durchbruchstal der Wipper. Unklar ist, ob sich der Name der Burg von Adlerburg ableitet.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Arnsburg_(Seega)",
+        "revision": "272823533",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Arnsburg",
+      "description": "castle ruin",
+      "summary": "The Arnsburg, also called Arensburg, is the ruin of a hilltop castle at 293 m above sea level, about 1.5 kilometres southwest of the village of Seega in the Kyffhäuserkreis in Thuringia. It stands on a slope above the Wipper breakthrough valley. It is unclear whether the castle's name derives from Adlerburg (\"eagle castle\").",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Arnsburg_(Seega)",
+        "revision": "272823533",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Arnsburg%2C_Geb%C3%A4udereste.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Arnsburg%2C_Geb%C3%A4udereste.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 425,
+      "height": 285,
+      "thumbWidth": 1280,
+      "thumbHeight": 858,
+      "commonsTitle": "File:Arnsburg, Gebäudereste.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnsburg,_Geb%C3%A4udereste.jpg",
+      "author": "MacElch (Rainer Kunze)",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Arnsburg, Spitzbögen aus dem 14. Jahrhundert,",
+      "alt": {
+        "de": "Arnsburg, Spitzbögen aus dem 14. Jahrhundert",
+        "en": "Arnsburg, pointed arches from the 14th century"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Arnsburg%2C_s%C3%BCdliche_Begrenzung%2C_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Arnsburg%2C_s%C3%BCdliche_Begrenzung%2C_2017.jpg/1280px-Arnsburg%2C_s%C3%BCdliche_Begrenzung%2C_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Arnsburg, südliche Begrenzung, 2017.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnsburg,_s%C3%BCdliche_Begrenzung,_2017.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "kleine Höhenburg",
+      "alt": {
+        "de": "Kleine Höhenburg, Arnsburg (Seega)",
+        "en": "Small hill castle, Arnsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Arnsburg%2C_Umfassung_aus_Ost%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Arnsburg%2C_Umfassung_aus_Ost%2C_2019.jpg/1280px-Arnsburg%2C_Umfassung_aus_Ost%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Arnsburg, Umfassung aus Ost, 2019.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnsburg,_Umfassung_aus_Ost,_2019.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Höhenburg über dem Wippertal",
+      "alt": {
+        "de": "Höhenburg über dem Wippertal, Arnsburg (Seega)",
+        "en": "Hill castle above the Wipper valley, Arnsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Arnsburg%2C_Zugang_nach_S%C3%BCden%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Arnsburg%2C_Zugang_nach_S%C3%BCden%2C_2019.jpg/1280px-Arnsburg%2C_Zugang_nach_S%C3%BCden%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Arnsburg, Zugang nach Süden, 2019.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnsburg,_Zugang_nach_S%C3%BCden,_2019.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Reste einer gotischen Höhenburg",
+      "alt": {
+        "de": "Reste einer gotischen Höhenburg, Arnsburg (Seega)",
+        "en": "Remains of a Gothic hill castle, Arnsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Arnsburg%2C_Umfassung_aus_S%C3%BCdost%2C_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Arnsburg%2C_Umfassung_aus_S%C3%BCdost%2C_2017.jpg/1280px-Arnsburg%2C_Umfassung_aus_S%C3%BCdost%2C_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Arnsburg, Umfassung aus Südost, 2017.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnsburg,_Umfassung_aus_S%C3%BCdost,_2017.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "kleine Höhenburg",
+      "alt": {
+        "de": "Kleine Höhenburg, Arnsburg (Seega)",
+        "en": "Small hill castle, Arnsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Arnsburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Arnsburg.jpg/1280px-Arnsburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4096,
+      "height": 3072,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Arnsburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnsburg.jpg",
+      "author": "Daniel Mietchen",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Daniel_Mietchen",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Arnsburg",
+      "alt": {
+        "de": "Arnsburg",
+        "en": "Arnsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Arnsburg_%2819654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Arnsburg_%2819654%29.jpg/1280px-Arnsburg_%2819654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4096,
+      "height": 3072,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Arnsburg (19654).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnsburg_(19654).jpg",
+      "author": "Daniel Mietchen",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Daniel_Mietchen",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Arnsburg",
+      "alt": {
+        "de": "Arnsburg",
+        "en": "Arnsburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1116,
+    "location": {
+      "de": "Kyffhäuserland",
+      "en": "Kyffhäuserland"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Arnsburg_(Seega)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q697363",
+    "osm": "https://www.openstreetmap.org/way/80444338",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Arnsburg"
+  },
+  "meta": {
+    "key": "Q697363",
+    "osmIds": [
+      "way/80444338"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

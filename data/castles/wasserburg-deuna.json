@@ -1,0 +1,217 @@
+{
+  "slug": "wasserburg-deuna",
+  "osmId": "way/1288320972",
+  "wikidataId": "Q2550797",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.354207,
+  "lng": 10.476362,
+  "translations": {
+    "de": {
+      "name": "Wasserburg Deuna",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Wasserburg Deuna, auch Dünde, Dühnde, Hinterschloss, Hinterhof genannt, ist eine Wasserburg in Deuna, einem Ortsteil der Gemeinde Niederorschel, im Landkreis Eichsfeld in Thüringen. Das Schloss Deuna befinden sich im Zentrum am westlichen Ende der Friedensstraße und ist eine der wenigen gut erhaltenen bewohnten und befestigten Anlagen des Eichsfeldes.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Deuna",
+        "revision": "240767972",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wasserburg Deuna",
+      "description": "castle in Thuringia, Germany",
+      "summary": "The Wasserburg Deuna, also called Dünde, Dühnde, Hinterschloss or Hinterhof, is a moated castle in Deuna, a district of the municipality of Niederorschel, in the Eichsfeld district in Thuringia. Schloss Deuna is located in the centre at the western end of Friedensstraße and is one of the few well-preserved inhabited and fortified complexes of the Eichsfeld.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Deuna",
+        "revision": "240767972",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Deuna_Wasserburg_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Deuna_Wasserburg_%282%29.jpg/1280px-Deuna_Wasserburg_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Deuna Wasserburg (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deuna_Wasserburg_(2).jpg",
+      "author": "Manni5",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Manni5&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wassergraben der Wasserburg in Deuna",
+      "alt": {
+        "de": "Wassergraben der Wasserburg in Deuna",
+        "en": "Moat of the moated castle in Deuna"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Deuna_Wasserburg_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Deuna_Wasserburg_%283%29.jpg/1280px-Deuna_Wasserburg_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Deuna Wasserburg (3).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deuna_Wasserburg_(3).jpg",
+      "author": "Manni5",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Manni5&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wassergraben der Wasserburg in Deuna",
+      "alt": {
+        "de": "Wassergraben der Wasserburg in Deuna",
+        "en": "Moat of the moated castle in Deuna"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Deuna_Wasserburg_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Deuna_Wasserburg_%284%29.jpg/1280px-Deuna_Wasserburg_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Deuna Wasserburg (4).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deuna_Wasserburg_(4).jpg",
+      "author": "Manni5",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Manni5&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wassergraben der Wasserburg in Deuna",
+      "alt": {
+        "de": "Wassergraben der Wasserburg in Deuna",
+        "en": "Moat of the moated castle in Deuna"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Schlosst%C3%BCr_Deuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Schlosst%C3%BCr_Deuna.jpg/1280px-Schlosst%C3%BCr_Deuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3240,
+      "height": 4320,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Schlosstür Deuna.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlosst%C3%BCr_Deuna.jpg",
+      "author": "LuxenborgerII",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:LuxenborgerII&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eingangstür mit Wappen derer von Hagen im Wasserschloss Deuna",
+      "alt": {
+        "de": "Eingangstür mit Wappen derer von Hagen im Wasserschloss Deuna",
+        "en": "Entrance door with the coat of arms of the von Hagen family in the moated palace of Deuna"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Deuna_Wasserburg_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Deuna_Wasserburg_%281%29.jpg/1280px-Deuna_Wasserburg_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3240,
+      "height": 4320,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Deuna Wasserburg (1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deuna_Wasserburg_(1).jpg",
+      "author": "Manni5",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Manni5&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eingangsbereich zur Wasserburg in Deuna",
+      "alt": {
+        "de": "Eingangsbereich zur Wasserburg in Deuna",
+        "en": "Entrance area to the moated castle in Deuna"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Deuna%2C_die_Wasserburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Deuna%2C_die_Wasserburg.jpg/1280px-Deuna%2C_die_Wasserburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2551,
+      "height": 1671,
+      "thumbWidth": 1280,
+      "thumbHeight": 838,
+      "commonsTitle": "File:Deuna, die Wasserburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deuna,_die_Wasserburg.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Deuna, the moated castle",
+      "alt": {
+        "de": "Deuna, die Wasserburg",
+        "en": "Deuna, the moated castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Schloss_Deuna_Sammlung_Duncker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Schloss_Deuna_Sammlung_Duncker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1180,
+      "height": 904,
+      "thumbWidth": 1280,
+      "thumbHeight": 981,
+      "commonsTitle": "File:Schloss Deuna Sammlung Duncker.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Deuna_Sammlung_Duncker.jpg",
+      "author": "Christian Hohe , Alexander Duncker (1813-1897)",
+      "authorUrl": "https://de.wikipedia.org/wiki/Christian_Hohe",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Wasserburg Deuna , Kreis Worbis",
+      "alt": {
+        "de": "Wasserburg Deuna, Kreis Worbis",
+        "en": "Wasserburg Deuna, Worbis district"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Deuna",
+      "en": "Deuna"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wasserburg_Deuna",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2550797",
+    "osm": "https://www.openstreetmap.org/way/1288320972",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wasserburg_Deuna"
+  },
+  "meta": {
+    "key": "Q2550797",
+    "osmIds": [
+      "way/1288320972"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

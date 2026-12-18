@@ -1,0 +1,52 @@
+{
+  "slug": "moosburg",
+  "osmId": "way/987334144",
+  "wikidataId": null,
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.720292,
+  "lng": 10.565832,
+  "translations": {
+    "de": {
+      "name": "Moosburg",
+      "description": "Burg in Steinbach-Hallenberg, Thüringen",
+      "summary": null,
+      "source": null
+    },
+    "en": {
+      "name": "Moosburg",
+      "description": "Castle in Steinbach-Hallenberg, Thuringia",
+      "summary": null,
+      "source": null
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Steinbach-Hallenberg",
+      "en": "Steinbach-Hallenberg"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/way/987334144",
+    "commons": null
+  },
+  "meta": {
+    "key": "way/987334144",
+    "osmIds": [
+      "way/987334144"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

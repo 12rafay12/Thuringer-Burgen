@@ -1,0 +1,89 @@
+{
+  "slug": "altes-schloss-hummelshain",
+  "osmId": "node/7849764399",
+  "wikidataId": "Q141535110",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.767669,
+  "lng": 11.628726,
+  "translations": {
+    "de": {
+      "name": "Altes Schloss Hummelshain",
+      "description": "Schloss in Hummelshain, Thüringen",
+      "summary": "Das Alte Schloss, auch Altes Jagdschloss genannt, steht in der Ortsmitte von Hummelshain nahe der Kirche. Es entstand 1668 bis 1670 unter Herzog Friedrich Wilhelm II. von Sachsen-Altenburg und seiner Gemahlin Magdalena Sybille als dreistöckiger Barockbau. Dabei wurde ein Kellergeschoss aus den Jahren 1541 bis 1544 weiter genutzt. An dieser Stelle lag ein Jagdhof der wettinischen Kurfürsten, deren Jagdaufenthalte in Hummelshain seit 1494 belegt sind. Bis 1880 war das Schloss der Mittelpunkt der Jagd- und Sommerresidenz der Herzöge von Sachsen-Altenburg. Ab 2007 wurde es zu einem Wohnschloss für altersgerechtes Wohnen umgebaut. Die Innenräume sind nur nach Absprache mit der Eigentümerin zu besichtigen.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Förderverein Schloss Hummelshain.",
+        "url": "https://foerderverein-schloss-hummelshain.de/die%20schl%C3%B6sser/altes%20schloss.html",
+        "references": [
+          "https://foerderverein-schloss-hummelshain.de/die%20schl%C3%B6sser/altes%20schloss.html"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Altes Schloss Hummelshain",
+      "description": "Palace in Hummelshain, Thuringia",
+      "summary": "The Old Palace, also called the Old Hunting Lodge, stands in the middle of Hummelshain near the church. It was built from 1668 to 1670 as a three-storey Baroque building for Duke Friedrich Wilhelm II of Saxe-Altenburg and his wife Magdalena Sybille. It reuses a cellar level from 1541 to 1544. The site was once a hunting estate of the Wettin electors, whose hunting stays in Hummelshain are documented from 1494. Until 1880 it was the centre of the hunting and summer residence of the Dukes of Saxe-Altenburg. From 2007 it was converted into a residential palace for assisted living. The interior can only be visited by arrangement with the owner.",
+      "source": {
+        "label": "Researched by Claude from: Förderverein Schloss Hummelshain.",
+        "url": "https://foerderverein-schloss-hummelshain.de/die%20schl%C3%B6sser/altes%20schloss.html",
+        "references": [
+          "https://foerderverein-schloss-hummelshain.de/die%20schl%C3%B6sser/altes%20schloss.html"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/September_2016_ohne_WZ_%2815_von_30%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/September_2016_ohne_WZ_%2815_von_30%29.jpg/1280px-September_2016_ohne_WZ_%2815_von_30%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5227,
+      "height": 3485,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:September 2016 ohne WZ (15 von 30).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:September_2016_ohne_WZ_(15_von_30).jpg",
+      "author": "Alex schlotter",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Alex_schlotter&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Altes Schloss in Hummelshain, 1664 erbaut, heute Alten- und Pflegeheim",
+      "alt": {
+        "de": "Altes Schloss in Hummelshain, 1664 erbaut, heute Alten- und Pflegeheim",
+        "en": "Altes Schloss in Hummelshain, built in 1664, now a nursing home"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Hummelshain",
+      "en": "Hummelshain"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q141535110",
+    "osm": "https://www.openstreetmap.org/node/7849764399",
+    "commons": null
+  },
+  "meta": {
+    "key": "Q141535110",
+    "osmIds": [
+      "node/7849764399"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

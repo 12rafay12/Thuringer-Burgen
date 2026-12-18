@@ -1,0 +1,217 @@
+{
+  "slug": "burg-wallenburg",
+  "osmId": "way/204521497",
+  "wikidataId": "Q2664433",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.781744,
+  "lng": 10.430019,
+  "translations": {
+    "de": {
+      "name": "Burg Wallenburg",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Wallenburg bezeichnet die Ruine einer Gipfelburg auf dem 523,8 m ü. NN hohen Gipfel des Heinberg über dem Ortsteil Auwallenburg der Stadt Brotterode-Trusetal im Landkreis Schmalkalden-Meiningen in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Wallenburg",
+        "revision": "271512881",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wallenburg",
+      "description": "castle ruin in Trusetal, Germany",
+      "summary": "The Wallenburg is the ruin of a summit castle on the 523.8-metre-high summit of the Heinberg above the district of Auwallenburg of the town of Brotterode-Trusetal in the Schmalkalden-Meiningen district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Wallenburg",
+        "revision": "271512881",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Wallenburgturm_auf_dem_H%C3%BChnberg_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Wallenburgturm_auf_dem_H%C3%BChnberg_2.jpg/1280px-Wallenburgturm_auf_dem_H%C3%BChnberg_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 6000,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:Wallenburgturm auf dem Hühnberg 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wallenburgturm_auf_dem_H%C3%BChnberg_2.jpg",
+      "author": "Stephan van Helden",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Plozessor",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wallenburgturm auf dem Hühnberg im Landschaftsschutzgebiet \"Thüringer Wald\"",
+      "alt": {
+        "de": "Wallenburgturm auf dem Hühnberg im Landschaftsschutzgebiet \"Thüringer Wald\"",
+        "en": "Wallenburgturm on the Hühnberg in the Thüringer Wald landscape protection area"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Turmbaude_beim_Wallenburgturm_auf_dem_H%C3%BChnberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Turmbaude_beim_Wallenburgturm_auf_dem_H%C3%BChnberg.jpg/1280px-Turmbaude_beim_Wallenburgturm_auf_dem_H%C3%BChnberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6000,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Turmbaude beim Wallenburgturm auf dem Hühnberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turmbaude_beim_Wallenburgturm_auf_dem_H%C3%BChnberg.jpg",
+      "author": "Stephan van Helden",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Plozessor",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Turmbaude beim Wallenburgturm auf dem Hühnberg im Landschaftsschutzgebiet \"Thüringer Wald\"",
+      "alt": {
+        "de": "Turmbaude beim Wallenburgturm auf dem Hühnberg im Landschaftsschutzgebiet \"Thüringer Wald\"",
+        "en": "Tower hut at the Wallenburgturm on the Hühnberg in the Thüringer Wald landscape protection area"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Brotterode-Trusetal_Burg_Wallenburg_lub_2025-04-13_img02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Brotterode-Trusetal_Burg_Wallenburg_lub_2025-04-13_img02.jpg/1280px-Brotterode-Trusetal_Burg_Wallenburg_lub_2025-04-13_img02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Brotterode-Trusetal Burg Wallenburg lub 2025-04-13 img02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brotterode-Trusetal_Burg_Wallenburg_lub_2025-04-13_img02.jpg",
+      "author": "Lukas Beck",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:L._Beck",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Information board about Wallenburg, castle ruin in Brotterode-Trusetal, Thuringia, Germany",
+      "alt": {
+        "de": "Informationstafel über die Burg Wallenburg auf dem Hühnberg im Landschaftsschutzgebiet Thüringer Wald in",
+        "en": "Information board about Wallenburg, castle ruin in Brotterode-Trusetal, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Brotterode-Trusetal_Burg_Wallenburg_lub_2025-04-13_img05_Eingang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Brotterode-Trusetal_Burg_Wallenburg_lub_2025-04-13_img05_Eingang.jpg/1280px-Brotterode-Trusetal_Burg_Wallenburg_lub_2025-04-13_img05_Eingang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Brotterode-Trusetal Burg Wallenburg lub 2025-04-13 img05 Eingang.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brotterode-Trusetal_Burg_Wallenburg_lub_2025-04-13_img05_Eingang.jpg",
+      "author": "Lukas Beck",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:L._Beck",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Entrance of Wallenburg, castle ruin in Brotterode-Trusetal, Thuringia, Germany",
+      "alt": {
+        "de": "Eingang der Burg Wallenburg auf dem Hühnberg im Landschaftsschutzgebiet Thüringer Wald in Brotterode-Trusetal",
+        "en": "Entrance of Wallenburg, castle ruin in Brotterode-Trusetal, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Wallenburgturm_auf_dem_H%C3%BChnberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Wallenburgturm_auf_dem_H%C3%BChnberg.jpg/1280px-Wallenburgturm_auf_dem_H%C3%BChnberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3321,
+      "height": 4934,
+      "thumbWidth": 1280,
+      "thumbHeight": 1902,
+      "commonsTitle": "File:Wallenburgturm auf dem Hühnberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wallenburgturm_auf_dem_H%C3%BChnberg.jpg",
+      "author": "Stephan van Helden",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Plozessor",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wallenburgturm auf dem Hühnberg im Landschaftsschutzgebiet \"Thüringer Wald\"",
+      "alt": {
+        "de": "Wallenburgturm auf dem Hühnberg im Landschaftsschutzgebiet \"Thüringer Wald\"",
+        "en": "Wallenburgturm on the Hühnberg in the Thüringer Wald landscape protection area"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Brotterode-Trusetal_Burg_Wallenburg_lub_2025-04-13_img06_Eingang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Brotterode-Trusetal_Burg_Wallenburg_lub_2025-04-13_img06_Eingang.jpg/1280px-Brotterode-Trusetal_Burg_Wallenburg_lub_2025-04-13_img06_Eingang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3024,
+      "height": 4032,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Brotterode-Trusetal Burg Wallenburg lub 2025-04-13 img06 Eingang.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brotterode-Trusetal_Burg_Wallenburg_lub_2025-04-13_img06_Eingang.jpg",
+      "author": "Lukas Beck",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:L._Beck",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Entrance of Wallenburg, castle ruin in Brotterode-Trusetal, Thuringia, Germany",
+      "alt": {
+        "de": "Eingang der Burg Wallenburg auf dem Hühnberg im Landschaftsschutzgebiet Thüringer Wald in Brotterode-Trusetal",
+        "en": "Entrance of Wallenburg, castle ruin in Brotterode-Trusetal, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Brotterode-Trusetal_Burg_Wallenburg_lub_2025-04-13_img01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Brotterode-Trusetal_Burg_Wallenburg_lub_2025-04-13_img01.jpg/1280px-Brotterode-Trusetal_Burg_Wallenburg_lub_2025-04-13_img01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3024,
+      "height": 4032,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Brotterode-Trusetal Burg Wallenburg lub 2025-04-13 img01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brotterode-Trusetal_Burg_Wallenburg_lub_2025-04-13_img01.jpg",
+      "author": "Lukas Beck",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:L._Beck",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wallenburg, castle ruin in Brotterode-Trusetal, Thuringia, Germany",
+      "alt": {
+        "de": "Burg Wallenburg auf dem Hühnberg im Landschaftsschutzgebiet Thüringer Wald in Brotterode-Trusetal, Landkreis",
+        "en": "Wallenburg, castle ruin in Brotterode-Trusetal, Thuringia, Germany"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Brotterode-Trusetal",
+      "en": "Brotterode-Trusetal"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Wallenburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2664433",
+    "osm": "https://www.openstreetmap.org/way/204521497",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Wallenburg"
+  },
+  "meta": {
+    "key": "Q2664433",
+    "osmIds": [
+      "way/204521497"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "slug": "veste-heldburg",
+  "osmId": "way/41670115",
+  "wikidataId": "Q2521176",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.288894,
+  "lng": 10.728843,
+  "translations": {
+    "de": {
+      "name": "Veste Heldburg",
+      "description": "Schloss in Deutschland",
+      "summary": "Die Veste Heldburg war eine hochmittelalterliche Höhenburg, die im 16. Jahrhundert als Schloss im Stil der Renaissance umgebaut wurde. Sie erhebt sich auf einem zum ehemaligen Vulkangebiet Heldburger Gangschar gezählten, 405 m hohen Vulkankegel 113 Meter über dem Ort Heldburg im Heldburger Land, dem südlichsten Zipfel des Landkreises Hildburghausen in Thüringen. Im 12. oder 13. Jahrhundert gegründet, wird sie aufgrund ihrer exponierten Lage seit dem 14. Jahrhundert auch „Fränkische Leuchte“ genannt, als Pendant zur „Fränkischen Krone“, der in Sichtweite befindlichen Veste Coburg. Die Veste Heldburg zählt als einzige thüringische Anlage zu den Sehenswürdigkeiten der Burgenstraße. Im Französischen Bau der Veste befindet sich das im September 2016 eröffnete Deutsche Burgenmuseum.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Veste_Heldburg",
+        "revision": "270449165",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Heldburg Fortress",
+      "description": "castle in Germany",
+      "summary": "Heldburg Fortress is a high medieval hilltop castle. In the 16th century it was rebuilt into a renaissance castle. It rises on a 405-metre-high former volcanic cone, a part of the 'Heldburger Gangschar' volcanic region, 113 metres above the town of Heldburg in the Heldburger Land, the southern tip of the district Hildburghausen in Thuringia. The Veste Heldburg, once a secondary residence and hunting lodge of the Dukes of Coburg, dominates the little town of Heldburg on the Thuringian border with Bavaria. From it can be seen across the Thuringian border the sister-castle Veste Coburg,, once the residence of the Dukes of Coburg, now located in Bavaria.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Heldburg_Fortress",
+        "revision": "1330709253",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Veste_Heldburg%2C_von_S%C3%BCdwesten-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Veste_Heldburg%2C_von_S%C3%BCdwesten-002.jpg/1280px-Veste_Heldburg%2C_von_S%C3%BCdwesten-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Veste Heldburg, von Südwesten-002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veste_Heldburg,_von_S%C3%BCdwesten-002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Veste Heldburg, von Südwesten",
+      "alt": {
+        "de": "Veste Heldburg, von Südwesten",
+        "en": "Veste Heldburg from the southwest"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Heldburg%2C_Veste_20161030-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Heldburg%2C_Veste_20161030-001.jpg/1280px-Heldburg%2C_Veste_20161030-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5996,
+      "height": 4003,
+      "thumbWidth": 1280,
+      "thumbHeight": 855,
+      "commonsTitle": "File:Heldburg, Veste 20161030-001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heldburg,_Veste_20161030-001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Heldburg, Veste",
+      "alt": {
+        "de": "Heldburg, Veste",
+        "en": "Heldburg, fortress"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Heldburg%2C_Veste_20161030-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Heldburg%2C_Veste_20161030-002.jpg/1280px-Heldburg%2C_Veste_20161030-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5996,
+      "height": 4003,
+      "thumbWidth": 1280,
+      "thumbHeight": 855,
+      "commonsTitle": "File:Heldburg, Veste 20161030-002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heldburg,_Veste_20161030-002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Heldburg, Veste",
+      "alt": {
+        "de": "Heldburg, Veste",
+        "en": "Heldburg, fortress"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Heldburg%2C_Veste_20161030-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Heldburg%2C_Veste_20161030-003.jpg/1280px-Heldburg%2C_Veste_20161030-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5996,
+      "height": 4003,
+      "thumbWidth": 1280,
+      "thumbHeight": 855,
+      "commonsTitle": "File:Heldburg, Veste 20161030-003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heldburg,_Veste_20161030-003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Heldburg, Veste",
+      "alt": {
+        "de": "Heldburg, Veste",
+        "en": "Heldburg, fortress"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Heldburg%2C_Veste_20161030-004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Heldburg%2C_Veste_20161030-004.jpg/1280px-Heldburg%2C_Veste_20161030-004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5996,
+      "height": 4003,
+      "thumbWidth": 1280,
+      "thumbHeight": 855,
+      "commonsTitle": "File:Heldburg, Veste 20161030-004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heldburg,_Veste_20161030-004.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Heldburg, Veste",
+      "alt": {
+        "de": "Heldburg, Veste",
+        "en": "Heldburg, fortress"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Heldburg%2C_Veste_20161030-005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Heldburg%2C_Veste_20161030-005.jpg/1280px-Heldburg%2C_Veste_20161030-005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5996,
+      "height": 4003,
+      "thumbWidth": 1280,
+      "thumbHeight": 855,
+      "commonsTitle": "File:Heldburg, Veste 20161030-005.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heldburg,_Veste_20161030-005.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Heldburg, Veste",
+      "alt": {
+        "de": "Heldburg, Veste",
+        "en": "Heldburg, fortress"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Heldburg%2C_Veste_20161030-006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Heldburg%2C_Veste_20161030-006.jpg/1280px-Heldburg%2C_Veste_20161030-006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5996,
+      "height": 4003,
+      "thumbWidth": 1280,
+      "thumbHeight": 855,
+      "commonsTitle": "File:Heldburg, Veste 20161030-006.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heldburg,_Veste_20161030-006.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Heldburg, Veste (Brunnenhaus)",
+      "alt": {
+        "de": "Heldburg, Veste (Brunnenhaus)",
+        "en": "Heldburg, fortress (well house)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Heldburg",
+      "en": "Heldburg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Veste_Heldburg",
+      "en": "https://en.wikipedia.org/wiki/Heldburg_Fortress"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2521176",
+    "osm": "https://www.openstreetmap.org/way/41670115",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Veste_Heldburg"
+  },
+  "meta": {
+    "key": "Q2521176",
+    "osmIds": [
+      "way/41670115"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

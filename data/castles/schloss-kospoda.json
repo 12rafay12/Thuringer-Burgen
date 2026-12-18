@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-kospoda",
+  "osmId": "way/199907326",
+  "wikidataId": "Q86962346",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.717877,
+  "lng": 11.739282,
+  "translations": {
+    "de": {
+      "name": "Schloss Kospoda",
+      "description": "Schloss im Saale-Orla-Kreis, Thüringen",
+      "summary": "Das denkmalgeschützte Rittergut Kospoda steht in Kospoda, einer Gemeinde im thüringischen Saale-Orla-Kreis.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Rittergut_Kospoda",
+        "revision": "259647898",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Kospoda Castle",
+      "description": "castle in Saale-Orla-Kreis, Thuringia, Germany",
+      "summary": "The listed knight's estate Kospoda stands in Kospoda, a municipality in the Thuringian Saale-Orla-Kreis.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Rittergut_Kospoda",
+        "revision": "259647898",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Castle_Kospoda_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Castle_Kospoda_04.jpg/1280px-Castle_Kospoda_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Castle Kospoda 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Kospoda_04.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Kospoda, Thüringen",
+      "alt": {
+        "de": "Schloss Kospoda, Thüringen",
+        "en": "Schloss Kospoda, Thüringen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Castle_Kospoda_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Castle_Kospoda_01.jpg/1280px-Castle_Kospoda_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Castle Kospoda 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Kospoda_01.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Kospoda, Thüringen",
+      "alt": {
+        "de": "Schloss Kospoda, Thüringen",
+        "en": "Schloss Kospoda, Thüringen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Castle_Kospoda_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Castle_Kospoda_03.jpg/1280px-Castle_Kospoda_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Castle Kospoda 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Kospoda_03.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Wappen am Torbogen zum Schloss Kospoda, Thüringen",
+      "alt": {
+        "de": "Wappen am Torbogen zum Schloss Kospoda, Thüringen",
+        "en": "Coat of arms on the archway to Schloss Kospoda, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Castle_Kospoda_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Castle_Kospoda_02.jpg/1280px-Castle_Kospoda_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Castle Kospoda 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Kospoda_02.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Torbogen zum Schloss Kospoda, Thüringen",
+      "alt": {
+        "de": "Torbogen zum Schloss Kospoda, Thüringen",
+        "en": "Archway to Schloss Kospoda, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Castle_Kospoda_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Castle_Kospoda_05.jpg/1280px-Castle_Kospoda_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Castle Kospoda 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Kospoda_05.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Kospoda, Thüringen",
+      "alt": {
+        "de": "Schloss Kospoda, Thüringen",
+        "en": "Schloss Kospoda, Thüringen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Castle_Kospoda_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Castle_Kospoda_11.jpg/1280px-Castle_Kospoda_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Castle Kospoda 11.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Kospoda_11.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Details am Schloss Kospoda, Thüringen",
+      "alt": {
+        "de": "Details am Schloss Kospoda, Thüringen",
+        "en": "Details at Schloss Kospoda, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Castle_Kospoda_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Castle_Kospoda_12.jpg/1280px-Castle_Kospoda_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Castle Kospoda 12.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Kospoda_12.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Details am Schloss Kospoda, Thüringen",
+      "alt": {
+        "de": "Details am Schloss Kospoda, Thüringen",
+        "en": "Details at Schloss Kospoda, Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kospoda",
+      "en": "Kospoda"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Rittergut_Kospoda",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q86962346",
+    "osm": "https://www.openstreetmap.org/way/199907326",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Kospoda"
+  },
+  "meta": {
+    "key": "Q86962346",
+    "osmIds": [
+      "way/199907326"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "slug": "rotes-schloss-mihla",
+  "osmId": "way/204365141",
+  "wikidataId": "Q14529234",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.076119,
+  "lng": 10.330167,
+  "translations": {
+    "de": {
+      "name": "Rotes Schloss Mihla",
+      "description": "Schloss in Mihla, Amt Creuzburg, Wartburgkreis, Thüringen",
+      "summary": "Das Rote Schloss in Mihla ist eines der am umfangreichsten erhaltenen Fachwerk-Schlossbauten der Renaissance in Westthüringen. Auf einem massiv gemauertem Erdgeschoss mit Eckquaderung stehen die beiden Fachwerketagen abgeschlossen von einem Satteldach. An der nördlichen Gebäudefront befinden sich drei turmartige Erker. Seitliche Erker auf viereckigem Grundriss reichen bis zum zweiten Obergeschoss.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Rotes_Schloss_Mihla",
+        "revision": "263379676",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Rotes Schloss Mihla",
+      "description": "castle in Amt Creuzburg, Thuringia, Germany",
+      "summary": "The Rote Schloss in Mihla is one of the most extensively preserved half-timbered palace buildings of the Renaissance in western Thuringia. On a solid masonry ground floor with corner quoins stand two half-timbered storeys topped by a gabled roof. On the northern façade there are three tower-like oriels. Side oriels on a square plan reach up to the second upper floor.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Rotes_Schloss_Mihla",
+        "revision": "263379676",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Rotes_Schloss_Frontansicht.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Rotes_Schloss_Frontansicht.JPG/1280px-Rotes_Schloss_Frontansicht.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1740,
+      "height": 1074,
+      "thumbWidth": 1280,
+      "thumbHeight": 790,
+      "commonsTitle": "File:Rotes Schloss Frontansicht.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rotes_Schloss_Frontansicht.JPG",
+      "author": "Redcastle tj",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Redcastle_tj&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Rotes Schloss Mihla Hauptgebäude von vorn",
+      "alt": {
+        "de": "Rotes Schloss Mihla Hauptgebäude von vorn",
+        "en": "Red Palace Mihla, main building from the front"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Mihla%2C_Eisfeldstra%C3%9Fe_4%2C_Rotes_Schloss%2C_Nebengeb%C3%A4ude_Amt_Creuzburg_20250223_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mihla%2C_Eisfeldstra%C3%9Fe_4%2C_Rotes_Schloss%2C_Nebengeb%C3%A4ude_Amt_Creuzburg_20250223_0002.jpg/1280px-Mihla%2C_Eisfeldstra%C3%9Fe_4%2C_Rotes_Schloss%2C_Nebengeb%C3%A4ude_Amt_Creuzburg_20250223_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8017,
+      "height": 5223,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Mihla, Eisfeldstraße 4, Rotes Schloss, Nebengebäude Amt Creuzburg 20250223 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mihla,_Eisfeldstra%C3%9Fe_4,_Rotes_Schloss,_Nebengeb%C3%A4ude_Amt_Creuzburg_20250223_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Amt Creuzburg: Mihla, Eisfeldstraße 4, Rotes Schloss, Nebengebäude",
+      "alt": {
+        "de": "Amt Creuzburg: Mihla, Eisfeldstraße 4, Rotes Schloss, Nebengebäude",
+        "en": "Amt Creuzburg: Mihla, Eisfeldstraße 4, Red Palace, outbuilding"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Mihla%2C_Eisfeldstra%C3%9Fe_4%2C_Rotes_Schloss%2C_Nebengeb%C3%A4ude_Amt_Creuzburg_20250223_0001-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mihla%2C_Eisfeldstra%C3%9Fe_4%2C_Rotes_Schloss%2C_Nebengeb%C3%A4ude_Amt_Creuzburg_20250223_0001-2.jpg/1280px-Mihla%2C_Eisfeldstra%C3%9Fe_4%2C_Rotes_Schloss%2C_Nebengeb%C3%A4ude_Amt_Creuzburg_20250223_0001-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7958,
+      "height": 5185,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Mihla, Eisfeldstraße 4, Rotes Schloss, Nebengebäude Amt Creuzburg 20250223 0001-2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mihla,_Eisfeldstra%C3%9Fe_4,_Rotes_Schloss,_Nebengeb%C3%A4ude_Amt_Creuzburg_20250223_0001-2.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Amt Creuzburg: Mihla, Eisfeldstraße 4, Rotes Schloss, Nebengebäude",
+      "alt": {
+        "de": "Amt Creuzburg: Mihla, Eisfeldstraße 4, Rotes Schloss, Nebengebäude",
+        "en": "Amt Creuzburg: Mihla, Eisfeldstraße 4, Red Palace, outbuilding"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Mihla%2C_Eisfeldstra%C3%9Fe_2%2C_Rotes_Schloss%2C_Hauptgeb%C3%A4ude_Amt_Creuzburg_20250223_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Mihla%2C_Eisfeldstra%C3%9Fe_2%2C_Rotes_Schloss%2C_Hauptgeb%C3%A4ude_Amt_Creuzburg_20250223_0001.jpg/1280px-Mihla%2C_Eisfeldstra%C3%9Fe_2%2C_Rotes_Schloss%2C_Hauptgeb%C3%A4ude_Amt_Creuzburg_20250223_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7916,
+      "height": 5157,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Mihla, Eisfeldstraße 2, Rotes Schloss, Hauptgebäude Amt Creuzburg 20250223 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mihla,_Eisfeldstra%C3%9Fe_2,_Rotes_Schloss,_Hauptgeb%C3%A4ude_Amt_Creuzburg_20250223_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Amt Creuzburg: Mihla, Eisfeldstraße 2, Rotes Schloss, Hauptgebäude",
+      "alt": {
+        "de": "Amt Creuzburg: Mihla, Eisfeldstraße 2, Rotes Schloss, Hauptgebäude",
+        "en": "Amt Creuzburg: Mihla, Eisfeldstraße 2, Red Palace, main building"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Mihla%2C_Eisfeldstra%C3%9Fe_4%2C_Rotes_Schloss%2C_Nebengeb%C3%A4ude_Amt_Creuzburg_20250223_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Mihla%2C_Eisfeldstra%C3%9Fe_4%2C_Rotes_Schloss%2C_Nebengeb%C3%A4ude_Amt_Creuzburg_20250223_0001.jpg/1280px-Mihla%2C_Eisfeldstra%C3%9Fe_4%2C_Rotes_Schloss%2C_Nebengeb%C3%A4ude_Amt_Creuzburg_20250223_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7916,
+      "height": 5157,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Mihla, Eisfeldstraße 4, Rotes Schloss, Nebengebäude Amt Creuzburg 20250223 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mihla,_Eisfeldstra%C3%9Fe_4,_Rotes_Schloss,_Nebengeb%C3%A4ude_Amt_Creuzburg_20250223_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Amt Creuzburg: Mihla, Eisfeldstraße 4, Rotes Schloss, Nebengebäude",
+      "alt": {
+        "de": "Amt Creuzburg: Mihla, Eisfeldstraße 4, Rotes Schloss, Nebengebäude",
+        "en": "Amt Creuzburg: Mihla, Eisfeldstraße 4, Red Palace, outbuilding"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Mihla%2C_Eisfeldstra%C3%9Fe_2%2C_Rotes_Schloss%2C_Hauptgeb%C3%A4ude_Amt_Creuzburg_20250223_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Mihla%2C_Eisfeldstra%C3%9Fe_2%2C_Rotes_Schloss%2C_Hauptgeb%C3%A4ude_Amt_Creuzburg_20250223_0002.jpg/1280px-Mihla%2C_Eisfeldstra%C3%9Fe_2%2C_Rotes_Schloss%2C_Hauptgeb%C3%A4ude_Amt_Creuzburg_20250223_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7915,
+      "height": 5157,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Mihla, Eisfeldstraße 2, Rotes Schloss, Hauptgebäude Amt Creuzburg 20250223 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mihla,_Eisfeldstra%C3%9Fe_2,_Rotes_Schloss,_Hauptgeb%C3%A4ude_Amt_Creuzburg_20250223_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Amt Creuzburg: Mihla, Eisfeldstraße 2, Rotes Schloss, Hauptgebäude",
+      "alt": {
+        "de": "Amt Creuzburg: Mihla, Eisfeldstraße 2, Rotes Schloss, Hauptgebäude",
+        "en": "Amt Creuzburg: Mihla, Eisfeldstraße 2, Red Palace, main building"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Mihla%2C_Eisfeldstra%C3%9Fe_4%2C_Rotes_Schloss%2C_Nebengeb%C3%A4ude_Amt_Creuzburg_20250223_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Mihla%2C_Eisfeldstra%C3%9Fe_4%2C_Rotes_Schloss%2C_Nebengeb%C3%A4ude_Amt_Creuzburg_20250223_0003.jpg/1280px-Mihla%2C_Eisfeldstra%C3%9Fe_4%2C_Rotes_Schloss%2C_Nebengeb%C3%A4ude_Amt_Creuzburg_20250223_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7915,
+      "height": 5157,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Mihla, Eisfeldstraße 4, Rotes Schloss, Nebengebäude Amt Creuzburg 20250223 0003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mihla,_Eisfeldstra%C3%9Fe_4,_Rotes_Schloss,_Nebengeb%C3%A4ude_Amt_Creuzburg_20250223_0003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Amt Creuzburg: Mihla, Eisfeldstraße 4, Rotes Schloss, Nebengebäude",
+      "alt": {
+        "de": "Amt Creuzburg: Mihla, Eisfeldstraße 4, Rotes Schloss, Nebengebäude",
+        "en": "Amt Creuzburg: Mihla, Eisfeldstraße 4, Red Palace, outbuilding"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1581,
+    "location": {
+      "de": "Amt Creuzburg",
+      "en": "Amt Creuzburg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Rotes_Schloss_Mihla",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q14529234",
+    "osm": "https://www.openstreetmap.org/way/204365141",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Rotes_Schloss_Mihla"
+  },
+  "meta": {
+    "key": "Q14529234",
+    "osmIds": [
+      "way/204365141"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

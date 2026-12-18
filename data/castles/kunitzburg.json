@@ -1,0 +1,220 @@
+{
+  "slug": "kunitzburg",
+  "osmId": null,
+  "wikidataId": "Q1792219",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.9608,
+  "lng": 11.6478,
+  "translations": {
+    "de": {
+      "name": "Kunitzburg",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burg Gleißberg, heute zumeist Kunitzburg nach dem unterhalb gelegenen Jenaer Ortsteil Kunitz genannt, ist die Ruine einer Höhenburg auf 325 m ü. NN (Grundmauern) fünf Kilometer nordöstlich der Stadt am nördlichen Ende des sogenannten „Hufeisens“. Dieses wird gebildet durch den Jenzig und den steilen, nach Westen ins Saaletal vorspringenden Großen Gleisberg. Die Ruine gehört zur Flur Kunitz, wenige Meter hangabwärts verläuft jedoch die Grenze zur Flur Golmsdorf.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Kunitzburg",
+        "revision": "271815312",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Kunitzburg",
+      "description": "castle ruin in Germany",
+      "summary": "Burg Gleißberg, today mostly called Kunitzburg after the Jena district of Kunitz below it, is the ruin of a hilltop castle at 325 m above sea level (foundation walls), five kilometres northeast of the city at the northern end of the so-called \"Hufeisen\" (\"horseshoe\"). This is formed by the Jenzig and the steep Großer Gleisberg projecting west into the Saale valley. The ruin belongs to the Kunitz area, but a few metres down the slope runs the boundary to the Golmsdorf area.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Kunitzburg",
+        "revision": "271815312",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Glei%C3%9Fburg2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Glei%C3%9Fburg2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 800,
+      "height": 600,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Gleißburg2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glei%C3%9Fburg2.JPG",
+      "author": "Mewes at German Wikipedia",
+      "authorUrl": "https://en.wikipedia.org/wiki/de:User:Mewes",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Gleißburg, public domain, eigenes Foto Mewes 08:00, 13. Feb 2005 (CET)",
+      "alt": {
+        "de": "Ansicht von Kunitzburg",
+        "en": "View of Kunitzburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Kunitz_und_Kunitzburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kunitz_und_Kunitzburg.jpg/1280px-Kunitz_und_Kunitzburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Kunitz und Kunitzburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kunitz_und_Kunitzburg.jpg",
+      "author": "Felix55kerstan",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Felix55kerstan&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "unten Kunitz (Ortsteil von Jena) mit Kirche, an der Bergkante die Kunitzburg",
+      "alt": {
+        "de": "Unten Kunitz (Ortsteil von Jena) mit Kirche, an der Bergkante die Kunitzburg",
+        "en": "Below, Kunitz (district of Jena) with its church, on the edge of the ridge the Kunitzburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Ruine_der_Kunitzburg_am_Rande_des_Naturschutzgebietes_%27Hufeisen_-_Jenzig%27_mit_dem_Jenaer_Ortsteil_Kunitz_im_Vordergrund.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ruine_der_Kunitzburg_am_Rande_des_Naturschutzgebietes_%27Hufeisen_-_Jenzig%27_mit_dem_Jenaer_Ortsteil_Kunitz_im_Vordergrund.jpg/1280px-Ruine_der_Kunitzburg_am_Rande_des_Naturschutzgebietes_%27Hufeisen_-_Jenzig%27_mit_dem_Jenaer_Ortsteil_Kunitz_im_Vordergrund.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5108,
+      "height": 3405,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Ruine der Kunitzburg am Rande des Naturschutzgebietes 'Hufeisen - Jenzig' mit dem Jenaer Ortsteil Kunitz im Vordergrund.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruine_der_Kunitzburg_am_Rande_des_Naturschutzgebietes_%27Hufeisen_-_Jenzig%27_mit_dem_Jenaer_Ortsteil_Kunitz_im_Vordergrund.jpg",
+      "author": "Herr Commonsense",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Herr_Commonsense&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick über den Jenaer Ortsteil Kunitz (Vordergrund) zur Ruine der Kunitzburg (auch Burg Gleißberg genannt, oben rechts) im Naturschutzgebiet „Hufeisen-Jenzig“ (hier: Waldbereich)",
+      "alt": {
+        "de": "Blick über den Jenaer Ortsteil Kunitz (Vordergrund) zur Ruine der Kunitzburg (auch Burg Gleißberg genannt, oben rechts)",
+        "en": "View over the Jena district of Kunitz (foreground) to the ruin of the Kunitzburg (also called Burg Gleißberg, top right)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ruine_der_Kunitzburg_Jena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ruine_der_Kunitzburg_Jena.jpg/1280px-Ruine_der_Kunitzburg_Jena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4982,
+      "height": 3321,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Ruine der Kunitzburg Jena.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruine_der_Kunitzburg_Jena.jpg",
+      "author": "Herr Commonsense",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Herr_Commonsense&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruine der Kunitzburg mit Blick auf Jena",
+      "alt": {
+        "de": "Ruine der Kunitzburg mit Blick auf Jena",
+        "en": "Ruin of the Kunitzburg with a view of Jena"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Die_Ruine_der_Kunitzburg_bei_Jena_%28SM_6132z%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Die_Ruine_der_Kunitzburg_bei_Jena_%28SM_6132z%29.png/1280px-Die_Ruine_der_Kunitzburg_bei_Jena_%28SM_6132z%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4729,
+      "height": 7398,
+      "thumbWidth": 1280,
+      "thumbHeight": 2002,
+      "commonsTitle": "File:Die Ruine der Kunitzburg bei Jena (SM 6132z).png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Die_Ruine_der_Kunitzburg_bei_Jena_(SM_6132z).png",
+      "author": "Georg Melchior Kraus",
+      "authorUrl": "https://en.wikipedia.org/wiki/en:Georg_Melchior_Kraus",
+      "license": "PDM-owner",
+      "licenseUrl": null,
+      "licenseStatus": "check",
+      "attributionRequired": false,
+      "caption": "architecture · landscape · landscape with ruins · ruin of a dwelling, house, castle, etc. · names of cities and villages (JENA)",
+      "alt": {
+        "de": "Architektur · Landschaft · Landschaft mit Ruinen · Ruine eines Wohnhauses, Schlosses oder einer Burg · Namen von, Kunitzburg",
+        "en": "Architecture · landscape · landscape with ruins · ruin of a dwelling, house, castle, etc. · names of cities and, Kunitzburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Kunitz_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Kunitz_2013.jpg/1280px-Kunitz_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Kunitz 2013.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kunitz_2013.jpg",
+      "author": "indeedous",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Indeedous",
+      "license": "Attribution",
+      "licenseUrl": null,
+      "licenseStatus": "check",
+      "attributionRequired": false,
+      "caption": "Kunitz, a district of Jena, Germany in March 2013.",
+      "alt": {
+        "de": "Der Jenaer Stadtteil Kunitz im März 2013, Kunitzburg",
+        "en": "Kunitz, a district of Jena, Germany in March 2013, Kunitzburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Kunitzburg_Aussicht_2022-12-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Kunitzburg_Aussicht_2022-12-26.jpg/1280px-Kunitzburg_Aussicht_2022-12-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Kunitzburg Aussicht 2022-12-26.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kunitzburg_Aussicht_2022-12-26.jpg",
+      "author": "TomWed",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:TomWed&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick durch ein Fenster der Ruine Kunitzburg nach Jena-Nord, im Hintergrund die Hochhäuser der Closewitzer Straße",
+      "alt": {
+        "de": "Blick durch ein Fenster der Ruine Kunitzburg nach Jena-Nord, im Hintergrund die Hochhäuser der Closewitzer Straße",
+        "en": "View through a window of the Kunitzburg ruin towards Jena-Nord, with the high-rise buildings of Closewitzer Straße in the background"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Jena",
+      "en": "Jena"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Kunitzburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1792219",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Kunitzburg"
+  },
+  "meta": {
+    "key": "Q1792219",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

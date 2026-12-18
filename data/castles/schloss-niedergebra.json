@@ -1,0 +1,134 @@
+{
+  "slug": "schloss-niedergebra",
+  "osmId": "way/372678705",
+  "wikidataId": "Q16856703",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.422001,
+  "lng": 10.595324,
+  "translations": {
+    "de": {
+      "name": "Schloss Niedergebra",
+      "description": "Schloss in Deutschland",
+      "summary": "Schloss Niedergebra ist eine 1730 bis 1735 zum Wasserschloss umgebaute ehemalige Wasserburg in der Schäfereigasse in Niedergebra (Thüringen).",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Niedergebra",
+        "revision": "247900912",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Niedergebra",
+      "description": "building in Niedergebra (Germany)",
+      "summary": "Schloss Niedergebra is a former moated castle converted into a moated palace from 1730 to 1735, in Schäfereigasse in Niedergebra (Thuringia).",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Niedergebra",
+        "revision": "247900912",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Castle_Niedergebra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Castle_Niedergebra.JPG/1280px-Castle_Niedergebra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3672,
+      "height": 4896,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Castle Niedergebra.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Niedergebra.JPG",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Castle in Niedergebra, Thuringia, Germany",
+      "alt": {
+        "de": "Schloss in Niedergebra, Thüringen",
+        "en": "Castle in Niedergebra, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Wasserschloss_Niedergebra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Wasserschloss_Niedergebra.jpg/1280px-Wasserschloss_Niedergebra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3120,
+      "height": 3322,
+      "thumbWidth": 1280,
+      "thumbHeight": 1363,
+      "commonsTitle": "File:Wasserschloss Niedergebra.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserschloss_Niedergebra.jpg",
+      "author": "MichiNDH",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:MichiNDH&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Wasserschloss in Niedergebra 2019",
+      "alt": {
+        "de": "Das Wasserschloss in Niedergebra 2019",
+        "en": "The moated palace in Niedergebra, 2019"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Schloss_Niedergebra_Sammlung_Duncker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Schloss_Niedergebra_Sammlung_Duncker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1112,
+      "height": 826,
+      "thumbWidth": 1280,
+      "thumbHeight": 951,
+      "commonsTitle": "File:Schloss Niedergebra Sammlung Duncker.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Niedergebra_Sammlung_Duncker.jpg",
+      "author": "Christian Hohe , Alexander Duncker (1813-1897)",
+      "authorUrl": "https://de.wikipedia.org/wiki/Christian_Hohe",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Niedergebra",
+      "alt": {
+        "de": "Schloss Niedergebra",
+        "en": "Schloss Niedergebra"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Niedergebra",
+      "en": "Niedergebra"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Niedergebra",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q16856703",
+    "osm": "https://www.openstreetmap.org/way/372678705",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Niedergebra"
+  },
+  "meta": {
+    "key": "Q16856703",
+    "osmIds": [
+      "way/372678705"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

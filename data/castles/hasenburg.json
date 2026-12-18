@@ -1,0 +1,217 @@
+{
+  "slug": "hasenburg",
+  "osmId": "way/204525887",
+  "wikidataId": "Q1398715",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.451173,
+  "lng": 10.48507,
+  "translations": {
+    "de": {
+      "name": "Hasenburg",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Hasenburg, auch Asenberg oder Asenburg genannt, war eine bedeutende Reichsburg auf dem gleichnamigen Berg im östlichen Landkreis Eichsfeld in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Hasenburg_(Eichsfeld)",
+        "revision": "270414634",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Hasenburg",
+      "description": "castle",
+      "summary": "The Hasenburg, also called Asenberg or Asenburg, was an important imperial castle on the mountain of the same name in the eastern Eichsfeld district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Hasenburg_(Eichsfeld)",
+        "revision": "270414634",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Haynrode_7_%281940%29_C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Haynrode_7_%281940%29_C.jpg/1280px-Haynrode_7_%281940%29_C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4860,
+      "height": 3132,
+      "thumbWidth": 1280,
+      "thumbHeight": 825,
+      "commonsTitle": "File:Haynrode 7 (1940) C.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haynrode_7_(1940)_C.jpg",
+      "author": "Gerhard Haubold",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Haubi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Hasenburg bei Haynrode (im Vordergrund die Obermühle)",
+      "alt": {
+        "de": "Die Hasenburg bei Haynrode (im Vordergrund die Obermühle)",
+        "en": "The Hasenburg near Haynrode (the Obermühle in the foreground)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Hasenburg_1996-08-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Hasenburg_1996-08-01.jpg/1280px-Hasenburg_1996-08-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4392,
+      "height": 2794,
+      "thumbWidth": 1280,
+      "thumbHeight": 814,
+      "commonsTitle": "File:Hasenburg 1996-08-01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hasenburg_1996-08-01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hasenburg, rekonstruiertes Pfostenhaus auf der Ausgrabungsfläche westlich des Tores im Süden des Plateaus, 1996",
+      "alt": {
+        "de": "Hasenburg, rekonstruiertes Pfostenhaus auf der Ausgrabungsfläche westlich des Tores im Süden des Plateaus, 1996",
+        "en": "Hasenburg, reconstructed post-built house on the excavation area west of the gate in the south of the plateau, 1996"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Hasenburg_1986-10-20_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Hasenburg_1986-10-20_02.jpg/1280px-Hasenburg_1986-10-20_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4364,
+      "height": 2913,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Hasenburg 1986-10-20 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hasenburg_1986-10-20_02.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick über das Gelände des ehemaligen Großen Teiches an der Salmeröder Obermühle zur Hasenburg, 1986",
+      "alt": {
+        "de": "Blick über das Gelände des ehemaligen Großen Teiches an der Salmeröder Obermühle zur Hasenburg, 1986",
+        "en": "View across the site of the former Großer Teich at the Salmeröder Obermühle to the Hasenburg, 1986"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Hasenburg_1986-10-20_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Hasenburg_1986-10-20_01.jpg/1280px-Hasenburg_1986-10-20_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4359,
+      "height": 2879,
+      "thumbWidth": 1280,
+      "thumbHeight": 845,
+      "commonsTitle": "File:Hasenburg 1986-10-20 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hasenburg_1986-10-20_01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hasenburg 1986, bei den Gebäuden handelt es sich vermutlich um die Obermühle von Haynrode, im Hintergrund die Hasenburg",
+      "alt": {
+        "de": "Hasenburg 1986, bei den Gebäuden handelt es sich vermutlich um die Obermühle von Haynrode, im Hintergrund die Hasenburg",
+        "en": "Hasenburg in 1986, the buildings are probably the Obermühle of Haynrode, with the Hasenburg in the background"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Hasenburg_%2841%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Hasenburg_%2841%29.jpg/1280px-Hasenburg_%2841%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Hasenburg (41).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hasenburg_(41).jpg",
+      "author": "Manni5",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Manni5&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Steiler Berghang östlich des Zuganges zur Hasenburg (Burgteil I)",
+      "alt": {
+        "de": "Steiler Berghang östlich des Zuganges zur Hasenburg (Burgteil I)",
+        "en": "Steep mountainside east of the access to the Hasenburg (castle part I)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Hasenburg_%2843%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Hasenburg_%2843%29.jpg/1280px-Hasenburg_%2843%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Hasenburg (43).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hasenburg_(43).jpg",
+      "author": "Manni5",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Manni5&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schild \"Archäologisches Bodendenkmal Hasenburg\"",
+      "alt": {
+        "de": "Schild \"Archäologisches Bodendenkmal Hasenburg\"",
+        "en": "Sign “Archaeological monument Hasenburg”"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Hasenburg_%2842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Hasenburg_%2842%29.jpg/1280px-Hasenburg_%2842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Hasenburg (42).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hasenburg_(42).jpg",
+      "author": "Manni5",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Manni5&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Berghang mit Felspartie westlich des Zuganges zur Hasenburg (Burgteil II)",
+      "alt": {
+        "de": "Berghang mit Felspartie westlich des Zuganges zur Hasenburg (Burgteil II)",
+        "en": "Mountainside with rock outcrop west of the access to the Hasenburg (castle part II)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Buhla",
+      "en": "Buhla"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Hasenburg_(Eichsfeld)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1398715",
+    "osm": "https://www.openstreetmap.org/way/204525887",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Hasenburg_(Eichsfeld)"
+  },
+  "meta": {
+    "key": "Q1398715",
+    "osmIds": [
+      "way/204525887"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

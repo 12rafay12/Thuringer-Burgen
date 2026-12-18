@@ -1,0 +1,217 @@
+{
+  "slug": "burg-lengsfeld",
+  "osmId": "way/138006145",
+  "wikidataId": "Q1012904",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.782185,
+  "lng": 10.12823,
+  "translations": {
+    "de": {
+      "name": "Burg Lengsfeld",
+      "description": "Schloss in Deutschland",
+      "summary": "Die Burg Lengsfeld war eine im Mittelalter errichtete Befestigungsanlage im Feldatal, am Stadtrand von Stadtlengsfeld im Wartburgkreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Lengsfeld",
+        "revision": "269382385",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Castles in Stadtlengsfeld",
+      "description": "castle",
+      "summary": "Burg Lengsfeld was a fortification built in the Middle Ages in the Felda valley, on the outskirts of Stadtlengsfeld in the Wartburgkreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Lengsfeld",
+        "revision": "269382385",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/WAK_BURG_LENGSFELD2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/WAK_BURG_LENGSFELD2.jpg/1280px-WAK_BURG_LENGSFELD2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:WAK BURG LENGSFELD2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_BURG_LENGSFELD2.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The castle in Stadtlengsfeld, viewing from east side.",
+      "alt": {
+        "de": "Die Burg von Stadtlengsfeld, von der Ostseite betrachtet",
+        "en": "The castle in Stadtlengsfeld, viewing from east side"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Stadtlengsfeld%2C_Schlosseinfriedung_Dermbach_20250321_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Stadtlengsfeld%2C_Schlosseinfriedung_Dermbach_20250321_0001.jpg/1280px-Stadtlengsfeld%2C_Schlosseinfriedung_Dermbach_20250321_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Stadtlengsfeld, Schlosseinfriedung Dermbach 20250321 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stadtlengsfeld,_Schlosseinfriedung_Dermbach_20250321_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dermbach: Stadtlengsfeld, Schlosseinfriedung",
+      "alt": {
+        "de": "Dermbach: Stadtlengsfeld, Schlosseinfriedung",
+        "en": "Dermbach: Stadtlengsfeld, palace enclosure"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Stadtlengsfeld%2C_Schloss_Dermbach_20250321_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Stadtlengsfeld%2C_Schloss_Dermbach_20250321_0001.jpg/1280px-Stadtlengsfeld%2C_Schloss_Dermbach_20250321_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Stadtlengsfeld, Schloss Dermbach 20250321 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stadtlengsfeld,_Schloss_Dermbach_20250321_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dermbach: Stadtlengsfeld, Schloss",
+      "alt": {
+        "de": "Dermbach: Stadtlengsfeld, Schloss",
+        "en": "Dermbach: Stadtlengsfeld, palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Stadtlengsfeld%2C_Schloss_Dermbach_20250321_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Stadtlengsfeld%2C_Schloss_Dermbach_20250321_0002.jpg/1280px-Stadtlengsfeld%2C_Schloss_Dermbach_20250321_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Stadtlengsfeld, Schloss Dermbach 20250321 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stadtlengsfeld,_Schloss_Dermbach_20250321_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Dermbach: Stadtlengsfeld, Schloss",
+      "alt": {
+        "de": "Dermbach: Stadtlengsfeld, Schloss",
+        "en": "Dermbach: Stadtlengsfeld, palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/20041001620DR_Stadtlengsfeld_%28Dermbach%29_Burg_Lengsfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/20041001620DR_Stadtlengsfeld_%28Dermbach%29_Burg_Lengsfeld.jpg/1280px-20041001620DR_Stadtlengsfeld_%28Dermbach%29_Burg_Lengsfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2572,
+      "height": 1695,
+      "thumbWidth": 1280,
+      "thumbHeight": 844,
+      "commonsTitle": "File:20041001620DR Stadtlengsfeld (Dermbach) Burg Lengsfeld.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20041001620DR_Stadtlengsfeld_(Dermbach)_Burg_Lengsfeld.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "01.10.2004 36457 Stadtlengsfeld: Burgstraße 19 (GMP: 50.782161,10.128173): Um 1125 durch das Kloster Hersfeld veranlaßte Gründung der Burg Lengsfeld. Späterer Umbau zum Schloß. In der DDR Sanatorium. Heute private Burg-Klinik. Sicht im Hof von Nordwesten. [DSCN5507.JPG]20041001620DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Burg Lengsfeld",
+        "en": "Picture of Castles in Stadtlengsfeld"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/20041001600DR_Stadtlengsfeld_%28Dermbach%29_Burg_Lengsfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/20041001600DR_Stadtlengsfeld_%28Dermbach%29_Burg_Lengsfeld.jpg/1280px-20041001600DR_Stadtlengsfeld_%28Dermbach%29_Burg_Lengsfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2555,
+      "height": 1752,
+      "thumbWidth": 1280,
+      "thumbHeight": 878,
+      "commonsTitle": "File:20041001600DR Stadtlengsfeld (Dermbach) Burg Lengsfeld.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20041001600DR_Stadtlengsfeld_(Dermbach)_Burg_Lengsfeld.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "01.10.2004 36457 Stadtlengsfeld: Burgstraße 19 (GMP: 50.782161,10.128173): Um 1125 durch das Kloster Hersfeld veranlaßte Gründung der Burg Lengsfeld. Späterer Umbau zum Schloß. In der DDR Sanatorium. Heute private Burg-Klinik. Sicht von Nordwesten. [DSCN5505.JPG]20041001600DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Burg Lengsfeld",
+        "en": "Picture of Castles in Stadtlengsfeld"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/20041001610DR_Stadtlengsfeld_%28Dermbach%29_Burg_Lengsfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/20041001610DR_Stadtlengsfeld_%28Dermbach%29_Burg_Lengsfeld.jpg/1280px-20041001610DR_Stadtlengsfeld_%28Dermbach%29_Burg_Lengsfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2512,
+      "height": 1770,
+      "thumbWidth": 1280,
+      "thumbHeight": 902,
+      "commonsTitle": "File:20041001610DR Stadtlengsfeld (Dermbach) Burg Lengsfeld.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20041001610DR_Stadtlengsfeld_(Dermbach)_Burg_Lengsfeld.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "01.10.2004 36457 Stadtlengsfeld: Burgstraße 19 (GMP: 50.782161,10.128173): Um 1125 durch das Kloster Hersfeld veranlaßte Gründung der Burg Lengsfeld. Späterer Umbau zum Schloß. In der DDR Sanatorium. Heute private Burg-Klinik. Sicht im Hof von Südosten. [DSCN5506.JPG]20041001610DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Burg Lengsfeld",
+        "en": "Picture of Castles in Stadtlengsfeld"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Stadtlengsfeld",
+      "en": "Stadtlengsfeld"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Lengsfeld",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1012904",
+    "osm": "https://www.openstreetmap.org/way/138006145",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Castles_in_Stadtlengsfeld"
+  },
+  "meta": {
+    "key": "Q1012904",
+    "osmIds": [
+      "way/138006145"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

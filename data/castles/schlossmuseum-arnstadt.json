@@ -1,0 +1,91 @@
+{
+  "slug": "schlossmuseum-arnstadt",
+  "osmId": "way/79080458",
+  "wikidataId": "Q56703253",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.834913,
+  "lng": 10.950068,
+  "translations": {
+    "de": {
+      "name": "Schlossmuseum Arnstadt",
+      "description": "Schlossmuseum in der thüringischen Stadt Arnstadt",
+      "summary": "Das Neue Palais steht in Arnstadt im Ilm-Kreis in Thüringen und beherbergt heute das Schloßmuseum Arnstadt. Das Schlossmuseum hat seinen heutigen Bestand an Kunstsammlungen sowohl fürstlicher Initiative als auch der im späten 19. Jahrhundert gegründeten Museumsgesellschaft zu verdanken.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Neues_Palais_(Arnstadt)",
+        "revision": "243742123",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schlossmuseum Arnstadt",
+      "description": "Museum in the Thuringian town of Arnstadt",
+      "summary": "The Neues Palais stands in Arnstadt in the Ilm-Kreis in Thuringia and today houses the Schloßmuseum Arnstadt. The Schlossmuseum owes its present holdings of art collections both to princely initiative and to the museum society founded in the late 19th century.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Neues_Palais_(Arnstadt)",
+        "revision": "243742123",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Arnstadt_Schlossmuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Arnstadt_Schlossmuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1280,
+      "height": 960,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Arnstadt Schlossmuseum.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnstadt_Schlossmuseum.jpg",
+      "author": "Mazbln",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Mazbln",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Arnstadt , Schlossmuseum mit Puppensammlung \"Mon Plaisir\"",
+      "alt": {
+        "de": "Arnstadt, Schlossmuseum mit Puppensammlung \"Mon Plaisir\"",
+        "en": "Arnstadt, palace museum with the doll collection “Mon Plaisir”"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Arnstadt",
+      "en": "Arnstadt"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Neues_Palais_(Arnstadt)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q56703253",
+    "osm": "https://www.openstreetmap.org/way/79080458",
+    "commons": null
+  },
+  "meta": {
+    "key": "Q56703253",
+    "osmIds": [
+      "way/79080458"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

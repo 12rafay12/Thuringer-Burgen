@@ -1,0 +1,65 @@
+{
+  "slug": "naulitzer-schanze",
+  "osmId": null,
+  "wikidataId": "Q1971858",
+  "type": "wallanlage",
+  "condition": "site",
+  "lat": 50.8667,
+  "lng": 12.1443,
+  "translations": {
+    "de": {
+      "name": "Naulitzer Schanze",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Naulitzer Schanze ist eine Burganlage am Südrand des Geraer Stadtteils Naulitz, etwa drei Kilometer westlich der Stadt Ronneburg. Nach Funden vor Ort muss die Burg im 10. bis 11. Jahrhundert entstanden sein. Nachdem das Gebiet unter deutsche Hoheit gekommen war, wurde die Anlage weiter genutzt. Hier bestand nun eine frühdeutsche Höhenburg. Die Anlage ist seit den 1920er Jahren ein ausgewiesenes Bodendenkmal.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Naulitzer_Schanze",
+        "revision": "259914116",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Naulitzer Schanze",
+      "description": "castle ruin in Germany",
+      "summary": "The Naulitzer Schanze is a castle complex on the southern edge of the Gera district of Naulitz, about three kilometres west of the town of Ronneburg. According to finds on site, the castle must have been built in the 10th to 11th century. After the area came under German rule, the complex continued to be used. An early German hilltop castle then stood here. Since the 1920s the complex has been a designated ground monument.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Naulitzer_Schanze",
+        "revision": "259914116",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Gera",
+      "en": "Gera"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Naulitzer_Schanze",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1971858",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q1971858",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

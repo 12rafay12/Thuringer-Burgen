@@ -1,0 +1,88 @@
+{
+  "slug": "karlsburg",
+  "osmId": null,
+  "wikidataId": "Q32063939",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.466667,
+  "lng": 10.816667,
+  "translations": {
+    "de": {
+      "name": "Karlsburg",
+      "description": "ehemalige Burg in Sundhausen, Nordhausen, Thüringen",
+      "summary": "Die Carlsburg ist das frühere Herrenhaus des Rittergutes im Ortsteil Sundhausen der thüringischen Kreisstadt Nordhausen. Sie wird heute als Wohngebäude genutzt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Carlsburg_(Sundhausen)",
+        "revision": "271501643",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Karlsburg",
+      "description": "former castle in Sundhausen, Nordhausen, Thuringia",
+      "summary": "The Carlsburg is the former manor house of the knight's estate in the district of Sundhausen of the Thuringian district town of Nordhausen. Today it is used as a residential building.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Carlsburg_(Sundhausen)",
+        "revision": "271501643",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Sundhausen_%28Nordhausen%29_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Sundhausen_%28Nordhausen%29_Schloss.JPG/1280px-Sundhausen_%28Nordhausen%29_Schloss.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Sundhausen (Nordhausen) Schloss.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sundhausen_(Nordhausen)_Schloss.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Carlsburg Castle in Sundhausen (Nordhausen) in Thuringia",
+      "alt": {
+        "de": "Carlsburg Schloss in Sundhausen (Nordhausen) in Thüringen, Karlsburg",
+        "en": "Carlsburg Castle in Sundhausen (Nordhausen) in Thuringia, Karlsburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Nordhausen",
+      "en": "Nordhausen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Carlsburg_(Sundhausen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q32063939",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Herrenhaus_Carlsburg_(Sundhausen)"
+  },
+  "meta": {
+    "key": "Q32063939",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

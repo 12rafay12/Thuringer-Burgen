@@ -1,0 +1,217 @@
+{
+  "slug": "harburg-eichsfeld",
+  "osmId": "way/204525147",
+  "wikidataId": "Q1584932",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.437041,
+  "lng": 10.458029,
+  "translations": {
+    "de": {
+      "name": "Harburg (Eichsfeld)",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Harburg, auch Horeburg genannt, ist ein Burgrest auf dem Gebiet der Ortschaft Haynrode im Landkreis Eichsfeld in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Harburg_(Eichsfeld)",
+        "revision": "268058344",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Harburg (Eichsfeld)",
+      "description": "castle",
+      "summary": "The Harburg, also called Horeburg, is a castle remnant in the area of the village of Haynrode in the Eichsfeld district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Harburg_(Eichsfeld)",
+        "revision": "268058344",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Harburg_-_Mauerreste.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Harburg_-_Mauerreste.jpg/1280px-Harburg_-_Mauerreste.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1772,
+      "height": 2587,
+      "thumbWidth": 1280,
+      "thumbHeight": 1869,
+      "commonsTitle": "File:Harburg - Mauerreste.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harburg_-_Mauerreste.jpg",
+      "author": "MacElch (Rainer Kunze) / MacElch at German Wikipedia",
+      "authorUrl": "https://en.wikipedia.org/wiki/de:User:MacElch",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Harburg - Mauerreste",
+      "alt": {
+        "de": "Harburg - Mauerreste",
+        "en": "Harburg: wall remains"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Harburg_1977-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Harburg_1977-08.jpg/1280px-Harburg_1977-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4469,
+      "height": 2894,
+      "thumbWidth": 1280,
+      "thumbHeight": 829,
+      "commonsTitle": "File:Harburg 1977-08.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harburg_1977-08.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Harburg, 1977",
+      "alt": {
+        "de": "Harburg, 1977",
+        "en": "Harburg, 1977"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Ruine_Harburg_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ruine_Harburg_%281%29.jpg/1280px-Ruine_Harburg_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Ruine Harburg (1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruine_Harburg_(1).jpg",
+      "author": "Manni5",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Manni5&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Westlicher Bergsporn der Kernburg Harburg",
+      "alt": {
+        "de": "Westlicher Bergsporn der Kernburg Harburg",
+        "en": "Western spur of the main castle of Harburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ruine_Harburg_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Ruine_Harburg_%283%29.jpg/1280px-Ruine_Harburg_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Ruine Harburg (3).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruine_Harburg_(3).jpg",
+      "author": "Manni5",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Manni5&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Mauerrest an der Südseite der Burg Harburg",
+      "alt": {
+        "de": "Mauerrest an der Südseite der Burg Harburg",
+        "en": "Wall remains on the south side of Burg Harburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ruine_Harburg_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ruine_Harburg_%284%29.jpg/1280px-Ruine_Harburg_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Ruine Harburg (4).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruine_Harburg_(4).jpg",
+      "author": "Manni5",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Manni5&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Senke im Westteil der Burg Harburg",
+      "alt": {
+        "de": "Senke im Westteil der Burg Harburg",
+        "en": "Depression in the west part of Burg Harburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Ruine_Harburg_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Ruine_Harburg_%285%29.jpg/1280px-Ruine_Harburg_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 2432,
+      "thumbWidth": 1280,
+      "thumbHeight": 721,
+      "commonsTitle": "File:Ruine Harburg (5).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruine_Harburg_(5).jpg",
+      "author": "Manni5",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Manni5&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Mauerrest der Burg Harburg (vermutlich Westwand des Palas)",
+      "alt": {
+        "de": "Mauerrest der Burg Harburg (vermutlich Westwand des Palas)",
+        "en": "Wall remains of Burg Harburg (probably the west wall of the great hall)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Ruine_Harburg_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ruine_Harburg_%286%29.jpg/1280px-Ruine_Harburg_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 2432,
+      "thumbWidth": 1280,
+      "thumbHeight": 721,
+      "commonsTitle": "File:Ruine Harburg (6).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruine_Harburg_(6).jpg",
+      "author": "Manni5",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Manni5&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Mauerrest der Burg Harburg (vermutlich Ostwand des Palas mit Türniesche)",
+      "alt": {
+        "de": "Mauerrest der Burg Harburg (vermutlich Ostwand des Palas mit Türniesche)",
+        "en": "Wall remains of Burg Harburg (probably the east wall of the great hall with a door niche)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Haynrode",
+      "en": "Haynrode"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Harburg_(Eichsfeld)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1584932",
+    "osm": "https://www.openstreetmap.org/way/204525147",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Harburg_(Eichsfeld)"
+  },
+  "meta": {
+    "key": "Q1584932",
+    "osmIds": [
+      "way/204525147"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

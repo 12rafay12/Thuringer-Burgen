@@ -1,0 +1,217 @@
+{
+  "slug": "schloss-feldeck",
+  "osmId": "way/204367961",
+  "wikidataId": "Q1489570",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.817166,
+  "lng": 10.080958,
+  "translations": {
+    "de": {
+      "name": "Schloss Feldeck",
+      "description": "Schloss in Deutschland",
+      "summary": "Die ehemalige Schloss Feldeck war eine im Mittelalter errichtete Befestigungsanlage am Eingang des Feldatales im Ortsteil Dietlas der Krayenberggemeinde im Wartburgkreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Feldeck",
+        "revision": "269968441",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Feldeck (Dietlas)",
+      "description": "château",
+      "summary": "The former Schloss Feldeck was a fortification built in the Middle Ages at the entrance of the Felda valley in the district of Dietlas of the Krayenberggemeinde in the Wartburgkreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Feldeck",
+        "revision": "269968441",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/WAK_DIETLAS_SCHLOSS1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/WAK_DIETLAS_SCHLOSS1.jpg/1280px-WAK_DIETLAS_SCHLOSS1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:WAK DIETLAS SCHLOSS1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_DIETLAS_SCHLOSS1.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The Feldeck castle in Dietlas.",
+      "alt": {
+        "de": "Das Schloss Feldeck in Dietlas",
+        "en": "The Feldeck castle in Dietlas"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Dietlas%2C_Schlosspark_Krayenberggemeinde_20250321_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Dietlas%2C_Schlosspark_Krayenberggemeinde_20250321_0001.jpg/1280px-Dietlas%2C_Schlosspark_Krayenberggemeinde_20250321_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Dietlas, Schlosspark Krayenberggemeinde 20250321 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dietlas,_Schlosspark_Krayenberggemeinde_20250321_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Krayenberggemeinde: Dietlas, Schlosspark",
+      "alt": {
+        "de": "Krayenberggemeinde: Dietlas, Schlosspark, Schloss Feldeck",
+        "en": "Krayenberggemeinde: Dietlas, palace park"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Dietlas%2C_Schloss_Krayenberggemeinde_20250321_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Dietlas%2C_Schloss_Krayenberggemeinde_20250321_0003.jpg/1280px-Dietlas%2C_Schloss_Krayenberggemeinde_20250321_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Dietlas, Schloss Krayenberggemeinde 20250321 0003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dietlas,_Schloss_Krayenberggemeinde_20250321_0003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Krayenberggemeinde: Dietlas, Schloss",
+      "alt": {
+        "de": "Krayenberggemeinde: Dietlas, Schloss, Schloss Feldeck",
+        "en": "Krayenberggemeinde: Dietlas, palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Dietlas%2C_Schloss_Krayenberggemeinde_20250321_0005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Dietlas%2C_Schloss_Krayenberggemeinde_20250321_0005.jpg/1280px-Dietlas%2C_Schloss_Krayenberggemeinde_20250321_0005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Dietlas, Schloss Krayenberggemeinde 20250321 0005.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dietlas,_Schloss_Krayenberggemeinde_20250321_0005.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Krayenberggemeinde: Dietlas, Schloss",
+      "alt": {
+        "de": "Krayenberggemeinde: Dietlas, Schloss, Schloss Feldeck",
+        "en": "Krayenberggemeinde: Dietlas, palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Dietlas%2C_Schloss_Krayenberggemeinde_20250321_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Dietlas%2C_Schloss_Krayenberggemeinde_20250321_0001.jpg/1280px-Dietlas%2C_Schloss_Krayenberggemeinde_20250321_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5505,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Dietlas, Schloss Krayenberggemeinde 20250321 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dietlas,_Schloss_Krayenberggemeinde_20250321_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Krayenberggemeinde: Dietlas, Schloss",
+      "alt": {
+        "de": "Krayenberggemeinde: Dietlas, Schloss, Schloss Feldeck",
+        "en": "Krayenberggemeinde: Dietlas, palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Dietlas%2C_Schloss_Krayenberggemeinde_20250321_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Dietlas%2C_Schloss_Krayenberggemeinde_20250321_0002.jpg/1280px-Dietlas%2C_Schloss_Krayenberggemeinde_20250321_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Dietlas, Schloss Krayenberggemeinde 20250321 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dietlas,_Schloss_Krayenberggemeinde_20250321_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Krayenberggemeinde: Dietlas, Schloss",
+      "alt": {
+        "de": "Krayenberggemeinde: Dietlas, Schloss, Schloss Feldeck",
+        "en": "Krayenberggemeinde: Dietlas, palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Dietlas%2C_Schloss_Krayenberggemeinde_20250321_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Dietlas%2C_Schloss_Krayenberggemeinde_20250321_0004.jpg/1280px-Dietlas%2C_Schloss_Krayenberggemeinde_20250321_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8142,
+      "height": 5427,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Dietlas, Schloss Krayenberggemeinde 20250321 0004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dietlas,_Schloss_Krayenberggemeinde_20250321_0004.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Krayenberggemeinde: Dietlas, Schloss",
+      "alt": {
+        "de": "Krayenberggemeinde: Dietlas, Schloss, Schloss Feldeck",
+        "en": "Krayenberggemeinde: Dietlas, palace"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Dorndorf",
+      "en": "Dorndorf"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Feldeck",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1489570",
+    "osm": "https://www.openstreetmap.org/way/204367961",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Feldeck_(Dietlas)"
+  },
+  "meta": {
+    "key": "Q1489570",
+    "osmIds": [
+      "way/204367961"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

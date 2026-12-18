@@ -1,0 +1,148 @@
+{
+  "slug": "schloss-grueningen-thueringen",
+  "osmId": "node/611664429",
+  "wikidataId": "Q2241327",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.229551,
+  "lng": 10.974671,
+  "translations": {
+    "de": {
+      "name": "Schloss Grüningen (Thüringen)",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Grüningen im Ortsteil Grüningen von Greußen steht auf dem Platz einer mittelalterlichen Wasserburg. Die Anhöhe, auf der die Gebäude stehen, wird vom Wasserlauf der Helbe umflossen. Im 13. Jahrhundert werden Herren von Grüningen in Urkunden genannt, die vermutlich Besitzer der Wasserburg waren. Auf der mittelalterlichen Anlage, von der nur noch Wälle, Gräben und Mauerreste bestanden, wurde das Herrenhaus Grüningen gebaut. Es wird heute als Pflegeheim und Kindergarten genutzt.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Grüningen (Greußen).",
+        "url": "https://de.wikipedia.org/wiki/Gr%C3%BCningen_(Greu%C3%9Fen)",
+        "references": [
+          "https://de.wikipedia.org/wiki/Gr%C3%BCningen_(Greu%C3%9Fen)"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Schloss Grüningen",
+      "description": "palace in Germany",
+      "summary": "Schloss Grüningen in Grüningen, a district of Greußen, stands on the site of a medieval moated castle. The hill on which the buildings stand is surrounded by the watercourse of the Helbe. In the 13th century lords of Grüningen are named in documents, who were probably the owners of the moated castle. The manor house Grüningen was built on the medieval site, of which only ramparts, ditches and wall remains survived. Today it is used as a care home and a kindergarten.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Grüningen (Greußen).",
+        "url": "https://de.wikipedia.org/wiki/Gr%C3%BCningen_(Greu%C3%9Fen)",
+        "references": [
+          "https://de.wikipedia.org/wiki/Gr%C3%BCningen_(Greu%C3%9Fen)"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Schloss_Gr%C3%BCningen_-_Frontansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Schloss_Gr%C3%BCningen_-_Frontansicht.jpg/1280px-Schloss_Gr%C3%BCningen_-_Frontansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3008,
+      "height": 2000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Schloss Grüningen - Frontansicht.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Gr%C3%BCningen_-_Frontansicht.jpg",
+      "author": "Aussteiger21",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Aussteiger21&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Frontansicht des Hauptgebäudes",
+      "alt": {
+        "de": "Frontansicht des Hauptgebäudes, Schloss Grüningen (Thüringen)",
+        "en": "Front view of the main building, Schloss Grüningen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/2008_12_07_HA_Gr%C3%BCningen_020.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/2008_12_07_HA_Gr%C3%BCningen_020.JPG/1280px-2008_12_07_HA_Gr%C3%BCningen_020.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:2008 12 07 HA Grüningen 020.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2008_12_07_HA_Gr%C3%BCningen_020.JPG",
+      "author": "Wikswat",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Grüningen",
+      "alt": {
+        "de": "Schloss Grüningen",
+        "en": "Schloss Grüningen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/2008_12_07_HA_Gr%C3%BCningen_006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2008_12_07_HA_Gr%C3%BCningen_006.JPG/1280px-2008_12_07_HA_Gr%C3%BCningen_006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1536,
+      "height": 2048,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:2008 12 07 HA Grüningen 006.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2008_12_07_HA_Gr%C3%BCningen_006.JPG",
+      "author": "Wikswat",
+      "authorUrl": null,
+      "license": "Copyrighted free use",
+      "licenseUrl": null,
+      "licenseStatus": "check",
+      "attributionRequired": false,
+      "caption": "Memorial plaque for Sophie von Kühn, set into the wall of the village church.",
+      "alt": {
+        "de": "Sophie von Kühn. In die Wand der Dorfkirche eingelassene Gedenktafel, Schloss Grüningen (Thüringen)",
+        "en": "Memorial plaque for Sophie von Kühn, set into the wall of the village church, Schloss Grüningen"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kyffhäuserland",
+      "en": "Kyffhäuserland"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "health",
+        "basis": "text"
+      },
+      {
+        "kind": "kindergarten",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Gr%C3%BCningen_(Th%C3%BCringen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2241327",
+    "osm": "https://www.openstreetmap.org/node/611664429",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Gr%C3%BCningen_(Th%C3%BCringen)"
+  },
+  "meta": {
+    "key": "Q2241327",
+    "osmIds": [
+      "node/611664429"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

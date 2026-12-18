@@ -1,0 +1,156 @@
+{
+  "slug": "wasserburg-ollendorf",
+  "osmId": "way/838946164",
+  "wikidataId": "Q2550868",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.038303,
+  "lng": 11.189985,
+  "translations": {
+    "de": {
+      "name": "Wasserburg Ollendorf",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Wasserburg Ollendorf ist eine ehemalige Wasserburg in Ollendorf (Thüringen).",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Ollendorf",
+        "revision": "259797141",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wasserburg Ollendorf",
+      "description": "castle in Thuringia, Germany",
+      "summary": "The Wasserburg Ollendorf is a former moated castle in Ollendorf (Thuringia).",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Ollendorf",
+        "revision": "259797141",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Wasserburg_Ollendorf_Graben.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Wasserburg_Ollendorf_Graben.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1200,
+      "height": 1600,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Wasserburg Ollendorf Graben.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserburg_Ollendorf_Graben.jpg",
+      "author": "Dem Zwickelbert sei Frau 22:06, 13. Aug. 2007 (CEST)",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:Dem_Zwickelbert_sei_Frau",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burggraben der Ollendorfer Wasserburg",
+      "alt": {
+        "de": "Burggraben der Ollendorfer Wasserburg",
+        "en": "Moat of the Ollendorf moated castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Wasserburg_in_Ollendorf_Germany_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Wasserburg_in_Ollendorf_Germany_2022.jpg/1280px-Wasserburg_in_Ollendorf_Germany_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4803,
+      "height": 3201,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Wasserburg in Ollendorf Germany 2022.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserburg_in_Ollendorf_Germany_2022.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Wasserburg manor house in Ollendorf Germany, December 2022",
+      "alt": {
+        "de": "Herrenhaus der Wasserburg Ollendorf, Deutschland, Dezember 2022",
+        "en": "Wasserburg manor house in Ollendorf Germany, December 2022"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Ollendorf_Gutshaus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Ollendorf_Gutshaus.JPG/1280px-Ollendorf_Gutshaus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3968,
+      "height": 2976,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Ollendorf Gutshaus.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ollendorf_Gutshaus.JPG",
+      "author": "Wikswat",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikswat&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Manor House in Ollendorf in Thuringia",
+      "alt": {
+        "de": "Gutshaus (Wasserschloss) in Ollendorf in Thüringen",
+        "en": "Manor House in Ollendorf in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Wasserburg_Ollendorf_Turm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Wasserburg_Ollendorf_Turm.jpg/1280px-Wasserburg_Ollendorf_Turm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wasserburg Ollendorf Turm.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasserburg_Ollendorf_Turm.jpg",
+      "author": "Dem Zwickelbert sei Frau 22:08, 13. Aug. 2007 (CEST)",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:Dem_Zwickelbert_sei_Frau",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Turm der Wasserburg Ollendorf",
+      "alt": {
+        "de": "Turm der Wasserburg Ollendorf",
+        "en": "Tower of the Ollendorf moated castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1400,
+    "location": {
+      "de": "Ollendorf",
+      "en": "Ollendorf"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wasserburg_Ollendorf",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2550868",
+    "osm": "https://www.openstreetmap.org/way/838946164",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wasserburg_Ollendorf"
+  },
+  "meta": {
+    "key": "Q2550868",
+    "osmIds": [
+      "way/838946164"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "slug": "praemonstratenserstift-mildenfurth",
+  "osmId": "way/110430762",
+  "wikidataId": "Q1750267",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.790261,
+  "lng": 12.081132,
+  "translations": {
+    "de": {
+      "name": "Prämonstratenserstift Mildenfurth",
+      "description": "ehemaliges Kloster und Schloss in Wünschendorf/Elster, Landkreis Greiz, Thüringen",
+      "summary": "Das Kloster Mildenfurth ist ein ehemaliges Prämonstratenser-Chorherrenstift im Ortsteil Mildenfurth der Stadt Berga-Wünschendorf im Landkreis Greiz in Thüringen. 1193 gegründet, wurde es nach der Reformation 1543 aufgehoben. Die romanische Stiftskirche wurde ab 1544 zu einem Renaissanceschloss umgebaut. Das Schloss diente dann lange Zeit als sächsisches Kammergut.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Mildenfurth",
+        "revision": "272576401",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Kloster Mildenfurth",
+      "description": "monastery in Wünschendorf/Elster, Germany",
+      "summary": "Kloster Mildenfurth is a former Premonstratensian canons' foundation in the district of Mildenfurth of the town of Berga-Wünschendorf in the Greiz district in Thuringia. Founded in 1193, it was dissolved after the Reformation in 1543. From 1544 the Romanesque collegiate church was converted into a Renaissance palace. The palace then served for a long time as a Saxon crown estate.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Mildenfurth",
+        "revision": "272576401",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Kloster_Mildenfurth.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Kloster_Mildenfurth.JPG/1280px-Kloster_Mildenfurth.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Kloster Mildenfurth.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kloster_Mildenfurth.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Kloster Mildenfurth bei Wünschendorf (Thüringen).",
+      "alt": {
+        "de": "Das Kloster Mildenfurth bei Wünschendorf (Thüringen)",
+        "en": "Mildenfurth Abbey near Wünschendorf (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/W%C3%BCnschendorf_Kloster_Mildenfurth_331.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/W%C3%BCnschendorf_Kloster_Mildenfurth_331.jpg/1280px-W%C3%BCnschendorf_Kloster_Mildenfurth_331.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5152,
+      "height": 7728,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:Wünschendorf Kloster Mildenfurth 331.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:W%C3%BCnschendorf_Kloster_Mildenfurth_331.jpg",
+      "author": "GFreihalter",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GFreihalter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kloster Mildenfurth, ehemaliges Prämonstratenser-Chorherrenstift, in Wünschendorf/Elster im Landkreis Greiz in Thüringen/Deutschland",
+      "alt": {
+        "de": "Kloster Mildenfurth, ehemaliges Prämonstratenser-Chorherrenstift, in Wünschendorf/Elster im Landkreis Greiz in",
+        "en": "Mildenfurth Abbey, former Premonstratensian canonry, in Wünschendorf/Elster, Greiz district"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/W%C3%BCnschendorf_Kloster_Mildenfurth_332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/W%C3%BCnschendorf_Kloster_Mildenfurth_332.jpg/1280px-W%C3%BCnschendorf_Kloster_Mildenfurth_332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5106,
+      "height": 7659,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:Wünschendorf Kloster Mildenfurth 332.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:W%C3%BCnschendorf_Kloster_Mildenfurth_332.jpg",
+      "author": "GFreihalter",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GFreihalter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kloster Mildenfurth, ehemaliges Prämonstratenser-Chorherrenstift, in Wünschendorf/Elster im Landkreis Greiz in Thüringen/Deutschland",
+      "alt": {
+        "de": "Kloster Mildenfurth, ehemaliges Prämonstratenser-Chorherrenstift, in Wünschendorf/Elster im Landkreis Greiz in",
+        "en": "Mildenfurth Abbey, former Premonstratensian canonry, in Wünschendorf/Elster, Greiz district"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/W%C3%BCnschendorf_Elster%2C_Kloster_Mildenfurth_IMG_4380.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/W%C3%BCnschendorf_Elster%2C_Kloster_Mildenfurth_IMG_4380.jpg/1280px-W%C3%BCnschendorf_Elster%2C_Kloster_Mildenfurth_IMG_4380.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wünschendorf Elster, Kloster Mildenfurth IMG 4380.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:W%C3%BCnschendorf_Elster,_Kloster_Mildenfurth_IMG_4380.jpg",
+      "author": "N8eule78",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:N8eule78",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Kloster Mildenfurth",
+      "alt": {
+        "de": "Das Kloster Mildenfurth",
+        "en": "Mildenfurth Abbey"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/W%C3%BCnschendorf_Elster%2C_Kloster_Mildenfurth_IMG_4400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/W%C3%BCnschendorf_Elster%2C_Kloster_Mildenfurth_IMG_4400.jpg/1280px-W%C3%BCnschendorf_Elster%2C_Kloster_Mildenfurth_IMG_4400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wünschendorf Elster, Kloster Mildenfurth IMG 4400.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:W%C3%BCnschendorf_Elster,_Kloster_Mildenfurth_IMG_4400.jpg",
+      "author": "N8eule78",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:N8eule78",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Kloster Mildenfurth",
+      "alt": {
+        "de": "Das Kloster Mildenfurth",
+        "en": "Mildenfurth Abbey"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Kloster_Mildenfurth_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Kloster_Mildenfurth_%281%29.jpg/1280px-Kloster_Mildenfurth_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Kloster Mildenfurth (1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kloster_Mildenfurth_(1).jpg",
+      "author": "Aagnverglaser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aagnverglaser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kloster Mildenfurth",
+      "alt": {
+        "de": "Kloster Mildenfurth",
+        "en": "Mildenfurth Abbey"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Kloster_Mildenfurth_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Kloster_Mildenfurth_%284%29.jpg/1280px-Kloster_Mildenfurth_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Kloster Mildenfurth (4).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kloster_Mildenfurth_(4).jpg",
+      "author": "Aagnverglaser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aagnverglaser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kloster Mildenfurth",
+      "alt": {
+        "de": "Kloster Mildenfurth",
+        "en": "Mildenfurth Abbey"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Wünschendorf/Elster",
+      "en": "Wünschendorf/Elster"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Kloster_Mildenfurth",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1750267",
+    "osm": "https://www.openstreetmap.org/way/110430762",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Kloster_Mildenfurth"
+  },
+  "meta": {
+    "key": "Q1750267",
+    "osmIds": [
+      "way/110430762"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

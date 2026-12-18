@@ -1,0 +1,88 @@
+{
+  "slug": "das-wahl-am-ettersberg",
+  "osmId": null,
+  "wikidataId": "Q18620290",
+  "type": "burg",
+  "condition": "site",
+  "lat": 51.063225,
+  "lng": 11.24305,
+  "translations": {
+    "de": {
+      "name": "Das Wahl",
+      "description": "abgegangene Wasserburg in der Landgemeinde Am Ettersberg im Landkreis Weimarer Land in Thüringen",
+      "summary": "Das Wahl ist eine abgegangene Wasserburg in der Gemarkung von Berlstedt, einem Ortsteil der Landgemeinde Am Ettersberg im Landkreis Weimarer Land in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Das_Wahl",
+        "revision": "271509626",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Das Wahl",
+      "description": "lost moated castle in the rural municipality of Am Ettersberg in the Weimarer Land district in Thuringia",
+      "summary": "Das Wahl is a lost moated castle in the Berlstedt area, a district of the rural municipality of Am Ettersberg in the Weimarer Land district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Das_Wahl",
+        "revision": "271509626",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Das_Wahl_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Das_Wahl_Gel%C3%A4ndemodell.jpg/1280px-Das_Wahl_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 1080,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Das Wahl Geländemodell.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Das_Wahl_Gel%C3%A4ndemodell.jpg",
+      "author": "GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0",
+      "authorUrl": null,
+      "license": "dl-de/by-2-0",
+      "licenseUrl": "https://www.govdata.de/dl-de/by-2-0",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Digitales Geländemodell, Auflösung 0,5 m, 3D Ansicht, Rohdaten: © GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0, https://www.geoportal-th.de/de-de/Downloadbereiche/Download-Offene-Geodaten-Thüringen/Download-Höhendaten",
+      "alt": {
+        "de": "Ansicht von Das Wahl",
+        "en": "View of Das Wahl"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Am Ettersberg",
+      "en": "Am Ettersberg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Das_Wahl",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18620290",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Das_Wahl"
+  },
+  "meta": {
+    "key": "Q18620290",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

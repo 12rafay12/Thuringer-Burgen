@@ -1,0 +1,221 @@
+{
+  "slug": "burg-metilstein",
+  "osmId": "way/289273482",
+  "wikidataId": "Q97693264",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.970899,
+  "lng": 10.306722,
+  "translations": {
+    "de": {
+      "name": "Burg Metilstein",
+      "description": "Burgruine in Thüringen",
+      "summary": "Der Metilstein, auch Mädelstein genannt, ist ein 380 Meter hoher Berg zwischen Eisenach und der Wartburg. Auf ihm liegen die Reste einer mittelalterlichen Höhenburg, die als Bodendenkmal geschützt sind. Nach älteren Überlieferungen entstand die Burg schon vor 1200 und diente einer Seitenlinie der Treffurter Ritter als Wohnsitz. Im Thüringisch-Hessischen Erbfolgekrieg (1247 bis 1263) entstand ein Ring von Belagerungs- und Befestigungsanlagen um die Wartburg. Nach dem Eisenacher Chronisten Johannes Rothe legten ihn die Bürger Eisenachs und die angreifenden hessischen und braunschweigischen Truppen an.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Metilstein.",
+        "url": "https://de.wikipedia.org/wiki/Metilstein",
+        "references": [
+          "https://de.wikipedia.org/wiki/Metilstein"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Burg Metilstein",
+      "description": "castle ruin in Thuringia",
+      "summary": "The Metilstein, also called Mädelstein, is a 380-metre hill between Eisenach and the Wartburg. On it lie the remains of a medieval hilltop castle, which are protected as an archaeological monument. According to older tradition the castle was built before 1200 and served as the residence of a side line of the Knights of Treffurt. During the Thuringian-Hessian War of Succession (1247 to 1263) a ring of siege and defence works arose around the Wartburg. According to the Eisenach chronicler Johannes Rothe, it was built by the citizens of Eisenach and the attacking Hessian and Brunswick troops.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Metilstein.",
+        "url": "https://de.wikipedia.org/wiki/Metilstein",
+        "references": [
+          "https://de.wikipedia.org/wiki/Metilstein"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Metilstein1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Metilstein1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1054,
+      "height": 953,
+      "thumbWidth": 1280,
+      "thumbHeight": 1157,
+      "commonsTitle": "File:Metilstein1.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metilstein1.png",
+      "author": "Helmbold",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Ruines of the Metilstein, a castle near Eisenach",
+      "alt": {
+        "de": "Überreste der Burg Metilstein bei Eisenach",
+        "en": "Ruines of the Metilstein, a castle near Eisenach"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/ESA_METILSTEIN_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/ESA_METILSTEIN_map.png/1280px-ESA_METILSTEIN_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2603,
+      "height": 1214,
+      "thumbWidth": 1280,
+      "thumbHeight": 597,
+      "commonsTitle": "File:ESA METILSTEIN map.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_METILSTEIN_map.png",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Map of the Metilstein, a former castle in Eisenach.",
+      "alt": {
+        "de": "Plan des Metilstein, eine ehemalige Burganlage im Stadtgebiet von Eisenach",
+        "en": "Map of the Metilstein, a former castle in Eisenach"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/ESA_Metilstein_Bild1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/ESA_Metilstein_Bild1.jpg/1280px-ESA_Metilstein_Bild1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2574,
+      "height": 1716,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:ESA Metilstein Bild1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_Metilstein_Bild1.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Gelände um die mittelalterliche Burgstelle ist mäßig steil und von zahlreichen Felspartien geprägt. Im Bild der Nordwesthang des Metilsteines oberhalb des \"Siechenberges\".",
+      "alt": {
+        "de": "Das Gelände um die mittelalterliche Burgstelle ist mäßig steil und von zahlreichen Felspartien geprägt, Burg Metilstein",
+        "en": "The terrain around the medieval castle site is moderately steep and marked by many rock outcrops, Burg Metilstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/ESA_Metilstein_Bild8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/ESA_Metilstein_Bild8.jpg/1280px-ESA_Metilstein_Bild8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2574,
+      "height": 1716,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:ESA Metilstein Bild8.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_Metilstein_Bild8.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Durch den Zeisiggrund verläuft ein noch schwach erkennbarer, abschnittsweise auch steiler Hohlweg, der von Südwesten zum Metilstein aufsteigt.",
+      "alt": {
+        "de": "Durch den Zeisiggrund verläuft ein noch schwach erkennbarer, abschnittsweise auch steiler Hohlweg, der von Südwesten, Burg Metilstein",
+        "en": "A faint, in places steep sunken lane runs through the Zeisiggrund, coming from the southwest, Burg Metilstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/ESA_METILSTEIN_RUINE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/ESA_METILSTEIN_RUINE.jpg/1280px-ESA_METILSTEIN_RUINE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2304,
+      "height": 1728,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:ESA METILSTEIN RUINE.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_METILSTEIN_RUINE.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ruins of Metilstein castle.",
+      "alt": {
+        "de": "Ruinen der Burg Metilstein",
+        "en": "Ruins of Metilstein castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/ESA_Metilstein_Bild7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/ESA_Metilstein_Bild7.jpg/1280px-ESA_Metilstein_Bild7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2304,
+      "height": 1536,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:ESA Metilstein Bild7.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_Metilstein_Bild7.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "An der Südseite findet man noch einen Abschnitt des ehemaligen Grabens.",
+      "alt": {
+        "de": "An der Südseite findet man noch einen Abschnitt des ehemaligen Grabens, Burg Metilstein",
+        "en": "On the south side a section of the former ditch can still be found, Burg Metilstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/ESA_Metilstein_Bild5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/ESA_Metilstein_Bild5.jpg/1280px-ESA_Metilstein_Bild5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2304,
+      "height": 1536,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:ESA Metilstein Bild5.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_Metilstein_Bild5.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Diese Vertiefung im Zentrum des Burggeländes wird als Standort einer Zisterne angenommen.",
+      "alt": {
+        "de": "Diese Vertiefung im Zentrum des Burggeländes wird als Standort einer Zisterne angenommen, Burg Metilstein",
+        "en": "This depression in the centre of the castle grounds is thought to be the site of a cistern, Burg Metilstein"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Eisenach",
+      "en": "Eisenach"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": "https://de.wikipedia.org/wiki/Metilstein",
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q97693264",
+    "osm": "https://www.openstreetmap.org/way/289273482",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Metilstein"
+  },
+  "meta": {
+    "key": "Q97693264",
+    "osmIds": [
+      "way/289273482"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

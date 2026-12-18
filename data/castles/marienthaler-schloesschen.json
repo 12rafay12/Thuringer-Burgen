@@ -1,0 +1,222 @@
+{
+  "slug": "marienthaler-schloesschen",
+  "osmId": "way/204370022",
+  "wikidataId": "Q2776857",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.813774,
+  "lng": 10.331534,
+  "translations": {
+    "de": {
+      "name": "Marienthaler Schlösschen",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Marienthaler Schlösschen ist ein Kulturdenkmal im Ortsteil Schweina der thüringischen Stadt Bad Liebenstein im Wartburgkreis und befindet sich im südlichen Teil der Ortslage direkt im Marienthal.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Marienthaler_Schl%C3%B6sschen",
+        "revision": "269507063",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Marienthaler Schlösschen",
+      "description": "palace in Germany",
+      "summary": "The Marienthaler Schlösschen is a cultural monument in the district of Schweina of the Thuringian town of Bad Liebenstein in the Wartburgkreis and is located in the southern part of the village directly in the Marienthal.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Marienthaler_Schl%C3%B6sschen",
+        "revision": "269507063",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Eingangsbereich_nach_Renovierung_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Eingangsbereich_nach_Renovierung_2021.jpg/1280px-Eingangsbereich_nach_Renovierung_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Eingangsbereich nach Renovierung 2021.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eingangsbereich_nach_Renovierung_2021.jpg",
+      "author": "Friedrich WH",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Friedrich_WH&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eingangsbereich nach Renovierung 2021",
+      "alt": {
+        "de": "Eingangsbereich nach Renovierung 2021, Marienthaler Schlösschen",
+        "en": "Entrance area after renovation in 2021, Marienthaler Schlösschen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Schweina%2C_Marienthaler_Schl%C3%B6sschen_Bad_Salzungen_20250216_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Schweina%2C_Marienthaler_Schl%C3%B6sschen_Bad_Salzungen_20250216_0001.jpg/1280px-Schweina%2C_Marienthaler_Schl%C3%B6sschen_Bad_Salzungen_20250216_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schweina, Marienthaler Schlösschen Bad Salzungen 20250216 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schweina,_Marienthaler_Schl%C3%B6sschen_Bad_Salzungen_20250216_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bad Salzungen: Schweina, Marienthaler Schlösschen",
+      "alt": {
+        "de": "Bad Salzungen: Schweina, Marienthaler Schlösschen",
+        "en": "Bad Salzungen: Schweina, Marienthaler Schlösschen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Schloss_Mariental_by_Dieter_R%C3%B6mhild_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Schloss_Mariental_by_Dieter_R%C3%B6mhild_%282%29.JPG/1280px-Schloss_Mariental_by_Dieter_R%C3%B6mhild_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Mariental by Dieter Römhild (2).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Mariental_by_Dieter_R%C3%B6mhild_(2).JPG",
+      "author": "Dieter Römhild",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Marienthaler Schlösschen im Ortsteil Schweina der thüringischen Stadt Bad Liebenstein",
+      "alt": {
+        "de": "Das Marienthaler Schlösschen im Ortsteil Schweina der thüringischen Stadt Bad Liebenstein",
+        "en": "The Marienthaler Schlösschen in the district of Schweina in the Thuringian town of Bad Liebenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Schloss_Mariental_by_Dieter_R%C3%B6mhild_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Schloss_Mariental_by_Dieter_R%C3%B6mhild_%281%29.JPG/1280px-Schloss_Mariental_by_Dieter_R%C3%B6mhild_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Mariental by Dieter Römhild (1).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Mariental_by_Dieter_R%C3%B6mhild_(1).JPG",
+      "author": "Dieter Römhild",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Marienthaler Schlösschen im Ortsteil Schweina der thüringischen Stadt Bad Liebenstein",
+      "alt": {
+        "de": "Das Marienthaler Schlösschen im Ortsteil Schweina der thüringischen Stadt Bad Liebenstein",
+        "en": "The Marienthaler Schlösschen in the district of Schweina in the Thuringian town of Bad Liebenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/20041001310DR_Schweina_%28Bad_Liebenstein%29_Marienthaler_Schl%C3%B6sschen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/20041001310DR_Schweina_%28Bad_Liebenstein%29_Marienthaler_Schl%C3%B6sschen.jpg/1280px-20041001310DR_Schweina_%28Bad_Liebenstein%29_Marienthaler_Schl%C3%B6sschen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2556,
+      "height": 1734,
+      "thumbWidth": 1280,
+      "thumbHeight": 868,
+      "commonsTitle": "File:20041001310DR Schweina (Bad Liebenstein) Marienthaler Schlösschen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20041001310DR_Schweina_(Bad_Liebenstein)_Marienthaler_Schl%C3%B6sschen.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "01.10.2004 36448 Schweina (Bad Liebenstein), Altensteiner Straße: Marienthaler Schlösschen (GMP: 50.813800,10.331550). Ein nach 1558 errichteter Vorgängerbau wurde zwischen 1808 und 1812 abgebrochen und durch einen Neubau ersetzt. Die Herzoglich Meiningische Finanzkammer übernahm 1833 das Gut und nahm eine Umbenennung vor, auf Wunsch des nun regierenden Herzogs Bernhard Erich Freund wurde es mit der zugehörigen Flur nach dessen Gattin Marie (von Hessen-Kassel) in Marienthal umbenannt. Ab 1851 beherbergte das kleine Schloß, zu dem auch ein im Wiesengrund gelegenes Parkgelände gehörte, den Pädagogen Friedrich Fröbel und eine von ihm gegründete Ausbildungsstätte für \"Kinderpflegerinnen\" im Obergeschoß des Hauptgebäudes. Unter seinem Nachfolger bestand die Bildungseinrichtung noch bis 1890. Der gegenwärtige (2004) Besitzer, ein Handwerker, ist derzeit beim robusten inneren Umbau. Durch eine massive Stahlkonsturktion wurde aus den Erdgeschoßräumen eine hallenartiges Foyer. (DSCN5500.JPG]20041001310DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Marienthaler Schlösschen",
+        "en": "Picture of Marienthaler Schlösschen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/20041001320DR_Schweina_%28Bad_Liebenstein%29_Marienthaler_Schl%C3%B6sschen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/20041001320DR_Schweina_%28Bad_Liebenstein%29_Marienthaler_Schl%C3%B6sschen.jpg/1280px-20041001320DR_Schweina_%28Bad_Liebenstein%29_Marienthaler_Schl%C3%B6sschen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2514,
+      "height": 1659,
+      "thumbWidth": 1280,
+      "thumbHeight": 845,
+      "commonsTitle": "File:20041001320DR Schweina (Bad Liebenstein) Marienthaler Schlösschen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20041001320DR_Schweina_(Bad_Liebenstein)_Marienthaler_Schl%C3%B6sschen.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "01.10.2004 36448 Schweina (Bad Liebenstein), Altensteiner Straße: Marienthaler Schlösschen (GMP: 50.813800,10.331550). Ein nach 1558 errichteter Vorgängerbau wurde zwischen 1808 und 1812 abgebrochen und durch einen Neubau ersetzt. Die Herzoglich Meiningische Finanzkammer übernahm 1833 das Gut und nahm eine Umbenennung vor, auf Wunsch des nun regierenden Herzogs Bernhard Erich Freund wurde es mit der zugehörigen Flur nach dessen Gattin Marie (von Hessen-Kassel) in Marienthal umbenannt. Ab 1851 beherbergte das kleine Schloß, zu dem auch ein im Wiesengrund gelegenes Parkgelände gehörte, den Pädagogen Friedrich Fröbel und eine von ihm gegründete Ausbildungsstätte für \"Kinderpflegerinnen\" im Obergeschoß des Hauptgebäudes. Unter seinem Nachfolger bestand die Bildungseinrichtung noch bis 1890. Der gegenwärtige (2004) Besitzer, ein Handwerker, ist derzeit beim robusten inneren Umbau. Durch eine massive Stahlkonsturktion wurde aus den Erdgeschoßräumen eine hallenartiges Foyer. (DSCN5501.JPG]20041001320DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Marienthaler Schlösschen",
+        "en": "Picture of Marienthaler Schlösschen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/20041001300DR_Schweina_%28Bad_Liebenstein%29_Marienthaler_Schl%C3%B6sschen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/20041001300DR_Schweina_%28Bad_Liebenstein%29_Marienthaler_Schl%C3%B6sschen.jpg/1280px-20041001300DR_Schweina_%28Bad_Liebenstein%29_Marienthaler_Schl%C3%B6sschen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2496,
+      "height": 1599,
+      "thumbWidth": 1280,
+      "thumbHeight": 820,
+      "commonsTitle": "File:20041001300DR Schweina (Bad Liebenstein) Marienthaler Schlösschen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20041001300DR_Schweina_(Bad_Liebenstein)_Marienthaler_Schl%C3%B6sschen.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "01.10.2004 36448 Schweina (Bad Liebenstein), Altensteiner Straße: Marienthaler Schlösschen (GMP: 50.813800,10.331550). Ein nach 1558 errichteter Vorgängerbau wurde zwischen 1808 und 1812 abgebrochen und durch einen Neubau ersetzt. Die Herzoglich Meiningische Finanzkammer übernahm 1833 das Gut und nahm eine Umbenennung vor, auf Wunsch des nun regierenden Herzogs Bernhard Erich Freund wurde es mit der zugehörigen Flur nach dessen Gattin Marie (von Hessen-Kassel) in Marienthal umbenannt. Ab 1851 beherbergte das kleine Schloß, zu dem auch ein im Wiesengrund gelegenes Parkgelände gehörte, den Pädagogen Friedrich Fröbel und eine von ihm gegründete Ausbildungsstätte für \"Kinderpflegerinnen\" im Obergeschoß des Hauptgebäudes. Unter seinem Nachfolger bestand die Bildungseinrichtung noch bis 1890. Der gegenwärtige (2004) Besitzer, ein Handwerker, ist derzeit beim robusten inneren Umbau. (DSCN5499.JPG]20041001300DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Marienthaler Schlösschen",
+        "en": "Picture of Marienthaler Schlösschen"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Liebenstein",
+      "en": "Bad Liebenstein"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Marienthaler_Schl%C3%B6sschen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2776857",
+    "osm": "https://www.openstreetmap.org/way/204370022",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Marienthaler_Schl%C3%B6sschen"
+  },
+  "meta": {
+    "key": "Q2776857",
+    "osmIds": [
+      "way/204370022"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

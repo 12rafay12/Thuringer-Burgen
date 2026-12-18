@@ -1,0 +1,223 @@
+{
+  "slug": "burg-posterstein",
+  "osmId": "way/204355946",
+  "wikidataId": "Q1013517",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.863093,
+  "lng": 12.252966,
+  "translations": {
+    "de": {
+      "name": "Burg Posterstein",
+      "description": "Burgmuseum in Thüringen, Deutschland",
+      "summary": "Burg Posterstein, auch Stein genannt, ist eine Höhenburg auf einem Felsvorsprung über dem rechten Ufer der Sprotte in Posterstein im Landkreis Altenburger Land in Thüringen. Die Höhenburg ist aus einer kleinen Ministerialenburg aus dem späten 12. Jahrhundert hervorgegangen, die in der Renaissancezeit überbaut wurde. In der Burg befindet sich seit 1952 das kulturhistorische Museum des Landkreises Altenburger Land.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Posterstein",
+        "revision": "271887750",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Posterstein",
+      "description": "museum in Thuringia, Germany",
+      "summary": "Burg Posterstein, also called Stein, is a hilltop castle on a rocky outcrop above the right bank of the Sprotte in Posterstein in the Altenburger Land district in Thuringia. The hilltop castle developed from a small ministerial castle of the late 12th century, which was built over in the Renaissance period. Since 1952 the castle has housed the cultural-history museum of the Altenburger Land district.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Posterstein",
+        "revision": "271887750",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Museum_Burg_Posterstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Museum_Burg_Posterstein.jpg/1280px-Museum_Burg_Posterstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 1944,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Museum Burg Posterstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_Burg_Posterstein.jpg",
+      "author": "Museum Burg Posterstein",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Museum_Burg_Posterstein",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The 800 year old fortress Posterstein in the middle of the Thuringian “Sprottental” houses a regional history museum since 1952. The museum invites to manifold exhibitions – the topics are ranging from the castle’s history to an early 19th century salon (“Musenhof Löbichau”).",
+      "alt": {
+        "de": "Die 800 Jahre alte Burg Posterstein im Thüringer Sprottental beherbergt ein Regionalgeschichtsmuseum",
+        "en": "The 800 year old fortress Posterstein in the middle of the Thuringian “Sprottental” houses a regional history museum"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/ErnstWelker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/ErnstWelker.jpg/1280px-ErnstWelker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5513,
+      "height": 3512,
+      "thumbWidth": 1280,
+      "thumbHeight": 815,
+      "commonsTitle": "File:ErnstWelker.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ErnstWelker.jpg",
+      "author": "Ernst Welker",
+      "authorUrl": "https://www.wikidata.org/wiki/Q33134274",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Ernst Welker - self portrait",
+      "alt": {
+        "de": "Ernst Welker, Selbstporträt, Burg Posterstein",
+        "en": "Ernst Welker - self portrait, Burg Posterstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Tierleben_am_mittleren_Orinoco%2C_Anton_Goering%2C_MuseumBurgPosterstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Tierleben_am_mittleren_Orinoco%2C_Anton_Goering%2C_MuseumBurgPosterstein.jpg/1280px-Tierleben_am_mittleren_Orinoco%2C_Anton_Goering%2C_MuseumBurgPosterstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3340,
+      "height": 2052,
+      "thumbWidth": 1280,
+      "thumbHeight": 786,
+      "commonsTitle": "File:Tierleben am mittleren Orinoco, Anton Goering, MuseumBurgPosterstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tierleben_am_mittleren_Orinoco,_Anton_Goering,_MuseumBurgPosterstein.jpg",
+      "author": "Anton Goering",
+      "authorUrl": null,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Chromolithografie nach einem Aquarell von Anton Goering. [Bildunterschrift] Tierleben am mittleren Orinoco.",
+      "alt": {
+        "de": "Chromolithografie nach einem Aquarell von Anton Goering, Burg Posterstein",
+        "en": "Chromolithograph after a watercolour by Anton Goering, Burg Posterstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Ciconia_ciconia%2C_Wei%C3%9Fer_Storch_AntonGoering_MuseumBurgPosterstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Ciconia_ciconia%2C_Wei%C3%9Fer_Storch_AntonGoering_MuseumBurgPosterstein.jpg/1280px-Ciconia_ciconia%2C_Wei%C3%9Fer_Storch_AntonGoering_MuseumBurgPosterstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2532,
+      "height": 3672,
+      "thumbWidth": 1280,
+      "thumbHeight": 1856,
+      "commonsTitle": "File:Ciconia ciconia, Weißer Storch AntonGoering MuseumBurgPosterstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciconia_ciconia,_Wei%C3%9Fer_Storch_AntonGoering_MuseumBurgPosterstein.jpg",
+      "author": "Antón Goering",
+      "authorUrl": "https://en.wikipedia.org/wiki/en:Anton_Goering",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Chromolithografie nach einer Zeichnung von Anton Goering. [Bildunterschrift] Ciconia ciconia, Weißer Storch.",
+      "alt": {
+        "de": "Chromolithografie nach einer Zeichnung von Anton Goering, Burg Posterstein",
+        "en": "Chromolithograph after a drawing by Anton Goering, Burg Posterstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Banner-Mitmach-Aktion-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Banner-Mitmach-Aktion-4.jpg/1280px-Banner-Mitmach-Aktion-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2480,
+      "height": 1748,
+      "thumbWidth": 1280,
+      "thumbHeight": 902,
+      "commonsTitle": "File:Banner-Mitmach-Aktion-4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banner-Mitmach-Aktion-4.jpg",
+      "author": "Museum Burg Posterstein",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Museum_Burg_Posterstein",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blüten im Hintergrund, dazu der Text: Mitmach-Aktion | burg-posterstein.de/garteneinsichten, #GartenEinsichten Teile Sie Bilder und Gedanken mit uns",
+      "alt": {
+        "de": "Blüten im Hintergrund, dazu der Text: Mitmach-Aktion, GartenEinsichten, Burg Posterstein",
+        "en": "Blossoms in the background with the text: join-in campaign, GartenEinsichten, Burg Posterstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Br%C3%BCllaffen_am_Rio_Escalante_AntonGoering_MuseumBurgPosterstein_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Br%C3%BCllaffen_am_Rio_Escalante_AntonGoering_MuseumBurgPosterstein_2.jpg/1280px-Br%C3%BCllaffen_am_Rio_Escalante_AntonGoering_MuseumBurgPosterstein_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2400,
+      "height": 3564,
+      "thumbWidth": 1280,
+      "thumbHeight": 1901,
+      "commonsTitle": "File:Brüllaffen am Rio Escalante AntonGoering MuseumBurgPosterstein 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Br%C3%BCllaffen_am_Rio_Escalante_AntonGoering_MuseumBurgPosterstein_2.jpg",
+      "author": "Antón Goering",
+      "authorUrl": "https://en.wikipedia.org/wiki/en:Anton_Goering",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Brüllaffen am Rio Escalante, Lithographie nach einer Zeichnung von Anton Goering, Sammlung Museum Burg Posterstein. [Bildunterschrift] Brüllaffen am Rio Escalante, Lithographie nach einer Zeichnung von Anton Goering, Sammlung Museum Burg Posterstein.",
+      "alt": {
+        "de": "Brüllaffen am Rio Escalante, Lithographie nach einer Zeichnung von Anton Goering, Sammlung Museum Burg Posterstein",
+        "en": "Howler monkeys on the Rio Escalante, lithograph after a drawing by Anton Goering, Museum Burg Posterstein collection"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/V231K-We.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/V231K-We.jpg/1280px-V231K-We.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2055,
+      "height": 1347,
+      "thumbWidth": 1280,
+      "thumbHeight": 839,
+      "commonsTitle": "File:V231K-We.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:V231K-We.jpg",
+      "author": "Ernst Welker .",
+      "authorUrl": "https://de.wikipedia.org/wiki/Ernst_Welker",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "dunkelgrüne Halblederkassette mit dezenter Rückenvergoldung des 19. Jahrhunderts; grünes Stoffband zum Fixieren der Zeichnungen im Inneren",
+      "alt": {
+        "de": "Dunkelgrüne Halblederkassette mit dezenter Rückenvergoldung, 19. Jahrhundert, Burg Posterstein",
+        "en": "Dark green half-leather box with subtle gilding on the spine, 19th century, Burg Posterstein"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1953,
+    "location": {
+      "de": "Posterstein",
+      "en": "Posterstein"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.burg-posterstein.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Posterstein",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1013517",
+    "osm": "https://www.openstreetmap.org/way/204355946",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Museum_Burg_Posterstein"
+  },
+  "meta": {
+    "key": "Q1013517",
+    "osmIds": [
+      "way/204355946"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "burg-schwarzwald",
+  "osmId": "way/204535041",
+  "wikidataId": "Q1013939",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.768835,
+  "lng": 10.731093,
+  "translations": {
+    "de": {
+      "name": "Burg Schwarzwald",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burg Schwarzwald war eine hochmittelalterliche Befestigung auf einem schmalen Berggrat oberhalb des Ortsteils Schwarzwald im Thüringer Wald. Sie diente zunächst der Überwachung einer wichtigen Heer- und Handelsstraße, welche bei Oberhof über den Thüringer Wald führte und wurde seit dem 14. Jahrhundert auch als Verwaltungszentrum genutzt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Schwarzwald",
+        "revision": "240857412",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Schwarzwald",
+      "description": "castle",
+      "summary": "Burg Schwarzwald was a High Medieval fortification on a narrow mountain ridge above the district of Schwarzwald in the Thuringian Forest. It initially served to monitor an important military and trade route that led over the Thuringian Forest near Oberhof, and from the 14th century it was also used as an administrative centre.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Schwarzwald",
+        "revision": "240857412",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/GTH_SCHWARZWLD01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/GTH_SCHWARZWLD01.jpg/1280px-GTH_SCHWARZWLD01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1995,
+      "height": 944,
+      "thumbWidth": 1280,
+      "thumbHeight": 606,
+      "commonsTitle": "File:GTH SCHWARZWLD01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GTH_SCHWARZWLD01.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The Schwarzwald castle in Luisenthal village.",
+      "alt": {
+        "de": "Die Burg Schwarzwald in Luisenthal",
+        "en": "The Schwarzwald castle in Luisenthal village"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/AK_Luisenthal%2C_OTSchwarzwald_%28um_1900%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/AK_Luisenthal%2C_OTSchwarzwald_%28um_1900%29.jpg/1280px-AK_Luisenthal%2C_OTSchwarzwald_%28um_1900%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2176,
+      "height": 1393,
+      "thumbWidth": 1280,
+      "thumbHeight": 819,
+      "commonsTitle": "File:AK Luisenthal, OTSchwarzwald (um 1900).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AK_Luisenthal,_OTSchwarzwald_(um_1900).jpg",
+      "author": "S. Elschner, Ohrdruf",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Luisenthal, OT Schwarzwald, Burgruine und Ortsansicht",
+      "alt": {
+        "de": "Luisenthal, OT Schwarzwald, Burgruine und Ortsansicht",
+        "en": "Luisenthal, district of Schwarzwald, castle ruin and view of the village"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/GTH_SCHWARZWLD07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/GTH_SCHWARZWLD07.jpg/1280px-GTH_SCHWARZWLD07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1976,
+      "height": 1179,
+      "thumbWidth": 1280,
+      "thumbHeight": 764,
+      "commonsTitle": "File:GTH SCHWARZWLD07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GTH_SCHWARZWLD07.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "A view from the village Schwarzwald to the castle.",
+      "alt": {
+        "de": "Blick vom Dorf Schwarzwald zur Burg",
+        "en": "A view from the village of Schwarzwald to the castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Luisenthal_Burg_Schwarzwald_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Luisenthal_Burg_Schwarzwald_01.jpg/1280px-Luisenthal_Burg_Schwarzwald_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1482,
+      "height": 1111,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Luisenthal Burg Schwarzwald 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luisenthal_Burg_Schwarzwald_01.jpg",
+      "author": "Surveyor54",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Surveyor54",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "This image shows a thuringian cultural monument . It is part of the monument list from Luisenthal.",
+      "alt": {
+        "de": "Dieses Bild zeigt ein thüringisches Bodendenkmal.Es ist Teil der Denkmalliste von Luisenthal, Burg Schwarzwald",
+        "en": "This image shows a thuringian cultural monument.It is part of the monument list from Luisenthal, Burg Schwarzwald"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/GTH_SCHWARZWLD06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/GTH_SCHWARZWLD06.jpg/1280px-GTH_SCHWARZWLD06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:GTH SCHWARZWLD06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GTH_SCHWARZWLD06.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "At Schwarzwald castle.",
+      "alt": {
+        "de": "An der Burg Schwarzwald",
+        "en": "At Schwarzwald castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/403_Luisenthal%2C_Schwarzwald.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/403_Luisenthal%2C_Schwarzwald.jpg/1280px-403_Luisenthal%2C_Schwarzwald.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1287,
+      "height": 1049,
+      "thumbWidth": 1280,
+      "thumbHeight": 1043,
+      "commonsTitle": "File:403 Luisenthal, Schwarzwald.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:403_Luisenthal,_Schwarzwald.jpg",
+      "author": null,
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Image extracted from page of 403 Dans la Forêt de Thuringe. Voyage d'étude (1862) by Édouard Humbert. Original held and digitised by the British Library. Copied from Flickr . Note: The colours, contrast and appearance of these illustrations are unlikely to be true to life. They are derived from scanned images that have been enhanced for machine interpretation and have been altered from their originals.",
+      "alt": {
+        "de": "Bild von Burg Schwarzwald",
+        "en": "Picture of Burg Schwarzwald"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/GTH_SCHWARZWLD04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/GTH_SCHWARZWLD04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1056,
+      "height": 704,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:GTH SCHWARZWLD04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GTH_SCHWARZWLD04.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The ruine of a building in Schwarzwald castle.",
+      "alt": {
+        "de": "Die Ruine eines Gebäudes der Burg Schwarzwald",
+        "en": "The ruin of a building in Schwarzwald castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Luisenthal",
+      "en": "Luisenthal"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Schwarzwald",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1013939",
+    "osm": "https://www.openstreetmap.org/way/204535041",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Schwarzwald"
+  },
+  "meta": {
+    "key": "Q1013939",
+    "osmIds": [
+      "way/204535041"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

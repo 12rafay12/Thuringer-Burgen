@@ -1,0 +1,223 @@
+{
+  "slug": "schloss-hellingen-heldburg",
+  "osmId": "way/1418594486",
+  "wikidataId": "Q116328945",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.251612,
+  "lng": 10.681574,
+  "translations": {
+    "de": {
+      "name": "Schloss Hellingen",
+      "description": "Schloss in Heldburg, Thüringen",
+      "summary": "Das Schloss Hellingen in Hellingen, heute ein Ortsteil von Heldburg, entstand aus einer Burg, die im 18. Jahrhundert in ein Schloss umgebaut wurde. 1873 brach man Teile der Anlage ab, um an die darunterliegende Eichenholzgründung zu gelangen und diese zu verkaufen. Erhalten blieben der Ost- und der Südflügel, die als reparaturbedürftig beschrieben werden. Südlich des Ortes liegt der ehemals befestigte Kirchhof.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Hellingen (Heldburg).",
+        "url": "https://de.wikipedia.org/wiki/Hellingen_(Heldburg)",
+        "references": [
+          "https://de.wikipedia.org/wiki/Hellingen_(Heldburg)"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Castle Hellingen",
+      "description": "Palace in Heldburg, Thuringia",
+      "summary": "Schloss Hellingen in Hellingen, today a district of Heldburg, developed from a castle that was converted into a palace in the 18th century. In 1873 parts of the complex were demolished to reach the oak-timber foundation underneath and sell it. The east and south wings survived and are described as in need of repair. The formerly fortified churchyard lies south of the village.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Hellingen (Heldburg).",
+        "url": "https://de.wikipedia.org/wiki/Hellingen_(Heldburg)",
+        "references": [
+          "https://de.wikipedia.org/wiki/Hellingen_(Heldburg)"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Schloss_Hellingen-20080806-RM-192024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Schloss_Hellingen-20080806-RM-192024.jpg/1280px-Schloss_Hellingen-20080806-RM-192024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Hellingen-20080806-RM-192024.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Hellingen-20080806-RM-192024.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hellingen castle",
+      "alt": {
+        "de": "Schloss Hellingen",
+        "en": "Hellingen castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Hellingen_Schloss-20250914-RM-152502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Hellingen_Schloss-20250914-RM-152502.jpg/1280px-Hellingen_Schloss-20250914-RM-152502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Hellingen Schloss-20250914-RM-152502.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hellingen_Schloss-20250914-RM-152502.jpg",
+      "author": "Reinhold Möller Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The remains of Hellingen Castle in the district of Hildburghausen, aerial view",
+      "alt": {
+        "de": "Der Rest vom Schloss Hellingen im Landkreis Hildburghausen",
+        "en": "The remains of Hellingen Castle in the district of Hildburghausen, aerial view"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Hellingen_Schloss_Modell-20250914-RM-160806.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Hellingen_Schloss_Modell-20250914-RM-160806.jpg/1280px-Hellingen_Schloss_Modell-20250914-RM-160806.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4821,
+      "height": 3625,
+      "thumbWidth": 1280,
+      "thumbHeight": 962,
+      "commonsTitle": "File:Hellingen Schloss Modell-20250914-RM-160806.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hellingen_Schloss_Modell-20250914-RM-160806.jpg",
+      "author": "Reinhold Möller Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Model of Hellingen Castle in the district of Hildburghausen",
+      "alt": {
+        "de": "Modell vom Schloss Hellingen im Landkreis Hildburghausen",
+        "en": "Model of Hellingen Castle in the district of Hildburghausen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Hellingen_Schloss_Luftbild-20250914-RM-152954.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Hellingen_Schloss_Luftbild-20250914-RM-152954.jpg/1280px-Hellingen_Schloss_Luftbild-20250914-RM-152954.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4161,
+      "height": 2682,
+      "thumbWidth": 1280,
+      "thumbHeight": 825,
+      "commonsTitle": "File:Hellingen Schloss Luftbild-20250914-RM-152954.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hellingen_Schloss_Luftbild-20250914-RM-152954.jpg",
+      "author": "Reinhold Möller Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The remains of Hellingen Castle in the district of Hildburghausen, aerial view",
+      "alt": {
+        "de": "Der Rest vom Schloss Hellingen im Landkreis Hildburghausen, Luftbild",
+        "en": "The remains of Hellingen Castle in the district of Hildburghausen, aerial view"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Schloss_Hellingen-20080806-RM-191630.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Schloss_Hellingen-20080806-RM-191630.jpg/1280px-Schloss_Hellingen-20080806-RM-191630.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Hellingen-20080806-RM-191630.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Hellingen-20080806-RM-191630.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hellingen castle",
+      "alt": {
+        "de": "Schloss Hellingen",
+        "en": "Hellingen castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Schloss_Hellingen-20080806-RM-191635.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Schloss_Hellingen-20080806-RM-191635.jpg/1280px-Schloss_Hellingen-20080806-RM-191635.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 1912,
+      "thumbWidth": 1280,
+      "thumbHeight": 671,
+      "commonsTitle": "File:Schloss Hellingen-20080806-RM-191635.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Hellingen-20080806-RM-191635.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hellingen castle",
+      "alt": {
+        "de": "Schloss Hellingen",
+        "en": "Hellingen castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Hellingen_Schloss_Infotafel-20250914-RM-155917.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Hellingen_Schloss_Infotafel-20250914-RM-155917.jpg/1280px-Hellingen_Schloss_Infotafel-20250914-RM-155917.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3460,
+      "height": 4974,
+      "thumbWidth": 1280,
+      "thumbHeight": 1840,
+      "commonsTitle": "File:Hellingen Schloss Infotafel-20250914-RM-155917.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hellingen_Schloss_Infotafel-20250914-RM-155917.jpg",
+      "author": "Reinhold Möller Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Information board at Hellingen Castle in the district of Hildburghausen",
+      "alt": {
+        "de": "Infotafel vom Schloss Hellingen im Landkreis Hildburghausen",
+        "en": "Information board at Hellingen Castle in the district of Hildburghausen"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Heldburg",
+      "en": "Heldburg"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q116328945",
+    "osm": "https://www.openstreetmap.org/way/1418594486",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Hellingen"
+  },
+  "meta": {
+    "key": "Q116328945",
+    "osmIds": [
+      "way/1418594486"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": [
+      "way/113517935"
+    ]
+  }
+}

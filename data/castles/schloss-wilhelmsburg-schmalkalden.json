@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-wilhelmsburg-schmalkalden",
+  "osmId": "way/1210759553",
+  "wikidataId": "Q1488613",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.722773,
+  "lng": 10.456918,
+  "translations": {
+    "de": {
+      "name": "Schloss Wilhelmsburg",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Wilhelmsburg in der Stadt Schmalkalden war eine Nebenresidenz der Landgrafen von Hessen. Es ist eine der bedeutendsten Renaissanceanlagen in Mitteldeutschland, die bis heute kaum bauliche Veränderungen erfahren hat und nahezu im Originalzustand erhalten ist.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Wilhelmsburg_(Schmalkalden)",
+        "revision": "270710821",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wilhelmsburg Castle",
+      "description": "Castle in Germany",
+      "summary": "The Wilhelmsburg Castle in the city of Schmalkalden was a secondary residence of the Landgraves of Hesse. It is one of the most important Renaissance buildings in central Germany, which has experienced no structural changes to this day and is preserved in almost its original condition.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Wilhelmsburg_Castle",
+        "revision": "1341391874",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Wilhelmsburg_Schmalkalden.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Wilhelmsburg_Schmalkalden.JPG/1280px-Wilhelmsburg_Schmalkalden.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wilhelmsburg Schmalkalden.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wilhelmsburg_Schmalkalden.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Wilhelmsburg in Schmalkalden (Thüringen).",
+      "alt": {
+        "de": "Schloss Wilhelmsburg in Schmalkalden (Thüringen)",
+        "en": "Schloss Wilhelmsburg in Schmalkalden (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Schloss_Wilhelmsburg_Schmalkalden_fm811854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Schloss_Wilhelmsburg_Schmalkalden_fm811854.jpg/1280px-Schloss_Wilhelmsburg_Schmalkalden_fm811854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8464,
+      "height": 6190,
+      "thumbWidth": 1280,
+      "thumbHeight": 936,
+      "commonsTitle": "File:Schloss Wilhelmsburg Schmalkalden fm811854.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wilhelmsburg_Schmalkalden_fm811854.jpg",
+      "author": "Ludwig Bickell",
+      "authorUrl": "https://www.wikidata.org/wiki/Q1874222",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Wilhelmsburg Castle from the South",
+      "alt": {
+        "de": "Schloss Wilhelmsburg von Süden",
+        "en": "Wilhelmsburg Castle from the South"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Schloss_Wilhelmsburg_Schmalkalden_fm811855.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Schloss_Wilhelmsburg_Schmalkalden_fm811855.jpg/1280px-Schloss_Wilhelmsburg_Schmalkalden_fm811855.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8432,
+      "height": 6214,
+      "thumbWidth": 1280,
+      "thumbHeight": 943,
+      "commonsTitle": "File:Schloss Wilhelmsburg Schmalkalden fm811855.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wilhelmsburg_Schmalkalden_fm811855.jpg",
+      "author": "Ludwig Bickell",
+      "authorUrl": "https://www.wikidata.org/wiki/Q1874222",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Wilhelmsburg Castle from the Southwest.",
+      "alt": {
+        "de": "Schloss Wilhelmsburg von Südwesten",
+        "en": "Wilhelmsburg Castle from the Southwest"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Evangelische_Stadtkirche_Sankt_Georg_Schmalkalden_fm811848.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Evangelische_Stadtkirche_Sankt_Georg_Schmalkalden_fm811848.jpg/1280px-Evangelische_Stadtkirche_Sankt_Georg_Schmalkalden_fm811848.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8416,
+      "height": 6310,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Evangelische Stadtkirche Sankt Georg Schmalkalden fm811848.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evangelische_Stadtkirche_Sankt_Georg_Schmalkalden_fm811848.jpg",
+      "author": "Ludwig Bickell",
+      "authorUrl": "https://www.wikidata.org/wiki/Q1874222",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "City view of Schmalkalden with church of St. George seen from the Southwest.",
+      "alt": {
+        "de": "Stadtansicht Schmalkalden mit evangelischer Stadtkirche Sankt Georg von Südwesten, Schloss Wilhelmsburg",
+        "en": "City view of Schmalkalden with church of St. George seen from the Southwest, Wilhelmsburg Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Schloss_Wilhelmsburg_fm811852.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Schloss_Wilhelmsburg_fm811852.jpg/1280px-Schloss_Wilhelmsburg_fm811852.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8408,
+      "height": 6238,
+      "thumbWidth": 1280,
+      "thumbHeight": 950,
+      "commonsTitle": "File:Schloss Wilhelmsburg fm811852.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wilhelmsburg_fm811852.jpg",
+      "author": "Ludwig Bickell",
+      "authorUrl": "https://www.wikidata.org/wiki/Q1874222",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Wilhelmsburg Castle from the South.",
+      "alt": {
+        "de": "Schloss Wilhelmsburg von Süden",
+        "en": "Wilhelmsburg Castle from the South"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Schloss_Wilhelmsburg_Schmalkalden_fm811853.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Schloss_Wilhelmsburg_Schmalkalden_fm811853.jpg/1280px-Schloss_Wilhelmsburg_Schmalkalden_fm811853.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8384,
+      "height": 6142,
+      "thumbWidth": 1280,
+      "thumbHeight": 938,
+      "commonsTitle": "File:Schloss Wilhelmsburg Schmalkalden fm811853.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wilhelmsburg_Schmalkalden_fm811853.jpg",
+      "author": "Ludwig Bickell",
+      "authorUrl": "https://www.wikidata.org/wiki/Q1874222",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Wilhelmsburg Castle",
+      "alt": {
+        "de": "Schloss Wilhelmsburg vom Schlossteich",
+        "en": "Wilhelmsburg Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Schloss_Wilhelmsburg_Schmalkalden_fm811851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Schloss_Wilhelmsburg_Schmalkalden_fm811851.jpg/1280px-Schloss_Wilhelmsburg_Schmalkalden_fm811851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8376,
+      "height": 6190,
+      "thumbWidth": 1280,
+      "thumbHeight": 946,
+      "commonsTitle": "File:Schloss Wilhelmsburg Schmalkalden fm811851.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wilhelmsburg_Schmalkalden_fm811851.jpg",
+      "author": "Ludwig Bickell",
+      "authorUrl": "https://www.wikidata.org/wiki/Q1874222",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "City view of Schmalkalden with Wilhelmsburg Castle from the East.",
+      "alt": {
+        "de": "Stadtansicht Schmalkalden mit Schloss Wilhelmsburg von Osten",
+        "en": "City view of Schmalkalden with Wilhelmsburg Castle from the East"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1584,
+    "location": {
+      "de": "Schmalkalden",
+      "en": "Schmalkalden"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Wilhelmsburg_(Schmalkalden)",
+      "en": "https://en.wikipedia.org/wiki/Wilhelmsburg_Castle"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1488613",
+    "osm": "https://www.openstreetmap.org/way/1210759553",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Wilhelmsburg_(Schmalkalden)"
+  },
+  "meta": {
+    "key": "Q1488613",
+    "osmIds": [
+      "way/1210759553"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

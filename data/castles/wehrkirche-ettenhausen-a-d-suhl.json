@@ -1,0 +1,228 @@
+{
+  "slug": "wehrkirche-ettenhausen-a-d-suhl",
+  "osmId": "way/264590376",
+  "wikidataId": "Q75126445",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.880368,
+  "lng": 10.233987,
+  "translations": {
+    "de": {
+      "name": "Wehrkirche (Ettenhausen a. d. Suhl)",
+      "description": "Kirchengebäude in Ettenhausen, Bad Salzungen, Wartburgkreis, Thüringen",
+      "summary": "Die Wehrkirche in Ettenhausen an der Suhl, einem Ortsteil der Stadt Bad Salzungen im Wartburgkreis in Thüringen, ist das bekannteste Bauwerk des Ortes. Die Kirchengemeinde Ettenhausen a. d. Suhl gehört zum Pfarrbereich Bad Salzungen II (Möhra) des Kirchenkreises Bad Salzungen-Dermbach der Evangelischen Kirche in Mitteldeutschland.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wehrkirche_(Ettenhausen_an_der_Suhl)",
+        "revision": "266249483",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Protestant Church Ettenhausen a. d. Suhl",
+      "description": "fortified church in Wartburgkreis, Thuringia, Germany",
+      "summary": "The fortified church in Ettenhausen an der Suhl, a district of the town of Bad Salzungen in the Wartburgkreis in Thuringia, is the best-known building of the village. The parish of Ettenhausen a. d. Suhl belongs to the Bad Salzungen II (Möhra) parish area of the Bad Salzungen-Dermbach church district of the Evangelical Church in Central Germany.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wehrkirche_(Ettenhausen_an_der_Suhl)",
+        "revision": "266249483",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/WAK_ETTENHSN_SUHL_KIRCHE2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/WAK_ETTENHSN_SUHL_KIRCHE2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1175,
+      "height": 881,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WAK ETTENHSN SUHL KIRCHE2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_ETTENHSN_SUHL_KIRCHE2.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The church in Ettenhausen/Suhl.",
+      "alt": {
+        "de": "Die Kirche in Ettenhausen/Suhl",
+        "en": "The church in Ettenhausen/Suhl"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ettenhausen%2C_Wehrkichenmauer_Bad_Salzungen_20250328_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Ettenhausen%2C_Wehrkichenmauer_Bad_Salzungen_20250328_0001.jpg/1280px-Ettenhausen%2C_Wehrkichenmauer_Bad_Salzungen_20250328_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Ettenhausen, Wehrkichenmauer Bad Salzungen 20250328 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ettenhausen,_Wehrkichenmauer_Bad_Salzungen_20250328_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bad Salzungen: Ettenhausen, Wehrkichenmauer",
+      "alt": {
+        "de": "Bad Salzungen: Ettenhausen, Wehrkichenmauer",
+        "en": "Bad Salzungen: Ettenhausen, fortified church wall"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Church_Ettenhausen_a.d._Suhl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Church_Ettenhausen_a.d._Suhl.jpg/1280px-Church_Ettenhausen_a.d._Suhl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Church Ettenhausen a.d. Suhl.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_Ettenhausen_a.d._Suhl.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Kirche Ettenhausen a.d. Suhl in Thüringen",
+      "alt": {
+        "de": "Bild von Wehrkirche (Ettenhausen a. d. Suhl)",
+        "en": "Picture of Protestant Church Ettenhausen a. d. Suhl"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/WAK_EttenhsnSuhl_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/WAK_EttenhsnSuhl_09.jpg/1280px-WAK_EttenhsnSuhl_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2019,
+      "height": 1346,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:WAK EttenhsnSuhl 09.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_EttenhsnSuhl_09.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Einige Neubauten an der Ostseite des Dorfes reichen bis an die Kirchenburg.",
+      "alt": {
+        "de": "Einige Neubauten an der Ostseite des Dorfes reichen bis an die Kirchenburg, Wehrkirche (Ettenhausen a. d. Suhl)",
+        "en": "Some new buildings on the east side of the village reach as far as the fortified church"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Ettenhausen_1990-08-17_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Ettenhausen_1990-08-17_11.jpg/1280px-Ettenhausen_1990-08-17_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1536,
+      "height": 1036,
+      "thumbWidth": 1280,
+      "thumbHeight": 863,
+      "commonsTitle": "File:Ettenhausen 1990-08-17 11.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ettenhausen_1990-08-17_11.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "1990 in Ettenhausen",
+      "alt": {
+        "de": "Bild von Wehrkirche (Ettenhausen a. d. Suhl)",
+        "en": "Picture of Protestant Church Ettenhausen a. d. Suhl"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Ettenhausen_1990-08-17_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Ettenhausen_1990-08-17_05.jpg/1280px-Ettenhausen_1990-08-17_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1527,
+      "height": 995,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Ettenhausen 1990-08-17 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ettenhausen_1990-08-17_05.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "1990 in Ettenhausen",
+      "alt": {
+        "de": "Bild von Wehrkirche (Ettenhausen a. d. Suhl)",
+        "en": "Picture of Protestant Church Ettenhausen a. d. Suhl"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/WAK_ETTENHSN_SUHL_KIRCHE1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/WAK_ETTENHSN_SUHL_KIRCHE1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1175,
+      "height": 881,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WAK ETTENHSN SUHL KIRCHE1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_ETTENHSN_SUHL_KIRCHE1.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The church in Ettenhausen/Suhl with wall.",
+      "alt": {
+        "de": "Die Kirche von Ettenhausen/Suhl mit Wehrmauer",
+        "en": "The church in Ettenhausen/Suhl with wall"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Ettenhausen an der Suhl",
+      "en": "Ettenhausen an der Suhl"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "church",
+        "basis": "wikidata"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wehrkirche_(Ettenhausen_an_der_Suhl)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q75126445",
+    "osm": "https://www.openstreetmap.org/way/264590376",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wehrkirche_Ettenhausen_a.d._Suhl"
+  },
+  "meta": {
+    "key": "Q75126445",
+    "osmIds": [
+      "way/264590376"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

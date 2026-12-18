@@ -1,0 +1,83 @@
+{
+  "slug": "numburg",
+  "osmId": null,
+  "wikidataId": "Q2004819",
+  "type": "burg",
+  "condition": "site",
+  "lat": 51.420833,
+  "lng": 10.976111,
+  "translations": {
+    "de": {
+      "name": "Numburg",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Numburg ist eine abgegangene Spornburg auf 250 m ü. NN etwa zwei Kilometer nördlich von Badra auf dem Schlossberg am Kyffhäuser in unmittelbarer Nähe zur Talsperre Kelbra.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Numburg",
+        "revision": "261861362",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Numburg",
+      "description": "castle in Thuringia, Germany",
+      "summary": "Numburg is a lost spur castle at 250 m above sea level, about two kilometres north of Badra on the Schlossberg at the Kyffhäuser, in the immediate vicinity of the Kelbra reservoir.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Numburg",
+        "revision": "261861362",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Reste_der_Numburg_am_Schlo%C3%9Fberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Reste_der_Numburg_am_Schlo%C3%9Fberg.jpg/1280px-Reste_der_Numburg_am_Schlo%C3%9Fberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 1944,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Reste der Numburg am Schloßberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reste_der_Numburg_am_Schlo%C3%9Fberg.jpg",
+      "author": "Manfred Schröter, Berga",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Manfred_Schr%C3%B6ter,_Berga",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Reste der Numburg am Schloßberg",
+      "alt": {
+        "de": "Reste der Numburg am Schloßberg",
+        "en": "Remains of the Numburg on the Schloßberg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1116,
+    "location": {
+      "de": "Kyffhäuserland",
+      "en": "Kyffhäuserland"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Numburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2004819",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Numburg"
+  },
+  "meta": {
+    "key": "Q2004819",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

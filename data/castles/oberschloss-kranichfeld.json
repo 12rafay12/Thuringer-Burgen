@@ -1,0 +1,222 @@
+{
+  "slug": "oberschloss-kranichfeld",
+  "osmId": "way/204211838",
+  "wikidataId": "Q2010868",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.85119,
+  "lng": 11.193796,
+  "translations": {
+    "de": {
+      "name": "Oberschloss (Kranichfeld)",
+      "description": "Renaissanceschloss des ehemaligen Fürstenhauses Reuß, oberhalb der Stadt Kranichfeld in Thüringen, Deutschland",
+      "summary": "Das Oberschloss Kranichfeld ist ein Renaissanceschloss des ehemaligen Fürstenhauses Reuß, oberhalb der Stadt Kranichfeld in Thüringen, das aus einer älteren Burganlage hervorgegangen ist. Es ist im Besitz der Stiftung Thüringer Schlösser und Gärten.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Oberschloss_(Kranichfeld)",
+        "revision": "267217211",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Oberschloss (Kranichfeld)",
+      "description": "Renaissance castle of the former Princely House of Reuss, above the town of Kranichfeld in Thuringia, Germany",
+      "summary": "The Oberschloss Kranichfeld is a Renaissance palace of the former princely house of Reuss, above the town of Kranichfeld in Thuringia, which developed from an older castle complex. It is owned by the Stiftung Thüringer Schlösser und Gärten.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Oberschloss_(Kranichfeld)",
+        "revision": "267217211",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Kranichfeld-Oberschloss-2014-09552.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Kranichfeld-Oberschloss-2014-09552.JPG/1280px-Kranichfeld-Oberschloss-2014-09552.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Kranichfeld-Oberschloss-2014-09552.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kranichfeld-Oberschloss-2014-09552.JPG",
+      "author": "Peter Schmelzle",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Schmelzle",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "In this image is a sculpture on the side of the Upper castle in Kranichfeld, Thuringia. Built in the 12th century in a romanesque style. In 1453 it was expanded in a renaissance style. The figure in this image is popularly known as the \"Leckarsch\". [ 1 ] [ 2 ] Translated into english as the \"lick ass\". The sculpture is dated to around 1530. [ 1 ]",
+      "alt": {
+        "de": "Oberschloss (Kranichfeld)",
+        "en": "In this image is a sculpture on the side of the Upper castle in Kranichfeld, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/C1.11_Oberschloss%2C_%C2%BBLeckarscherker%C2%AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/C1.11_Oberschloss%2C_%C2%BBLeckarscherker%C2%AB.jpg/1280px-C1.11_Oberschloss%2C_%C2%BBLeckarscherker%C2%AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5619,
+      "height": 3737,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:C1.11 Oberschloss, »Leckarscherker«.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C1.11_Oberschloss,_%C2%BBLeckarscherker%C2%AB.jpg",
+      "author": "Falk2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Falk2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Südostecke mit Zugang",
+      "alt": {
+        "de": "Südostecke mit Zugang, Oberschloss (Kranichfeld)",
+        "en": "Southeast corner with access, Oberschloss (Kranichfeld)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/D1.22_Oberschloss%2C_dicker_Turm%2C_Plattform.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/D1.22_Oberschloss%2C_dicker_Turm%2C_Plattform.jpg/1280px-D1.22_Oberschloss%2C_dicker_Turm%2C_Plattform.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5619,
+      "height": 3706,
+      "thumbWidth": 1280,
+      "thumbHeight": 844,
+      "commonsTitle": "File:D1.22 Oberschloss, dicker Turm, Plattform.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:D1.22_Oberschloss,_dicker_Turm,_Plattform.jpg",
+      "author": "Falk2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Falk2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Noch ist die Plattform offen, in der Folgezeit wurde eine Glaskuppel aufgesetzt.",
+      "alt": {
+        "de": "Noch ist die Plattform offen, in der Folgezeit wurde eine Glaskuppel aufgesetzt, Oberschloss (Kranichfeld)",
+        "en": "The platform is still open; a glass dome was added later, Oberschloss (Kranichfeld)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/C1.09_Kranichfeld%2C_Oberschloss_%28v._d._Vorburg%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/C1.09_Kranichfeld%2C_Oberschloss_%28v._d._Vorburg%29.jpg/1280px-C1.09_Kranichfeld%2C_Oberschloss_%28v._d._Vorburg%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5604,
+      "height": 3721,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:C1.09 Kranichfeld, Oberschloss (v. d. Vorburg).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C1.09_Kranichfeld,_Oberschloss_(v._d._Vorburg).jpg",
+      "author": "Falk2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Falk2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Sanierung macht sichtbar Fortschritte, die Dächer sind geschlossen, Fenster sind eingebaut, der Leckarscherker ist komplett. Vor allem: Die Burg ist zugänglich!",
+      "alt": {
+        "de": "Die Sanierung macht sichtbar Fortschritte, die Dächer sind geschlossen, Fenster sind eingebaut, der Leckarscherker ist, Oberschloss (Kranichfeld)",
+        "en": "The renovation is visibly progressing, the roofs are closed and windows are fitted, Oberschloss (Kranichfeld)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/D1.26_Burggraben_und_Br%C3%BCcke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/D1.26_Burggraben_und_Br%C3%BCcke.jpg/1280px-D1.26_Burggraben_und_Br%C3%BCcke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5604,
+      "height": 3752,
+      "thumbWidth": 1280,
+      "thumbHeight": 857,
+      "commonsTitle": "File:D1.26 Burggraben und Brücke.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:D1.26_Burggraben_und_Br%C3%BCcke.jpg",
+      "author": "Falk2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Falk2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kein Vergleich zu 1981. Das Kleinholz ist weg, der Boden grasbewachsen und gemäht.",
+      "alt": {
+        "de": "Kein Vergleich zu 1981. Das Kleinholz ist weg, der Boden grasbewachsen und gemäht, Oberschloss (Kranichfeld)",
+        "en": "No comparison with 1981: the brushwood is gone and the ground is grassy and mown, Oberschloss (Kranichfeld)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/C1.10_Kranichfeld%2C_Oberschloss_%28v._d._Vorburg%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/C1.10_Kranichfeld%2C_Oberschloss_%28v._d._Vorburg%29.jpg/1280px-C1.10_Kranichfeld%2C_Oberschloss_%28v._d._Vorburg%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5596,
+      "height": 3744,
+      "thumbWidth": 1280,
+      "thumbHeight": 856,
+      "commonsTitle": "File:C1.10 Kranichfeld, Oberschloss (v. d. Vorburg).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C1.10_Kranichfeld,_Oberschloss_(v._d._Vorburg).jpg",
+      "author": "Falk2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Falk2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Sanierung macht sichtbar Fortschritte, die Dächer sind geschlossen, Fenster sind eingebaut, der Leckarscherker ist komplett. Vor allem: Die Burg ist zugänglich!",
+      "alt": {
+        "de": "Die Sanierung macht sichtbar Fortschritte, die Dächer sind geschlossen, Fenster sind eingebaut, der Leckarscherker ist, Oberschloss (Kranichfeld)",
+        "en": "The renovation is visibly progressing, the roofs are closed and windows are fitted, Oberschloss (Kranichfeld)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/D1.18_Oberschloss_Kranichfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/D1.18_Oberschloss_Kranichfeld.jpg/1280px-D1.18_Oberschloss_Kranichfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5596,
+      "height": 3713,
+      "thumbWidth": 1280,
+      "thumbHeight": 849,
+      "commonsTitle": "File:D1.18 Oberschloss Kranichfeld.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:D1.18_Oberschloss_Kranichfeld.jpg",
+      "author": "Falk2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Falk2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Südostecke mit Ruinenteil, hier wurden die Mauern nur stabilisiert und gegen das Eindringen von Feuchtigkeit abgedeckt.",
+      "alt": {
+        "de": "Südostecke mit Ruinenteil, hier wurden die Mauern nur stabilisiert und gegen das Eindringen von Feuchtigkeit abgedeckt, Oberschloss (Kranichfeld)",
+        "en": "Southeast corner with ruin section, where the walls were only stabilised and covered against moisture, Oberschloss (Kranichfeld)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kranichfeld",
+      "en": "Kranichfeld"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Oberschloss_(Kranichfeld)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2010868",
+    "osm": "https://www.openstreetmap.org/way/204211838",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Oberschloss_(Kranichfeld)"
+  },
+  "meta": {
+    "key": "Q2010868",
+    "osmIds": [
+      "way/204211838"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

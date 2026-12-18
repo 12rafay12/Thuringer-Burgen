@@ -1,0 +1,220 @@
+{
+  "slug": "burg-stein-thueringen",
+  "osmId": null,
+  "wikidataId": "Q1014092",
+  "type": "burg",
+  "condition": "site",
+  "lat": 51.2219,
+  "lng": 10.2064,
+  "translations": {
+    "de": {
+      "name": "Burg Stein (Thüringen)",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burg Stein ist eine abgegangene Höhenburg auf 401 m ü. NN in Nordwestthüringen oberhalb des Orts Lengenfeld unterm Stein im Unstrut-Hainich-Kreis.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Stein_(Th%C3%BCringen)",
+        "revision": "271032482",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Stein",
+      "description": "castle",
+      "summary": "Burg Stein is a lost hilltop castle at 401 m above sea level in northwestern Thuringia above the village of Lengenfeld unterm Stein in the Unstrut-Hainich-Kreis.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Stein_(Th%C3%BCringen)",
+        "revision": "271032482",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Burg_Stein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Burg_Stein.jpg/1280px-Burg_Stein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2126,
+      "height": 1417,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burg Stein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Stein.jpg",
+      "author": "Rainer Kunze / MacElch at German Wikipedia",
+      "authorUrl": "https://en.wikipedia.org/wiki/de:User:MacElch",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Stein (Bischofstein) im südlichen Eichsfeld - Burgstelle des Niederen Hauses (unterhalb der Burgstelle befindet sich die Wüstung Stein)",
+      "alt": {
+        "de": "Burg Stein (Bischofstein) im südlichen Eichsfeld - Burgstelle des Niederen Hauses (unterhalb der Burgstelle befindet",
+        "en": "Burg Stein (Bischofstein) in the southern Eichsfeld: site of the Lower House"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Befestigungsanlagen_Burg_Stein_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Befestigungsanlagen_Burg_Stein_%282%29.jpg/1280px-Befestigungsanlagen_Burg_Stein_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Befestigungsanlagen Burg Stein (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Befestigungsanlagen_Burg_Stein_(2).jpg",
+      "author": "Kartenlaser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Kartenlaser&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wall- und Grabenanlage bei der Oberburg (rechts) der Burg Stein",
+      "alt": {
+        "de": "Wall- und Grabenanlage bei der Oberburg (rechts) der Burg Stein",
+        "en": "Rampart and ditch near the upper castle (right) of Burg Stein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Burg_Stein_Steine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Burg_Stein_Steine.jpg/1280px-Burg_Stein_Steine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Stein Steine.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Stein_Steine.jpg",
+      "author": "Kartenlaser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Kartenlaser&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Stein im Burggraben a n der Oberburg",
+      "alt": {
+        "de": "Stein im Burggraben a n der Oberburg",
+        "en": "Stone in the castle moat at the upper castle, Burg Stein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Mauerreste_Burg_Stein_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Mauerreste_Burg_Stein_%281%29.jpg/1280px-Mauerreste_Burg_Stein_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Mauerreste Burg Stein (1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mauerreste_Burg_Stein_(1).jpg",
+      "author": "Kartenlaser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Kartenlaser&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Mauerreste der Burg Stein",
+      "alt": {
+        "de": "Mauerreste der Burg Stein",
+        "en": "Wall remains of Burg Stein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Niederes_Haus_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Niederes_Haus_%282%29.jpg/1280px-Niederes_Haus_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Niederes Haus (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Niederes_Haus_(2).jpg",
+      "author": "Kartenlaser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Kartenlaser&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Auf dem Niederen Haus der Burg Stein mit Aussicht ins Friedatal",
+      "alt": {
+        "de": "Auf dem Niederen Haus der Burg Stein mit Aussicht ins Friedatal",
+        "en": "On the Lower House of Burg Stein with a view into the Frieda valley"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Oberburg_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Oberburg_%281%29.jpg/1280px-Oberburg_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4320,
+      "height": 3240,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Oberburg (1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oberburg_(1).jpg",
+      "author": "Kartenlaser",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Kartenlaser&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wall- und Grabenanlagen bei der Oberburg (re) der Burg Stein",
+      "alt": {
+        "de": "Wall- und Grabenanlagen bei der Oberburg (re) der Burg Stein",
+        "en": "Ramparts and ditches near the upper castle (right) of Burg Stein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Burg_Stein_%28Th%C3%BCringen%29_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Burg_Stein_%28Th%C3%BCringen%29_Gel%C3%A4ndemodell.jpg/1280px-Burg_Stein_%28Th%C3%BCringen%29_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 1080,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Burg Stein (Thüringen) Geländemodell.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Stein_(Th%C3%BCringen)_Gel%C3%A4ndemodell.jpg",
+      "author": "GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0",
+      "authorUrl": null,
+      "license": "dl-de/by-2-0",
+      "licenseUrl": "https://www.govdata.de/dl-de/by-2-0",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Digitales Geländemodell, Auflösung 0,5 m, 3D Ansicht, Rohdaten: © GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0, https://www.geoportal-th.de/de-de/Downloadbereiche/Download-Offene-Geodaten-Thüringen/Download-Höhendaten",
+      "alt": {
+        "de": "Bild von Burg Stein (Thüringen)",
+        "en": "Picture of Burg Stein"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1230,
+    "location": {
+      "de": "Südeichsfeld",
+      "en": "Südeichsfeld"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Stein_(Th%C3%BCringen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1014092",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Stein_(Th%C3%BCringen)"
+  },
+  "meta": {
+    "key": "Q1014092",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "burg-grossvargula",
+  "osmId": "way/204242520",
+  "wikidataId": "Q15108214",
+  "type": "schloss",
+  "condition": "site",
+  "lat": 51.115717,
+  "lng": 10.784678,
+  "translations": {
+    "de": {
+      "name": "Burg Großvargula",
+      "description": "Schloss in Deutschland",
+      "summary": "Die Reste der Burg Großvargula befinden sich in der Gemeinde Großvargula im Unstrut-Hainich-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Gro%C3%9Fvargula",
+        "revision": "266492910",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Großvargula",
+      "description": "palace in Germany",
+      "summary": "The remains of Burg Großvargula are located in the municipality of Großvargula in the Unstrut-Hainich-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Gro%C3%9Fvargula",
+        "revision": "266492910",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Schloss_Gro%C3%9Fvargula.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Schloss_Gro%C3%9Fvargula.JPG/1280px-Schloss_Gro%C3%9Fvargula.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Großvargula.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Gro%C3%9Fvargula.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Schloss in Großvargula (Thüringen).",
+      "alt": {
+        "de": "Das Schloss in Großvargula (Thüringen)",
+        "en": "The palace in Großvargula (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Gro%C3%9Fvargula_Schloss_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Gro%C3%9Fvargula_Schloss_1.jpg/1280px-Gro%C3%9Fvargula_Schloss_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Großvargula Schloss 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fvargula_Schloss_1.jpg",
+      "author": "Wikiwerth",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikiwerth&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Großvargula von der Parkseite aus. Blick über den Rest des Wassergrabens",
+      "alt": {
+        "de": "Schloss Großvargula von der Parkseite aus",
+        "en": "Schloss Großvargula from the park side"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Gro%C3%9Fvargula_Schloss_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Gro%C3%9Fvargula_Schloss_3.jpg/1280px-Gro%C3%9Fvargula_Schloss_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Großvargula Schloss 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fvargula_Schloss_3.jpg",
+      "author": "Wikiwerth",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikiwerth&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Großvargula, Blick auf die Ostfassade vom Park aus. Rechts schließt der mittelalterliche Torturm der Vorgängerburg an.",
+      "alt": {
+        "de": "Schloss Großvargula, Blick auf die Ostfassade vom Park aus",
+        "en": "Schloss Großvargula, view of the east façade from the park"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Gro%C3%9Fvargula_Schloss_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Gro%C3%9Fvargula_Schloss_2.jpg/1280px-Gro%C3%9Fvargula_Schloss_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Großvargula Schloss 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fvargula_Schloss_2.jpg",
+      "author": "Wikiwerth",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikiwerth&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Großvargula, Blick von der Hofseite auf die Westfassade",
+      "alt": {
+        "de": "Schloss Großvargula, Blick von der Hofseite auf die Westfassade",
+        "en": "Schloss Großvargula, view of the west façade from the courtyard side"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Gro%C3%9Fvargula_Schloss_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Gro%C3%9Fvargula_Schloss_5.jpg/1280px-Gro%C3%9Fvargula_Schloss_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3024,
+      "height": 4032,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Großvargula Schloss 5.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fvargula_Schloss_5.jpg",
+      "author": "Wikiwerth",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikiwerth&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlossanlage Großvargula, mittelalterliches Torhaus der Vorgängerburg mit spitzbogigen Durchgang",
+      "alt": {
+        "de": "Schlossanlage Großvargula, mittelalterliches Torhaus der Vorgängerburg mit spitzbogigen Durchgang",
+        "en": "Großvargula palace complex, medieval gatehouse of the predecessor castle with a pointed-arch passage"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Gro%C3%9Fvargula_Schloss_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Gro%C3%9Fvargula_Schloss_4.jpg/1280px-Gro%C3%9Fvargula_Schloss_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3024,
+      "height": 4032,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Großvargula Schloss 4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fvargula_Schloss_4.jpg",
+      "author": "Wikiwerth",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikiwerth&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Barockes Säulenportal mit Wappen derer von Sommerfeld",
+      "alt": {
+        "de": "Barockes Säulenportal mit Wappen derer von Sommerfeld, Burg Großvargula",
+        "en": "Baroque column portal with the coat of arms of the von Sommerfeld family, Burg Großvargula"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Gro%C3%9Fvargula_Schloss_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gro%C3%9Fvargula_Schloss_6.jpg/1280px-Gro%C3%9Fvargula_Schloss_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3024,
+      "height": 4032,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Großvargula Schloss 6.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fvargula_Schloss_6.jpg",
+      "author": "Wikiwerth",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Wikiwerth&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Mitelrisalit der Parkfassade mit ionischen Kolossalpilastern, Fensterverdachungen und bekrönendem Dreiecksgiebel mit Stuckornamentik",
+      "alt": {
+        "de": "Mitelrisalit der Parkfassade mit ionischen Kolossalpilastern, Fensterverdachungen und bekrönendem Dreiecksgiebel mit, Burg Großvargula",
+        "en": "Central projection of the park façade with Ionic giant pilasters, window pediments and a crowning triangular gable, Burg Großvargula"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Großvargula",
+      "en": "Großvargula"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Gro%C3%9Fvargula",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15108214",
+    "osm": "https://www.openstreetmap.org/way/204242520",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Gro%C3%9Fvargula"
+  },
+  "meta": {
+    "key": "Q15108214",
+    "osmIds": [
+      "way/204242520"
+    ],
+    "mergeBasis": "name+distance",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

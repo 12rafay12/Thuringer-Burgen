@@ -1,0 +1,215 @@
+{
+  "slug": "koenigshof-haina",
+  "osmId": null,
+  "wikidataId": "Q1292295",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.9868,
+  "lng": 10.5136,
+  "translations": {
+    "de": {
+      "name": "Königshof Haina",
+      "description": "abgegangene Burg in Thüringen, Deutschland",
+      "summary": "Der Königshof Haina war eine Burganlage auf dem Gebiet der heutigen Landgemeinde Nessetal.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Haina_(K%C3%B6nigshof)",
+        "revision": "227641132",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Königshof Haina",
+      "description": "demolished castle in Thuringa, Germany",
+      "summary": "The Königshof Haina was a castle complex in the area of today's rural municipality of Nessetal.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Haina_(K%C3%B6nigshof)",
+        "revision": "227641132",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/GTH_Haina_Burg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/GTH_Haina_Burg.jpg/1280px-GTH_Haina_Burg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:GTH Haina Burg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GTH_Haina_Burg.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Lage der Burg Haina ist am Westrand der Ortslage urch Gräben und flache Erdwälle noch erkennbar.",
+      "alt": {
+        "de": "Die Lage der Burg Haina ist am Westrand der Ortslage urch Gräben und flache Erdwälle noch erkennbar",
+        "en": "The location of Burg Haina on the western edge of the village can still be recognised by ditches and low earth banks"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Burg_Haina_2024-04-08_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Burg_Haina_2024-04-08_01.jpg/1280px-Burg_Haina_2024-04-08_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Burg Haina 2024-04-08 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Haina_2024-04-08_01.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Area of the Burg Haina.",
+      "alt": {
+        "de": "Gebiet der Burg Haina",
+        "en": "Area of the Burg Haina"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Burg_Haina_2024-04-08_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Burg_Haina_2024-04-08_02.jpg/1280px-Burg_Haina_2024-04-08_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Burg Haina 2024-04-08 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Haina_2024-04-08_02.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Area of the Burg Haina.",
+      "alt": {
+        "de": "Gebiet der Burg Haina",
+        "en": "Area of the Burg Haina"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Burg_Haina_2024-04-08_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Burg_Haina_2024-04-08_03.jpg/1280px-Burg_Haina_2024-04-08_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Burg Haina 2024-04-08 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Haina_2024-04-08_03.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Area of the Burg Haina.",
+      "alt": {
+        "de": "Gebiet der Burg Haina",
+        "en": "Area of the Burg Haina"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Burg_Haina_2024-04-08_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Burg_Haina_2024-04-08_04.jpg/1280px-Burg_Haina_2024-04-08_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Burg Haina 2024-04-08 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Haina_2024-04-08_04.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Area of the Burg Haina.",
+      "alt": {
+        "de": "Gebiet der Burg Haina",
+        "en": "Area of the Burg Haina"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Burg_Haina_2024-04-08_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Burg_Haina_2024-04-08_05.jpg/1280px-Burg_Haina_2024-04-08_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Burg Haina 2024-04-08 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Haina_2024-04-08_05.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Area of the Burg Haina.",
+      "alt": {
+        "de": "Gebiet der Burg Haina",
+        "en": "Area of the Burg Haina"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Burg_Haina_2024-04-08_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Burg_Haina_2024-04-08_06.jpg/1280px-Burg_Haina_2024-04-08_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8368,
+      "height": 5584,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Burg Haina 2024-04-08 06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Haina_2024-04-08_06.jpg",
+      "author": "Leonhard Lenz",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:GPSLeo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Area of the Burg Haina.",
+      "alt": {
+        "de": "Gebiet der Burg Haina",
+        "en": "Area of the Burg Haina"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Nessetal",
+      "en": "Nessetal"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Haina_(K%C3%B6nigshof)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1292295",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Haina"
+  },
+  "meta": {
+    "key": "Q1292295",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

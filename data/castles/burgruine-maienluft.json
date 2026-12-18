@@ -1,0 +1,222 @@
+{
+  "slug": "burgruine-maienluft",
+  "osmId": "way/914122145",
+  "wikidataId": "Q15790400",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.666559,
+  "lng": 10.371569,
+  "translations": {
+    "de": {
+      "name": "Burgruine Maienluft",
+      "description": "Burgruine in Wasungen, Landkreis Schmalkalden-Meiningen, Thüringen",
+      "summary": "Die Burg Maienluft ist eine hochmittelalterliche Burganlage in Wasungen im Landkreis Schmalkalden-Meiningen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Maienluft",
+        "revision": "257612250",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Maienluft",
+      "description": "castle ruin in Wasungen, Schmalkalden-Meiningen district, Thuringia",
+      "summary": "Burg Maienluft is a High Medieval castle complex in Wasungen in the Schmalkalden-Meiningen district.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Maienluft",
+        "revision": "257612250",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Burg_Maienluft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Burg_Maienluft.jpg/1280px-Burg_Maienluft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1880,
+      "height": 2816,
+      "thumbWidth": 1280,
+      "thumbHeight": 1917,
+      "commonsTitle": "File:Burg Maienluft.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Maienluft.jpg",
+      "author": "Lucas Friese",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Lucas_Friese",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle Maienluft in Wasungen near Meiningen/Thuringia",
+      "alt": {
+        "de": "Burg Maienluft in Wasungen bei Meiningen in Südwestthüringen",
+        "en": "Castle Maienluft in Wasungen near Meiningen/Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/%281997%29_Wasungen_Bild1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/%281997%29_Wasungen_Bild1.jpg/1280px-%281997%29_Wasungen_Bild1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3408,
+      "height": 2256,
+      "thumbWidth": 1280,
+      "thumbHeight": 847,
+      "commonsTitle": "File:(1997) Wasungen Bild1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(1997)_Wasungen_Bild1.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Burgruine Maienluft in Wasungen.",
+      "alt": {
+        "de": "Die Burgruine Maienluft in Wasungen",
+        "en": "The Maienluft castle ruin in Wasungen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%281997%29_Wasungen_Bild2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/%281997%29_Wasungen_Bild2.jpg/1280px-%281997%29_Wasungen_Bild2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3336,
+      "height": 2224,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:(1997) Wasungen Bild2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(1997)_Wasungen_Bild2.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Burgruine Maienluft in Wasungen.",
+      "alt": {
+        "de": "Die Burgruine Maienluft in Wasungen",
+        "en": "The Maienluft castle ruin in Wasungen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/%281997%29_Wasungen_Bild4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%281997%29_Wasungen_Bild4.jpg/1280px-%281997%29_Wasungen_Bild4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2997,
+      "height": 1633,
+      "thumbWidth": 1280,
+      "thumbHeight": 697,
+      "commonsTitle": "File:(1997) Wasungen Bild4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(1997)_Wasungen_Bild4.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Ausflugsgaststätte bei der Burgruine Maienluft in Wasungen.",
+      "alt": {
+        "de": "Die Ausflugsgaststätte bei der Burgruine Maienluft in Wasungen",
+        "en": "The excursion inn at the Maienluft castle ruin in Wasungen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/20040929370DR_Wasungen_Burgruine_Maienluft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/20040929370DR_Wasungen_Burgruine_Maienluft.jpg/1280px-20040929370DR_Wasungen_Burgruine_Maienluft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1694,
+      "thumbWidth": 1280,
+      "thumbHeight": 847,
+      "commonsTitle": "File:20040929370DR Wasungen Burgruine Maienluft.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20040929370DR_Wasungen_Burgruine_Maienluft.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "29.09.2004 98634 Wasungen: Ruine der Burg Maienluft (GMP: 50.666666,10.371577). Rest der Bruchstein-Ringmauer. Die Burg entstand vermutl. im 12./13. Jahrhundert und war zeitweise Sitz des Wasunger Rittergeschlechts. Gotischer Berfried, als Aussichtsturm zugänglich. Reste der Ringmauer, Ruine des Torhauses. In der Unterburg neuere Wirtschaftsgebäude, in der DDR als Ferienheim genutzt. [DSCN5309.JPG]20040929370DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Burgruine Maienluft",
+        "en": "Picture of Burg Maienluft"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/20040929360DR_Wasungen_Hotel_Burg_Maienluft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/20040929360DR_Wasungen_Hotel_Burg_Maienluft.jpg/1280px-20040929360DR_Wasungen_Hotel_Burg_Maienluft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2553,
+      "height": 1715,
+      "thumbWidth": 1280,
+      "thumbHeight": 860,
+      "commonsTitle": "File:20040929360DR Wasungen Hotel Burg Maienluft.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20040929360DR_Wasungen_Hotel_Burg_Maienluft.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "29.09.2004 98634 Wasungen: Burg Maienluft (GMP: 50.666666,10.371577). Die Burg entstand vermutl. im 12./13. Jahrhundert und war zeitweise Sitz des Wasunger Rittergeschlechts. Gotischer Berfried, als Aussichtsturm zugänglich. Reste der Ringmauer, Ruine des Torhauses. In der Unterburg (im Bild) neuere Wirtschaftsgebäude (GMP: 50.666216,10.371615), in der DDR als Ferienheim genutzt, jetzt Hotel Maienluft. [DSCN5306.JPG]20040929360DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Burgruine Maienluft",
+        "en": "Picture of Burg Maienluft"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/20040929350DR_Wasungen_Hotel_Burg_Maienluft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/20040929350DR_Wasungen_Hotel_Burg_Maienluft.jpg/1280px-20040929350DR_Wasungen_Hotel_Burg_Maienluft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2356,
+      "height": 1520,
+      "thumbWidth": 1280,
+      "thumbHeight": 826,
+      "commonsTitle": "File:20040929350DR Wasungen Hotel Burg Maienluft.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20040929350DR_Wasungen_Hotel_Burg_Maienluft.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "29.09.2004 98634 Wasungen: Burg Maienluft (GMP: 50.666666,10.371577). Die Burg entstand vermutl. im 12./13. Jahrhundert und war zeitweise Sitz des Wasunger Rittergeschlechts. Gotischer Berfried, als Aussichtsturm zugänglich. Reste der Ringmauer, Ruine des Torhauses. In der Unterburg (im Bild) neuere Wirtschaftsgebäude (GMP: 50.666216,10.371615), in der DDR als Ferienheim genutzt, jetzt Hotel Maienluft. [DSCN5305.JPG]20040929350DR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Burgruine Maienluft",
+        "en": "Picture of Burg Maienluft"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Wasungen",
+      "en": "Wasungen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": "http://www.burg-maienluft.de/index.html",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Maienluft",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15790400",
+    "osm": "https://www.openstreetmap.org/way/914122145",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Maienluft"
+  },
+  "meta": {
+    "key": "Q15790400",
+    "osmIds": [
+      "way/914122145"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "burgstelle-herrenhof",
+  "osmId": null,
+  "wikidataId": "Q1016003",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.5162,
+  "lng": 11.4532,
+  "translations": {
+    "de": {
+      "name": "Burgstelle Herrenhof",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burgstelle Herrenhof ist eine abgegangene hochmittelalterliche Befestigung auf einem Hügel in der Ortslage Lichtentanne der Gemeinde Probstzella im Landkreis Saalfeld-Rudolstadt in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgstelle_Herrenhof",
+        "revision": "216561291",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgstelle Herrenhof",
+      "description": "castle",
+      "summary": "The Burgstelle Herrenhof is a lost High Medieval fortification on a hill in the village area of Lichtentanne in the municipality of Probstzella in the Saalfeld-Rudolstadt district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgstelle_Herrenhof",
+        "revision": "216561291",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Probstzella",
+      "en": "Probstzella"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgstelle_Herrenhof",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1016003",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q1016003",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-weitersroda",
+  "osmId": "way/381465303",
+  "wikidataId": "Q1702834",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.433438,
+  "lng": 10.773987,
+  "translations": {
+    "de": {
+      "name": "Schloss Weitersroda",
+      "description": "Schloss in Deutschland",
+      "summary": "Schloss Weitersroda ist ein Einzeldenkmal der Renaissance im gleichnamigen Ortsteil von Hildburghausen in Südthüringen. 1478 erstmals urkundlich erwähnt, wird es seit 2008 saniert und einer neuen Nutzung zugeführt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Weitersroda",
+        "revision": "270426589",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Castle Weitersroda",
+      "description": "palace in Germany",
+      "summary": "Schloss Weitersroda is an individual Renaissance monument in the district of the same name of Hildburghausen in southern Thuringia. First mentioned in documents in 1478, it has been under restoration since 2008 and is being given a new use.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Weitersroda",
+        "revision": "270426589",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Weitersroda-Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Weitersroda-Schloss.jpg/1280px-Weitersroda-Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5337,
+      "height": 3002,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Weitersroda-Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weitersroda-Schloss.jpg",
+      "author": "Störfix",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:St%C3%B6rfix",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss in Weitersroda, OT von Hildburghausen",
+      "alt": {
+        "de": "Schloss in Weitersroda, OT von Hildburghausen",
+        "en": "Palace in Weitersroda, district of Hildburghausen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Weitersroda_1997-05-09_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Weitersroda_1997-05-09_05.jpg/1280px-Weitersroda_1997-05-09_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4128,
+      "height": 2604,
+      "thumbWidth": 1280,
+      "thumbHeight": 807,
+      "commonsTitle": "File:Weitersroda 1997-05-09 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weitersroda_1997-05-09_05.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Weitersroda, 1997",
+      "alt": {
+        "de": "Weitersroda, 1997",
+        "en": "Weitersroda, 1997"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Weitersroda_1997-05-09_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Weitersroda_1997-05-09_03.jpg/1280px-Weitersroda_1997-05-09_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4065,
+      "height": 2665,
+      "thumbWidth": 1280,
+      "thumbHeight": 839,
+      "commonsTitle": "File:Weitersroda 1997-05-09 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weitersroda_1997-05-09_03.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Weitersroda, 1997",
+      "alt": {
+        "de": "Weitersroda, 1997",
+        "en": "Weitersroda, 1997"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Weitersroda_1997-05-09_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Weitersroda_1997-05-09_04.jpg/1280px-Weitersroda_1997-05-09_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4062,
+      "height": 2554,
+      "thumbWidth": 1280,
+      "thumbHeight": 805,
+      "commonsTitle": "File:Weitersroda 1997-05-09 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weitersroda_1997-05-09_04.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Weitersroda, 1997",
+      "alt": {
+        "de": "Weitersroda, 1997",
+        "en": "Weitersroda, 1997"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Pavillon_Henriettenthal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Pavillon_Henriettenthal.JPG/1280px-Pavillon_Henriettenthal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 2448,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Pavillon Henriettenthal.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon_Henriettenthal.JPG",
+      "author": "Guddy Smith ( Diskussion )",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:Guddy_Smith",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Barockpavillon des ehemaligen Jagdschlosses Henriettenthal in Hildburghausen (OT Weitersroda)",
+      "alt": {
+        "de": "Barockpavillon des ehemaligen Jagdschlosses Henriettenthal in Hildburghausen (OT Weitersroda)",
+        "en": "Baroque pavilion of the former hunting lodge Henriettenthal in Hildburghausen (district of Weitersroda)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Stufengiebel_mit_Erker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Stufengiebel_mit_Erker.jpg/1280px-Stufengiebel_mit_Erker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1944,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Stufengiebel mit Erker.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stufengiebel_mit_Erker.jpg",
+      "author": "Gudrun Koball / Guddy Smith at de.wikipedia",
+      "authorUrl": "https://de.wikipedia.org/wiki/User:Guddy_Smith",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Stufengiebel mit Erker / Schloss Weitersroda",
+      "alt": {
+        "de": "Stufengiebel mit Erker / Schloss Weitersroda",
+        "en": "Stepped gable with oriel, Schloss Weitersroda"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Wendeltreppe_Schloss_Weitersroda.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Wendeltreppe_Schloss_Weitersroda.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1280,
+      "height": 960,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wendeltreppe Schloss Weitersroda.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wendeltreppe_Schloss_Weitersroda.png",
+      "author": "Guddy Smith ( Diskussion )",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:Guddy_Smith",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Oberer Abschluss der Wendeltreppe im Treppenturm von Schloss Weitersroda",
+      "alt": {
+        "de": "Oberer Abschluss der Wendeltreppe im Treppenturm von Schloss Weitersroda",
+        "en": "Upper end of the spiral staircase in the stair tower of Schloss Weitersroda"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Hildburghausen",
+      "en": "Hildburghausen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://schloss-weitersroda.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Weitersroda",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1702834",
+    "osm": "https://www.openstreetmap.org/way/381465303",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Weitersroda"
+  },
+  "meta": {
+    "key": "Q1702834",
+    "osmIds": [
+      "way/381465303"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

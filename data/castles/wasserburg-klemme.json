@@ -1,0 +1,105 @@
+{
+  "slug": "wasserburg-klemme",
+  "osmId": null,
+  "wikidataId": "Q1546497",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.9773,
+  "lng": 10.3225,
+  "translations": {
+    "de": {
+      "name": "Wasserburg Klemme",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Wasserburg Klemme ist eine abgegangene Niederungsburg in der Eisenacher Altstadt, die über einen Zeitraum von etwa 600 Jahren bestand. Sie war Zwingburg, später Amtssitz und Jagdzeughaus und zuletzt Garnison.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Klemme",
+        "revision": "269594518",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Wasserburg Klemme",
+      "description": "castle",
+      "summary": "The Wasserburg Klemme is a lost lowland castle in the old town of Eisenach that existed for about 600 years. It was a stronghold used for domination, later an administrative seat and hunting equipment depot, and finally a garrison.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Wasserburg_Klemme",
+        "revision": "269594518",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/ESA_BURG_KLEMME.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/ESA_BURG_KLEMME.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 967,
+      "height": 539,
+      "thumbWidth": 1280,
+      "thumbHeight": 713,
+      "commonsTitle": "File:ESA BURG KLEMME.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_BURG_KLEMME.jpg",
+      "author": "Friedrich Adolph Hoffmann",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Historic drawing of the castle Klemme in Eisenach.",
+      "alt": {
+        "de": "Historische Ansicht der Burg Klemme in Eisenach",
+        "en": "Historic drawing of the castle Klemme in Eisenach"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/ESA_Klemme.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/ESA_Klemme.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1249,
+      "height": 1121,
+      "thumbWidth": 1280,
+      "thumbHeight": 1149,
+      "commonsTitle": "File:ESA Klemme.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_Klemme.png",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Map from Eisenach, 1837, including the \"Klemme\" - a castle with moat in the northern wall",
+      "alt": {
+        "de": "Der Eisenacher Stadtplan vom Jahr 1837 zeigt noch die Klemme - eine Burganlage im nördlichen Teil der Stadtbefestigung",
+        "en": "Map from Eisenach, 1837, including the \"Klemme\" - a castle with moat in the northern wall"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Eisenach",
+      "en": "Eisenach"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Wasserburg_Klemme",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1546497",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wasserburg_Klemme"
+  },
+  "meta": {
+    "key": "Q1546497",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

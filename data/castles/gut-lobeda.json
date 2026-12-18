@@ -1,0 +1,80 @@
+{
+  "slug": "gut-lobeda",
+  "osmId": "way/604225872",
+  "wikidataId": null,
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.893515,
+  "lng": 11.607617,
+  "translations": {
+    "de": {
+      "name": "Gut Lobeda",
+      "description": "Burg in Jena, Thüringen",
+      "summary": "Das Gut Lobeda in Lobeda-Altstadt, einem Stadtteil von Jena, ging aus einem mittelalterlichen Freihof hervor. Lobeda hatte im späten Mittelalter zwei Freihöfe: einen auf dem heutigen Schlossgelände und einen im Ort. Der Hof im Ort kam durch seinen zeitweiligen Besitzer Freiherr Ehrenfried von Ende, den „Küchenmeister“, als Küchenhof in die Geschichte. Aus ihm entstand das heutige Gut. Ab 1860 gehörte es Herrn Thierbach, der es in Rittergut Lobeda umbenannte. Ab 1916 betrieb die Carl-Zeiss-Stiftung es mit den Gütern Burgau und Cospoth als landwirtschaftliche Domäne bis in die 1960er Jahre. Später nutzte der VEB Carl Zeiss Jena die Gutsräume. Heute befinden sich dort Büros und Wohnungen.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Lobeda-Altstadt: Gut Lobeda; Wikipedia: Lobeda.",
+        "url": "https://www.lobeda-altstadt.de/gut-lobeda",
+        "references": [
+          "https://www.lobeda-altstadt.de/gut-lobeda",
+          "https://de.wikipedia.org/wiki/Lobeda"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Gut Lobeda",
+      "description": "Castle in Jena, Thuringia",
+      "summary": "Gut Lobeda in Lobeda-Altstadt, a district of Jena, grew out of a medieval free farmstead. In the late Middle Ages Lobeda had two free farmsteads: one on the present palace grounds and one in the village. The farmstead in the village entered history as the Küchenhof (kitchen farm) through its occasional owner Baron Ehrenfried von Ende, the “Küchenmeister” (master of the kitchen). The present estate grew out of it. From 1860 it belonged to a Mr Thierbach, who renamed it Rittergut Lobeda. From 1916 the Carl Zeiss Foundation ran it with the estates of Burgau and Cospoth as an agricultural domain until the 1960s. Later VEB Carl Zeiss Jena used the estate rooms. Today it holds offices and flats.",
+      "source": {
+        "label": "Researched by Claude from: Lobeda-Altstadt: Gut Lobeda; Wikipedia: Lobeda.",
+        "url": "https://www.lobeda-altstadt.de/gut-lobeda",
+        "references": [
+          "https://www.lobeda-altstadt.de/gut-lobeda",
+          "https://de.wikipedia.org/wiki/Lobeda"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Jena",
+      "en": "Jena"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "office",
+        "basis": "text"
+      },
+      {
+        "kind": "housing",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/way/604225872",
+    "commons": null
+  },
+  "meta": {
+    "key": "way/604225872",
+    "osmIds": [
+      "way/604225872"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": [
+      "Q84610813"
+    ]
+  }
+}

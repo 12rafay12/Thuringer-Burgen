@@ -1,0 +1,215 @@
+{
+  "slug": "burg-sparnberg",
+  "osmId": null,
+  "wikidataId": "Q17310643",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.413928,
+  "lng": 11.772645,
+  "translations": {
+    "de": {
+      "name": "Burg Sparnberg",
+      "description": "Burgruine in Sparnberg, OT von Hirschberg im Saale-Orla-Kreis, Thüringen, Deutschland",
+      "summary": "Die Burg Sparnberg ist die Ruine einer Höhenburg in Sparnberg, einem Ortsteil von Hirschberg im thüringischen Saale-Orla-Kreis.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Sparnberg",
+        "revision": "227832297",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Sparnberg",
+      "description": "castle ruin in Sparnberg, Germany",
+      "summary": "Burg Sparnberg is the ruin of a hilltop castle in Sparnberg, a district of Hirschberg in the Thuringian Saale-Orla-Kreis.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Sparnberg",
+        "revision": "227832297",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Burg_Sparnberg_2014_xy_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Burg_Sparnberg_2014_xy_1.JPG/1280px-Burg_Sparnberg_2014_xy_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Sparnberg 2014 xy 1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Sparnberg_2014_xy_1.JPG",
+      "author": "PeterBraun74",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:PeterBraun74",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Sparnberg, Ortsteil von Hirschberg",
+      "alt": {
+        "de": "Burgruine Sparnberg, Ortsteil von Hirschberg",
+        "en": "Sparnberg castle ruin, district of Hirschberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Burg_Sparnberg_2014_xy_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Burg_Sparnberg_2014_xy_2.JPG/1280px-Burg_Sparnberg_2014_xy_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Sparnberg 2014 xy 2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Sparnberg_2014_xy_2.JPG",
+      "author": "PeterBraun74",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:PeterBraun74",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Sparnberg, Ortsteil von Hirschberg",
+      "alt": {
+        "de": "Burgruine Sparnberg, Ortsteil von Hirschberg",
+        "en": "Sparnberg castle ruin, district of Hirschberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Burg_Sparnberg_2014_xy_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Burg_Sparnberg_2014_xy_3.JPG/1280px-Burg_Sparnberg_2014_xy_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Sparnberg 2014 xy 3.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Sparnberg_2014_xy_3.JPG",
+      "author": "PeterBraun74",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:PeterBraun74",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Sparnberg, Ortsteil von Hirschberg",
+      "alt": {
+        "de": "Burgruine Sparnberg, Ortsteil von Hirschberg",
+        "en": "Sparnberg castle ruin, district of Hirschberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Burg_Sparnberg_2014_xy_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Burg_Sparnberg_2014_xy_4.JPG/1280px-Burg_Sparnberg_2014_xy_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Sparnberg 2014 xy 4.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Sparnberg_2014_xy_4.JPG",
+      "author": "PeterBraun74",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:PeterBraun74",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Sparnberg, Ortsteil von Hirschberg",
+      "alt": {
+        "de": "Burgruine Sparnberg, Ortsteil von Hirschberg",
+        "en": "Sparnberg castle ruin, district of Hirschberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Burg_Sparnberg_2014_xy_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Burg_Sparnberg_2014_xy_5.JPG/1280px-Burg_Sparnberg_2014_xy_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Sparnberg 2014 xy 5.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Sparnberg_2014_xy_5.JPG",
+      "author": "PeterBraun74",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:PeterBraun74",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Sparnberg, Ortsteil von Hirschberg",
+      "alt": {
+        "de": "Burgruine Sparnberg, Ortsteil von Hirschberg",
+        "en": "Sparnberg castle ruin, district of Hirschberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Burg_Sparnberg_2014_xy_6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Burg_Sparnberg_2014_xy_6.JPG/1280px-Burg_Sparnberg_2014_xy_6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Sparnberg 2014 xy 6.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Sparnberg_2014_xy_6.JPG",
+      "author": "PeterBraun74",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:PeterBraun74",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Sparnberg, Ortsteil von Hirschberg",
+      "alt": {
+        "de": "Burgruine Sparnberg, Ortsteil von Hirschberg",
+        "en": "Sparnberg castle ruin, district of Hirschberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Burg_Sparnberg_2014_xy_7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Burg_Sparnberg_2014_xy_7.JPG/1280px-Burg_Sparnberg_2014_xy_7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Sparnberg 2014 xy 7.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Sparnberg_2014_xy_7.JPG",
+      "author": "PeterBraun74",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:PeterBraun74",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Sparnberg, Ortsteil von Hirschberg",
+      "alt": {
+        "de": "Burgruine Sparnberg, Ortsteil von Hirschberg",
+        "en": "Sparnberg castle ruin, district of Hirschberg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Sparnberg",
+      "en": "Sparnberg"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Sparnberg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q17310643",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Sparnberg"
+  },
+  "meta": {
+    "key": "Q17310643",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

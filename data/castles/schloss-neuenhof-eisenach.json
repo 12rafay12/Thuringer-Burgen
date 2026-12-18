@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-neuenhof-eisenach",
+  "osmId": "way/779975943",
+  "wikidataId": "Q17278997",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.997349,
+  "lng": 10.212369,
+  "translations": {
+    "de": {
+      "name": "Schloss Neuenhof",
+      "description": "Schloss bei Eisenach",
+      "summary": "Das Schloss Neuenhof ist ein denkmalgeschütztes Bauwerk im Ortsteil Neuenhof der Stadt Eisenach in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Neuenhof_(Eisenach)",
+        "revision": "269026374",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Neuenhof",
+      "description": "Castle close to Eisenach, Thuringia, Germany",
+      "summary": "Schloss Neuenhof is a listed building in the district of Neuenhof of the town of Eisenach in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Neuenhof_(Eisenach)",
+        "revision": "269026374",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/ESA_NEUENHOF_SCHLOSS2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/ESA_NEUENHOF_SCHLOSS2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 675,
+      "height": 903,
+      "thumbWidth": 1280,
+      "thumbHeight": 1712,
+      "commonsTitle": "File:ESA NEUENHOF SCHLOSS2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_NEUENHOF_SCHLOSS2.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Neuenhof",
+      "alt": {
+        "de": "Schloss Neuenhof",
+        "en": "Schloss Neuenhof"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Neuenhof24_-_Schlosspark_Pic11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Neuenhof24_-_Schlosspark_Pic11.JPG/1280px-Neuenhof24_-_Schlosspark_Pic11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3888,
+      "height": 5184,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Neuenhof24 - Schlosspark Pic11.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neuenhof24_-_Schlosspark_Pic11.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Der Schlosspark im Eisenacher Stadtteil Neuenhof befindet sich auf dem östlichen Hochufer der Werra mit dem neogotischen Schloss Neuenhof und der Evangel. Kirche im Zentrum. Die Bilderserie beginnt am südlichen Parkzugang und nutzt den parallel zum Werraufer verlaufenden Pfad bis zum ehemaligen Gelände der Grenztruppenkaserne. Das neugotische Schloss und die nach 100 m folgende erste Brücke verzweigen in den höher gelegen Teil des Parks. Nach der zweiten Brücke folgt nur noch ein schattiger Bereich mit alten Bäumen, der sich bis nach Hörschel am Ufer verlängern lässt.",
+      "alt": {
+        "de": "Der Schlosspark im Eisenacher Stadtteil Neuenhof befindet sich auf dem östlichen Hochufer der Werra mit dem",
+        "en": "The palace park in the Neuenhof district of Eisenach lies on the high east bank of the Werra"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/ESA_Neuenhof_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/ESA_Neuenhof_34.jpg/1280px-ESA_Neuenhof_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:ESA Neuenhof 34.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_Neuenhof_34.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Teilansicht vom Portal des Schlosses in Neuenhof.",
+      "alt": {
+        "de": "Teilansicht vom Portal des Schlosses in Neuenhof",
+        "en": "Partial view of the portal of the palace in Neuenhof"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/ESA_Neuenhof_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/ESA_Neuenhof_12.jpg/1280px-ESA_Neuenhof_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2304,
+      "height": 1728,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:ESA Neuenhof 12.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_Neuenhof_12.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ursprünglich zum Schlosspark in Neuenhof gehörige Umfassungsmauer.",
+      "alt": {
+        "de": "Ursprünglich zum Schlosspark in Neuenhof gehörige Umfassungsmauer",
+        "en": "Surrounding wall originally belonging to the palace park in Neuenhof"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/ESA_Neuenhof_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/ESA_Neuenhof_35.jpg/1280px-ESA_Neuenhof_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1776,
+      "height": 2547,
+      "thumbWidth": 1280,
+      "thumbHeight": 1836,
+      "commonsTitle": "File:ESA Neuenhof 35.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_Neuenhof_35.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Schloss in Neuenhof.",
+      "alt": {
+        "de": "Das Schloss in Neuenhof",
+        "en": "The palace in Neuenhof"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/ESA_Neuenhof_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/ESA_Neuenhof_07.jpg/1280px-ESA_Neuenhof_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1728,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:ESA Neuenhof 07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_Neuenhof_07.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick zum Schloss",
+      "alt": {
+        "de": "Blick zum Schloss, Schloss Neuenhof",
+        "en": "View of the palace, Schloss Neuenhof"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/ESA_Neuenhof_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/ESA_Neuenhof_09.jpg/1280px-ESA_Neuenhof_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1728,
+      "height": 2304,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:ESA Neuenhof 09.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESA_Neuenhof_09.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das Schloss des Freiherrn von Riedesel in Eisenach, OT Neuenhof",
+      "alt": {
+        "de": "Das Schloss des Freiherrn von Riedesel in Eisenach, OT Neuenhof",
+        "en": "The palace of Baron von Riedesel in Eisenach, district of Neuenhof"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Eisenach",
+      "en": "Eisenach"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Neuenhof_(Eisenach)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q17278997",
+    "osm": "https://www.openstreetmap.org/way/779975943",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Neuenhof_(Eisenach)"
+  },
+  "meta": {
+    "key": "Q17278997",
+    "osmIds": [
+      "way/779975943"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

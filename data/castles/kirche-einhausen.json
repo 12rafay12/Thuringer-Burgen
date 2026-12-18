@@ -1,0 +1,228 @@
+{
+  "slug": "kirche-einhausen",
+  "osmId": "way/264587710",
+  "wikidataId": "Q76398095",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.529513,
+  "lng": 10.46222,
+  "translations": {
+    "de": {
+      "name": "Kirche Einhausen",
+      "description": "Burg in Einhausen, Thüringen",
+      "summary": "Die Kirche Einhausen steht in der Ernst-Thälmann-Straße von Einhausen, einer Gemeinde im Landkreis Schmalkalden-Meiningen im Süden Thüringens. Die Kirchengemeinde Einhausen gehört zum Kirchenkreis Meiningen der Evangelischen Kirche in Mitteldeutschland.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Kirche_Einhausen",
+        "revision": "263966475",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Church in Einhausen (Thüringen)",
+      "description": "Castle in Einhausen, Thuringia",
+      "summary": "The Kirche Einhausen stands in Ernst-Thälmann-Straße in Einhausen, a municipality in the Schmalkalden-Meiningen district in southern Thuringia. The parish of Einhausen belongs to the Meiningen church district of the Evangelical Church in Central Germany.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Kirche_Einhausen",
+        "revision": "263966475",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Einhausen_kirche_600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Einhausen_kirche_600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 456,
+      "height": 608,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Einhausen kirche 600.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Einhausen_kirche_600.jpg",
+      "author": "Gwalter at German Wikipedia",
+      "authorUrl": "https://en.wikipedia.org/wiki/de:User:Gwalter",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kirche in Einhausen/Thüringen",
+      "alt": {
+        "de": "Kirche in Einhausen/Thüringen",
+        "en": "Church in Einhausen, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Kirchenburg%2C_Glocken_Einhausen_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kirchenburg%2C_Glocken_Einhausen_20250316_0001.jpg/1280px-Kirchenburg%2C_Glocken_Einhausen_20250316_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Kirchenburg, Glocken Einhausen 20250316 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirchenburg,_Glocken_Einhausen_20250316_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Einhausen (Thüringen): Kirchenburg, Glocken",
+      "alt": {
+        "de": "Einhausen (Thüringen): Kirchenburg, Glocken",
+        "en": "Einhausen (Thuringia): fortified church, bells"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Kirchenburg%2C_Glocken_Einhausen_20250316_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Kirchenburg%2C_Glocken_Einhausen_20250316_0003.jpg/1280px-Kirchenburg%2C_Glocken_Einhausen_20250316_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8448,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Kirchenburg, Glocken Einhausen 20250316 0003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirchenburg,_Glocken_Einhausen_20250316_0003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Einhausen (Thüringen): Kirchenburg, Glocken",
+      "alt": {
+        "de": "Einhausen (Thüringen): Kirchenburg, Glocken",
+        "en": "Einhausen (Thuringia): fortified church, bells"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Kirchenburg%2C_Kirche_Einhausen_20250316_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kirchenburg%2C_Kirche_Einhausen_20250316_0003.jpg/1280px-Kirchenburg%2C_Kirche_Einhausen_20250316_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8418,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 837,
+      "commonsTitle": "File:Kirchenburg, Kirche Einhausen 20250316 0003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirchenburg,_Kirche_Einhausen_20250316_0003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Einhausen (Thüringen): Kirchenburg, Kirche",
+      "alt": {
+        "de": "Einhausen (Thüringen): Kirchenburg, Kirche",
+        "en": "Einhausen (Thuringia): fortified church, church"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Kirchenburg%2C_Kirche_Einhausen_20250316_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Kirchenburg%2C_Kirche_Einhausen_20250316_0002.jpg/1280px-Kirchenburg%2C_Kirche_Einhausen_20250316_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5426,
+      "height": 8328,
+      "thumbWidth": 1280,
+      "thumbHeight": 1965,
+      "commonsTitle": "File:Kirchenburg, Kirche Einhausen 20250316 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirchenburg,_Kirche_Einhausen_20250316_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Einhausen (Thüringen): Kirchenburg, Kirche",
+      "alt": {
+        "de": "Einhausen (Thüringen): Kirchenburg, Kirche",
+        "en": "Einhausen (Thuringia): fortified church, church"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kirchenburg%2C_Kirche_Einhausen_20250316_0005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Kirchenburg%2C_Kirche_Einhausen_20250316_0005.jpg/1280px-Kirchenburg%2C_Kirche_Einhausen_20250316_0005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5381,
+      "height": 8070,
+      "thumbWidth": 1280,
+      "thumbHeight": 1920,
+      "commonsTitle": "File:Kirchenburg, Kirche Einhausen 20250316 0005.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirchenburg,_Kirche_Einhausen_20250316_0005.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Einhausen (Thüringen): Kirchenburg, Kirche",
+      "alt": {
+        "de": "Einhausen (Thüringen): Kirchenburg, Kirche",
+        "en": "Einhausen (Thuringia): fortified church, church"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Kirchenburg%2C_Glocken_Einhausen_20250316_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Kirchenburg%2C_Glocken_Einhausen_20250316_0002.jpg/1280px-Kirchenburg%2C_Glocken_Einhausen_20250316_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5375,
+      "height": 3502,
+      "thumbWidth": 1280,
+      "thumbHeight": 834,
+      "commonsTitle": "File:Kirchenburg, Glocken Einhausen 20250316 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirchenburg,_Glocken_Einhausen_20250316_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Einhausen (Thüringen): Kirchenburg, Glocken",
+      "alt": {
+        "de": "Einhausen (Thüringen): Kirchenburg, Glocken",
+        "en": "Einhausen (Thuringia): fortified church, bells"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Einhausen",
+      "en": "Einhausen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "church",
+        "basis": "wikidata"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Kirche_Einhausen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q76398095",
+    "osm": "https://www.openstreetmap.org/way/264587710",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Church_in_Einhausen_(Th%C3%BCringen)"
+  },
+  "meta": {
+    "key": "Q76398095",
+    "osmIds": [
+      "way/264587710"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "burg-rabenswalde",
+  "osmId": "node/1862673444",
+  "wikidataId": "Q1013558",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.25132,
+  "lng": 11.372394,
+  "translations": {
+    "de": {
+      "name": "Burg Rabenswalde",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burg Rabenswalde ist die Ruine einer Spornburg bei 310 m ü. NN auf einem Bergsporn im Rabenswald zwischen Leintal und Palmgrund und gehört zum Gebiet der Stadt Kölleda im Landkreis Sömmerda, etwa 1,5 km südwestlich von Garnbach, einem Ortsteil von Roßleben-Wiehe im Kyffhäuserkreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Rabenswalde",
+        "revision": "258939953",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Rabenswalde",
+      "description": "castle",
+      "summary": "Burg Rabenswalde is the ruin of a spur castle at 310 m above sea level on a rocky spur in the Rabenswald between the Leintal and the Palmgrund. It belongs to the area of the town of Kölleda in the Sömmerda district, about 1.5 km southwest of Garnbach, a district of Roßleben-Wiehe in the Kyffhäuserkreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Rabenswalde",
+        "revision": "258939953",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Burgruine_Rabenswalde_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Burgruine_Rabenswalde_2.JPG/1280px-Burgruine_Rabenswalde_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3872,
+      "height": 2576,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Burgruine Rabenswalde 2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Rabenswalde_2.JPG",
+      "author": "Juestres",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Juestres&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Reste der westlichen Wehrmauer der Burgruine Rabenswalde",
+      "alt": {
+        "de": "Reste der westlichen Wehrmauer der Burgruine Rabenswalde",
+        "en": "Remains of the western defensive wall of the Rabenswalde castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Burg_Rabenswalde_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Burg_Rabenswalde_03.jpg/1280px-Burg_Rabenswalde_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Rabenswalde 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Rabenswalde_03.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burg Rabenswalde, Thüringen",
+      "alt": {
+        "de": "Burg Rabenswalde, Thüringen",
+        "en": "Burg Rabenswalde, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Burg_Rabenswalde_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Burg_Rabenswalde_01.jpg/1280px-Burg_Rabenswalde_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Rabenswalde 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Rabenswalde_01.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burg Rabenswalde, Thüringen",
+      "alt": {
+        "de": "Burg Rabenswalde, Thüringen",
+        "en": "Burg Rabenswalde, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Burg_Rabenswalde_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Burg_Rabenswalde_02.jpg/1280px-Burg_Rabenswalde_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Rabenswalde 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Rabenswalde_02.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burg Rabenswalde, Thüringen",
+      "alt": {
+        "de": "Burg Rabenswalde, Thüringen",
+        "en": "Burg Rabenswalde, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Burg_Rabenswalde_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Burg_Rabenswalde_05.jpg/1280px-Burg_Rabenswalde_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Rabenswalde 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Rabenswalde_05.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burg Rabenswalde, Thüringen",
+      "alt": {
+        "de": "Burg Rabenswalde, Thüringen",
+        "en": "Burg Rabenswalde, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Burg_Rabenswalde_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Burg_Rabenswalde_04.jpg/1280px-Burg_Rabenswalde_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Rabenswalde 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Rabenswalde_04.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burg Rabenswalde, Thüringen",
+      "alt": {
+        "de": "Burg Rabenswalde, Thüringen",
+        "en": "Burg Rabenswalde, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Burg_Rabenswalde_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Burg_Rabenswalde_06.jpg/1280px-Burg_Rabenswalde_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg Rabenswalde 06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Rabenswalde_06.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burg Rabenswalde, Thüringen",
+      "alt": {
+        "de": "Burg Rabenswalde, Thüringen",
+        "en": "Burg Rabenswalde, Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Wiehe",
+      "en": "Wiehe"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Rabenswalde",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1013558",
+    "osm": "https://www.openstreetmap.org/node/1862673444",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Rabenswalde"
+  },
+  "meta": {
+    "key": "Q1013558",
+    "osmIds": [
+      "node/1862673444"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

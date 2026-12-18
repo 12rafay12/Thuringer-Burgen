@@ -1,0 +1,195 @@
+{
+  "slug": "schloss-buttlar",
+  "osmId": "way/529508011",
+  "wikidataId": "Q97924872",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.754634,
+  "lng": 9.951146,
+  "translations": {
+    "de": {
+      "name": "Schloss Buttlar",
+      "description": "frühere Wasserburg und ein Kulturdenkmal in Buttlar im Wartburgkreis in Westthüringen",
+      "summary": "Das Schloss Buttlar ist eine frühere Wasserburg und ein Kulturdenkmal in Buttlar im Wartburgkreis in Westthüringen. Es ist der vormalige Stammsitz der Adelsfamilie Buttlar sowie deren Ableger Treusch von Buttlar, Treusch von Buttlar-Brandenfels und Butler.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Buttlar",
+        "revision": "269801289",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Buttlar",
+      "description": "building in Buttlar, Germany",
+      "summary": "Schloss Buttlar is a former moated castle and a cultural monument in Buttlar in the Wartburgkreis in western Thuringia. It is the former ancestral seat of the noble family of Buttlar and their offshoots Treusch von Buttlar, Treusch von Buttlar-Brandenfels and Butler.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Buttlar",
+        "revision": "269801289",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Buttlar_schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Buttlar_schloss.jpg/1280px-Buttlar_schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2877,
+      "height": 2158,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Buttlar schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buttlar_schloss.jpg",
+      "author": "2micha",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:2micha",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Buttlar",
+      "alt": {
+        "de": "Schloss Buttlar",
+        "en": "Schloss Buttlar"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Schlossmauer%2C_Schloss_Buttlar_20250321_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Schlossmauer%2C_Schloss_Buttlar_20250321_0001.jpg/1280px-Schlossmauer%2C_Schloss_Buttlar_20250321_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schlossmauer, Schloss Buttlar 20250321 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossmauer,_Schloss_Buttlar_20250321_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Buttlar: Schlossmauer, Schloss",
+      "alt": {
+        "de": "Buttlar: Schlossmauer, Schloss",
+        "en": "Buttlar: palace wall, palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/WAK_Buttlar_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/WAK_Buttlar_05.jpg/1280px-WAK_Buttlar_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WAK Buttlar 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Buttlar_05.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hauptgebäude des Schlosses in Buttlar.",
+      "alt": {
+        "de": "Hauptgebäude des Schlosses in Buttlar",
+        "en": "Main building of the palace in Buttlar"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/WAK_Buttlar_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/WAK_Buttlar_06.jpg/1280px-WAK_Buttlar_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WAK Buttlar 06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Buttlar_06.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick in den Schlosspark mit zwei Teichen und auf die Südfassade des Buttlarer Schlosses.",
+      "alt": {
+        "de": "Blick in den Schlosspark mit zwei Teichen und auf die Südfassade des Buttlarer Schlosses",
+        "en": "View into the palace park with two ponds and the south façade of Buttlar palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/WAK_Buttlar_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/WAK_Buttlar_04.jpg/1280px-WAK_Buttlar_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WAK Buttlar 04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Buttlar_04.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick in die Hauptzufahrt in den Buttlarer Schlosshof.",
+      "alt": {
+        "de": "Blick in die Hauptzufahrt in den Buttlarer Schlosshof",
+        "en": "View into the main driveway to the courtyard of Buttlar palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/WAK_Buttlar_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/WAK_Buttlar_07.jpg/1280px-WAK_Buttlar_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WAK Buttlar 07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Buttlar_07.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Der einstige Wassergraben auf der Nordseite des Buttlarer Schlosses, Brücke der Bundesstraße.",
+      "alt": {
+        "de": "Der einstige Wassergraben auf der Nordseite des Buttlarer Schlosses, Brücke der Bundesstraße",
+        "en": "The former moat on the north side of Buttlar palace, with the federal road bridge"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Buttlar",
+      "en": "Buttlar"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": "https://www.schloss-buttlar.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Buttlar",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q97924872",
+    "osm": "https://www.openstreetmap.org/way/529508011",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Buttlar"
+  },
+  "meta": {
+    "key": "Q97924872",
+    "osmIds": [
+      "way/529508011"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

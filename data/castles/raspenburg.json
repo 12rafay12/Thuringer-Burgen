@@ -1,0 +1,110 @@
+{
+  "slug": "raspenburg",
+  "osmId": null,
+  "wikidataId": "Q2131989",
+  "type": "burg",
+  "condition": "site",
+  "lat": 51.178389,
+  "lng": 11.42175,
+  "translations": {
+    "de": {
+      "name": "Raspenburg",
+      "description": "Burgruine in Thüringen",
+      "summary": "Die Raspenburg ist ein Burgstall in der Stadt Rastenberg im Landkreis Sömmerda im Nordosten Thüringens.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Raspenburg",
+        "revision": "260895732",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Raspenburg",
+      "description": "castle ruin in Thuringia",
+      "summary": "The Raspenburg is a castle site (Burgstall) in the town of Rastenberg in the Sömmerda district in northeastern Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Raspenburg",
+        "revision": "260895732",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Raspenburg_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Raspenburg_Gel%C3%A4ndemodell.jpg/1280px-Raspenburg_Gel%C3%A4ndemodell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 1080,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Raspenburg Geländemodell.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raspenburg_Gel%C3%A4ndemodell.jpg",
+      "author": "GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0",
+      "authorUrl": null,
+      "license": "dl-de/by-2-0",
+      "licenseUrl": "https://www.govdata.de/dl-de/by-2-0",
+      "licenseStatus": "check",
+      "attributionRequired": true,
+      "caption": "Digitales Geländemodell, Auflösung 0,5 m, 3D Ansicht, Rohdaten: © GDI-Th, Datenlizenz Deutschland – Namensnennung – Version 2.0, https://www.geoportal-th.de/de-de/Downloadbereiche/Download-Offene-Geodaten-Thüringen/Download-Höhendaten",
+      "alt": {
+        "de": "Ansicht von Raspenburg",
+        "en": "View of Raspenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Raspenburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Raspenburg.JPG/1280px-Raspenburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Raspenburg.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raspenburg.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Blick über das Gelände der ehemaligen Raspenburg in Rastenberg (Thüringen).",
+      "alt": {
+        "de": "Blick über das Gelände der ehemaligen Raspenburg in Rastenberg (Thüringen)",
+        "en": "View over the grounds of the former Raspenburg in Rastenberg (Thuringia)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Rastenberg",
+      "en": "Rastenberg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Raspenburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2131989",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Raspenburg"
+  },
+  "meta": {
+    "key": "Q2131989",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-christiansburg-eisenberg",
+  "osmId": "node/8355000470",
+  "wikidataId": "Q15127588",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.965798,
+  "lng": 11.905021,
+  "translations": {
+    "de": {
+      "name": "Schloss Christiansburg (Eisenberg)",
+      "description": "Schloss in Eisenberg, Saale-Holzland-Kreis, Thüringen",
+      "summary": "Das Schloss Christiansburg befindet sich in der Stadt Eisenberg im Saale-Holzland-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Christiansburg_(Eisenberg)",
+        "revision": "260645172",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Castle Christiansburg",
+      "description": "castle in Eisenberg, Thuringia, Germany",
+      "summary": "Schloss Christiansburg is located in the town of Eisenberg in the Saale-Holzland-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Christiansburg_(Eisenberg)",
+        "revision": "260645172",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Schlosskirche_Eisenberg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Schlosskirche_Eisenberg.JPG/1280px-Schlosskirche_Eisenberg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schlosskirche Eisenberg.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlosskirche_Eisenberg.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlosskirche Eisenberg (Thüringen).",
+      "alt": {
+        "de": "Schlosskirche Eisenberg (Thüringen)",
+        "en": "Palace church in Eisenberg (Thuringia), Castle Christiansburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-001.jpg/1280px-Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Eisenberg (Thüringen), Schloss-001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenberg_(Th%C3%BCringen),_Schloss-001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenberg (Thüringen), Schloss",
+      "alt": {
+        "de": "Eisenberg (Thüringen), Schloss",
+        "en": "Eisenberg (Thuringia), palace, Castle Christiansburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-003.jpg/1280px-Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Eisenberg (Thüringen), Schloss-003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenberg_(Th%C3%BCringen),_Schloss-003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenberg (Thüringen), Schloss",
+      "alt": {
+        "de": "Eisenberg (Thüringen), Schloss",
+        "en": "Eisenberg (Thuringia), palace, Castle Christiansburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-004.jpg/1280px-Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Eisenberg (Thüringen), Schloss-004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenberg_(Th%C3%BCringen),_Schloss-004.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenberg (Thüringen), Schloss",
+      "alt": {
+        "de": "Eisenberg (Thüringen), Schloss",
+        "en": "Eisenberg (Thuringia), palace, Castle Christiansburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-005.jpg/1280px-Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Eisenberg (Thüringen), Schloss-005.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenberg_(Th%C3%BCringen),_Schloss-005.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenberg (Thüringen), Schloss",
+      "alt": {
+        "de": "Eisenberg (Thüringen), Schloss",
+        "en": "Eisenberg (Thuringia), palace, Castle Christiansburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-006.jpg/1280px-Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Eisenberg (Thüringen), Schloss-006.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenberg_(Th%C3%BCringen),_Schloss-006.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenberg (Thüringen), Schloss",
+      "alt": {
+        "de": "Eisenberg (Thüringen), Schloss",
+        "en": "Eisenberg (Thuringia), palace, Castle Christiansburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-007.jpg/1280px-Eisenberg_%28Th%C3%BCringen%29%2C_Schloss-007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264,
+      "thumbWidth": 1280,
+      "thumbHeight": 848,
+      "commonsTitle": "File:Eisenberg (Thüringen), Schloss-007.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eisenberg_(Th%C3%BCringen),_Schloss-007.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eisenberg (Thüringen), Schloss",
+      "alt": {
+        "de": "Eisenberg (Thüringen), Schloss",
+        "en": "Eisenberg (Thuringia), palace, Castle Christiansburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Eisenberg",
+      "en": "Eisenberg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Christiansburg_(Eisenberg)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15127588",
+    "osm": "https://www.openstreetmap.org/node/8355000470",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Eisenberg"
+  },
+  "meta": {
+    "key": "Q15127588",
+    "osmIds": [
+      "node/8355000470"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

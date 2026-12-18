@@ -1,0 +1,76 @@
+{
+  "slug": "fronveste-bad-tennstedt",
+  "osmId": "way/204728921",
+  "wikidataId": null,
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.153185,
+  "lng": 10.83282,
+  "translations": {
+    "de": {
+      "name": "Fronveste Bad Tennstedt",
+      "description": "Burg in Bad Tennstedt, Thüringen",
+      "summary": "Die Fronveste steht in Bad Tennstedt auf dem Weichberg im Südwesten der Stadt, neben der Stadtkirche St. Trinitatis. Der 18,5 Meter hohe Turm hat einen rechteckigen Grundriss. Er wurde 1465 auf einem künstlich aufgeschütteten Hügel als viergeschossiger Wohnturm mit beheizbarer Kemenate gebaut und später zur Verteidigung der Stadt genutzt. Von den älteren Tennstedter Burgen sind kaum noch Spuren zu finden, weil ihre Steine für die Stadtmauer verwendet wurden. Heute ist in der Fronveste das Stadtmuseum untergebracht, das der Kultur- und Heimatverein gestaltet hat. Im Sockel des Turmes sind Funde aus vorchristlicher Zeit und Relikte der abgerissenen Wenigentennstedter Kirche zu sehen.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Liste der Kulturdenkmale in Bad Tennstedt; Wikipedia: Bad Tennstedt; Tag des offenen Denkmals: Fronveste.",
+        "url": "https://de.wikipedia.org/wiki/Liste_der_Kulturdenkmale_in_Bad_Tennstedt",
+        "references": [
+          "https://de.wikipedia.org/wiki/Liste_der_Kulturdenkmale_in_Bad_Tennstedt",
+          "https://de.wikipedia.org/wiki/Bad_Tennstedt",
+          "https://www.tag-des-offenen-denkmals.de/denkmal/cmqgro06q001ll1045asmonnj"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Fronveste Bad Tennstedt",
+      "description": "Castle in Bad Tennstedt, Thuringia",
+      "summary": "The Fronveste stands in Bad Tennstedt on the Weichberg in the southwest of the town, next to the town church of St. Trinitatis. The 18.5 metre tower has a rectangular plan. It was built in 1465 on an artificially raised mound as a four-storey residential tower with a heated chamber and was later used to defend the town. Hardly any traces of the older Tennstedt castles remain, because their stones were used for the town wall. Today the Fronveste houses the town museum, which the local culture and heritage society set up. In the base of the tower you can see finds from prehistoric times and relics of the demolished Wenigentennstedt church.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Liste der Kulturdenkmale in Bad Tennstedt; Wikipedia: Bad Tennstedt; Tag des offenen Denkmals: Fronveste.",
+        "url": "https://de.wikipedia.org/wiki/Liste_der_Kulturdenkmale_in_Bad_Tennstedt",
+        "references": [
+          "https://de.wikipedia.org/wiki/Liste_der_Kulturdenkmale_in_Bad_Tennstedt",
+          "https://de.wikipedia.org/wiki/Bad_Tennstedt",
+          "https://www.tag-des-offenen-denkmals.de/denkmal/cmqgro06q001ll1045asmonnj"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Tennstedt",
+      "en": "Bad Tennstedt"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/way/204728921",
+    "commons": null
+  },
+  "meta": {
+    "key": "way/204728921",
+    "osmIds": [
+      "way/204728921"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

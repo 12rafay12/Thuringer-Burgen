@@ -1,0 +1,228 @@
+{
+  "slug": "kirchenburg-walldorf",
+  "osmId": "way/264586467",
+  "wikidataId": "Q1743092",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.612956,
+  "lng": 10.388227,
+  "translations": {
+    "de": {
+      "name": "Kirchenburg Walldorf",
+      "description": "Kirchenbau in Walldorf an der Werra, einem Ortsteil der Stadt Meiningen in Südthüringen",
+      "summary": "Die Kirchenburg Walldorf war im Mittelalter eine Höhenburg und ist heute ein Kirchenbau in Walldorf an der Werra, einem Ortsteil der Stadt Meiningen in Südthüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Kirchenburg_Walldorf",
+        "revision": "266615430",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Kirchenburg Walldorf",
+      "description": "church building in Germany",
+      "summary": "The Kirchenburg Walldorf was a hilltop castle in the Middle Ages and is today a church building in Walldorf an der Werra, a district of the town of Meiningen in southern Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Kirchenburg_Walldorf",
+        "revision": "266615430",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Kirchenburg_Walldorf%2C_Eingang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Kirchenburg_Walldorf%2C_Eingang.jpg/1280px-Kirchenburg_Walldorf%2C_Eingang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1361,
+      "thumbWidth": 1280,
+      "thumbHeight": 1089,
+      "commonsTitle": "File:Kirchenburg Walldorf, Eingang.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirchenburg_Walldorf,_Eingang.jpg",
+      "author": "Heinrich Frhr. v. Berlepsch. Original uploader was DerPfarrer at de.wikipedia",
+      "authorUrl": "https://de.wikipedia.org/wiki/User:DerPfarrer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Churches castle Walldorf, entrance",
+      "alt": {
+        "de": "Kirchenburg Walldorf, Eingang",
+        "en": "Churches castle Walldorf, entrance"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Kirchenburg_Walldorf%2C_idealisiert%2C_Skizze_von_G._Lilie_1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Kirchenburg_Walldorf%2C_idealisiert%2C_Skizze_von_G._Lilie_1904.jpg/1280px-Kirchenburg_Walldorf%2C_idealisiert%2C_Skizze_von_G._Lilie_1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 12938,
+      "height": 9934,
+      "thumbWidth": 1280,
+      "thumbHeight": 983,
+      "commonsTitle": "File:Kirchenburg Walldorf, idealisiert, Skizze von G. Lilie 1904.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirchenburg_Walldorf,_idealisiert,_Skizze_von_G._Lilie_1904.jpg",
+      "author": "Georg Lilie 1873 -1935, Meiningen",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Fortified church Walldorf, idealized, by G. Lilie 1904",
+      "alt": {
+        "de": "Kirchenburg Walldorf, idealisiert, Skizze von G",
+        "en": "Fortified church Walldorf, idealized, by G"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Walldorf%2C_Kirchenburg_Meiningen_20250328_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Walldorf%2C_Kirchenburg_Meiningen_20250328_0001.jpg/1280px-Walldorf%2C_Kirchenburg_Meiningen_20250328_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8257,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Walldorf, Kirchenburg Meiningen 20250328 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walldorf,_Kirchenburg_Meiningen_20250328_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Meiningen: Walldorf, Kirchenburg",
+      "alt": {
+        "de": "Meiningen: Walldorf, Kirchenburg",
+        "en": "Meiningen: Walldorf, fortified church"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Walldorf%2C_Kirchenburg_Meiningen_20250328_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Walldorf%2C_Kirchenburg_Meiningen_20250328_0002.jpg/1280px-Walldorf%2C_Kirchenburg_Meiningen_20250328_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5504,
+      "height": 8448,
+      "thumbWidth": 1280,
+      "thumbHeight": 1965,
+      "commonsTitle": "File:Walldorf, Kirchenburg Meiningen 20250328 0002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walldorf,_Kirchenburg_Meiningen_20250328_0002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Meiningen: Walldorf, Kirchenburg",
+      "alt": {
+        "de": "Meiningen: Walldorf, Kirchenburg",
+        "en": "Meiningen: Walldorf, fortified church"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Walldorf%2C_Kirchenburg_Meiningen_20250328_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Walldorf%2C_Kirchenburg_Meiningen_20250328_0003.jpg/1280px-Walldorf%2C_Kirchenburg_Meiningen_20250328_0003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5389,
+      "height": 8272,
+      "thumbWidth": 1280,
+      "thumbHeight": 1965,
+      "commonsTitle": "File:Walldorf, Kirchenburg Meiningen 20250328 0003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walldorf,_Kirchenburg_Meiningen_20250328_0003.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Meiningen: Walldorf, Kirchenburg",
+      "alt": {
+        "de": "Meiningen: Walldorf, Kirchenburg",
+        "en": "Meiningen: Walldorf, fortified church"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Walldorf_1977-08_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Walldorf_1977-08_01.jpg/1280px-Walldorf_1977-08_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4464,
+      "height": 2760,
+      "thumbWidth": 1280,
+      "thumbHeight": 791,
+      "commonsTitle": "File:Walldorf 1977-08 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walldorf_1977-08_01.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Walldorf, 1977",
+      "alt": {
+        "de": "Walldorf, 1977",
+        "en": "Walldorf, 1977"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Kirchenburg_Walldorf_von_Schloss_Landsberg_2010_%28Meiningen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Kirchenburg_Walldorf_von_Schloss_Landsberg_2010_%28Meiningen%29.jpg/1280px-Kirchenburg_Walldorf_von_Schloss_Landsberg_2010_%28Meiningen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4288,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 850,
+      "commonsTitle": "File:Kirchenburg Walldorf von Schloss Landsberg 2010 (Meiningen).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirchenburg_Walldorf_von_Schloss_Landsberg_2010_(Meiningen).jpg",
+      "author": "Wikitarisch",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Wikitarisch",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kirchenburg Walldorf von Schloss Landsberg 2010 (Meiningen)",
+      "alt": {
+        "de": "Kirchenburg Walldorf von Schloss Landsberg 2010 (Meiningen)",
+        "en": "Fortified church Walldorf seen from Schloss Landsberg, 2010 (Meiningen)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Meiningen",
+      "en": "Meiningen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "church",
+        "basis": "wikidata"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.kirchenburg-walldorf.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Kirchenburg_Walldorf",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1743092",
+    "osm": "https://www.openstreetmap.org/way/264586467",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Kirchenburg_Walldorf"
+  },
+  "meta": {
+    "key": "Q1743092",
+    "osmIds": [
+      "way/264586467"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

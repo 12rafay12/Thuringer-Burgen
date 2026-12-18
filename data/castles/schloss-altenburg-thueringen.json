@@ -1,0 +1,232 @@
+{
+  "slug": "schloss-altenburg-thueringen",
+  "osmId": "way/39785014",
+  "wikidataId": "Q319046",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.988359,
+  "lng": 12.439282,
+  "translations": {
+    "de": {
+      "name": "Schloss Altenburg (Thüringen)",
+      "description": "Schloss in Altenburg, Landkreis Altenburger Land, Thüringen",
+      "summary": "Schloss Altenburg ist die ehemalige Residenz der Herzöge von Sachsen-Altenburg auf dem Schlossberg in der thüringischen Stadt Altenburg. Es beherbergt die Ausstellungsbereiche Herzogliche Gemächer 17./18. Jahrhundert, 19./20. Jahrhundert und das Spielkartenmuseum. Die Schlosskirche mit der berühmten Trost-Orgel und einer Baugeschichte seit der Spätgotik sowie die spätmittelalterlichen Turmanlagen sind weitere Sehenswürdigkeiten. Die Festsäle und der Schlosshof sind Veranstaltungsorts für eine Vielzahl kultureller Ereignisse. Das Schloss ist Originalschauplatz des Altenburger Prinzenraubes von 1455.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Altenburg_(Th%C3%BCringen)",
+        "revision": "269857529",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Altenburg Castle (Thüringen)",
+      "description": "museum in Germany",
+      "summary": "Schloss Altenburg is the former residence of the dukes of Saxe-Altenburg on the Schlossberg in the Thuringian town of Altenburg. It houses the exhibition areas Ducal Apartments of the 17th/18th Century, 19th/20th Century and the Playing Card Museum (Spielkartenmuseum). The palace church, with its famous Trost organ and a building history going back to the Late Gothic, and the Late Medieval tower complexes are further sights. The ceremonial halls and the palace courtyard are venues for a wide variety of cultural events. The palace is the original setting of the Altenburg Prinzenraub (\"Prince Abduction\") of 1455.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Altenburg_(Th%C3%BCringen)",
+        "revision": "269857529",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Aerial_image_of_Schloss_Altenburg_%28view_from_the_west%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Aerial_image_of_Schloss_Altenburg_%28view_from_the_west%29.jpg/1280px-Aerial_image_of_Schloss_Altenburg_%28view_from_the_west%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3200,
+      "thumbWidth": 1280,
+      "thumbHeight": 1024,
+      "commonsTitle": "File:Aerial image of Schloss Altenburg (view from the west).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Schloss_Altenburg_(view_from_the_west).jpg",
+      "author": "Carsten Steger",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Carsten_Steger",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Aerial image of Schloss Altenburg (view from the west)",
+      "alt": {
+        "de": "Luftbild des Schlosses Altenburg (Ansicht von Westen)",
+        "en": "Aerial image of Schloss Altenburg (view from the west)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Altenburg_2023_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Altenburg_2023_011.jpg/1280px-Altenburg_2023_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8160,
+      "height": 6120,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Altenburg 2023 011.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altenburg_2023_011.jpg",
+      "author": "Sebastian Wallroth",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Sebastian_Wallroth",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Altenburg, Thüringen, Deutschland",
+      "alt": {
+        "de": "Altenburg, Thüringen, Deutschland",
+        "en": "Altenburg, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Altenburg%2C_Schloss_Altenburg-20160502-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Altenburg%2C_Schloss_Altenburg-20160502-001.jpg/1280px-Altenburg%2C_Schloss_Altenburg-20160502-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Altenburg, Schloss Altenburg-20160502-001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altenburg,_Schloss_Altenburg-20160502-001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Altenburg, Schloss Altenburg",
+      "alt": {
+        "de": "Altenburg, Schloss Altenburg",
+        "en": "Altenburg, Schloss Altenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Altenburg%2C_Schloss_Altenburg-20160502-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Altenburg%2C_Schloss_Altenburg-20160502-002.jpg/1280px-Altenburg%2C_Schloss_Altenburg-20160502-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Altenburg, Schloss Altenburg-20160502-002.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altenburg,_Schloss_Altenburg-20160502-002.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Altenburg, Schloss Altenburg",
+      "alt": {
+        "de": "Altenburg, Schloss Altenburg",
+        "en": "Altenburg, Schloss Altenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Altenburg%2C_Schloss_Altenburg-20160502-005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Altenburg%2C_Schloss_Altenburg-20160502-005.jpg/1280px-Altenburg%2C_Schloss_Altenburg-20160502-005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Altenburg, Schloss Altenburg-20160502-005.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altenburg,_Schloss_Altenburg-20160502-005.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Altenburg, Schloss Altenburg",
+      "alt": {
+        "de": "Altenburg, Schloss Altenburg",
+        "en": "Altenburg, Schloss Altenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Altenburg%2C_Schloss_Altenburg-20160502-006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Altenburg%2C_Schloss_Altenburg-20160502-006.jpg/1280px-Altenburg%2C_Schloss_Altenburg-20160502-006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Altenburg, Schloss Altenburg-20160502-006.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altenburg,_Schloss_Altenburg-20160502-006.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Altenburg, Schloss Altenburg",
+      "alt": {
+        "de": "Altenburg, Schloss Altenburg",
+        "en": "Altenburg, Schloss Altenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Altenburg%2C_Schloss%2C_Nord-%2C_West-_und_Festsaalfl%C3%BCgel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Altenburg%2C_Schloss%2C_Nord-%2C_West-_und_Festsaalfl%C3%BCgel.jpg/1280px-Altenburg%2C_Schloss%2C_Nord-%2C_West-_und_Festsaalfl%C3%BCgel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5613,
+      "height": 4254,
+      "thumbWidth": 1280,
+      "thumbHeight": 970,
+      "commonsTitle": "File:Altenburg, Schloss, Nord-, West- und Festsaalflügel.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altenburg,_Schloss,_Nord-,_West-_und_Festsaalfl%C3%BCgel.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Altenburg, castle, north, west and ballroom wing",
+      "alt": {
+        "de": "Altenburg, Schloss, Nord-, West- und Festsaalflügel",
+        "en": "Altenburg, castle, north, west and ballroom wing"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Altenburg",
+      "en": "Altenburg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      },
+      {
+        "kind": "events",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.residenzschloss-altenburg.de",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Altenburg_(Th%C3%BCringen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q319046",
+    "osm": "https://www.openstreetmap.org/way/39785014",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Altenburg"
+  },
+  "meta": {
+    "key": "Q319046",
+    "osmIds": [
+      "way/39785014"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

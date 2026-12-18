@@ -1,0 +1,218 @@
+@import "tailwindcss";
+
+@import "./theme.css";
+
+@layer base {
+  html {
+    background-color: var(--color-ground);
+    color: var(--color-ink);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  /* On the dark green sections the green focus ring would vanish. */
+  .on-dark :focus-visible {
+    outline-color: var(--color-secondary-300);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-delay: 0s !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/*
+ * Leaflet overrides. Leaflet ships its own unlayered CSS, so these selectors
+ * are scoped under `.castle-map` to win on specificity, not on order.
+ */
+.castle-map {
+  background-color: var(--color-ground);
+  font-family: var(--font-sans);
+}
+
+/* Take the colour out of the base map so the castle markers carry the colour. */
+.castle-map .leaflet-tile-pane {
+  filter: grayscale(0.85) contrast(0.96) brightness(1.04);
+}
+
+.castle-map.leaflet-container .leaflet-bar a {
+  width: 2.75rem;
+  height: 2.75rem;
+  line-height: 2.75rem;
+  color: var(--color-ink);
+}
+
+/* Marker clusters: a count in a forest green disc with a soft gold halo. */
+.castle-map .castle-cluster {
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-primary-600);
+  color: var(--color-surface);
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  font-weight: 600;
+  box-shadow:
+    0 0 0 2px var(--color-surface),
+    0 0 0 5px color-mix(in srgb, var(--color-secondary-500) 35%, transparent);
+  cursor: pointer;
+  transition:
+    transform 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 200ms;
+}
+
+.castle-map .castle-cluster:hover {
+  background-color: var(--color-primary-700);
+  transform: scale(1.12);
+}
+
+/* Castle markers: a round badge with the icon of the kind. Red = Burg, blue =
+   Schloss, gold = Festung, plum with a dashed edge = ruin. Leaflet positions the outer element with a
+   transform, so the hover scale goes on the inner disc. */
+.castle-map .castle-pin--castle {
+  color: var(--color-castle);
+}
+
+.castle-map .castle-pin--palace {
+  color: var(--color-palace);
+}
+
+.castle-map .castle-pin--fortress {
+  color: var(--color-fortress);
+}
+
+/* After the kinds above, so a ruin is plum whatever its kind. */
+.castle-map .castle-pin--ruin {
+  color: var(--color-ruin);
+}
+
+.castle-map .castle-pin__disc {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  place-items: center;
+  border: 2px solid currentColor;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-surface);
+  box-shadow: 0 1px 4px rgb(15 42 16 / 0.35);
+  cursor: pointer;
+}
+
+.castle-map .castle-pin--ruin .castle-pin__disc {
+  border-style: dashed;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .castle-map .castle-pin__disc {
+    transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
+.castle-map .castle-pin__disc:hover,
+.castle-map .castle-pin--active .castle-pin__disc {
+  transform: scale(1.25);
+}
+
+/* The card over a hovered marker (photo, name, place). Clicking the marker opens its page. */
+.castle-map .castle-tooltip {
+  border: 0;
+  border-radius: var(--radius-control);
+  padding: 0.5rem;
+  background-color: var(--color-primary-800);
+  color: var(--color-surface);
+  box-shadow: var(--shadow-lift);
+  font-family: var(--font-sans);
+  animation: tooltip-in 150ms ease-out both;
+}
+
+.castle-map .castle-tooltip::before {
+  display: none;
+}
+
+@keyframes tooltip-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.25rem);
+  }
+}
+
+/* Delay for an entrance animation in milliseconds: `animation-delay-150`. */
+@utility animation-delay-* {
+  animation-delay: calc(--value(integer) * 1ms);
+}
+
+/*
+ * Home page hero: the outline of Thuringia draws itself, then every castle
+ * lights up from north to south and keeps a slow twinkle. Pure CSS, no script.
+ * --rank is the castle's north-to-south position, --phase staggers the twinkle.
+ */
+.hero-outline {
+  stroke-dasharray: 1;
+  animation: hero-draw 2.6s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+
+.hero-dot {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation:
+    hero-dot-in 700ms ease-out both,
+    hero-twinkle 6s ease-in-out infinite;
+  animation-delay:
+    calc(1.4s + var(--rank) * 4ms),
+    calc(3.5s + var(--phase) * 1s);
+}
+
+@keyframes hero-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes hero-dot-in {
+  from {
+    opacity: 0;
+    transform: scale(0);
+  }
+}
+
+@keyframes hero-twinkle {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+
+/* The pin on a castle page's location map sends out a slow ring. */
+.locator-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: locator-pulse 2.4s ease-out infinite;
+}
+
+@keyframes locator-pulse {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(3);
+  }
+}

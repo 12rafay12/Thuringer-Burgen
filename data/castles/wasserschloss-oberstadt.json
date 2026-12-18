@@ -1,0 +1,109 @@
+{
+  "slug": "wasserschloss-oberstadt",
+  "osmId": null,
+  "wikidataId": "Q123480581",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.554203,
+  "lng": 10.596842,
+  "translations": {
+    "de": {
+      "name": "Wasserschloss Oberstadt",
+      "description": "Wasserburg in Oberstadt, Thüringen",
+      "summary": "Das Wasserschloss Oberstadt in Oberstadt (Landkreis Hildburghausen) geht auf einen Wohn- und Wehrturm zurück, dessen Bauweise in die Zeit um 1200 weist. Um 1367/1380 erscheint die Burg erstmals in den Schriftquellen, als befestigter Sitz mit Wassergraben, den Graf Heinrich von Henneberg an Dietrich Kießling verlieh. 1469 kaufte Friedrich Marschalk von Ostheim den Besitz. 1607 wurde das heutige Schloss gebaut, nachdem die Anlage 1606 völlig verfallen war. 1641 wurde der Ostflügel im Dreißigjährigen Krieg zerstört. 1699 wurde hier Johann Georg von Langen geboren, der spätere Oberjägermeister. 1837 verkaufte der Besitzer das Rittergut für 210.000 Gulden an den Herzog von Sachsen-Meiningen, 1838 wurde es herzogliche Domäne. Heute wird die Schlossanlage saniert.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wasserschloss Oberstadt: Geschichte.",
+        "url": "https://www.wasserschloss-oberstadt.de/geschichte",
+        "references": [
+          "https://www.wasserschloss-oberstadt.de/geschichte"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Wasserschloss Oberstadt",
+      "description": "Moated castle in Oberstadt, Thuringia",
+      "summary": "Wasserburg Oberstadt (the moated palace) in Oberstadt (Hildburghausen district) goes back to a residential and defensive tower whose construction points to the time around 1200. Around 1367/1380 the castle first appears in written sources as a fortified seat with a moat, which Count Heinrich of Henneberg granted to Dietrich Kießling. In 1469 Friedrich Marschalk von Ostheim bought the property. The present palace was built in 1607, after the complex had fallen into complete disrepair in 1606. In 1641 the east wing was destroyed in the Thirty Years' War. Johann Georg von Langen, later Master of the Hunt, was born here in 1699. In 1837 the owner sold the manor for 210,000 guilders to the Duke of Saxe-Meiningen, and in 1838 it became a ducal domain. Today the palace complex is being restored.",
+      "source": {
+        "label": "Researched by Claude from: Wasserschloss Oberstadt: Geschichte.",
+        "url": "https://www.wasserschloss-oberstadt.de/geschichte",
+        "references": [
+          "https://www.wasserschloss-oberstadt.de/geschichte"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Oberstadt-Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Oberstadt-Schlo%C3%9F.jpg/1280px-Oberstadt-Schlo%C3%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5616,
+      "height": 3744,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Oberstadt-Schloß.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oberstadt-Schlo%C3%9F.jpg",
+      "author": "Störfix",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:St%C3%B6rfix",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss in Oberstadt, Landkreis Hildburghausen",
+      "alt": {
+        "de": "Schloss in Oberstadt, Landkreis Hildburghausen",
+        "en": "Palace in Oberstadt, Hildburghausen district"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Oberstadt-Schlo%C3%9F1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Oberstadt-Schlo%C3%9F1.jpg/1280px-Oberstadt-Schlo%C3%9F1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4545,
+      "height": 3409,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Oberstadt-Schloß1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oberstadt-Schlo%C3%9F1.jpg",
+      "author": "Störfix",
+      "authorUrl": "https://de.wikipedia.org/wiki/Benutzer:St%C3%B6rfix",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss in Oberstadt, Landkreis Hildburghausen",
+      "alt": {
+        "de": "Schloss in Oberstadt, Landkreis Hildburghausen",
+        "en": "Palace in Oberstadt, Hildburghausen district"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Oberstadt",
+      "en": "Oberstadt"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q123480581",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wasserschloss_Oberstadt"
+  },
+  "meta": {
+    "key": "Q123480581",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

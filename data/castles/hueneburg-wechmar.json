@@ -1,0 +1,60 @@
+{
+  "slug": "hueneburg-wechmar",
+  "osmId": null,
+  "wikidataId": "Q1652312",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.8684,
+  "lng": 10.7421,
+  "translations": {
+    "de": {
+      "name": "Hüneburg (Wechmar)",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die ehemalige Burg Hüneburg war eine noch im Hochmittelalter bestehende Befestigungsanlage am Westrand des heutigen Truppenübungsplatz Ohrdruf im Landkreis Gotha in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/H%C3%BCneburg_(Wechmar)",
+        "revision": "267320384",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Hüneburg Castle",
+      "description": "castle in Thuringia, Germany",
+      "summary": "The former Burg Hüneburg was a fortification that still existed in the High Middle Ages on the western edge of today's Ohrdruf military training area in the Gotha district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/H%C3%BCneburg_(Wechmar)",
+        "revision": "267320384",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Günthersleben-Wechmar",
+      "en": "Günthersleben-Wechmar"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/H%C3%BCneburg_(Wechmar)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1652312",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q1652312",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

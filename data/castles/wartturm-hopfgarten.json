@@ -1,0 +1,201 @@
+{
+  "slug": "wartturm-hopfgarten",
+  "osmId": null,
+  "wikidataId": "Q126823270",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.987806,
+  "lng": 11.229306,
+  "translations": {
+    "de": {
+      "name": "Wartturm Hopfgarten",
+      "description": "WARTTURM HOPFGARTEN | Deutschland | Thüringen | Landkreis Weimarer Land | Grammetal, OT Hopfgarten",
+      "summary": "Der Wartturm Hopfgarten, auch Hopfgartener Warte genannt, steht auf einem Hügel bei Hopfgarten, einem Ortsteil von Grammetal im Weimarer Land. Er ist ein fester, 20 Meter hoher Rundturm. Der untere Teil stammt aus dem 14., der obere aus dem 16. Jahrhundert. Über dem rundbogigen Eingang sitzt das Wappen der Stadt Erfurt. Erfurt hatte das Dorf 1343 endgültig erworben und ließ den Turm bauen. Er gehörte zu einem Ring von Beobachtungstürmen, den die Stadt um sich herum anlegte. Burgenwelt zählt 16 solcher Türme. Fünf davon sind erhalten. Der Turm ist frei zugänglich und das Wahrzeichen des Ortes.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Hopfgarten (Grammetal); Burgenwelt: Wartturm Hopfgarten; Gemeinde Grammetal: Über die Ortschaft Hopfgarten.",
+        "url": "https://de.wikipedia.org/wiki/Hopfgarten_(Grammetal)",
+        "references": [
+          "https://de.wikipedia.org/wiki/Hopfgarten_(Grammetal)",
+          "https://www.burgenwelt.org/deutschland/hopfgartener_w/object.php",
+          "https://www.grammetal.de/unsere-gemeinde/ortsteile/hopfgarten/ueber-die-ortschaft/"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Hopfgarten Watchtower",
+      "description": "Castle in Grammetal, Thuringia",
+      "summary": "The Hopfgarten watchtower, also called the Hopfgartener Warte, stands on a hill near Hopfgarten, a district of Grammetal in the Weimarer Land. It is a solid round tower 20 metres high. The lower part dates from the 14th century and the upper part from the 16th. The coat of arms of the city of Erfurt sits above the round-arched entrance. Erfurt had acquired the village for good in 1343 and had the tower built. It belonged to a ring of lookout towers the city laid out around itself. Burgenwelt counts 16 such towers, of which five survive. The tower is freely accessible and is the landmark of the village.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Hopfgarten (Grammetal); Burgenwelt: Wartturm Hopfgarten; Gemeinde Grammetal: Über die Ortschaft Hopfgarten.",
+        "url": "https://de.wikipedia.org/wiki/Hopfgarten_(Grammetal)",
+        "references": [
+          "https://de.wikipedia.org/wiki/Hopfgarten_(Grammetal)",
+          "https://www.burgenwelt.org/deutschland/hopfgartener_w/object.php",
+          "https://www.grammetal.de/unsere-gemeinde/ortsteile/hopfgarten/ueber-die-ortschaft/"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Wartturm_Hopfgarten_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Wartturm_Hopfgarten_1.jpg/1280px-Wartturm_Hopfgarten_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3888,
+      "height": 5184,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Wartturm Hopfgarten 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wartturm_Hopfgarten_1.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "gvatturo je Hopfgarten",
+      "alt": {
+        "de": "Wartturm bei Hopfgarten",
+        "en": "Watchtower at Hopfgarten"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Wartturm_%28Hopfgarten%29_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Wartturm_%28Hopfgarten%29_5.jpg/1280px-Wartturm_%28Hopfgarten%29_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Wartturm (Hopfgarten) 5.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wartturm_(Hopfgarten)_5.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "gvatturo Wartturm (Hopfgarten)",
+      "alt": {
+        "de": "Wartturm Hopfgarten",
+        "en": "Hopfgarten watchtower"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Wartturm_%28Hopfgarten%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Wartturm_%28Hopfgarten%29_3.jpg/1280px-Wartturm_%28Hopfgarten%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4756,
+      "height": 3256,
+      "thumbWidth": 1280,
+      "thumbHeight": 876,
+      "commonsTitle": "File:Wartturm (Hopfgarten) 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wartturm_(Hopfgarten)_3.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "gvatturo Wartturm (Hopfgarten)",
+      "alt": {
+        "de": "Wartturm Hopfgarten",
+        "en": "Hopfgarten watchtower"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Wartturm_%28Hopfgarten%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Wartturm_%28Hopfgarten%29_2.jpg/1280px-Wartturm_%28Hopfgarten%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4704,
+      "height": 3173,
+      "thumbWidth": 1280,
+      "thumbHeight": 863,
+      "commonsTitle": "File:Wartturm (Hopfgarten) 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wartturm_(Hopfgarten)_2.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "gvatturo Wartturm (Hopfgarten)",
+      "alt": {
+        "de": "Wartturm Hopfgarten",
+        "en": "Hopfgarten watchtower"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Wartturm_%28Hopfgarten%29_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Wartturm_%28Hopfgarten%29_4.jpg/1280px-Wartturm_%28Hopfgarten%29_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3888,
+      "height": 5184,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Wartturm (Hopfgarten) 4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wartturm_(Hopfgarten)_4.jpg",
+      "author": "Giorno2",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Giorno2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "gvatturo Wartturm (Hopfgarten)",
+      "alt": {
+        "de": "Wartturm Hopfgarten",
+        "en": "Hopfgarten watchtower"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nord%C3%B6stlich_des_Ortes%3B_Wartturm.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Nord%C3%B6stlich_des_Ortes%3B_Wartturm.JPG/1280px-Nord%C3%B6stlich_des_Ortes%3B_Wartturm.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1944,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Nordöstlich des Ortes; Wartturm.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nord%C3%B6stlich_des_Ortes;_Wartturm.JPG",
+      "author": "Dieann",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dieann&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Nordöstlich des Ortes, oben auf dem Berg; Wartturm",
+      "alt": {
+        "de": "Nordöstlich des Ortes, oben auf dem Berg; Wartturm",
+        "en": "Northeast of the village, at the top of the hill: watchtower"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Verwaltungsgemeinschaft Grammetal",
+      "en": "Grammetal"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q126823270",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Wartturm_(Hopfgarten)"
+  },
+  "meta": {
+    "key": "Q126823270",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

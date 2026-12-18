@@ -1,0 +1,222 @@
+{
+  "slug": "hausberg",
+  "osmId": "node/9865408042",
+  "wikidataId": "Q1591011",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.923598,
+  "lng": 11.622134,
+  "translations": {
+    "de": {
+      "name": "Hausberg",
+      "description": "Berg in der Jenaer Scholle, Thüringen, Deutschland",
+      "summary": "Der Hausberg bei Jena ist ein langgestreckter 391,7 m ü. NHN hoher Muschelkalkberg östlich von Jena in Thüringen. Der Berg, auf dem sich der Aussichtsturm Fuchsturm befindet, ist ein beliebtes stadtnahes Wanderziel.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Hausberg_(Jena)",
+        "revision": "268283954",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Hausberg",
+      "description": "peak in the Jenaer Scholle, Thuringia, Germany",
+      "summary": "The Hausberg near Jena is an elongated Muschelkalk mountain, 391.7 m above sea level (NHN), east of Jena in Thuringia. The mountain, on which the Fuchsturm lookout tower stands, is a popular hiking destination close to the city.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Hausberg_(Jena)",
+        "revision": "268283954",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Jena_-_Blick_vom_JenTower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Jena_-_Blick_vom_JenTower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1024,
+      "height": 768,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Jena - Blick vom JenTower.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jena_-_Blick_vom_JenTower.jpg",
+      "author": "Jose Manuel Segovia , Jena, Germany",
+      "authorUrl": "https://flickr.com/people/24823561@N02/",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Jena, Blick vom JenTower auf einen Teil der Stadt",
+      "alt": {
+        "de": "Jena, Blick vom JenTower auf einen Teil der Stadt, Hausberg",
+        "en": "Jena, view from the JenTower over part of the city, Hausberg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Hausberg_Jena_2023_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Hausberg_Jena_2023_003.jpg/1280px-Hausberg_Jena_2023_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8160,
+      "height": 6120,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Hausberg Jena 2023 003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hausberg_Jena_2023_003.jpg",
+      "author": "Sebastian Wallroth",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Sebastian_Wallroth",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hausberg Jena, Thüringen, Deutschland",
+      "alt": {
+        "de": "Hausberg Jena, Thüringen, Deutschland",
+        "en": "Hausberg, Jena, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Hausberg_Jena_2023_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hausberg_Jena_2023_001.jpg/1280px-Hausberg_Jena_2023_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8160,
+      "height": 6120,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Hausberg Jena 2023 001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hausberg_Jena_2023_001.jpg",
+      "author": "Sebastian Wallroth",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Sebastian_Wallroth",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hausberg Jena, Thüringen, Deutschland",
+      "alt": {
+        "de": "Hausberg Jena, Thüringen, Deutschland",
+        "en": "Hausberg, Jena, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Hausberg_Jena_2023_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Hausberg_Jena_2023_011.jpg/1280px-Hausberg_Jena_2023_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8160,
+      "height": 6120,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Hausberg Jena 2023 011.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hausberg_Jena_2023_011.jpg",
+      "author": "Sebastian Wallroth",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Sebastian_Wallroth",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hausberg Jena, Thüringen, Deutschland",
+      "alt": {
+        "de": "Hausberg Jena, Thüringen, Deutschland",
+        "en": "Hausberg, Jena, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Hausberg_Jena_2023_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Hausberg_Jena_2023_012.jpg/1280px-Hausberg_Jena_2023_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8160,
+      "height": 6120,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Hausberg Jena 2023 012.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hausberg_Jena_2023_012.jpg",
+      "author": "Sebastian Wallroth",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Sebastian_Wallroth",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hausberg Jena, Thüringen, Deutschland",
+      "alt": {
+        "de": "Hausberg Jena, Thüringen, Deutschland",
+        "en": "Hausberg, Jena, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Hausberg_Jena_2023_015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Hausberg_Jena_2023_015.jpg/1280px-Hausberg_Jena_2023_015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8160,
+      "height": 6120,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Hausberg Jena 2023 015.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hausberg_Jena_2023_015.jpg",
+      "author": "Sebastian Wallroth",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Sebastian_Wallroth",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hausberg Jena, Thüringen, Deutschland",
+      "alt": {
+        "de": "Hausberg Jena, Thüringen, Deutschland",
+        "en": "Hausberg, Jena, Thuringia, Germany"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Hausberg_Jena_2023_016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Hausberg_Jena_2023_016.jpg/1280px-Hausberg_Jena_2023_016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8160,
+      "height": 6120,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Hausberg Jena 2023 016.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hausberg_Jena_2023_016.jpg",
+      "author": "Sebastian Wallroth",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Sebastian_Wallroth",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Hausberg Jena, Thüringen, Deutschland",
+      "alt": {
+        "de": "Hausberg Jena, Thüringen, Deutschland",
+        "en": "Hausberg, Jena, Thuringia, Germany"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Jena",
+      "en": "Jena"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Hausberg_(Jena)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1591011",
+    "osm": "https://www.openstreetmap.org/node/9865408042",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Hausberg_(Jena)"
+  },
+  "meta": {
+    "key": "Q1591011",
+    "osmIds": [
+      "node/9865408042"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

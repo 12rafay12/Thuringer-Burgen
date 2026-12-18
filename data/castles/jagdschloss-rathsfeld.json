@@ -1,0 +1,217 @@
+{
+  "slug": "jagdschloss-rathsfeld",
+  "osmId": "way/203806887",
+  "wikidataId": "Q8170792",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.395157,
+  "lng": 11.075118,
+  "translations": {
+    "de": {
+      "name": "Jagdschloss Rathsfeld",
+      "description": "ehemaliges Jagdschloss in Thüringen, Deutschland",
+      "summary": "Das Jagdschloss Rathsfeld ist ein 1698 fertiggestelltes ehemaliges Jagdschloss inmitten des bewaldeten Mittelgebirges des Kyffhäusers in Thüringen bei Steinthaleben. Infolge jahrzehntelangen Leerstandes, Vandalismus und Brandstiftung ist das im Kyffhäuserkreis gelegene Schloss in seiner Existenz bedroht. 2012 wurde die Anlage aus der Liste der Kulturdenkmäler des Freistaates Thüringen gestrichen. Da das im Dehio-Handbuch S. 983 beschriebene Objekt jedoch noch steht und unbestritten von öffentlichem Interesse im Sinne von § 1 Thüringer Denkmalschutzgesetz ist und in § 4 Thüringer Denkmalschutzgesetz geregelt ist: Der Schutz unbeweglicher Kulturdenkmale und der Bodendenkmale ist nicht davon abhängig, dass sie in das Denkmalbuch eingetragen sind, ist das Jagdschloss Rathsfeld weiterhin ein Kulturdenkmal. In der aktuellen Liste der Kulturdenkmale vom 23. Oktober 2024 ist es wieder verzeichnet: Kyffhäuserkreis\tSteinthaleben Rathsfeld 3 Einzeldenkmal Jagdschloss mit Park / Jagdschloss Rathsfeld Gemarkung Steinthaleben / Flur 9 / Flurstück(e) 32/5, 32/6, 32/13.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Jagdschloss_Rathsfeld",
+        "revision": "260494941",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Jagdschloss Rathsfeld",
+      "description": "hunting lodge in Kyffhäuserland, Germany",
+      "summary": "The Jagdschloss Rathsfeld is a former hunting lodge completed in 1698 in the middle of the wooded low mountain range of the Kyffhäuser in Thuringia near Steinthaleben. As a result of decades of vacancy, vandalism and arson, the palace, located in the Kyffhäuserkreis, is in danger of disappearing. In 2012 the complex was removed from the list of cultural monuments of the Free State of Thuringia. However, since the object described in the Dehio handbook, p. 983, still stands and is undisputedly of public interest within the meaning of § 1 of the Thuringian Monument Protection Act, and § 4 of that Act provides that the protection of immovable cultural monuments and ground monuments does not depend on their being entered in the monument register, the Jagdschloss Rathsfeld remains a cultural monument. In the current list of cultural monuments of 23 October 2024 it is listed again: Kyffhäuserkreis, Steinthaleben, Rathsfeld 3, individual monument, hunting lodge with park / Jagdschloss Rathsfeld, Gemarkung Steinthaleben / Flur 9 / parcels 32/5, 32/6, 32/13.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Jagdschloss_Rathsfeld",
+        "revision": "260494941",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Jagdschloss_Rathsfeld_Mittelbau.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Jagdschloss_Rathsfeld_Mittelbau.JPG/1280px-Jagdschloss_Rathsfeld_Mittelbau.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Jagdschloss Rathsfeld Mittelbau.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jagdschloss_Rathsfeld_Mittelbau.JPG",
+      "author": "Elmar Nolte",
+      "authorUrl": "https://de.wikipedia.org/wiki/User:Elmar_Nolte",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Jagdschloss Rathsfeld, Mittelbau",
+      "alt": {
+        "de": "Jagdschloss Rathsfeld, Mittelbau",
+        "en": "Hunting lodge Rathsfeld, central building"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Rathsfeld_Brunnenhaus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Rathsfeld_Brunnenhaus.JPG/1280px-Rathsfeld_Brunnenhaus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Rathsfeld Brunnenhaus.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rathsfeld_Brunnenhaus.JPG",
+      "author": "Elmar Nolte",
+      "authorUrl": "https://de.wikipedia.org/wiki/User:Elmar_Nolte",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Jagdschloss Rathsfeld, Brunnenhaus im Park",
+      "alt": {
+        "de": "Jagdschloss Rathsfeld, Brunnenhaus im Park",
+        "en": "Hunting lodge Rathsfeld, well house in the park"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Rathsfeld_Mittelbau_1908.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Rathsfeld_Mittelbau_1908.JPG/1280px-Rathsfeld_Mittelbau_1908.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Rathsfeld Mittelbau 1908.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rathsfeld_Mittelbau_1908.JPG",
+      "author": "Elmar Nolte",
+      "authorUrl": "https://de.wikipedia.org/wiki/User:Elmar_Nolte",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Jagdschloss Rathsfeld, Terrasse des 2005 ausgebrannten Corps de Logis, Mittelbau von 1908",
+      "alt": {
+        "de": "Jagdschloss Rathsfeld, Terrasse des 2005 ausgebrannten Corps de Logis, Mittelbau von 1908",
+        "en": "Hunting lodge Rathsfeld, terrace of the main building that burned out in 2005, central building of 1908"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Jagdschloss_Rathsfeld_Kirchpavillon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Jagdschloss_Rathsfeld_Kirchpavillon.JPG/1280px-Jagdschloss_Rathsfeld_Kirchpavillon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Jagdschloss Rathsfeld Kirchpavillon.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jagdschloss_Rathsfeld_Kirchpavillon.JPG",
+      "author": "Elmar Nolte",
+      "authorUrl": "https://de.wikipedia.org/wiki/User:Elmar_Nolte",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Jagdschloss Rathsfeld, Mittelbau, Kirchpavillon",
+      "alt": {
+        "de": "Jagdschloss Rathsfeld, Mittelbau, Kirchpavillon",
+        "en": "Hunting lodge Rathsfeld, central building, church pavilion"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Jagdschloss_Rathsfeld_Arkaden.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Jagdschloss_Rathsfeld_Arkaden.JPG/1280px-Jagdschloss_Rathsfeld_Arkaden.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Jagdschloss Rathsfeld Arkaden.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jagdschloss_Rathsfeld_Arkaden.JPG",
+      "author": "Elmar Nolte",
+      "authorUrl": "https://de.wikipedia.org/wiki/User:Elmar_Nolte",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Jagdschloss Rathsfeld, Arkaden",
+      "alt": {
+        "de": "Jagdschloss Rathsfeld, Arkaden",
+        "en": "Hunting lodge Rathsfeld, arcades"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Jagdschloss_Rathsfeld.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Jagdschloss_Rathsfeld.jpeg/1280px-Jagdschloss_Rathsfeld.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Jagdschloss Rathsfeld.jpeg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jagdschloss_Rathsfeld.jpeg",
+      "author": "Elmar Nolte",
+      "authorUrl": "https://de.wikipedia.org/wiki/User:Elmar_Nolte",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Jagdschloss Rathsfeld",
+      "alt": {
+        "de": "Jagdschloss Rathsfeld",
+        "en": "Hunting lodge Rathsfeld"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Rathsfeld_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rathsfeld_Panorama.jpg/1280px-Rathsfeld_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3522,
+      "height": 924,
+      "thumbWidth": 1280,
+      "thumbHeight": 336,
+      "commonsTitle": "File:Rathsfeld Panorama.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rathsfeld_Panorama.jpg",
+      "author": "Elmar Nolte",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Elmar_Nolte",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Rathsfeld Palace",
+      "alt": {
+        "de": "Jagdschloss Rathsfeld",
+        "en": "Rathsfeld Palace"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kyffhäuserland",
+      "en": "Kyffhäuserland"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Jagdschloss_Rathsfeld",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q8170792",
+    "osm": "https://www.openstreetmap.org/way/203806887",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Jagdschloss_Rathsfeld"
+  },
+  "meta": {
+    "key": "Q8170792",
+    "osmIds": [
+      "way/203806887"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

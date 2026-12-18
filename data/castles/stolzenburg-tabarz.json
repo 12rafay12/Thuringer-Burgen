@@ -1,0 +1,60 @@
+{
+  "slug": "stolzenburg-tabarz",
+  "osmId": null,
+  "wikidataId": "Q2351428",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.8663,
+  "lng": 10.4878,
+  "translations": {
+    "de": {
+      "name": "Stolzenburg (Tabarz)",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Stolzenburg ist eine abgegangene hochmittelalterliche Höhenburg am Nordhang des Berges Schönleite südwestlich von Bad Tabarz im Landkreis Gotha am Nordrand des Thüringer Waldes.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Stolzenburg_(Tabarz)",
+        "revision": "228344423",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Stolzenburg (Tabarz)",
+      "description": "castle in Thuringia, Germany",
+      "summary": "The Stolzenburg is a lost High Medieval hilltop castle on the northern slope of the Schönleite mountain southwest of Bad Tabarz in the Gotha district on the northern edge of the Thuringian Forest.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Stolzenburg_(Tabarz)",
+        "revision": "228344423",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Tabarz",
+      "en": "Bad Tabarz"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Stolzenburg_(Tabarz)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2351428",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q2351428",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "burganlage-volkerode",
+  "osmId": null,
+  "wikidataId": "Q19276116",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.257533,
+  "lng": 10.076281,
+  "translations": {
+    "de": {
+      "name": "Burganlage Volkerode",
+      "description": "Burganlage in der Gemeinde Volkerode im Landkreis Eichsfeld in Thüringen",
+      "summary": "Der Rest der Burganlage Volkerode steht in der Gemeinde Volkerode im Landkreis Eichsfeld in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burganlage_Volkerode",
+        "revision": "260043740",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burganlage Volkerode",
+      "description": "castle complex in the municipality of Volkerode in the Eichsfeld district in Thuringia",
+      "summary": "The remains of the Burganlage Volkerode stand in the municipality of Volkerode in the Eichsfeld district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burganlage_Volkerode",
+        "revision": "260043740",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Volkerode_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Volkerode_%284%29.jpg/1280px-Volkerode_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3786,
+      "height": 2823,
+      "thumbWidth": 1280,
+      "thumbHeight": 954,
+      "commonsTitle": "File:Volkerode (4).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volkerode_(4).jpg",
+      "author": "DerJupp",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:DerJupp&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das \"Schloss\" in Volkerode",
+      "alt": {
+        "de": "Das \"Schloss\" in Volkerode",
+        "en": "The “palace” in Volkerode"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Volkerode",
+      "en": "Volkerode"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burganlage_Volkerode",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q19276116",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burganlage_Volkerode"
+  },
+  "meta": {
+    "key": "Q19276116",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

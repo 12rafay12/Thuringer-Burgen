@@ -1,0 +1,112 @@
+{
+  "slug": "schloss-bellevue",
+  "osmId": "way/167896593",
+  "wikidataId": "Q18630532",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.47727,
+  "lng": 11.657639,
+  "translations": {
+    "de": {
+      "name": "Schloss Bellevue",
+      "description": "Schloss in Saalburg-Ebersdorf, Saale-Orla-Kreis, Thüringen",
+      "summary": "Das Schloss Bellevue steht zwischen Ebersdorf und Schönbrunn an der ehemaligen Landstraße L1095 im Saale-Orla-Kreis in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Bellevue_(Saalburg-Ebersdorf)",
+        "revision": "264343246",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Bellevue",
+      "description": "palace in Saalburg-Ebersdorf, Saale-Orla-Kreis, Thuringia",
+      "summary": "Schloss Bellevue stands between Ebersdorf and Schönbrunn on the former country road L1095 in the Saale-Orla-Kreis in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Bellevue_(Saalburg-Ebersdorf)",
+        "revision": "264343246",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Ebersdorf_bellevue_02-aug-2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Ebersdorf_bellevue_02-aug-2015.jpg/1280px-Ebersdorf_bellevue_02-aug-2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2531,
+      "height": 1250,
+      "thumbWidth": 1280,
+      "thumbHeight": 632,
+      "commonsTitle": "File:Ebersdorf bellevue 02-aug-2015.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ebersdorf_bellevue_02-aug-2015.jpg",
+      "author": "TomWed",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:TomWed&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlösschen Bellevue an der Straße von Schönbrunn nach Ebersdorf, Saale-Orla-Kreis, Thüringen",
+      "alt": {
+        "de": "Schlösschen Bellevue an der Straße von Schönbrunn nach Ebersdorf, Saale-Orla-Kreis, Thüringen",
+        "en": "Schlösschen Bellevue on the road from Schönbrunn to Ebersdorf, Saale-Orla district, Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ebersdorf-Bellevue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Ebersdorf-Bellevue.jpg/1280px-Ebersdorf-Bellevue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3105,
+      "height": 1747,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:Ebersdorf-Bellevue.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ebersdorf-Bellevue.jpg",
+      "author": "SchiDD",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:SchiDD",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schlösschen Bellevue an der Straße von Schönbrunn nach Ebersdorf im Saale-Orla-Kreis in Thüringen",
+      "alt": {
+        "de": "Schlösschen Bellevue an der Straße von Schönbrunn nach Ebersdorf im Saale-Orla-Kreis in Thüringen",
+        "en": "Schlösschen Bellevue on the road from Schönbrunn to Ebersdorf in the Saale-Orla district in Thuringia"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Saalburg-Ebersdorf",
+      "en": "Saalburg-Ebersdorf"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Bellevue_(Saalburg-Ebersdorf)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18630532",
+    "osm": "https://www.openstreetmap.org/way/167896593",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Bellevue_(Saalburg-Ebersdorf)"
+  },
+  "meta": {
+    "key": "Q18630532",
+    "osmIds": [
+      "way/167896593"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

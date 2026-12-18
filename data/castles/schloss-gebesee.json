@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-gebesee",
+  "osmId": "way/204248799",
+  "wikidataId": "Q19308648",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.117283,
+  "lng": 10.931779,
+  "translations": {
+    "de": {
+      "name": "Schloss Gebesee",
+      "description": "Schloss im Landkreis Sömmerda in Deutschland",
+      "summary": "Das Schloss Gebesee steht in der Landstadt Gebesee im Landkreis Sömmerda in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Gebesee",
+        "revision": "266895027",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Gebesee",
+      "description": "château in Gebesee, Germany",
+      "summary": "Schloss Gebesee stands in the rural town of Gebesee in the Sömmerda district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Gebesee",
+        "revision": "266895027",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Hinterhaus_Schloss_Gebesee.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Hinterhaus_Schloss_Gebesee.JPG/1280px-Hinterhaus_Schloss_Gebesee.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Hinterhaus Schloss Gebesee.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hinterhaus_Schloss_Gebesee.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Das hintere Gebäude der Schlossanlage in Gebesee (Thüringen).",
+      "alt": {
+        "de": "Das hintere Gebäude der Schlossanlage in Gebesee (Thüringen)",
+        "en": "The rear building of the palace complex in Gebesee (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Gebesee_Schloss_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Gebesee_Schloss_02.jpg/1280px-Gebesee_Schloss_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5926,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 591,
+      "commonsTitle": "File:Gebesee Schloss 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gebesee_Schloss_02.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Gebesee von der Parkseite",
+      "alt": {
+        "de": "Schloss Gebesee von der Parkseite",
+        "en": "Schloss Gebesee from the park side"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Gebesee_Schloss_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Gebesee_Schloss_01.jpg/1280px-Gebesee_Schloss_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Gebesee Schloss 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gebesee_Schloss_01.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Gebesee von Süden",
+      "alt": {
+        "de": "Schloss Gebesee von Süden",
+        "en": "Schloss Gebesee from the south"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Gebesee_Schloss_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Gebesee_Schloss_03.jpg/1280px-Gebesee_Schloss_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3088,
+      "height": 3488,
+      "thumbWidth": 1280,
+      "thumbHeight": 1446,
+      "commonsTitle": "File:Gebesee Schloss 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gebesee_Schloss_03.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wirtschaftsgebäude Schloss Gebesee und Katharinenkirche",
+      "alt": {
+        "de": "Wirtschaftsgebäude Schloss Gebesee und Katharinenkirche",
+        "en": "Farm building of Schloss Gebesee and the Katharinenkirche"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Schloss_Gebesee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Schloss_Gebesee.jpg/1280px-Schloss_Gebesee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2657,
+      "height": 1772,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schloss Gebesee.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Gebesee.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Gebesee; in Denkmalliste enthalten - Lange Straße 66",
+      "alt": {
+        "de": "Schloss Gebesee; in Denkmalliste enthalten - Lange Straße 66",
+        "en": "Schloss Gebesee, listed monument, Lange Straße 66"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Gebesee-Schloss-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gebesee-Schloss-1.jpg/1280px-Gebesee-Schloss-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2657,
+      "height": 1772,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Gebesee-Schloss-1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gebesee-Schloss-1.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gebesee, the frontside of the palace",
+      "alt": {
+        "de": "Gebesee, die Vorderseite des Schlosses",
+        "en": "Gebesee, the frontside of the palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Gebesee%2C_das_Vorderhaus_des_Schlosses.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Gebesee%2C_das_Vorderhaus_des_Schlosses.jpg/1280px-Gebesee%2C_das_Vorderhaus_des_Schlosses.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2657,
+      "height": 1772,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Gebesee, das Vorderhaus des Schlosses.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gebesee,_das_Vorderhaus_des_Schlosses.jpg",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gebesee, front building of the palace",
+      "alt": {
+        "de": "Gebesee, das Vorderhaus des Schlosses",
+        "en": "Gebesee, front building of the palace"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Gebesee",
+      "en": "Gebesee"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Gebesee",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q19308648",
+    "osm": "https://www.openstreetmap.org/way/204248799",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Gebesee"
+  },
+  "meta": {
+    "key": "Q19308648",
+    "osmIds": [
+      "way/204248799"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

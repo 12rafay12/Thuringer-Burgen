@@ -1,0 +1,223 @@
+{
+  "slug": "burgruine-lobenstein",
+  "osmId": "way/28985159",
+  "wikidataId": "Q1015410",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.446096,
+  "lng": 11.640209,
+  "translations": {
+    "de": {
+      "name": "Burgruine Lobenstein",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burgruine Lobenstein befindet sich auf einem Bergkegel inmitten der Altstadt von Bad Lobenstein. Da nur der rund 30 m hohe Bergfried gut erhalten und weithin sichtbar ist, wird heute meist nur vom Alten Turm gesprochen. Der Turm ist das Wahrzeichen der Stadt Bad Lobenstein und heute als Aussichtsturm begehbar.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Lobenstein_(Th%C3%BCringen)",
+        "revision": "259186427",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burgruine Lobenstein",
+      "description": "castle ruin",
+      "summary": "The Burgruine Lobenstein stands on a conical hill in the middle of the old town of Bad Lobenstein. Since only the roughly 30-metre-high keep is well preserved and visible from afar, today it is mostly referred to simply as the Alter Turm (\"Old Tower\"). The tower is the landmark of the town of Bad Lobenstein and can now be climbed as a viewing tower.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Lobenstein_(Th%C3%BCringen)",
+        "revision": "259186427",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Turm_BadLobenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Turm_BadLobenstein.jpg/1280px-Turm_BadLobenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 2448,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Turm BadLobenstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turm_BadLobenstein.jpg",
+      "author": "Michael Leßmann",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:BeoFerguson&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Der Alte und der kleine Turm im winterlichen Bad Lobenstein",
+      "alt": {
+        "de": "Der Alte und der kleine Turm im winterlichen Bad Lobenstein",
+        "en": "The Old Tower and the small tower in wintry Bad Lobenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Schlossberg_21_Bad_Lobenstein_20170705_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Schlossberg_21_Bad_Lobenstein_20170705_001.jpg/1280px-Schlossberg_21_Bad_Lobenstein_20170705_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4016,
+      "thumbWidth": 1280,
+      "thumbHeight": 854,
+      "commonsTitle": "File:Schlossberg 21 Bad Lobenstein 20170705 001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossberg_21_Bad_Lobenstein_20170705_001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bad Lobenstein, Schlossberg 21",
+      "alt": {
+        "de": "Bad Lobenstein, Schlossberg 21",
+        "en": "Bad Lobenstein, Schlossberg 21"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Bad_Lobenstein_mit_Burgruine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bad_Lobenstein_mit_Burgruine.jpg/1280px-Bad_Lobenstein_mit_Burgruine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5547,
+      "height": 3697,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Bad Lobenstein mit Burgruine.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Lobenstein_mit_Burgruine.jpg",
+      "author": "Helmlechner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Helmlechner",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Die Burgruine Lobenstein befindet sich auf einem Bergkegel inmitten der Altstadt von Bad Lobenstein.",
+      "alt": {
+        "de": "Die Burgruine Lobenstein befindet sich auf einem Bergkegel inmitten der Altstadt von Bad Lobenstein",
+        "en": "The Lobenstein castle ruin stands on a conical hill in the middle of the old town of Bad Lobenstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Schloss_Bad_Lobenstein_mit_Altem_Turm_der_Burgruine_Lobenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Schloss_Bad_Lobenstein_mit_Altem_Turm_der_Burgruine_Lobenstein.jpg/1280px-Schloss_Bad_Lobenstein_mit_Altem_Turm_der_Burgruine_Lobenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Bad Lobenstein mit Altem Turm der Burgruine Lobenstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Bad_Lobenstein_mit_Altem_Turm_der_Burgruine_Lobenstein.jpg",
+      "author": "Aagnverglaser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aagnverglaser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Bad Lobenstein mit Altem Turm der Burgruine Lobenstein",
+      "alt": {
+        "de": "Schloss Bad Lobenstein mit Altem Turm der Burgruine Lobenstein",
+        "en": "Bad Lobenstein palace with the Old Tower of the Lobenstein castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Burgruine_Lobenstein_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Burgruine_Lobenstein_%283%29.jpg/1280px-Burgruine_Lobenstein_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burgruine Lobenstein (3).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Lobenstein_(3).jpg",
+      "author": "Aagnverglaser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aagnverglaser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Lobenstein",
+      "alt": {
+        "de": "Burgruine Lobenstein",
+        "en": "Lobenstein castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Burgruine_Lobenstein_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Burgruine_Lobenstein_%282%29.jpg/1280px-Burgruine_Lobenstein_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burgruine Lobenstein (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Lobenstein_(2).jpg",
+      "author": "Aagnverglaser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aagnverglaser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Lobenstein",
+      "alt": {
+        "de": "Burgruine Lobenstein",
+        "en": "Lobenstein castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Burgruine_Lobenstein_mit_Wegweiser_Rennsteig.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Burgruine_Lobenstein_mit_Wegweiser_Rennsteig.jpg/1280px-Burgruine_Lobenstein_mit_Wegweiser_Rennsteig.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3852,
+      "height": 2890,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burgruine Lobenstein mit Wegweiser Rennsteig.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgruine_Lobenstein_mit_Wegweiser_Rennsteig.jpg",
+      "author": "Aagnverglaser",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aagnverglaser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Lobenstein mit Wegweiser Rennsteig",
+      "alt": {
+        "de": "Burgruine Lobenstein mit Wegweiser Rennsteig",
+        "en": "Lobenstein castle ruin with Rennsteig signpost"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Lobenstein",
+      "en": "Bad Lobenstein"
+    },
+    "heritage": [],
+    "uses": [
+      {
+        "kind": "viewpoint",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Lobenstein_(Th%C3%BCringen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1015410",
+    "osm": "https://www.openstreetmap.org/way/28985159",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burgruine_Lobenstein_(Th%C3%BCringen)"
+  },
+  "meta": {
+    "key": "Q1015410",
+    "osmIds": [
+      "way/28985159"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

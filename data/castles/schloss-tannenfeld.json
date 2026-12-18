@@ -1,0 +1,226 @@
+{
+  "slug": "schloss-tannenfeld",
+  "osmId": "way/33114044",
+  "wikidataId": "Q85980871",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.874422,
+  "lng": 12.252606,
+  "translations": {
+    "de": {
+      "name": "Schloss Tannenfeld",
+      "description": "Schloss in Löbichau, Thüringen",
+      "summary": "Das spätbarocke Schlösschen in Tannenfeld bei Löbichau ließ Herzogin Anna Dorothea von Kurland 1800 mit einem Landschaftspark im englischen Stil für den Grafen Alexander Batowski errichten. Tannenfeld wird 1181 bis 1214 erstmals als „Tanniveld“ erwähnt. 1794 hatte Johann Friedrich von Medem das Rittergut Löbichau mit Tannenfeld für seine Schwester Anna Dorothea gekauft. Zusammen mit dem Schloss Löbichau gehörte Tannenfeld zum „Musenhof Löbichau“, zu dessen Gästen Jean Paul und Theodor Körner zählten. Nach dem Tod der Herzogin 1821 wechselten die Besitzer. 1899 erwarb Dr. Arthur Tecklenburg die Anlage und richtete dort eine private Heil- und Pflegeeinrichtung für Gemüts- und Nervenkranke ein.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Schlosspark Tannenfeld: Geschichte.",
+        "url": "https://www.schlosspark-tannenfeld.de/geschichte",
+        "references": [
+          "https://www.schlosspark-tannenfeld.de/geschichte"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Schloss Tannenfeld",
+      "description": "Palace in Löbichau, Thuringia",
+      "summary": "Duchess Anna Dorothea of Courland had the late-Baroque little palace in Tannenfeld near Löbichau built in 1800, with an English-style landscape park, for Count Alexander Batowski. Tannenfeld is first mentioned between 1181 and 1214 as “Tanniveld”. In 1794 Johann Friedrich von Medem had bought the Löbichau manor with Tannenfeld for his sister Anna Dorothea. Together with Schloss Löbichau, Tannenfeld belonged to the “Musenhof Löbichau” (court of the muses), whose guests included Jean Paul and Theodor Körner. After the duchess died in 1821 the owners changed. In 1899 Dr Arthur Tecklenburg bought the estate and set up a private care and treatment home for the mentally and nervously ill.",
+      "source": {
+        "label": "Researched by Claude from: Schlosspark Tannenfeld: Geschichte.",
+        "url": "https://www.schlosspark-tannenfeld.de/geschichte",
+        "references": [
+          "https://www.schlosspark-tannenfeld.de/geschichte"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/TannenfeldSchlo%C3%9F5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/TannenfeldSchlo%C3%9F5.JPG/1280px-TannenfeldSchlo%C3%9F5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3537,
+      "height": 2663,
+      "thumbWidth": 1280,
+      "thumbHeight": 964,
+      "commonsTitle": "File:TannenfeldSchloß5.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TannenfeldSchlo%C3%9F5.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tannenfeld Castle (Löbichau, Altenburger Land district, Thuringia)",
+      "alt": {
+        "de": "Schloß Tannenfeld (Gemeinde Löbichau)",
+        "en": "Tannenfeld Castle (Löbichau, Altenburger Land district, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Tannenfeld_2014-05_1536_Blick_zur_Autobahn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Tannenfeld_2014-05_1536_Blick_zur_Autobahn.jpg/1280px-Tannenfeld_2014-05_1536_Blick_zur_Autobahn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Tannenfeld 2014-05 1536 Blick zur Autobahn.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tannenfeld_2014-05_1536_Blick_zur_Autobahn.jpg",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tannenfeld castle and park near Löbichau, Thuringia, Germany, in May 2014: View towards Bundesautobahn 4",
+      "alt": {
+        "de": "Schloss und Park Tannenfeld bei Löbichau, Thüringen, Deutschland, im Mai 2014: Blick zur Bundesautobahn 4",
+        "en": "Tannenfeld castle and park near Löbichau, Thuringia, Germany, in May 2014: View towards Bundesautobahn 4"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Tannenfeld_2014-05_1539_Park_mit_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Tannenfeld_2014-05_1539_Park_mit_Schloss.jpg/1280px-Tannenfeld_2014-05_1539_Park_mit_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Tannenfeld 2014-05 1539 Park mit Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tannenfeld_2014-05_1539_Park_mit_Schloss.jpg",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tannenfeld castle and park near Löbichau, Thuringia, Germany, in May 2014: View through the park towards the castle",
+      "alt": {
+        "de": "Schloss und Park Tannenfeld bei Löbichau, Thüringen, Deutschland, im Mai 2014: Blick durch den Park auf das Schloss",
+        "en": "Tannenfeld castle and park near Löbichau, Thuringia, Germany, in May 2014: View through the park towards the castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Tannenfeld_2014-05_1540_Park_mit_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Tannenfeld_2014-05_1540_Park_mit_Schloss.jpg/1280px-Tannenfeld_2014-05_1540_Park_mit_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Tannenfeld 2014-05 1540 Park mit Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tannenfeld_2014-05_1540_Park_mit_Schloss.jpg",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tannenfeld castle and park near Löbichau, Thuringia, Germany, in May 2014: View through the park towards the castle",
+      "alt": {
+        "de": "Schloss und Park Tannenfeld bei Löbichau, Thüringen, Deutschland, im Mai 2014: Blick durch den Park auf das Schloss",
+        "en": "Tannenfeld castle and park near Löbichau, Thuringia, Germany, in May 2014: View through the park towards the castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Tannenfeld_2014-05_1542_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tannenfeld_2014-05_1542_Schloss.jpg/1280px-Tannenfeld_2014-05_1542_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Tannenfeld 2014-05 1542 Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tannenfeld_2014-05_1542_Schloss.jpg",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tannenfeld castle and park near Löbichau, Thuringia, Germany, in May 2014: Castle facade",
+      "alt": {
+        "de": "Schloss und Park Tannenfeld bei Löbichau, Thüringen, Deutschland, im Mai 2014: Schlossfassade",
+        "en": "Tannenfeld castle and park near Löbichau, Thuringia, Germany, in May 2014: Castle facade"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Tannenfeld_2014-05_1544_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Tannenfeld_2014-05_1544_Schloss.jpg/1280px-Tannenfeld_2014-05_1544_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Tannenfeld 2014-05 1544 Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tannenfeld_2014-05_1544_Schloss.jpg",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tannenfeld castle and park near Löbichau, Thuringia, Germany, in May 2014: Castle facade",
+      "alt": {
+        "de": "Schloss und Park Tannenfeld bei Löbichau, Thüringen, Deutschland, im Mai 2014: Schlossfassade",
+        "en": "Tannenfeld castle and park near Löbichau, Thuringia, Germany, in May 2014: Castle facade"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Tannenfeld_2014-05_1543_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Tannenfeld_2014-05_1543_Schloss.jpg/1280px-Tannenfeld_2014-05_1543_Schloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6016,
+      "height": 4000,
+      "thumbWidth": 1280,
+      "thumbHeight": 851,
+      "commonsTitle": "File:Tannenfeld 2014-05 1543 Schloss.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tannenfeld_2014-05_1543_Schloss.jpg",
+      "author": "Steffen Löwe",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Steffen_L%C3%B6we_Gera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Tannenfeld castle and park near Löbichau, Thuringia, Germany, in May 2014: Castle facade",
+      "alt": {
+        "de": "Schloss und Park Tannenfeld bei Löbichau, Thüringen, Deutschland, im Mai 2014: Schlossfassade",
+        "en": "Tannenfeld castle and park near Löbichau, Thuringia, Germany, in May 2014: Castle facade"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Löbichau",
+      "en": "Löbichau"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q85980871",
+    "osm": "https://www.openstreetmap.org/way/33114044",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Tannenfeld"
+  },
+  "meta": {
+    "key": "Q85980871",
+    "osmIds": [
+      "way/33114044"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

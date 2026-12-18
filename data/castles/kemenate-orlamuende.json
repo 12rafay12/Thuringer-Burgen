@@ -1,0 +1,217 @@
+{
+  "slug": "kemenate-orlamuende",
+  "osmId": "way/47634507",
+  "wikidataId": "Q1738468",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.776828,
+  "lng": 11.528084,
+  "translations": {
+    "de": {
+      "name": "Kemenate Orlamünde",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Kemenate Orlamünde ist ein Überbleibsel einer Burganlage aus dem 11. und 12. Jahrhundert in Orlamünde oberhalb des Saaletals zwischen Jena und Rudolstadt. Orlamünde ist die einzige thüringische Burg, die auf der um 1300 entstandenen Ebstorfer Weltkarte verzeichnet ist.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Kemenate_Orlam%C3%BCnde",
+        "revision": "241375904",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Kemenate Orlamünde",
+      "description": "castle ruin in Germany",
+      "summary": "The Kemenate Orlamünde is a remnant of a castle complex from the 11th and 12th centuries in Orlamünde above the Saale valley between Jena and Rudolstadt. Orlamünde is the only Thuringian castle recorded on the Ebstorf world map, created around 1300.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Kemenate_Orlam%C3%BCnde",
+        "revision": "241375904",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Kemenate_Orlam%C3%BCnde.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Kemenate_Orlam%C3%BCnde.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1200,
+      "height": 1600,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Kemenate Orlamünde.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kemenate_Orlam%C3%BCnde.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Kemenate in Orlamünde (Thüringen).",
+      "alt": {
+        "de": "Die Kemenate in Orlamünde (Thüringen)",
+        "en": "The chamber building in Orlamünde (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Ziegenr%C3%BCck%2C_boven_op_de_berg_-_Kemenate_Orlam%C3%BCnde_%28overblijfsel_van_de_Burganlage%29_Dm_en_langs_de_rivier_hotel_Am_Schlossberg_IMG_3361_2022-08-11_14.43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Ziegenr%C3%BCck%2C_boven_op_de_berg_-_Kemenate_Orlam%C3%BCnde_%28overblijfsel_van_de_Burganlage%29_Dm_en_langs_de_rivier_hotel_Am_Schlossberg_IMG_3361_2022-08-11_14.43.jpg/1280px-Ziegenr%C3%BCck%2C_boven_op_de_berg_-_Kemenate_Orlam%C3%BCnde_%28overblijfsel_van_de_Burganlage%29_Dm_en_langs_de_rivier_hotel_Am_Schlossberg_IMG_3361_2022-08-11_14.43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3096,
+      "height": 4224,
+      "thumbWidth": 1280,
+      "thumbHeight": 1746,
+      "commonsTitle": "File:Ziegenrück, boven op de berg - Kemenate Orlamünde (overblijfsel van de Burganlage) Dm en langs de rivier hotel Am Schlossberg IMG 3361 2022-08-11 14.43.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ziegenr%C3%BCck,_boven_op_de_berg_-_Kemenate_Orlam%C3%BCnde_(overblijfsel_van_de_Burganlage)_Dm_en_langs_de_rivier_hotel_Am_Schlossberg_IMG_3361_2022-08-11_14.43.jpg",
+      "author": "Michielverbeek",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michielverbeek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ziegenrück, on top of the mountain - Kemenate Orlamünde (rest of the castle complex) and along the river hotel Am Schlossberg",
+      "alt": {
+        "de": "Ziegenrück, oben auf dem Berg - Kemenate Orlamünde (Rest der Burganlage) und entlang des Flusshotels Am Schlossberg",
+        "en": "Ziegenrück, on top of the mountain - Kemenate Orlamünde (rest of the castle complex) and along the river hotel Am"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Orlam%C3%BCnde-Kemenate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Orlam%C3%BCnde-Kemenate.jpg/1280px-Orlam%C3%BCnde-Kemenate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3675,
+      "height": 4900,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Orlamünde-Kemenate.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orlam%C3%BCnde-Kemenate.jpg",
+      "author": "Störfix",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kemenate Orlamünde",
+      "alt": {
+        "de": "Kemenate Orlamünde",
+        "en": "Orlamünde chamber building"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Orlam%C3%BCndeKemenate2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Orlam%C3%BCndeKemenate2.JPG/1280px-Orlam%C3%BCndeKemenate2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:OrlamündeKemenate2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orlam%C3%BCndeKemenate2.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kemenate , the only remaining building of Orlamünde Castle (district: Saale-Holzlandkreis, Thuringia)",
+      "alt": {
+        "de": "Die \"Kemenate\", das einzige erhalten gebliebene Gebäude der Burg Orlamünde",
+        "en": "Kemenate, the only remaining building of Orlamünde Castle (district: Saale-Holzlandkreis, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Saale-Kemenate.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Saale-Kemenate.JPG/1280px-Saale-Kemenate.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Saale-Kemenate.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saale-Kemenate.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Saale river near orlamünde (district: Saale-Holzland-Kreis, Thuringia) with the \"Kemenate\" of Orlamünde Castle",
+      "alt": {
+        "de": "Saale bei Orlamünde mit der \"Kemenate\" der Burg Orlamünde",
+        "en": "Saale river near orlamünde (district: Saale-Holzland-Kreis, Thuringia) with the \"Kemenate\" of Orlamünde Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Orlam%C3%BCndeKemenate1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Orlam%C3%BCndeKemenate1.JPG/1280px-Orlam%C3%BCndeKemenate1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:OrlamündeKemenate1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orlam%C3%BCndeKemenate1.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kemenate, the only remaining building of Orlamünde Castle (district: Saale-Holzlandkreis, Thuringia)",
+      "alt": {
+        "de": "Die \"Kemenate\", das einzige erhalten gebliebene Gebäude der Burg Orlamünde",
+        "en": "Kemenate, the only remaining building of Orlamünde Castle (district: Saale-Holzlandkreis, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Kemenate_orlamuende_march_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Kemenate_orlamuende_march_2025.jpg/1280px-Kemenate_orlamuende_march_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3204,
+      "height": 3377,
+      "thumbWidth": 1280,
+      "thumbHeight": 1349,
+      "commonsTitle": "File:Kemenate orlamuende march 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kemenate_orlamuende_march_2025.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Kemenate in Orlamünde 2025",
+      "alt": {
+        "de": "Kemenate in Orlamünde 2025",
+        "en": "Chamber building in Orlamünde 2025"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Südliches Saaletal",
+      "en": "Südliches Saaletal"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Kemenate_Orlam%C3%BCnde",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1738468",
+    "osm": "https://www.openstreetmap.org/way/47634507",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Kemenate_Orlam%C3%BCnde"
+  },
+  "meta": {
+    "key": "Q1738468",
+    "osmIds": [
+      "way/47634507"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

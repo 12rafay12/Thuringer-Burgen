@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-wilhelmsburg-barchfeld-immelborn",
+  "osmId": "way/98154889",
+  "wikidataId": "Q1768488",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.799835,
+  "lng": 10.296249,
+  "translations": {
+    "de": {
+      "name": "Schloss Wilhelmsburg",
+      "description": "Schloss in Barchfeld, Wartburgkreis, Thüringen",
+      "summary": "Das Schloss Wilhelmsburg ist ein Schloss in der Gemeinde Barchfeld im Wartburgkreis. Es befindet sich neben dem älteren Steinschen Schloss am Westrand der historischen Ortslage und erhebt sich auf dem Gelände einer ehemaligen Wasserburg in der Talaue der Werra. Das Schloss diente von 1956 bis 1990 als Teil einer Fleischwarenfabrik. Es ist ein geschütztes Baudenkmal, wurde im Sommer 2012 von der Gemeinde erworben und soll saniert werden.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Wilhelmsburg_(Barchfeld)",
+        "revision": "251342227",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Wilhelmsburg",
+      "description": "castle in Thuringia, Germany",
+      "summary": "Schloss Wilhelmsburg is a palace in the municipality of Barchfeld in the Wartburgkreis. It is located next to the older Steinsches Schloss on the western edge of the historic village area and rises on the site of a former moated castle in the Werra valley floodplain. From 1956 to 1990 the palace served as part of a meat-processing factory. It is a protected listed building, was acquired by the municipality in the summer of 2012 and is to be restored.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Wilhelmsburg_(Barchfeld)",
+        "revision": "251342227",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Schloss_Wilhelmsburg%2C_Barchfeld%2C_30._Mai_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Schloss_Wilhelmsburg%2C_Barchfeld%2C_30._Mai_2012.jpg/1280px-Schloss_Wilhelmsburg%2C_Barchfeld%2C_30._Mai_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3009,
+      "height": 1977,
+      "thumbWidth": 1280,
+      "thumbHeight": 841,
+      "commonsTitle": "File:Schloss Wilhelmsburg, Barchfeld, 30. Mai 2012.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wilhelmsburg,_Barchfeld,_30._Mai_2012.jpg",
+      "author": "Cosal",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Cosal",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wilhelmsburg castle in Barchfeld, westfront, 30 May 2012",
+      "alt": {
+        "de": "Schloss Wilhelmsburg in Barchfeld, Westfront, 30. Mai 2012",
+        "en": "Wilhelmsburg castle in Barchfeld, westfront, 30 May 2012"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Bachfeld%2C_Landgrafenschloss_Barchfeld-Immelborn_20250328_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bachfeld%2C_Landgrafenschloss_Barchfeld-Immelborn_20250328_0001.jpg/1280px-Bachfeld%2C_Landgrafenschloss_Barchfeld-Immelborn_20250328_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8261,
+      "height": 5504,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Bachfeld, Landgrafenschloss Barchfeld-Immelborn 20250328 0001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bachfeld,_Landgrafenschloss_Barchfeld-Immelborn_20250328_0001.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Barchfeld-Immelborn: Bachfeld, Landgrafenschloss",
+      "alt": {
+        "de": "Barchfeld-Immelborn: Bachfeld, Landgrafenschloss, Schloss Wilhelmsburg",
+        "en": "Barchfeld-Immelborn: Barchfeld, Landgrave's palace, Schloss Wilhelmsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Schloss_Wilhelmsburg_in_Barchfeld%2C_30._Mai_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Schloss_Wilhelmsburg_in_Barchfeld%2C_30._Mai_2012.JPG/1280px-Schloss_Wilhelmsburg_in_Barchfeld%2C_30._Mai_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Wilhelmsburg in Barchfeld, 30. Mai 2012.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wilhelmsburg_in_Barchfeld,_30._Mai_2012.JPG",
+      "author": "Cosal",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Cosal",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wilhelmsburg Castle in Barchfeld, Westfront",
+      "alt": {
+        "de": "Schloss Wilhelmsburg in Barchfeld, Westfront",
+        "en": "Wilhelmsburg Castle in Barchfeld, Westfront"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Schloss_Wilhelmsburg_in_Barchfeld_%28Ost-%2C_R%C3%BCckseite%29%2C_30._Mai_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Schloss_Wilhelmsburg_in_Barchfeld_%28Ost-%2C_R%C3%BCckseite%29%2C_30._Mai_2012.JPG/1280px-Schloss_Wilhelmsburg_in_Barchfeld_%28Ost-%2C_R%C3%BCckseite%29%2C_30._Mai_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Wilhelmsburg in Barchfeld (Ost-, Rückseite), 30. Mai 2012.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Wilhelmsburg_in_Barchfeld_(Ost-,_R%C3%BCckseite),_30._Mai_2012.JPG",
+      "author": "Cosal",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Cosal",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wilhelmsburg castle in Barchfeld, east (rear) side, 30 May 2012",
+      "alt": {
+        "de": "Schloss Wilhelmsburg in Barchfeld; heutige Rückseite mit dem ehemaligen Innenhof",
+        "en": "Wilhelmsburg castle in Barchfeld, east (rear) side, 30 May 2012"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/WAK_Barchfeld_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/WAK_Barchfeld_47.jpg/1280px-WAK_Barchfeld_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WAK Barchfeld 47.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Barchfeld_47.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Barchfeld",
+      "alt": {
+        "de": "Barchfeld, Schloss Wilhelmsburg",
+        "en": "Barchfeld, Schloss Wilhelmsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/WAK_Barchfeld_50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/WAK_Barchfeld_50.jpg/1280px-WAK_Barchfeld_50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WAK Barchfeld 50.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Barchfeld_50.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Barchfeld",
+      "alt": {
+        "de": "Barchfeld, Schloss Wilhelmsburg",
+        "en": "Barchfeld, Schloss Wilhelmsburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/WAK_Barchfeld_54.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/WAK_Barchfeld_54.jpg/1280px-WAK_Barchfeld_54.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WAK Barchfeld 54.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_Barchfeld_54.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Barchfeld, Schloss Wilhelmsburg, Ostseite des Westflügels",
+      "alt": {
+        "de": "Barchfeld, Schloss Wilhelmsburg, Ostseite des Westflügels",
+        "en": "Barchfeld, Schloss Wilhelmsburg, east side of the west wing"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Barchfeld-Immelborn",
+      "en": "Barchfeld-Immelborn"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Wilhelmsburg_(Barchfeld)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1768488",
+    "osm": "https://www.openstreetmap.org/way/98154889",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Wilhelmsburg_(Barchfeld)"
+  },
+  "meta": {
+    "key": "Q1768488",
+    "osmIds": [
+      "way/98154889"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

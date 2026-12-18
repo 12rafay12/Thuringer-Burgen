@@ -1,0 +1,222 @@
+{
+  "slug": "rothenburg",
+  "osmId": "way/204520551",
+  "wikidataId": "Q1366282",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.424143,
+  "lng": 11.065101,
+  "translations": {
+    "de": {
+      "name": "Rothenburg",
+      "description": "Burgruine in Thüringen, Deutschland",
+      "summary": "Die Rothenburg ist die Ruine einer Höhenburg auf 350 m ü. NN in der Gemeinde Steinthaleben im Kyffhäuserkreis, Thüringen. Sie befindet sich auf einem steilen Bergvorsprung am Nordwestrand des Kyffhäusergebirges. Die Burganlage diente der Kontrolle der vorbeiführenden Salzstraße, die von Bad Frankenhausen über den Kyffhäuser nach Kelbra führte. Erhalten geblieben sind Teile des Palas, der Burgkapelle und des Bergfrieds.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Rothenburg_(Th%C3%BCringen)",
+        "revision": "267963007",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Rothenburg",
+      "description": "castle ruin in Thuringia",
+      "summary": "The Rothenburg is the ruin of a hilltop castle at 350 m above sea level in the municipality of Steinthaleben in the Kyffhäuserkreis, Thuringia. It stands on a steep rocky promontory on the northwestern edge of the Kyffhäuser mountains. The castle complex served to control the salt road passing by, which led from Bad Frankenhausen over the Kyffhäuser to Kelbra. Parts of the palas, the castle chapel and the keep have been preserved.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Rothenburg_(Th%C3%BCringen)",
+        "revision": "267963007",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Rothenburg_1900..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Rothenburg_1900..jpg/1280px-Rothenburg_1900..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3387,
+      "height": 2418,
+      "thumbWidth": 1280,
+      "thumbHeight": 914,
+      "commonsTitle": "File:Rothenburg 1900..jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rothenburg_1900..jpg",
+      "author": "Unknown author Unknown author",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burgruine Rothenburg",
+      "alt": {
+        "de": "Burgruine Rothenburg",
+        "en": "Rothenburg castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Rothenburg%2C_Blick_vom_Bergfried_zum_Palas%2C_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rothenburg%2C_Blick_vom_Bergfried_zum_Palas%2C_2004.jpg/1280px-Rothenburg%2C_Blick_vom_Bergfried_zum_Palas%2C_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6912,
+      "height": 4704,
+      "thumbWidth": 1280,
+      "thumbHeight": 871,
+      "commonsTitle": "File:Rothenburg, Blick vom Bergfried zum Palas, 2004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rothenburg,_Blick_vom_Bergfried_zum_Palas,_2004.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "romanische Burg, jetzt komplett privat",
+      "alt": {
+        "de": "Romanische Burg, jetzt komplett privat, Rothenburg",
+        "en": "Romanesque castle, now entirely private, Rothenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ru%C3%AFne_Rothenburg%2C_nabij_Kelbra_Ruine_Rothenburg_bei_Kelbra_%28titel_op_object%29_Ansichten_von_Deutschland_Harz_%28serietitel_op_object%29%2C_RP-F-F13442.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Ru%C3%AFne_Rothenburg%2C_nabij_Kelbra_Ruine_Rothenburg_bei_Kelbra_%28titel_op_object%29_Ansichten_von_Deutschland_Harz_%28serietitel_op_object%29%2C_RP-F-F13442.jpg/1280px-Ru%C3%AFne_Rothenburg%2C_nabij_Kelbra_Ruine_Rothenburg_bei_Kelbra_%28titel_op_object%29_Ansichten_von_Deutschland_Harz_%28serietitel_op_object%29%2C_RP-F-F13442.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5766,
+      "height": 2990,
+      "thumbWidth": 1280,
+      "thumbHeight": 664,
+      "commonsTitle": "File:Ruïne Rothenburg, nabij Kelbra Ruine Rothenburg bei Kelbra (titel op object) Ansichten von Deutschland Harz (serietitel op object), RP-F-F13442.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ru%C3%AFne_Rothenburg,_nabij_Kelbra_Ruine_Rothenburg_bei_Kelbra_(titel_op_object)_Ansichten_von_Deutschland_Harz_(serietitel_op_object),_RP-F-F13442.jpg",
+      "author": "Rijksmuseum",
+      "authorUrl": null,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Identificatie Titel(s): Ruïne Rothenburg, nabij Kelbra. Ruine Rothenburg bei Kelbra (titel op object). Ansichten von Deutschland / Harz (serietitel op object) Objecttype: stereofoto Objectnummer: RP-F-F13442 Opschriften / Merken: nummer, recto, gedrukt: ‘No. 56.’opschrift, recto, gedrukt: ‘Hof-Photograph. Potsdam.’ Vervaardiging Vervaardiger: fotograaf: Hermann Selle (vermeld op object), uitgever: E. Linde & Co (vermeld op object) Plaats vervaardiging: fotograaf: Ruïne Rothenburguitgever: Berlijn Datering: 1868 - 1890 Materiaal: karton fotopapier Techniek: albuminedruk Afmetingen: secundaire drager: h 87 mm × b 176 mm Onderwerp Wat: ruin of a dwelling, house, castle, etc.ruin of a building ~ architecture Waar: Ruïne Rothenburg Verwerving en rechten Verwerving: overdracht van beheer 1994 Copyright: Publiek domein",
+      "alt": {
+        "de": "Ruine Rothenburg bei Kelbra",
+        "en": "Rothenburg ruin near Kelbra"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Gezicht_op_ru%C3%AFne_Rothenburg%2C_nabij_Kelbra_Rothenburg_bei_Kelbra_%28titel_op_object%29_Ansichten_von_Deutschland_Harz_%28serietitel_op_object%29%2C_RP-F-F13443.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Gezicht_op_ru%C3%AFne_Rothenburg%2C_nabij_Kelbra_Rothenburg_bei_Kelbra_%28titel_op_object%29_Ansichten_von_Deutschland_Harz_%28serietitel_op_object%29%2C_RP-F-F13443.jpg/1280px-Gezicht_op_ru%C3%AFne_Rothenburg%2C_nabij_Kelbra_Rothenburg_bei_Kelbra_%28titel_op_object%29_Ansichten_von_Deutschland_Harz_%28serietitel_op_object%29%2C_RP-F-F13443.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5702,
+      "height": 2956,
+      "thumbWidth": 1280,
+      "thumbHeight": 664,
+      "commonsTitle": "File:Gezicht op ruïne Rothenburg, nabij Kelbra Rothenburg bei Kelbra (titel op object) Ansichten von Deutschland Harz (serietitel op object), RP-F-F13443.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gezicht_op_ru%C3%AFne_Rothenburg,_nabij_Kelbra_Rothenburg_bei_Kelbra_(titel_op_object)_Ansichten_von_Deutschland_Harz_(serietitel_op_object),_RP-F-F13443.jpg",
+      "author": "Rijksmuseum",
+      "authorUrl": null,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Identificatie Titel(s): Gezicht op ruïne Rothenburg, nabij Kelbra. Rothenburg bei Kelbra (titel op object). Ansichten von Deutschland / Harz (serietitel op object) Objecttype: stereofoto Objectnummer: RP-F-F13443 Opschriften / Merken: nummer, recto, gedrukt: ‘No. 57.’opschrift, recto, gedrukt: ‘Hof-Photograph. Potsdam.’ Vervaardiging Vervaardiger: fotograaf: Hermann Selle (vermeld op object), uitgever: E. Linde & Co (vermeld op object) Plaats vervaardiging: fotograaf: Ruïne Rothenburguitgever: Berlijn Datering: 1868 - 1890 Materiaal: karton fotopapier Techniek: albuminedruk Afmetingen: secundaire drager: h 87 mm × b 176 mm Onderwerp Wat: landscape with ruins, ruin of a dwelling, house, castle, etc. Waar: Ruïne Rothenburg Verwerving en rechten Verwerving: overdracht van beheer 1994 Copyright: Publiek domein",
+      "alt": {
+        "de": "Blick auf die Ruine Rothenburg bei Kelbra",
+        "en": "View of the Rothenburg ruin near Kelbra"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Fr%C3%BChling_im_Naturpark_Kyffh%C3%A4user_in_Th%C3%BCringen..2H1A9839WI.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Fr%C3%BChling_im_Naturpark_Kyffh%C3%A4user_in_Th%C3%BCringen..2H1A9839WI.JPG/1280px-Fr%C3%BChling_im_Naturpark_Kyffh%C3%A4user_in_Th%C3%BCringen..2H1A9839WI.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Frühling im Naturpark Kyffhäuser in Thüringen..2H1A9839WI.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fr%C3%BChling_im_Naturpark_Kyffh%C3%A4user_in_Th%C3%BCringen..2H1A9839WI.JPG",
+      "author": "Kora27",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Kora27",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kyffhäuser in Thüringen im Frühling 2016: Blick nach Nordwesten über den Wald im Naturschutzgebiet „Rothenburg“ (innerhalb des LSGs Kyffhäuser/ST und im Naturpark Kyffhäuser), oben links die Ruine der Rothenburg ; Bereiche im Hintergrund überwiegend in Sachsen-Anhalt, rechts der Ort Kelbra.",
+      "alt": {
+        "de": "Kyffhäuser in Thüringen im Frühling 2016: Blick nach Nordwesten über den Wald im Naturschutzgebiet „Rothenburg“",
+        "en": "Kyffhäuser in Thuringia in spring 2016: view northwest over the forest in the “Rothenburg” nature reserve"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Wickerode_%28S%C3%BCdharz%29%2C_Blick_zum_Kyffh%C3%A4userdenkmal_und_zur_Rothenburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Wickerode_%28S%C3%BCdharz%29%2C_Blick_zum_Kyffh%C3%A4userdenkmal_und_zur_Rothenburg.JPG/1280px-Wickerode_%28S%C3%BCdharz%29%2C_Blick_zum_Kyffh%C3%A4userdenkmal_und_zur_Rothenburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Wickerode (Südharz), Blick zum Kyffhäuserdenkmal und zur Rothenburg.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wickerode_(S%C3%BCdharz),_Blick_zum_Kyffh%C3%A4userdenkmal_und_zur_Rothenburg.JPG",
+      "author": "Dguendel",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Dguendel&amp;action=edit&amp;redlink=1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Wickerode (Südharz), view to the Kyffhäuser monument and to the castle Rothenburg",
+      "alt": {
+        "de": "Wickerode (Südharz), Blick zum Kyffhäuserdenkmal und zur Rothenburg",
+        "en": "Wickerode (Südharz), view to the Kyffhäuser monument and to the castle Rothenburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Die_Gartenlaube_%281872%29_b_640.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Die_Gartenlaube_%281872%29_b_640.jpg/1280px-Die_Gartenlaube_%281872%29_b_640.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5057,
+      "height": 3403,
+      "thumbWidth": 1280,
+      "thumbHeight": 861,
+      "commonsTitle": "File:Die Gartenlaube (1872) b 640.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1872)_b_640.jpg",
+      "author": "various",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "This image has been extracted from another file",
+      "alt": {
+        "de": "Diese Datei ist ein Ausschnitt aus einer anderen Datei, Rothenburg",
+        "en": "This image has been extracted from another file, Rothenburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Kyffhäuserland",
+      "en": "Kyffhäuserland"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Rothenburg_(Th%C3%BCringen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1366282",
+    "osm": "https://www.openstreetmap.org/way/204520551",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Rothenburg_(Th%C3%BCringen)"
+  },
+  "meta": {
+    "key": "Q1366282",
+    "osmIds": [
+      "way/204520551"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "burg-doelau",
+  "osmId": "way/1257860991",
+  "wikidataId": "Q15793075",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.628206,
+  "lng": 12.184688,
+  "translations": {
+    "de": {
+      "name": "Burg Dölau",
+      "description": "Burg in Deutschland",
+      "summary": "Die Burg Dölau, auch Döhlau geschrieben, ist die Ruine einer Felsenburg auf dem Gebiet des Ortsteils Dölau der Stadt Greiz im Landkreis Greiz in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_D%C3%B6lau",
+        "revision": "267477256",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Dölau",
+      "description": "castle in Germany",
+      "summary": "Burg Dölau, also spelled Döhlau, is the ruin of a rock castle in the district of Dölau of the town of Greiz in the Greiz district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_D%C3%B6lau",
+        "revision": "267477256",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Schloss_D%C3%B6lau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Schloss_D%C3%B6lau.jpg/1280px-Schloss_D%C3%B6lau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2816,
+      "height": 1880,
+      "thumbWidth": 1280,
+      "thumbHeight": 855,
+      "commonsTitle": "File:Schloss Dölau.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_D%C3%B6lau.jpg",
+      "author": "Lucas Friese",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Lucas_Friese",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Castle in Greiz-Dölau",
+      "alt": {
+        "de": "Schloss im Greizer Ortsteil Dölau",
+        "en": "Castle in Greiz-Dölau"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Greiz",
+      "en": "Greiz"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_D%C3%B6lau",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15793075",
+    "osm": "https://www.openstreetmap.org/way/1257860991",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_D%C3%B6lau"
+  },
+  "meta": {
+    "key": "Q15793075",
+    "osmIds": [
+      "way/1257860991"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "slug": "weimarer-stadtschloss",
+  "osmId": "relation/1535311",
+  "wikidataId": "Q878253",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.980661,
+  "lng": 11.33232,
+  "translations": {
+    "de": {
+      "name": "Weimarer Stadtschloss",
+      "description": "Kunstmuseum und Schloss in Deutschland",
+      "summary": "Das Weimarer Stadtschloss, auch bekannt als Weimarer Residenzschloss, ist die ehemalige Residenz der Herzöge und Großherzöge von Sachsen-Weimar-Eisenach am Burgplatz in Weimar. Die klassizistische Vierflügelanlage wurde ab 1789 durch Herzog Carl August von Johann August Arens, Nikolaus Friedrich Thouret, Johann Heinrich Gentz und Clemens Wenzeslaus Coudray erbaut. Hervorzuheben sind die Dichterzimmer, der Festsaal und die Schlosskapelle. Als Teil des Ensembles Klassisches Weimar wurde das Schloss 1998 in die UNESCO-Welterbeliste eingeschrieben.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Weimarer_Stadtschloss",
+        "revision": "270710853",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Weimar",
+      "description": "art museum and palace in Weimar, Germany",
+      "summary": "Schloss Weimar is a Schloss (palace) in Weimar, Thuringia, Germany. It is now called Stadtschloss to distinguish it from other palaces in and around Weimar. The building is located at the north end of the town's park along the Ilm river, Park an der Ilm. It forms part of the World Heritage Site \"Classical Weimar\", along with other sites associated with Weimar's importance as a cultural hub during the late 18th and 19th centuries.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Schloss_Weimar",
+        "revision": "1374700797",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Luftbild_Weimarer_Stadtschloss-0063.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Luftbild_Weimarer_Stadtschloss-0063.jpg/1280px-Luftbild_Weimarer_Stadtschloss-0063.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3913,
+      "height": 2607,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Luftbild Weimarer Stadtschloss-0063.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luftbild_Weimarer_Stadtschloss-0063.jpg",
+      "author": "Raimond Spekking",
+      "authorUrl": "https://www.wikidata.org/wiki/Q108103612",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Luftbild Weimarer Stadtschloss",
+      "alt": {
+        "de": "Luftbild Weimarer Stadtschloss",
+        "en": "Aerial view of the Weimar town palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Weimar_0500_40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Weimar_0500_40.jpg/1280px-Weimar_0500_40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6960,
+      "height": 4640,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Weimar 0500 40.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weimar_0500_40.jpg",
+      "author": "FrDr",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:FrDr&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Stadtschloss Weimar",
+      "alt": {
+        "de": "Stadtschloss Weimar",
+        "en": "Weimar town palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Weimar_700_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Weimar_700_07.jpg/1280px-Weimar_700_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6960,
+      "height": 4640,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Weimar 700 07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weimar_700_07.jpg",
+      "author": "FrDr",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:FrDr&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Stadtschloss Weimar",
+      "alt": {
+        "de": "Stadtschloss Weimar",
+        "en": "Weimar town palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Weimar_700_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Weimar_700_08.jpg/1280px-Weimar_700_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6960,
+      "height": 4640,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Weimar 700 08.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weimar_700_08.jpg",
+      "author": "FrDr",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:FrDr&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Stadtschloss Weimar",
+      "alt": {
+        "de": "Stadtschloss Weimar",
+        "en": "Weimar town palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Weimar_700_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Weimar_700_09.jpg/1280px-Weimar_700_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6960,
+      "height": 4640,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Weimar 700 09.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weimar_700_09.jpg",
+      "author": "FrDr",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:FrDr&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Stadtschloss Weimar",
+      "alt": {
+        "de": "Stadtschloss Weimar",
+        "en": "Weimar town palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Weimar_700_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Weimar_700_10.jpg/1280px-Weimar_700_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6960,
+      "height": 4640,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Weimar 700 10.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weimar_700_10.jpg",
+      "author": "FrDr",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:FrDr&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Stadtschloss Weimar",
+      "alt": {
+        "de": "Stadtschloss Weimar",
+        "en": "Weimar town palace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Stadtschloss_weimar_bastille_ilmpark_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Stadtschloss_weimar_bastille_ilmpark_2025.jpg/1280px-Stadtschloss_weimar_bastille_ilmpark_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6480,
+      "height": 4320,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Stadtschloss weimar bastille ilmpark 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stadtschloss_weimar_bastille_ilmpark_2025.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Stadtschloss Weimar und Bastille vom Ilmpark aus gesehen 2025",
+      "alt": {
+        "de": "Stadtschloss Weimar und Bastille vom Ilmpark aus gesehen 2025",
+        "en": "Weimar town palace and the Bastille seen from the Ilmpark, 2025"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Weimar",
+      "en": "Weimar"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "wikidata"
+      }
+    ]
+  },
+  "links": {
+    "website": "http://www.klassik-stiftung.de/index.php?id=65",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Weimarer_Stadtschloss",
+      "en": "https://en.wikipedia.org/wiki/Schloss_Weimar"
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q878253",
+    "osm": "https://www.openstreetmap.org/relation/1535311",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Weimar"
+  },
+  "meta": {
+    "key": "Q878253",
+    "osmIds": [
+      "relation/1535311"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

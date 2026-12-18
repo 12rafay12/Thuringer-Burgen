@@ -1,0 +1,222 @@
+{
+  "slug": "orangerie-meuselwitz",
+  "osmId": "way/204323429",
+  "wikidataId": "Q18572060",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.046035,
+  "lng": 12.29625,
+  "translations": {
+    "de": {
+      "name": "Orangerie Meuselwitz",
+      "description": "historisches Gebäude im hinteren Teil des ehemaligen Schlossparks Meuselwitz",
+      "summary": "Die Orangerie Meuselwitz ist ein historisches Gebäude im hinteren Teil des ehemaligen Schlossparks, heute Von-Seckendorff-Park, in der Stadt Meuselwitz im Landkreis Altenburger Land in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Orangerie_Meuselwitz",
+        "revision": "244669296",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Orangerie Meuselwitz",
+      "description": "historic building in the rear part of the former Meuselwitz palace park",
+      "summary": "The Orangerie Meuselwitz is a historic building in the rear part of the former palace park, today the Von-Seckendorff-Park, in the town of Meuselwitz in the Altenburger Land district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Orangerie_Meuselwitz",
+        "revision": "244669296",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Orangerie_Meuselwitz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Orangerie_Meuselwitz.JPG/1280px-Orangerie_Meuselwitz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Orangerie Meuselwitz.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orangerie_Meuselwitz.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Orangerie in Meuselwitz (Thüringen).",
+      "alt": {
+        "de": "Die Orangerie in Meuselwitz (Thüringen)",
+        "en": "The orangery in Meuselwitz (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/MeuselwitzOrangerieF1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/MeuselwitzOrangerieF1.JPG/1280px-MeuselwitzOrangerieF1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3523,
+      "height": 2688,
+      "thumbWidth": 1280,
+      "thumbHeight": 977,
+      "commonsTitle": "File:MeuselwitzOrangerieF1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MeuselwitzOrangerieF1.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Orangery in Von Seckendorff Park in Meuselwitz (Altenburger Land district, Thuringia)",
+      "alt": {
+        "de": "Orangerie im Meuselwitzer Von-Seckendorff-Park",
+        "en": "Orangery in Von Seckendorff Park in Meuselwitz (Altenburger Land district, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/MeuselwitzOrangerieF2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/MeuselwitzOrangerieF2.JPG/1280px-MeuselwitzOrangerieF2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3518,
+      "height": 2689,
+      "thumbWidth": 1280,
+      "thumbHeight": 978,
+      "commonsTitle": "File:MeuselwitzOrangerieF2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MeuselwitzOrangerieF2.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Orangery in Von Seckendorff Park in Meuselwitz (Altenburger Land district, Thuringia)",
+      "alt": {
+        "de": "Orangerie im Meuselwitzer Von-Seckendorff-Park",
+        "en": "Orangery in Von Seckendorff Park in Meuselwitz (Altenburger Land district, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Figur_Park_Meuselwitz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Figur_Park_Meuselwitz.JPG/1280px-Figur_Park_Meuselwitz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Figur Park Meuselwitz.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Figur_Park_Meuselwitz.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eine der beiden Figuren am Eingang der Orangerie in Meuselwitz (Thüringen).",
+      "alt": {
+        "de": "Eine der beiden Figuren am Eingang der Orangerie in Meuselwitz (Thüringen)",
+        "en": "One of the two figures at the entrance of the orangery in Meuselwitz (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Figur_Park_Meuselwitz2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Figur_Park_Meuselwitz2.JPG/1280px-Figur_Park_Meuselwitz2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Figur Park Meuselwitz2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Figur_Park_Meuselwitz2.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Eine der beiden Figuren am Eingang der Orangerie in Meuselwitz (Thüringen).",
+      "alt": {
+        "de": "Eine der beiden Figuren am Eingang der Orangerie in Meuselwitz (Thüringen)",
+        "en": "One of the two figures at the entrance of the orangery in Meuselwitz (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Park_Meuselwitz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Park_Meuselwitz.JPG/1280px-Park_Meuselwitz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Park Meuselwitz.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Park_Meuselwitz.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Gesamtansicht des Parks in Meuselwitz (Thüringen). In der Mitte die Orangerie, rechts und links Vogelvolieren, davor Statuen von Merkur und Neptun.",
+      "alt": {
+        "de": "Gesamtansicht des Parks in Meuselwitz (Thüringen)",
+        "en": "Overall view of the park in Meuselwitz (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Mittelteil_Orangerie_Meuselwitz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Mittelteil_Orangerie_Meuselwitz.JPG/1280px-Mittelteil_Orangerie_Meuselwitz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 2560,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Mittelteil Orangerie Meuselwitz.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mittelteil_Orangerie_Meuselwitz.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Der Mittelteil der Orangerie in Meuselwitz (Thüringen).",
+      "alt": {
+        "de": "Der Mittelteil der Orangerie in Meuselwitz (Thüringen)",
+        "en": "The central part of the orangery in Meuselwitz (Thuringia)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Meuselwitz",
+      "en": "Meuselwitz"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Orangerie_Meuselwitz",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18572060",
+    "osm": "https://www.openstreetmap.org/way/204323429",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Orangerie_Meuselwitz"
+  },
+  "meta": {
+    "key": "Q18572060",
+    "osmIds": [
+      "way/204323429"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

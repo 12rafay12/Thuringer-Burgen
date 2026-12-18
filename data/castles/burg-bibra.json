@@ -1,0 +1,222 @@
+{
+  "slug": "burg-bibra",
+  "osmId": "way/204038623",
+  "wikidataId": "Q19276032",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 50.470482,
+  "lng": 10.439795,
+  "translations": {
+    "de": {
+      "name": "Burg Bibra",
+      "description": "Burg in Grabfeld, Landkreis Schmalkalden-Meiningen, Thüringen",
+      "summary": "Die Burg Bibra ist eine Burg im Ortsteil Bibra der Gemeinde Grabfeld im Landkreis Schmalkalden-Meiningen in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Bibra",
+        "revision": "264045426",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Castle Bibra",
+      "description": "castle in Thuringia, Germany",
+      "summary": "Burg Bibra is a castle in the district of Bibra in the municipality of Grabfeld in the Schmalkalden-Meiningen district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Bibra",
+        "revision": "264045426",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Bibra%2C_Burg_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bibra%2C_Burg_%282%29.JPG/1280px-Bibra%2C_Burg_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Bibra, Burg (2).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bibra,_Burg_(2).JPG",
+      "author": "Ralf 69",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Ralf_69&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bibra Castle",
+      "alt": {
+        "de": "Burg Bibra",
+        "en": "Bibra Castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Bibra_Burg-20080806-RM-112708.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bibra_Burg-20080806-RM-112708.jpg/1280px-Bibra_Burg-20080806-RM-112708.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Bibra Burg-20080806-RM-112708.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bibra_Burg-20080806-RM-112708.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bibra castle",
+      "alt": {
+        "de": "Burg Bibra",
+        "en": "Bibra castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Bibra_Burg-20080806-RM-113656.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Bibra_Burg-20080806-RM-113656.jpg/1280px-Bibra_Burg-20080806-RM-113656.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Bibra Burg-20080806-RM-113656.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bibra_Burg-20080806-RM-113656.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bibra castle",
+      "alt": {
+        "de": "Burg Bibra",
+        "en": "Bibra castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Bibra_Burg-20080806-RM-112836.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bibra_Burg-20080806-RM-112836.jpg/1280px-Bibra_Burg-20080806-RM-112836.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2736,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Bibra Burg-20080806-RM-112836.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bibra_Burg-20080806-RM-112836.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bibra castle",
+      "alt": {
+        "de": "Burg Bibra",
+        "en": "Bibra castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Bibra_Burg-20080806-RM-113348.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Bibra_Burg-20080806-RM-113348.jpg/1280px-Bibra_Burg-20080806-RM-113348.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2736,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Bibra Burg-20080806-RM-113348.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bibra_Burg-20080806-RM-113348.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bibra castle",
+      "alt": {
+        "de": "Burg Bibra",
+        "en": "Bibra castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Bibra_Burg-20080806-RM-113529.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Bibra_Burg-20080806-RM-113529.jpg/1280px-Bibra_Burg-20080806-RM-113529.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2736,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Bibra Burg-20080806-RM-113529.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bibra_Burg-20080806-RM-113529.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Bibra castle",
+      "alt": {
+        "de": "Burg Bibra",
+        "en": "Bibra castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Bibra_Burg-20080806-RM-114639.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Bibra_Burg-20080806-RM-114639.jpg/1280px-Bibra_Burg-20080806-RM-114639.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2344,
+      "height": 3389,
+      "thumbWidth": 1280,
+      "thumbHeight": 1851,
+      "commonsTitle": "File:Bibra Burg-20080806-RM-114639.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bibra_Burg-20080806-RM-114639.jpg",
+      "author": "Ermell",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Door in the tower of Bibra Castle",
+      "alt": {
+        "de": "Tür im Turm der Burg Bibra",
+        "en": "Door in the tower of Bibra Castle"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Grabfeld",
+      "en": "Grabfeld"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.burg-bibra.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Bibra",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q19276032",
+    "osm": "https://www.openstreetmap.org/way/204038623",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Bibra"
+  },
+  "meta": {
+    "key": "Q19276032",
+    "osmIds": [
+      "way/204038623"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

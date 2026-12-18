@@ -1,0 +1,222 @@
+{
+  "slug": "burg-ehrenstein-thueringen",
+  "osmId": "way/204522571",
+  "wikidataId": "Q1011550",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.75484,
+  "lng": 11.17737,
+  "translations": {
+    "de": {
+      "name": "Burg Ehrenstein (Thüringen)",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burg Ehrenstein ist die Burgruine des ehemaligen Grafenschlosses oberhalb von Ehrenstein, einem Ortsteil der Stadt Stadtilm, im Ilm-Kreis in Mittelthüringen. Die Ruine der Höhenburg liegt bei 420 m ü. NN auf dem westlichen Ausläufers eines Muschelkalk-Felsensporns, des Buchenbergs.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Ehrenstein_(Th%C3%BCringen)",
+        "revision": "268066802",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Ehrenstein (Thüringen)",
+      "description": "castle",
+      "summary": "Burg Ehrenstein is the castle ruin of the former count's palace above Ehrenstein, a district of the town of Stadtilm, in the Ilm-Kreis in Central Thuringia. The ruin of the hilltop castle lies at 420 m above sea level on the western foothill of a Muschelkalk rocky spur, the Buchenberg.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Ehrenstein_(Th%C3%BCringen)",
+        "revision": "268066802",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Ehrenstein-L%C3%B6hring.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Ehrenstein-L%C3%B6hring.JPG/1280px-Ehrenstein-L%C3%B6hring.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1818,
+      "height": 1239,
+      "thumbWidth": 1280,
+      "thumbHeight": 872,
+      "commonsTitle": "File:Ehrenstein-Löhring.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ehrenstein-L%C3%B6hring.JPG",
+      "author": "Frederik Löhring",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Ehrenstein in Thüringen von Süden aus.",
+      "alt": {
+        "de": "Burg Ehrenstein in Thüringen von Süden aus",
+        "en": "Burg Ehrenstein in Thuringia from the south"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Ehrenstein_castle_ruins%2C_Germany%2C_Thuringia%2C_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ehrenstein_castle_ruins%2C_Germany%2C_Thuringia%2C_2021.jpg/1280px-Ehrenstein_castle_ruins%2C_Germany%2C_Thuringia%2C_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Ehrenstein castle ruins, Germany, Thuringia, 2021.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ehrenstein_castle_ruins,_Germany,_Thuringia,_2021.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Ehrenstein castle ruins, Germany, Thuringia, 2021",
+      "alt": {
+        "de": "Ruine der Burg Ehrenstein, Thüringen, Deutschland, 2021",
+        "en": "Ehrenstein castle ruins, Germany, Thuringia, 2021"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ehrenstein_castle_ruins%2C%2C_Germany%2C_Thuringia_Oct_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ehrenstein_castle_ruins%2C%2C_Germany%2C_Thuringia_Oct_2021.jpg/1280px-Ehrenstein_castle_ruins%2C%2C_Germany%2C_Thuringia_Oct_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Ehrenstein castle ruins,, Germany, Thuringia Oct 2021.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ehrenstein_castle_ruins,,_Germany,_Thuringia_Oct_2021.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Ehrenstein castle ruins,, Germany, Thuringia Oct 2021",
+      "alt": {
+        "de": "Ruine der Burg Ehrenstein, Thüringen, Deutschland, Oktober 2021",
+        "en": "Ehrenstein castle ruins,, Germany, Thuringia Oct 2021"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Ehrenstein_2013-03-25_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Ehrenstein_2013-03-25_28.jpg/1280px-Ehrenstein_2013-03-25_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Ehrenstein 2013-03-25 28.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ehrenstein_2013-03-25_28.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2013 in Ehrenstein",
+      "alt": {
+        "de": "Bild von Burg Ehrenstein (Thüringen)",
+        "en": "Picture of Burg Ehrenstein (Thüringen)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/19850707311NR_Ehrenstein_%28Ilmtal%29_Burgruine_Ehrenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/19850707311NR_Ehrenstein_%28Ilmtal%29_Burgruine_Ehrenstein.jpg/1280px-19850707311NR_Ehrenstein_%28Ilmtal%29_Burgruine_Ehrenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3000,
+      "height": 1950,
+      "thumbWidth": 1280,
+      "thumbHeight": 832,
+      "commonsTitle": "File:19850707311NR Ehrenstein (Ilmtal) Burgruine Ehrenstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:19850707311NR_Ehrenstein_(Ilmtal)_Burgruine_Ehrenstein.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "07.07.1985 DDR 5211 [99326] Ehrenstein (Ilmtal), Dorfstraße: Burgruine Ehrenstein (GMP: 50.754792,11.177413). Die heute vorhandenen Mauerreste stammen mehrheitlich aus einer Bauphase im 14. Jahrhundert. Vermutlich befand sich die Burg von Anfang an in Besitz der Grafen von Schwarzburg. 1275 ging sie in den Besitz der Blankenburger Linie über. Ein großer Ausbauschub fällt in die Mitte des 14. Jahrhunderts, als Graf Günther VVVIII. kaiserlicher Hofmeister und Hofrichter war und seine Familie einen Höhepunkt ihrer Bedeutung erlebte. Ab 1587 verfiel die Burg zusehends. 1645 wurde das Hauptgebäude in Stand gesetzt. 1692 wurde das Schloß vollkommen geräumt. Ende des 18. Jahrhunderts setzte ein Umdenken ein. Ende des 18. Jahrhunderts setzte ein Umdenken ein. Um 1900 gründete sich eine Burggemeinde zur Pflege der Ruine. [F19850707A41.jpg]19850707311NR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Burg Ehrenstein (Thüringen)",
+        "en": "Picture of Burg Ehrenstein (Thüringen)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/19850707300NR_Ehrenstein_%28Ilmtal%29_Burgruine_Ehrenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/19850707300NR_Ehrenstein_%28Ilmtal%29_Burgruine_Ehrenstein.jpg/1280px-19850707300NR_Ehrenstein_%28Ilmtal%29_Burgruine_Ehrenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3000,
+      "height": 1862,
+      "thumbWidth": 1280,
+      "thumbHeight": 794,
+      "commonsTitle": "File:19850707300NR Ehrenstein (Ilmtal) Burgruine Ehrenstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:19850707300NR_Ehrenstein_(Ilmtal)_Burgruine_Ehrenstein.jpg",
+      "author": "Jörg Blobelt",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28598952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "07.07.1985 DDR 5211 [99326] Ehrenstein (Ilmtal), Dorfstraße: Burgruine Ehrenstein (GMP: 50.754792,11.177413). Die heute vorhandenen Mauerreste stammen mehrheitlich aus einer Bauphase im 14. Jahrhundert. Vermutlich befand sich die Burg von Anfang an in Besitz der Grafen von Schwarzburg. 1275 ging sie in den Besitz der Blankenburger Linie über. Ein großer Ausbauschub fällt in die Mitte des 14. Jahrhunderts, als Graf Günther VVVIII. kaiserlicher Hofmeister und Hofrichter war und seine Familie einen Höhepunkt ihrer Bedeutung erlebte. Ab 1587 verfiel die Burg zusehends. 1645 wurde das Hauptgebäude in Stand gesetzt. 1692 wurde das Schloß vollkommen geräumt. Ende des 18. Jahrhunderts setzte ein Umdenken ein. Ende des 18. Jahrhunderts setzte ein Umdenken ein. Um 1900 gründete sich eine Burggemeinde zur Pflege der Ruine. [F19850707A37.jpg]19850707300NR.JPG(c)Blobelt",
+      "alt": {
+        "de": "Bild von Burg Ehrenstein (Thüringen)",
+        "en": "Picture of Burg Ehrenstein (Thüringen)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Ehrenstein_2013-03-25_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ehrenstein_2013-03-25_29.jpg/1280px-Ehrenstein_2013-03-25_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2736,
+      "height": 3648,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Ehrenstein 2013-03-25 29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ehrenstein_2013-03-25_29.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "2013 in Ehrenstein",
+      "alt": {
+        "de": "Bild von Burg Ehrenstein (Thüringen)",
+        "en": "Picture of Burg Ehrenstein (Thüringen)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Stadtilm",
+      "en": "Stadtilm"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Ehrenstein_(Th%C3%BCringen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1011550",
+    "osm": "https://www.openstreetmap.org/way/204522571",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Ehrenstein_(Th%C3%BCringen)"
+  },
+  "meta": {
+    "key": "Q1011550",
+    "osmIds": [
+      "way/204522571"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

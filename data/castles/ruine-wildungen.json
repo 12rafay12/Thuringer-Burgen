@@ -1,0 +1,66 @@
+{
+  "slug": "ruine-wildungen",
+  "osmId": "way/1173081411",
+  "wikidataId": null,
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.480083,
+  "lng": 10.358583,
+  "translations": {
+    "de": {
+      "name": "Ruine Wildungen",
+      "description": "Burgruine in Leinefelde-Worbis, Thüringen",
+      "summary": "Die Ruine Wildungen liegt in der Gemarkung Brehme im Landkreis Eichsfeld. Ein Dorf Wildungen wird 1263 als Lehen von Bodenstein genannt. Über die Ruine ist wenig gesichert. Es gibt zwei Überlieferungen: Sie soll der Rest des Kirchturms der Dorfkirche Wildungen sein, oder sie soll von einem Raubschloss stammen, das Herzog Albert von Braunschweig zerstörte.",
+      "source": {
+        "label": "Recherchiert von Claude aus: VG Lindenberg/Eichsfeld: Sehenswertes in der VG.",
+        "url": "https://www.lindenberg-eichsfeld.de/tourismus__freizeit/ausflugsziele/in_der_vg/index_ger.html",
+        "references": [
+          "https://www.lindenberg-eichsfeld.de/tourismus__freizeit/ausflugsziele/in_der_vg/index_ger.html"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Ruine Wildungen",
+      "description": "Castle ruin in Leinefelde-Worbis, Thuringia",
+      "summary": "The Wildungen ruin lies in the parish area of Brehme in the Eichsfeld district. A village called Wildungen is named in 1263 as a fief of Bodenstein. Little is certain about the ruin. There are two traditions: it is said to be the remains of the church tower of the village church of Wildungen, or to come from a robber castle that Duke Albert of Brunswick destroyed.",
+      "source": {
+        "label": "Researched by Claude from: VG Lindenberg/Eichsfeld: Sehenswertes in der VG.",
+        "url": "https://www.lindenberg-eichsfeld.de/tourismus__freizeit/ausflugsziele/in_der_vg/index_ger.html",
+        "references": [
+          "https://www.lindenberg-eichsfeld.de/tourismus__freizeit/ausflugsziele/in_der_vg/index_ger.html"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Leinefelde-Worbis",
+      "en": "Leinefelde-Worbis"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/way/1173081411",
+    "commons": null
+  },
+  "meta": {
+    "key": "way/1173081411",
+    "osmIds": [
+      "way/1173081411"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

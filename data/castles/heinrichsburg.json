@@ -1,0 +1,62 @@
+{
+  "slug": "heinrichsburg",
+  "osmId": "node/297737427",
+  "wikidataId": "Q15814901",
+  "type": "schloss",
+  "condition": "ruin",
+  "lat": 51.563419,
+  "lng": 10.850099,
+  "translations": {
+    "de": {
+      "name": "Heinrichsburg",
+      "description": "Schloss in Deutschland",
+      "summary": "Die Heinrichsburg Neustadt ist eine abgegangene Spornburg in der Flur von Neustadt/Harz im Landkreis Nordhausen in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Heinrichsburg_(Neustadt)",
+        "revision": "272849902",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Heinrichsburg",
+      "description": "palace in Germany",
+      "summary": "The Heinrichsburg Neustadt is a lost spur castle in the Neustadt/Harz area in the Nordhausen district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Heinrichsburg_(Neustadt)",
+        "revision": "272849902",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Neustadt/Harz",
+      "en": "Neustadt/Harz"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Heinrichsburg_(Neustadt)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15814901",
+    "osm": "https://www.openstreetmap.org/node/297737427",
+    "commons": null
+  },
+  "meta": {
+    "key": "Q15814901",
+    "osmIds": [
+      "node/297737427"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

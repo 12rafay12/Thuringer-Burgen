@@ -1,0 +1,217 @@
+{
+  "slug": "schloss-tonna",
+  "osmId": "way/264594740",
+  "wikidataId": "Q18604025",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 51.09163,
+  "lng": 10.727704,
+  "translations": {
+    "de": {
+      "name": "Schloss Tonna",
+      "description": "mittelalterliche Wasserburg in Gräfentonna, einem Ortsteil von Tonna im Landkreis Gotha in Thüringen, Deutschland",
+      "summary": "Burg Tonna, auch Kettenburg genannt, ist eine mittelalterliche Wasserburg in Gräfentonna, einem Ortsteil von Tonna im Landkreis Gotha in Thüringen. Die bauliche Anlage wurde mehrfach umgebaut und vergrößert und diente über einen Zeitraum von 130 Jahren bis 1989 als Justizvollzugsanstalt. Zusammen mit der Vorburg ist sie als Einzeldenkmal in der Liste der Kulturdenkmale im Kreis Gotha eingetragen und unterliegt so den Vorschriften des Thüringer Denkmalschutzgesetzes.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Tonna",
+        "revision": "267749233",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Tonna",
+      "description": "medieval moated castle in Gräfentonna, a district of Tonna in the Gotha district in Thuringia, Germany",
+      "summary": "Burg Tonna, also called Kettenburg, is a medieval moated castle in Gräfentonna, a district of Tonna in the Gotha district in Thuringia. The complex was converted and enlarged several times and served as a prison for a period of 130 years until 1989. Together with the outer bailey it is entered as an individual monument in the list of cultural monuments in the Gotha district and is thus subject to the provisions of the Thuringian Monument Protection Act.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Tonna",
+        "revision": "267749233",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Kettenburg_Gr%C3%A4fentonna.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Kettenburg_Gr%C3%A4fentonna.JPG/1280px-Kettenburg_Gr%C3%A4fentonna.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3752,
+      "height": 3106,
+      "thumbWidth": 1280,
+      "thumbHeight": 1060,
+      "commonsTitle": "File:Kettenburg Gräfentonna.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kettenburg_Gr%C3%A4fentonna.JPG",
+      "author": "Michael Sander",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michael_Sander",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Kettenburg in Gräfentonna (Thüringen).",
+      "alt": {
+        "de": "Die Kettenburg in Gräfentonna (Thüringen)",
+        "en": "The Kettenburg in Gräfentonna (Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Kellerhof_Gr%C3%A4fentonna%2C_EG_genordet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Kellerhof_Gr%C3%A4fentonna%2C_EG_genordet.jpg/1280px-Kellerhof_Gr%C3%A4fentonna%2C_EG_genordet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 10753,
+      "height": 13465,
+      "thumbWidth": 1280,
+      "thumbHeight": 1603,
+      "commonsTitle": "File:Kellerhof Gräfentonna, EG genordet.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kellerhof_Gr%C3%A4fentonna,_EG_genordet.jpg",
+      "author": "Elmar Nolte",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Elmar_Nolte",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kellerhof Gräfentonna, EG genordet",
+      "alt": {
+        "de": "Kellerhof Gräfentonna, EG genordet",
+        "en": "Kellerhof Gräfentonna, ground floor, oriented north"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Burg_Gr%C3%A4fentonna_1677_genordet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Burg_Gr%C3%A4fentonna_1677_genordet.jpg/1280px-Burg_Gr%C3%A4fentonna_1677_genordet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 9839,
+      "height": 10585,
+      "thumbWidth": 1280,
+      "thumbHeight": 1377,
+      "commonsTitle": "File:Burg Gräfentonna 1677 genordet.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Gr%C3%A4fentonna_1677_genordet.jpg",
+      "author": "Umzeichnung durch Beatrice Waldheim, um 1900",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Grundriss Burg Gräfentonna 1677 genordet",
+      "alt": {
+        "de": "Grundriss Burg Gräfentonna 1677 genordet",
+        "en": "Burg Gräfentonna, ground plan 1677, oriented north"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Burg_Gr%C3%A4fentonna_1677.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Burg_Gr%C3%A4fentonna_1677.jpg/1280px-Burg_Gr%C3%A4fentonna_1677.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5909,
+      "height": 7259,
+      "thumbWidth": 1280,
+      "thumbHeight": 1572,
+      "commonsTitle": "File:Burg Gräfentonna 1677.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg_Gr%C3%A4fentonna_1677.jpg",
+      "author": "unbekannt (1677)",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Burg Gräfentonna Grundriss 1677",
+      "alt": {
+        "de": "Burg Gräfentonna Grundriss 1677",
+        "en": "Burg Gräfentonna, ground plan 1677"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Schloss_Tonna_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Schloss_Tonna_03.jpg/1280px-Schloss_Tonna_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss Tonna 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Tonna_03.jpg",
+      "author": "Elmar Nolte",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Elmar_Nolte",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Tonna in Gräfentonna (auch \"Kettenburg\" genannt)",
+      "alt": {
+        "de": "Schloss Tonna in Gräfentonna (auch \"Kettenburg\" genannt)",
+        "en": "Schloss Tonna in Gräfentonna (also called “Kettenburg”)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Schloss_Tonna_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Schloss_Tonna_05.jpg/1280px-Schloss_Tonna_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss Tonna 05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Tonna_05.jpg",
+      "author": "Elmar Nolte",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Elmar_Nolte",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Tonna in Gräfentonna (auch \"Kettenburg\" genannt)",
+      "alt": {
+        "de": "Schloss Tonna in Gräfentonna (auch \"Kettenburg\" genannt)",
+        "en": "Schloss Tonna in Gräfentonna (also called “Kettenburg”)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Schloss_Tonna_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Schloss_Tonna_06.jpg/1280px-Schloss_Tonna_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3456,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Schloss Tonna 06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Tonna_06.jpg",
+      "author": "Elmar Nolte",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Elmar_Nolte",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Tonna in Gräfentonna (auch \"Kettenburg\" genannt)",
+      "alt": {
+        "de": "Schloss Tonna in Gräfentonna (auch \"Kettenburg\" genannt)",
+        "en": "Schloss Tonna in Gräfentonna (also called “Kettenburg”)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Tonna",
+      "en": "Tonna"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": "https://www.schlosstonna.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Tonna",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q18604025",
+    "osm": "https://www.openstreetmap.org/way/264594740",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Tonna"
+  },
+  "meta": {
+    "key": "Q18604025",
+    "osmIds": [
+      "way/264594740"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

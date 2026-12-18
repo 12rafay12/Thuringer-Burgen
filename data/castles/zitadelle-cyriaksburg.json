@@ -1,0 +1,222 @@
+{
+  "slug": "zitadelle-cyriaksburg",
+  "osmId": "way/204237073",
+  "wikidataId": "Q206172",
+  "type": "festung",
+  "condition": "unknown",
+  "lat": 50.967377,
+  "lng": 11.007145,
+  "translations": {
+    "de": {
+      "name": "Zitadelle Cyriaksburg",
+      "description": "Befestigungsanlage in Erfurt",
+      "summary": "Die Zitadelle Cyriaksburg im Südwesten der thüringischen Landeshauptstadt Erfurt ist eine ursprünglich städtische, später schwedische, kurmainzische und preußische Stadtfestung des 17. bis 19. Jahrhunderts. Sie liegt auf dem 265 Meter hohen Cyriaksberg, inmitten des egaparks Erfurt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Zitadelle_Cyriaksburg",
+        "revision": "263435872",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Citadel Cyriaksburg",
+      "description": "fort in Erfurt, Thuringia, Germany",
+      "summary": "The Zitadelle Cyriaksburg in the southwest of the Thuringian state capital Erfurt is a town fortress of the 17th to 19th centuries that was originally municipal and later Swedish, Electoral Mainz and Prussian. It stands on the 265-metre-high Cyriaksberg, in the middle of the egapark Erfurt.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Zitadelle_Cyriaksburg",
+        "revision": "263435872",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Luftbild_ZitadelleCyriaksburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Luftbild_ZitadelleCyriaksburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1158,
+      "height": 768,
+      "thumbWidth": 1280,
+      "thumbHeight": 849,
+      "commonsTitle": "File:Luftbild ZitadelleCyriaksburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luftbild_ZitadelleCyriaksburg.jpg",
+      "author": "TomKidd",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Luftbild von der Zitadelle Cyriaksburg aus Richtung Osten",
+      "alt": {
+        "de": "Luftbild von der Zitadelle Cyriaksburg aus Richtung Osten",
+        "en": "Aerial view of the Cyriaksburg citadel from the east"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Zitadelle_Cyriaksburg_Erfurt_20200904_116.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Zitadelle_Cyriaksburg_Erfurt_20200904_116.jpg/1280px-Zitadelle_Cyriaksburg_Erfurt_20200904_116.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6048,
+      "height": 4024,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Zitadelle Cyriaksburg Erfurt 20200904 116.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zitadelle_Cyriaksburg_Erfurt_20200904_116.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt: Zitadelle Cyriaksburg",
+      "alt": {
+        "de": "Erfurt: Zitadelle Cyriaksburg",
+        "en": "Erfurt: Cyriaksburg citadel"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Zitadelle_Cyriaksburg_Erfurt_20200904_117.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Zitadelle_Cyriaksburg_Erfurt_20200904_117.jpg/1280px-Zitadelle_Cyriaksburg_Erfurt_20200904_117.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6048,
+      "height": 4024,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Zitadelle Cyriaksburg Erfurt 20200904 117.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zitadelle_Cyriaksburg_Erfurt_20200904_117.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt: Zitadelle Cyriaksburg",
+      "alt": {
+        "de": "Erfurt: Zitadelle Cyriaksburg",
+        "en": "Erfurt: Cyriaksburg citadel"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Zitadelle_Cyriaksburg_Erfurt_20200904_118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Zitadelle_Cyriaksburg_Erfurt_20200904_118.jpg/1280px-Zitadelle_Cyriaksburg_Erfurt_20200904_118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6048,
+      "height": 4024,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Zitadelle Cyriaksburg Erfurt 20200904 118.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zitadelle_Cyriaksburg_Erfurt_20200904_118.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt: Zitadelle Cyriaksburg",
+      "alt": {
+        "de": "Erfurt: Zitadelle Cyriaksburg",
+        "en": "Erfurt: Cyriaksburg citadel"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Zitadelle_Cyriaksburg_Erfurt_20200904_121.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Zitadelle_Cyriaksburg_Erfurt_20200904_121.jpg/1280px-Zitadelle_Cyriaksburg_Erfurt_20200904_121.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6048,
+      "height": 4024,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Zitadelle Cyriaksburg Erfurt 20200904 121.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zitadelle_Cyriaksburg_Erfurt_20200904_121.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt: Zitadelle Cyriaksburg",
+      "alt": {
+        "de": "Erfurt: Zitadelle Cyriaksburg",
+        "en": "Erfurt: Cyriaksburg citadel"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Zitadelle_Cyriaksburg_Erfurt_20200904_130.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Zitadelle_Cyriaksburg_Erfurt_20200904_130.jpg/1280px-Zitadelle_Cyriaksburg_Erfurt_20200904_130.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6048,
+      "height": 4024,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Zitadelle Cyriaksburg Erfurt 20200904 130.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zitadelle_Cyriaksburg_Erfurt_20200904_130.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt: Zitadelle Cyriaksburg",
+      "alt": {
+        "de": "Erfurt: Zitadelle Cyriaksburg",
+        "en": "Erfurt: Cyriaksburg citadel"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Zitadelle_Cyriaksburg_Erfurt_20200904_131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Zitadelle_Cyriaksburg_Erfurt_20200904_131.jpg/1280px-Zitadelle_Cyriaksburg_Erfurt_20200904_131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6048,
+      "height": 4024,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:Zitadelle Cyriaksburg Erfurt 20200904 131.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zitadelle_Cyriaksburg_Erfurt_20200904_131.jpg",
+      "author": "Tilman2007",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Erfurt: Zitadelle Cyriaksburg",
+      "alt": {
+        "de": "Erfurt: Zitadelle Cyriaksburg",
+        "en": "Erfurt: Cyriaksburg citadel"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1480,
+    "location": {
+      "de": "Erfurt",
+      "en": "Erfurt"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Zitadelle_Cyriaksburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q206172",
+    "osm": "https://www.openstreetmap.org/way/204237073",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Zitadelle_Cyriaksburg_(Erfurt)"
+  },
+  "meta": {
+    "key": "Q206172",
+    "osmIds": [
+      "way/204237073"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

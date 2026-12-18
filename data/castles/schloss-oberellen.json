@@ -1,0 +1,222 @@
+{
+  "slug": "schloss-oberellen",
+  "osmId": "way/318849174",
+  "wikidataId": "Q2242758",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.949459,
+  "lng": 10.185844,
+  "translations": {
+    "de": {
+      "name": "Schloss Oberellen",
+      "description": "Schloss in Deutschland",
+      "summary": "Das Schloss Oberellen ist ein Renaissanceschloss und Herrenhaus eines zugehörigen Gutshofes im Ortsteil Oberellen der Gemeinde Gerstungen im Wartburgkreis in Thüringen. Das Schloss befindet sich im Zentrum der Ortslage neben der Kirche.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Oberellen",
+        "revision": "261556289",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Oberellen",
+      "description": "palace in Germany",
+      "summary": "Schloss Oberellen is a Renaissance palace and the manor house of an associated estate in the district of Oberellen of the municipality of Gerstungen in the Wartburgkreis in Thuringia. The palace is located in the centre of the village next to the church.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Oberellen",
+        "revision": "261556289",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/WAK_OELLEN_SCHLOSS1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/WAK_OELLEN_SCHLOSS1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1175,
+      "height": 881,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:WAK OELLEN SCHLOSS1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WAK_OELLEN_SCHLOSS1.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The castle in Oberellen.",
+      "alt": {
+        "de": "Das Schloß in Oberellen",
+        "en": "The castle in Oberellen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Oberellen24_-_Schloss_Pic14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Oberellen24_-_Schloss_Pic14.JPG/1280px-Oberellen24_-_Schloss_Pic14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5246,
+      "height": 2796,
+      "thumbWidth": 1280,
+      "thumbHeight": 682,
+      "commonsTitle": "File:Oberellen24 - Schloss Pic14.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oberellen24_-_Schloss_Pic14.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Schlossanlage befindet sich im Zentrum der Ortslage von Oberellen. Teilansichten der noch vorhandenen Gebäude, sowie Wappensteine, Türen und Fenster.",
+      "alt": {
+        "de": "Die Schlossanlage befindet sich im Zentrum der Ortslage von Oberellen",
+        "en": "The palace complex is in the centre of the village of Oberellen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Oberellen24_-_Schloss_Pic01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Oberellen24_-_Schloss_Pic01.JPG/1280px-Oberellen24_-_Schloss_Pic01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Oberellen24 - Schloss Pic01.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oberellen24_-_Schloss_Pic01.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Schlossanlage befindet sich im Zentrum der Ortslage von Oberellen. Teilansichten der noch vorhandenen Gebäude, sowie Wappensteine, Türen und Fenster.",
+      "alt": {
+        "de": "Die Schlossanlage befindet sich im Zentrum der Ortslage von Oberellen",
+        "en": "The palace complex is in the centre of the village of Oberellen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Oberellen24_-_Schloss_Pic16.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Oberellen24_-_Schloss_Pic16.JPG/1280px-Oberellen24_-_Schloss_Pic16.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Oberellen24 - Schloss Pic16.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oberellen24_-_Schloss_Pic16.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Schlossanlage befindet sich im Zentrum der Ortslage von Oberellen. Teilansichten der noch vorhandenen Gebäude, sowie Wappensteine, Türen und Fenster.",
+      "alt": {
+        "de": "Die Schlossanlage befindet sich im Zentrum der Ortslage von Oberellen",
+        "en": "The palace complex is in the centre of the village of Oberellen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Oberellen24_-_Schloss_Pic19.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Oberellen24_-_Schloss_Pic19.JPG/1280px-Oberellen24_-_Schloss_Pic19.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Oberellen24 - Schloss Pic19.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oberellen24_-_Schloss_Pic19.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Schlossanlage befindet sich im Zentrum der Ortslage von Oberellen. Teilansichten der noch vorhandenen Gebäude, sowie Wappensteine, Türen und Fenster.",
+      "alt": {
+        "de": "Die Schlossanlage befindet sich im Zentrum der Ortslage von Oberellen",
+        "en": "The palace complex is in the centre of the village of Oberellen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Oberellen24_-_Schloss_Pic31.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Oberellen24_-_Schloss_Pic31.JPG/1280px-Oberellen24_-_Schloss_Pic31.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Oberellen24 - Schloss Pic31.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oberellen24_-_Schloss_Pic31.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Schlossanlage befindet sich im Zentrum der Ortslage von Oberellen. Teilansichten der noch vorhandenen Gebäude, sowie Wappensteine, Türen und Fenster.",
+      "alt": {
+        "de": "Die Schlossanlage befindet sich im Zentrum der Ortslage von Oberellen",
+        "en": "The palace complex is in the centre of the village of Oberellen"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Oberellen24_-_Schloss_Pic32.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Oberellen24_-_Schloss_Pic32.JPG/1280px-Oberellen24_-_Schloss_Pic32.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3888,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Oberellen24 - Schloss Pic32.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oberellen24_-_Schloss_Pic32.JPG",
+      "author": "EACC80",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:EACC80",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Die Schlossanlage befindet sich im Zentrum der Ortslage von Oberellen. Teilansichten der noch vorhandenen Gebäude, sowie Wappensteine, Türen und Fenster.",
+      "alt": {
+        "de": "Die Schlossanlage befindet sich im Zentrum der Ortslage von Oberellen",
+        "en": "The palace complex is in the centre of the village of Oberellen"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Gerstungen",
+      "en": "Gerstungen"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Deutschland",
+        "en": "Kulturdenkmal"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Oberellen",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q2242758",
+    "osm": "https://www.openstreetmap.org/way/318849174",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Oberellen"
+  },
+  "meta": {
+    "key": "Q2242758",
+    "osmIds": [
+      "way/318849174"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

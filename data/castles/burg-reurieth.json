@@ -1,0 +1,91 @@
+{
+  "slug": "burg-reurieth",
+  "osmId": "way/204040073",
+  "wikidataId": "Q126710178",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.45271,
+  "lng": 10.655757,
+  "translations": {
+    "de": {
+      "name": "Burg Reurieth",
+      "description": "BURG REURIETH | Deutschland | Thüringen | Landkreis Hildburghausen | Reurieth",
+      "summary": "Die Burg Reurieth lag am östlichen Ortsrand von Reurieth neben der Kirche. Sie war sehr klein und stand auf einer ovalen Felsplatte, die durch einen Halsgraben abgeriegelt war. Erhalten sind ein wiederhergestellter Halbrundturm an der Nordostseite und ein Stück Ringmauer am Graben. Von 1170 bis 1470 nannten sich Adlige nach der Burg. 1301 mussten die Herren von Reurieth, ursprünglich Freie, die Burg von den Grafen von Henneberg-Schleusingen zu Lehen nehmen. Anfang des 16. Jahrhunderts ging sie an die Vögte von Heßberg. 1525 zerstörten aufständische Bauern sie schwer. Die Vögte ließen sie wiederherstellen, doch später wurde sie aufgegeben. Das Betreten ist verboten.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Burgenwelt: Burg Reurieth; Werratal: Reurieth.",
+        "url": "https://www.burgenwelt.org/deutschland/reurieth/object.php",
+        "references": [
+          "https://www.burgenwelt.org/deutschland/reurieth/object.php",
+          "https://werratal.de/"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Burg Reurieth",
+      "description": "Castle ruin in Reurieth, Thuringia",
+      "summary": "Burg Reurieth stood on the eastern edge of Reurieth next to the church. It was very small and stood on an oval rock plate cut off by a neck ditch. A restored half-round tower on the northeast side and a piece of ring wall at the ditch survive. From 1170 to 1470 nobles named themselves after the castle. In 1301 the lords of Reurieth, originally free nobles, had to take the castle as a fief from the Counts of Henneberg-Schleusingen. Early in the 16th century it passed to the Vögte von Heßberg. Rebelling peasants badly destroyed it in 1525. The Vögte had it restored, but it was later abandoned. Entry is forbidden.",
+      "source": {
+        "label": "Researched by Claude from: Burgenwelt: Burg Reurieth; Werratal: Reurieth.",
+        "url": "https://www.burgenwelt.org/deutschland/reurieth/object.php",
+        "references": [
+          "https://www.burgenwelt.org/deutschland/reurieth/object.php",
+          "https://werratal.de/"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Burg%2C_Nordturm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Burg%2C_Nordturm.jpg/1280px-Burg%2C_Nordturm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Burg, Nordturm.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg,_Nordturm.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Nordturm der Burgruine Reurieth (2010)",
+      "alt": {
+        "de": "Nordturm der Burgruine Reurieth (2010)",
+        "en": "North tower of the Reurieth castle ruin (2010)"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Reurieth",
+      "en": "Reurieth"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q126710178",
+    "osm": "https://www.openstreetmap.org/way/204040073",
+    "commons": null
+  },
+  "meta": {
+    "key": "Q126710178",
+    "osmIds": [
+      "way/204040073"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

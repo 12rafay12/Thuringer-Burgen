@@ -1,0 +1,85 @@
+{
+  "slug": "geysosche-schloss",
+  "osmId": "way/354861390",
+  "wikidataId": "Q123724653",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.704213,
+  "lng": 10.214918,
+  "translations": {
+    "de": {
+      "name": "Geysosche Schloss",
+      "description": "Schloss in Roßdorf, Thüringen",
+      "summary": "Roßdorf ist eine Gemeinde im Landkreis Schmalkalden-Meiningen in Thüringen. Erfüllende Gemeinde für Roßdorf ist die Gemeinde Breitungen/Werra.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Ro%C3%9Fdorf_(Th%C3%BCringen)",
+        "revision": "266927161",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Geysosche Schloss",
+      "description": "Palace in Roßdorf, Thuringia",
+      "summary": "Roßdorf is a municipality in the Schmalkalden-Meiningen district in Thuringia. The administering municipality for Roßdorf is the municipality of Breitungen/Werra.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Ro%C3%9Fdorf_(Th%C3%BCringen)",
+        "revision": "266927161",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/SM_Rossdorf_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/SM_Rossdorf_01.jpg/1280px-SM_Rossdorf_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5664,
+      "height": 4248,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:SM Rossdorf 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SM_Rossdorf_01.jpg",
+      "author": "Dk0704",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Dk0704",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Roßdorf, Thüringen, Geysosches Schloss",
+      "alt": {
+        "de": "Roßdorf, Thüringen, Geysosches Schloss",
+        "en": "Roßdorf, Thuringia, Geyso palace, Geysosche Schloss"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Roßdorf",
+      "en": "Roßdorf"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": "https://www.alleburgen.de/bd.php?id=7645",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Ro%C3%9Fdorf_(Th%C3%BCringen)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q123724653",
+    "osm": "https://www.openstreetmap.org/way/354861390",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Geysosche_Schloss"
+  },
+  "meta": {
+    "key": "Q123724653",
+    "osmIds": [
+      "way/354861390"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "slug": "burg-greifenstein",
+  "osmId": "way/137471652",
+  "wikidataId": "Q1012030",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.690544,
+  "lng": 11.262154,
+  "translations": {
+    "de": {
+      "name": "Burg Greifenstein",
+      "description": "Burgruine in Bad Blankenburg, Deutschland",
+      "summary": "Die Burg Greifenstein ist eine mittelalterliche Burgruine bei Bad Blankenburg im Landkreis Saalfeld-Rudolstadt in Thüringen. Mit ihren Ausmaßen von rund 25.000 Quadratmetern Fläche ist sie eine der größten deutschen Burgruinen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Greifenstein_(Bad_Blankenburg)",
+        "revision": "245048041",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Greifenstein",
+      "description": "ruins in Bad Blankenburg, Germany",
+      "summary": "Burg Greifenstein is a medieval castle ruin near Bad Blankenburg in the Saalfeld-Rudolstadt district in Thuringia. With an area of around 25,000 square metres, it is one of the largest castle ruins in Germany.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Greifenstein_(Bad_Blankenburg)",
+        "revision": "245048041",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Burg.Greifenstein.Th%C3%BCringen.Au%C3%9Fenansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Burg.Greifenstein.Th%C3%BCringen.Au%C3%9Fenansicht.jpg/1280px-Burg.Greifenstein.Th%C3%BCringen.Au%C3%9Fenansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Burg.Greifenstein.Thüringen.Außenansicht.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg.Greifenstein.Th%C3%BCringen.Au%C3%9Fenansicht.jpg",
+      "author": "Thorwalez",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thorwalez",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Greifenstein (Thüringen), Außenansicht, aufgenommen aus Tal Richtung Nord-Ost. Frontaler Blick auf Palas, rechts der rekonstruierte Bergfried.",
+      "alt": {
+        "de": "Burgruine Greifenstein (Thüringen), Außenansicht, aufgenommen aus Tal Richtung Nord-Ost",
+        "en": "Greifenstein castle ruin (Thuringia), exterior view from the valley looking northeast"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/-73_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/-73_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg/1280px--73_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5469,
+      "height": 3076,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:-73 Naturschutzgebiete in Thüringen Burg Greifenstein Bad Blankenburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:-73_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "(NSG Nr.158) Naturschutzgebiete in Thüringen Burg Greifenstein Bad Blankenburg, Denkmal im Turmeingang; siehe auch http://denkmalprojekt.org/2024/bad-blankenburg_greifenstein_lkr-saalfeld-rudolstadt_wk1_th.html",
+      "alt": {
+        "de": "Burg Greifenstein bei Bad Blankenburg, Naturschutzgebiet Nr. 158, Denkmal im Turmeingang",
+        "en": "Burg Greifenstein near Bad Blankenburg, nature reserve no. 158, monument in the tower entrance"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/-95_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/-95_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg/1280px--95_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4608,
+      "height": 2593,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:-95 Naturschutzgebiete in Thüringen Burg Greifenstein Bad Blankenburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:-95_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "(NSG Nr. 158)Naturschutzgebiete in Thüringen Burg Greifenstein Bad Blankenburg,Blick in den westlichen Burggraben mit Brücke und Torhaus",
+      "alt": {
+        "de": "Burg Greifenstein bei Bad Blankenburg, Naturschutzgebiet Nr. 158, Blick in den westlichen Burggraben",
+        "en": "Burg Greifenstein near Bad Blankenburg, nature reserve no. 158, view into the western castle moat"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/-96_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/-96_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg/1280px--96_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4604,
+      "height": 2589,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:-96 Naturschutzgebiete in Thüringen Burg Greifenstein Bad Blankenburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:-96_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "(NSG Nr. 158)Naturschutzgebiete in Thüringen Burg Greifenstein Bad Blankenburg,Gasthof mit Burgterrasse",
+      "alt": {
+        "de": "Burg Greifenstein bei Bad Blankenburg, Naturschutzgebiet Nr. 158, Gasthof mit Burgterrasse",
+        "en": "Burg Greifenstein near Bad Blankenburg, nature reserve no. 158, inn with castle terrace"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/-74_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/-74_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg/1280px--74_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4465,
+      "height": 2513,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:-74 Naturschutzgebiete in Thüringen Burg Greifenstein Bad Blankenburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:-74_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "(NSG Nr.158)Naturschutzgebiete in Thüringen Burg Greifenstein Bad Blankenburg,im nördlichen Burggraben",
+      "alt": {
+        "de": "Burg Greifenstein bei Bad Blankenburg, Naturschutzgebiet Nr. 158, im nördlichen Burggraben",
+        "en": "Burg Greifenstein near Bad Blankenburg, nature reserve no. 158, in the northern castle moat"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/-97_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/-97_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg/1280px--97_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4439,
+      "height": 2498,
+      "thumbWidth": 1280,
+      "thumbHeight": 720,
+      "commonsTitle": "File:-97 Naturschutzgebiete in Thüringen Burg Greifenstein Bad Blankenburg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:-97_Naturschutzgebiete_in_Th%C3%BCringen_Burg_Greifenstein_Bad_Blankenburg.jpg",
+      "author": "NoRud",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:NoRud",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "(NSG Nr. 158)Naturschutzgebiete in Thüringen Burg Greifenstein Bad Blankenburg,die Lage der Burg aus nördlicher Richtung",
+      "alt": {
+        "de": "Burg Greifenstein bei Bad Blankenburg, Naturschutzgebiet Nr. 158, Lage der Burg von Norden",
+        "en": "Burg Greifenstein near Bad Blankenburg, nature reserve no. 158, the castle from the north"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Greifenstein_1997-08-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Greifenstein_1997-08-30.jpg/1280px-Greifenstein_1997-08-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4131,
+      "height": 2883,
+      "thumbWidth": 1280,
+      "thumbHeight": 893,
+      "commonsTitle": "File:Greifenstein 1997-08-30.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greifenstein_1997-08-30.jpg",
+      "author": "Michael Köhler",
+      "authorUrl": "https://www.wikidata.org/wiki/Q28031198",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Greifenstein, 1997",
+      "alt": {
+        "de": "Greifenstein, 1997",
+        "en": "Greifenstein, 1997"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": 1137,
+    "location": {
+      "de": "Bad Blankenburg",
+      "en": "Bad Blankenburg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.burg-greifenstein.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Greifenstein_(Bad_Blankenburg)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1012030",
+    "osm": "https://www.openstreetmap.org/way/137471652",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Greifenstein_(Bad_Blankenburg)"
+  },
+  "meta": {
+    "key": "Q1012030",
+    "osmIds": [
+      "way/137471652"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

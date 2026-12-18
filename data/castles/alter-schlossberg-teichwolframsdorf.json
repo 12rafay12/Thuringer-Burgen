@@ -1,0 +1,83 @@
+{
+  "slug": "alter-schlossberg-teichwolframsdorf",
+  "osmId": null,
+  "wikidataId": "Q15106452",
+  "type": "wallanlage",
+  "condition": "unknown",
+  "lat": 50.72152,
+  "lng": 12.2474,
+  "translations": {
+    "de": {
+      "name": "Alter Schlossberg (Teichwolframsdorf)",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Burgstelle Alter Schloßberg ist die als Bodendenkmal geschützte Ruine einer Motte (Turmhügelburg) bei 325 m ü. NN am Krebsbach im Ortsteil Teichwolframsdorf der Gemeinde Mohlsdorf-Teichwolframsdorf im Landkreis Greiz (Thüringen).",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Alter_Schlossberg_(Teichwolframsdorf)",
+        "revision": "251276366",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Alter Schlossberg (Teichwolframsdorf)",
+      "description": "castle in Thuringia, Germany",
+      "summary": "The castle site Alter Schloßberg is the ruin of a motte (tower hill castle), protected as a ground monument, at 325 m above sea level on the Krebsbach in the district of Teichwolframsdorf in the municipality of Mohlsdorf-Teichwolframsdorf in the Greiz district (Thuringia).",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Alter_Schlossberg_(Teichwolframsdorf)",
+        "revision": "251276366",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/1880_AlterSchlossberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/1880_AlterSchlossberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 558,
+      "height": 526,
+      "thumbWidth": 1280,
+      "thumbHeight": 1207,
+      "commonsTitle": "File:1880 AlterSchlossberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1880_AlterSchlossberg.jpg",
+      "author": "Preußische Landesaufnahme",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Ausschnitt der Ortslage Teichwolframsdorf, LK Greiz mit der Burgstelle Alter Schloßberg.",
+      "alt": {
+        "de": "Ausschnitt der Ortslage Teichwolframsdorf, LK Greiz mit der Burgstelle Alter Schloßberg",
+        "en": "Section of the village of Teichwolframsdorf, Greiz district, with the castle site Alter Schloßberg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Mohlsdorf-Teichwolframsdorf",
+      "en": "Mohlsdorf-Teichwolframsdorf"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Alter_Schlossberg_(Teichwolframsdorf)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q15106452",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q15106452",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

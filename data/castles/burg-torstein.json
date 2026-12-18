@@ -1,0 +1,215 @@
+{
+  "slug": "burg-torstein",
+  "osmId": null,
+  "wikidataId": "Q1014256",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.8549,
+  "lng": 10.4968,
+  "translations": {
+    "de": {
+      "name": "Burg Torstein",
+      "description": "Burg in Thüringen, Deutschland",
+      "summary": "Die Reste der Wallburg Torstein, in älterer Schreibweise Thorstein genannt, ist eine abgegangene Spornburg auf einem Bergsporn bei Bad Tabarz im Landkreis Gotha im Thüringer Wald.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Torstein",
+        "revision": "237047960",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Burg Torstein",
+      "description": "castle",
+      "summary": "The remains of the ringwork castle Torstein, in older spelling called Thorstein, are a lost spur castle on a rocky spur near Bad Tabarz in the Gotha district in the Thuringian Forest.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burg_Torstein",
+        "revision": "237047960",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/GTH_TABARZ_TORSTEIN5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/GTH_TABARZ_TORSTEIN5.jpg/1280px-GTH_TABARZ_TORSTEIN5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1314,
+      "height": 875,
+      "thumbWidth": 1280,
+      "thumbHeight": 852,
+      "commonsTitle": "File:GTH TABARZ TORSTEIN5.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GTH_TABARZ_TORSTEIN5.jpg",
+      "author": "Metilsteiner",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Metilsteiner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "The gate at Torstein castle.",
+      "alt": {
+        "de": "Das Felsentor der Burg Torstein",
+        "en": "The gate at Torstein castle"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Meyer%E2%80%99s_Universum_Bd._13._1848_%28140451644%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Meyer%E2%80%99s_Universum_Bd._13._1848_%28140451644%29.jpg/1280px-Meyer%E2%80%99s_Universum_Bd._13._1848_%28140451644%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4397,
+      "height": 3293,
+      "thumbWidth": 1280,
+      "thumbHeight": 959,
+      "commonsTitle": "File:Meyer’s Universum Bd. 13. 1848 (140451644).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meyer%E2%80%99s_Universum_Bd._13._1848_(140451644).jpg",
+      "author": "Joseph Meyer",
+      "authorUrl": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Adres wydawniczy : Hildburghausen : Bibliographisches Institut, 1848 Opis fizyczny : [2], 190 s., 49 k. tabl. : il. ; 20 cm",
+      "alt": {
+        "de": "Bild von Burg Torstein",
+        "en": "Picture of Burg Torstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Landschaftsschutzgebiet_Th%C3%BCringer_Wald_Aschenbergstein_lub_2025-04-14_img02_Aussicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Landschaftsschutzgebiet_Th%C3%BCringer_Wald_Aschenbergstein_lub_2025-04-14_img02_Aussicht.jpg/1280px-Landschaftsschutzgebiet_Th%C3%BCringer_Wald_Aschenbergstein_lub_2025-04-14_img02_Aussicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Landschaftsschutzgebiet Thüringer Wald Aschenbergstein lub 2025-04-14 img02 Aussicht.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landschaftsschutzgebiet_Th%C3%BCringer_Wald_Aschenbergstein_lub_2025-04-14_img02_Aussicht.jpg",
+      "author": "Lukas Beck",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:L._Beck",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Aussicht vom Aschenbergstein über das Naturschutzgebiet Kleiner Wagenberg auf die Schöneleite im Landschaftsschutzgebiet Thüringer Wald in Bad Tabarz, Landkreis Gotha, Thüringen, Deutschland. Links sieht man bereits Teile des Großen Inselsberges. Der Fichtenwald ist im Bildabschnitt durch vermutlich Borkenkäferbefall großflächig abgestorben.",
+      "alt": {
+        "de": "Aussicht vom Aschenbergstein über das Naturschutzgebiet Kleiner Wagenberg auf die Schöneleite im, Burg Torstein",
+        "en": "View from the Aschenbergstein over the Kleiner Wagenberg nature reserve to the Schöneleite, Burg Torstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Naturschutzgebiet_Kleiner_Wagenberg_lub_2025-04-14_img02_Torstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Naturschutzgebiet_Kleiner_Wagenberg_lub_2025-04-14_img02_Torstein.jpg/1280px-Naturschutzgebiet_Kleiner_Wagenberg_lub_2025-04-14_img02_Torstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Naturschutzgebiet Kleiner Wagenberg lub 2025-04-14 img02 Torstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naturschutzgebiet_Kleiner_Wagenberg_lub_2025-04-14_img02_Torstein.jpg",
+      "author": "Lukas Beck",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:L._Beck",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Nature reserve \"Kleiner Wagenberg\" in Thuringia, Germany",
+      "alt": {
+        "de": "Torstein im Naturschutzgebiet Kleiner Wagenberg in Bad Tabarz, Landkreis Gotha, Thüringen, Deutschland",
+        "en": "Nature reserve \"Kleiner Wagenberg\" in Thuringia, Germany, Burg Torstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Landschaftsschutzgebiet_Th%C3%BCringer_Wald_Aschenbergstein_lub_2025-04-14_img03_Aussicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Landschaftsschutzgebiet_Th%C3%BCringer_Wald_Aschenbergstein_lub_2025-04-14_img03_Aussicht.jpg/1280px-Landschaftsschutzgebiet_Th%C3%BCringer_Wald_Aschenbergstein_lub_2025-04-14_img03_Aussicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Landschaftsschutzgebiet Thüringer Wald Aschenbergstein lub 2025-04-14 img03 Aussicht.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landschaftsschutzgebiet_Th%C3%BCringer_Wald_Aschenbergstein_lub_2025-04-14_img03_Aussicht.jpg",
+      "author": "Lukas Beck",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:L._Beck",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Aussicht vom Aschenbergstein im Landschaftsschutzgebiet Thüringer Wald über das Naturschutzgebiet Kleiner Wagenberg auf den Großen Inselsberg und die Schöneleite in Bad Tabarz, Landkreis Gotha, Thüringen, Deutschland. Der Fichtenwald ist, vermutlich durch Borkenkäferbefall, großflächig abgestorben.",
+      "alt": {
+        "de": "Aussicht vom Aschenbergstein im Landschaftsschutzgebiet Thüringer Wald über das Naturschutzgebiet Kleiner Wagenberg auf, Burg Torstein",
+        "en": "View from the Aschenbergstein in the Thüringer Wald landscape protection area over the Kleiner Wagenberg nature reserve, Burg Torstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Naturschutzgebiet_Kleiner_Wagenberg_lub_2025-04-14_img08_Torstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Naturschutzgebiet_Kleiner_Wagenberg_lub_2025-04-14_img08_Torstein.jpg/1280px-Naturschutzgebiet_Kleiner_Wagenberg_lub_2025-04-14_img08_Torstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Naturschutzgebiet Kleiner Wagenberg lub 2025-04-14 img08 Torstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naturschutzgebiet_Kleiner_Wagenberg_lub_2025-04-14_img08_Torstein.jpg",
+      "author": "Lukas Beck",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:L._Beck",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Nature reserve \"Kleiner Wagenberg\" in Thuringia, Germany",
+      "alt": {
+        "de": "Torstein im Naturschutzgebiet Kleiner Wagenberg in Bad Tabarz, Landkreis Gotha, Thüringen, Deutschland",
+        "en": "Nature reserve \"Kleiner Wagenberg\" in Thuringia, Germany, Burg Torstein"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Naturschutzgebiet_Kleiner_Wagenberg_lub_2025-04-14_img09_Torstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Naturschutzgebiet_Kleiner_Wagenberg_lub_2025-04-14_img09_Torstein.jpg/1280px-Naturschutzgebiet_Kleiner_Wagenberg_lub_2025-04-14_img09_Torstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Naturschutzgebiet Kleiner Wagenberg lub 2025-04-14 img09 Torstein.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naturschutzgebiet_Kleiner_Wagenberg_lub_2025-04-14_img09_Torstein.jpg",
+      "author": "Lukas Beck",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:L._Beck",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Nature reserve \"Kleiner Wagenberg\" in Thuringia, Germany",
+      "alt": {
+        "de": "Torstein im Naturschutzgebiet Kleiner Wagenberg in Bad Tabarz, Landkreis Gotha, Thüringen, Deutschland",
+        "en": "Nature reserve \"Kleiner Wagenberg\" in Thuringia, Germany, Burg Torstein"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Tabarz",
+      "en": "Bad Tabarz"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burg_Torstein",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1014256",
+    "osm": null,
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burg_Torstein"
+  },
+  "meta": {
+    "key": "Q1014256",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

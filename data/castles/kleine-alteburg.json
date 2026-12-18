@@ -1,0 +1,60 @@
+{
+  "slug": "kleine-alteburg",
+  "osmId": null,
+  "wikidataId": "Q19288037",
+  "type": "burg",
+  "condition": "unknown",
+  "lat": 51.34539,
+  "lng": 10.36966,
+  "translations": {
+    "de": {
+      "name": "Kleine Alteburg",
+      "description": "abgegangene Höhenburg bei Reifenstein in Niederorschel im Landkreis Eichsfeld in Thüringen",
+      "summary": "Die Kleine Alteburg, auch Burg Reifenstein genannt, ist eine abgegangene mittelalterliche Höhenburg bei Reifenstein in der Gemeinde Niederorschel im Landkreis Eichsfeld in Thüringen.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Kleine_Alteburg",
+        "revision": "257617323",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Kleine Alteburg",
+      "description": "lost hilltop castle near Reifenstein in Niederorschel in the Eichsfeld district in Thuringia",
+      "summary": "The Kleine Alteburg, also called Burg Reifenstein, is a lost medieval hilltop castle near Reifenstein in the municipality of Niederorschel in the Eichsfeld district in Thuringia.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Kleine_Alteburg",
+        "revision": "257617323",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Niederorschel",
+      "en": "Niederorschel"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Kleine_Alteburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q19288037",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q19288037",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

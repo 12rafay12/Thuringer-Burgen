@@ -1,0 +1,66 @@
+{
+  "slug": "wasserburg-ufhoven",
+  "osmId": "node/611648313",
+  "wikidataId": null,
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 51.100351,
+  "lng": 10.625933,
+  "translations": {
+    "de": {
+      "name": "Wasserburg Ufhoven",
+      "description": "Wasserburg in Bad Langensalza, Thüringen",
+      "summary": "Die Burg Ufhoven stand im Ort Ufhoven, heute ein Ortsteil von Bad Langensalza. Von ihr sind nur noch wenige Mauerreste zu sehen. Sie war die dritte der drei Burgen, aus denen die Befestigungsanlage der Stadt Langensalza bestand, die „Dryburg“. Die Herren von Salza hatten sich die Burg Dribogk als Sitz erbaut und Ufhoven gekauft. 1212 belagerte Kaiser Otto IV. im Streit mit dem thüringischen Landgrafen Hermann I. die Dryburg der Herren von Salza. Diese ergaben sich, und Gunther von Salza durfte die Burg Ufhoven behalten.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Ufhoven.",
+        "url": "https://de.wikipedia.org/wiki/Ufhoven",
+        "references": [
+          "https://de.wikipedia.org/wiki/Ufhoven"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Wasserburg Ufhoven",
+      "description": "Moated castle in Bad Langensalza, Thuringia",
+      "summary": "Burg Ufhoven stood in the village of Ufhoven, today a district of Bad Langensalza. Only a few wall remains can still be seen. It was the third of the three castles that formed the fortifications of the town of Langensalza, the “Dryburg”. The Lords of Salza had built the castle Dribogk as their seat and bought Ufhoven. In 1212 Emperor Otto IV besieged the Dryburg of the Lords of Salza in his dispute with Landgrave Hermann I of Thuringia. They surrendered, and Gunther von Salza was allowed to keep Burg Ufhoven.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Ufhoven.",
+        "url": "https://de.wikipedia.org/wiki/Ufhoven",
+        "references": [
+          "https://de.wikipedia.org/wiki/Ufhoven"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Langensalza",
+      "en": "Bad Langensalza"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": null,
+    "osm": "https://www.openstreetmap.org/node/611648313",
+    "commons": null
+  },
+  "meta": {
+    "key": "node/611648313",
+    "osmIds": [
+      "node/611648313"
+    ],
+    "mergeBasis": "osm-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

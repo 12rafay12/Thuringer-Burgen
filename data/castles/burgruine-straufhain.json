@@ -1,0 +1,217 @@
+{
+  "slug": "burgruine-straufhain",
+  "osmId": "way/1416750101",
+  "wikidataId": "Q1015541",
+  "type": "burg",
+  "condition": "ruin",
+  "lat": 50.339947,
+  "lng": 10.715431,
+  "translations": {
+    "de": {
+      "name": "Burgruine Straufhain",
+      "description": "Burgruine in Deutschland",
+      "summary": "Die Burg Straufhain ist die Ruine der mittelalterlichen „Burg Struphe“ auf dem Berg Straufhain bei Streufdorf im Landkreis Hildburghausen in Thüringen, Deutschland.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Straufhain",
+        "revision": "272325629",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Castle ruin Straufhain",
+      "description": "castle ruin",
+      "summary": "Burg Straufhain is the ruin of the medieval \"Burg Struphe\" on the Straufhain mountain near Streufdorf in the Hildburghausen district in Thuringia, Germany.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Burgruine_Straufhain",
+        "revision": "272325629",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Straufhain20110326_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Straufhain20110326_5.jpg/1280px-Straufhain20110326_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3872,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 857,
+      "commonsTitle": "File:Straufhain20110326 5.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Straufhain20110326_5.jpg",
+      "author": "Mike aus dem Bayerwald",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Mike_aus_dem_Bayerwald",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Straufhain",
+      "alt": {
+        "de": "Burgruine Straufhain",
+        "en": "Straufhain castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Pano_straufhain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Pano_straufhain.jpg/1280px-Pano_straufhain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4500,
+      "height": 2679,
+      "thumbWidth": 1280,
+      "thumbHeight": 762,
+      "commonsTitle": "File:Pano straufhain.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pano_straufhain.jpg",
+      "author": "Mike aus dem Bayerwald",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Mike_aus_dem_Bayerwald",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Straufhain. Panoramaaufnahme.",
+      "alt": {
+        "de": "Burgruine Straufhain",
+        "en": "Straufhain castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Burg-Strauf-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Burg-Strauf-2022.jpg/1280px-Burg-Strauf-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4480,
+      "height": 5973,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Burg-Strauf-2022.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg-Strauf-2022.jpg",
+      "author": "Störfix",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Strauf bei Streufdorf, HBN",
+      "alt": {
+        "de": "Burg Strauf bei Streufdorf, HBN, Burgruine Straufhain",
+        "en": "Burg Strauf near Streufdorf, Castle ruin Straufhain"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Straufhain%2C_HBN_-_Burgruine_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Straufhain%2C_HBN_-_Burgruine_3.jpg/1280px-Straufhain%2C_HBN_-_Burgruine_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4272,
+      "height": 2848,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Straufhain, HBN - Burgruine 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Straufhain,_HBN_-_Burgruine_3.jpg",
+      "author": "Uwe-Chico",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:Uwe-Chico&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Kemenate der Burg Strauf",
+      "alt": {
+        "de": "Kemenate der Burg Strauf, Burgruine Straufhain",
+        "en": "Chamber building of Burg Strauf, Castle ruin Straufhain"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Burg-Strauf_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Burg-Strauf_2022.jpg/1280px-Burg-Strauf_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4176,
+      "height": 5568,
+      "thumbWidth": 1280,
+      "thumbHeight": 1707,
+      "commonsTitle": "File:Burg-Strauf 2022.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burg-Strauf_2022.jpg",
+      "author": "Störfix",
+      "authorUrl": null,
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burg Strauf bei Streufdorf, HBN",
+      "alt": {
+        "de": "Burg Strauf bei Streufdorf, HBN, Burgruine Straufhain",
+        "en": "Burg Strauf near Streufdorf, Castle ruin Straufhain"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Straufhain20110326_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Straufhain20110326_2.jpg/1280px-Straufhain20110326_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3872,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 857,
+      "commonsTitle": "File:Straufhain20110326 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Straufhain20110326_2.jpg",
+      "author": "Mike aus dem Bayerwald",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Mike_aus_dem_Bayerwald",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ebene unter der Burgruine Straufhain",
+      "alt": {
+        "de": "Ebene unter der Burgruine Straufhain",
+        "en": "Level ground below the Straufhain castle ruin"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Straufhain20110326_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Straufhain20110326_7.jpg/1280px-Straufhain20110326_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3872,
+      "height": 2592,
+      "thumbWidth": 1280,
+      "thumbHeight": 857,
+      "commonsTitle": "File:Straufhain20110326 7.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Straufhain20110326_7.jpg",
+      "author": "Mike aus dem Bayerwald",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Mike_aus_dem_Bayerwald",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Burgruine Straufhain",
+      "alt": {
+        "de": "Burgruine Straufhain",
+        "en": "Straufhain castle ruin"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Straufhain",
+      "en": "Straufhain"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Burgruine_Straufhain",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1015541",
+    "osm": "https://www.openstreetmap.org/way/1416750101",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Burgruine_Straufhain"
+  },
+  "meta": {
+    "key": "Q1015541",
+    "osmIds": [
+      "way/1416750101"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

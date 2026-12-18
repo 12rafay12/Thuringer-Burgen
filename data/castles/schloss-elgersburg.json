@@ -1,0 +1,228 @@
+{
+  "slug": "schloss-elgersburg",
+  "osmId": "way/1088732350",
+  "wikidataId": "Q25473790",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.703738,
+  "lng": 10.851623,
+  "translations": {
+    "de": {
+      "name": "Schloss Elgersburg",
+      "description": "Schloss in Elgersburg, Ilm-Kreis, Thüringen",
+      "summary": "Das Schloss Elgersburg steht auf einem Porphyrfelsen oberhalb des Ortes Elgersburg im Ilm-Kreis. Es wurde vermutlich im 9. oder 10. Jahrhundert errichtet. Der Ort wurde 1139 erstmals als „Adelgeresburg“ erwähnt. Schloss und Ort gehörten zuerst den Herren von Elgersburg, dann den Grafen von Kevernburg. 1288 erwarben sie die Grafen von Henneberg-Schleusingen. 1365 wurde der Ort an die Landgrafen von Thüringen verpfändet und kam unter die Landeshoheit der Wettiner.",
+      "source": {
+        "label": "Recherchiert von Claude aus: Wikipedia: Elgersburg; Thüringen Tourismus: Schloss Elgersburg.",
+        "url": "https://de.wikipedia.org/wiki/Elgersburg",
+        "references": [
+          "https://de.wikipedia.org/wiki/Elgersburg",
+          "https://www.thueringen.info/kultur/schloss-elgersburg"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    "en": {
+      "name": "Schloss Elgersburg",
+      "description": "castle in Elgersburg, Thuringia, Germany",
+      "summary": "Schloss Elgersburg stands on a porphyry rock above the village of Elgersburg in the Ilm district. It was probably built in the 9th or 10th century. The village is first mentioned in 1139 as “Adelgeresburg”. The castle and the village belonged first to the Lords of Elgersburg, then to the Counts of Kevernburg. The Counts of Henneberg-Schleusingen acquired them in 1288. In 1365 the village was pledged to the Landgraves of Thuringia and came under Wettin sovereignty.",
+      "source": {
+        "label": "Researched by Claude from: Wikipedia: Elgersburg; Thüringen Tourismus: Schloss Elgersburg.",
+        "url": "https://de.wikipedia.org/wiki/Elgersburg",
+        "references": [
+          "https://de.wikipedia.org/wiki/Elgersburg",
+          "https://www.thueringen.info/kultur/schloss-elgersburg"
+        ],
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Elgersburg_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Elgersburg_03.jpg/1280px-Elgersburg_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2448,
+      "height": 1656,
+      "thumbWidth": 1280,
+      "thumbHeight": 866,
+      "commonsTitle": "File:Elgersburg 03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elgersburg_03.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Elgersburg von Osten 2014",
+      "alt": {
+        "de": "Schloss Elgersburg von Osten 2014",
+        "en": "Schloss Elgersburg from the east 2014"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Elgersburg%2C_Schloss_Elgersburg_Dm_IMG_7361_2025-05-15_10.44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Elgersburg%2C_Schloss_Elgersburg_Dm_IMG_7361_2025-05-15_10.44.jpg/1280px-Elgersburg%2C_Schloss_Elgersburg_Dm_IMG_7361_2025-05-15_10.44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5100,
+      "height": 3080,
+      "thumbWidth": 1280,
+      "thumbHeight": 773,
+      "commonsTitle": "File:Elgersburg, Schloss Elgersburg Dm IMG 7361 2025-05-15 10.44.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elgersburg,_Schloss_Elgersburg_Dm_IMG_7361_2025-05-15_10.44.jpg",
+      "author": "Michielverbeek",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Michielverbeek",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Elgersburg, castle: Schloss Elgersburg",
+      "alt": {
+        "de": "Elgersburg, Schloss Elgersburg",
+        "en": "Elgersburg, castle: Schloss Elgersburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Elgersburg_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Elgersburg_08.jpg/1280px-Elgersburg_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6000,
+      "height": 826,
+      "thumbWidth": 1280,
+      "thumbHeight": 176,
+      "commonsTitle": "File:Elgersburg 08.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elgersburg_08.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Turmuhrwerk von Johann Heinrich Kühn (Gräfenroda, 1821) im Turm auf Schloss Elgersburg, »Gefertiget durch Johann Heinrich Kühn in Gräfenroda 1821«, älteste erhaltene Kühnsche Turmuhr mit der Nr.3",
+      "alt": {
+        "de": "Turmuhrwerk von Johann Heinrich Kühn (Gräfenroda, 1821) im Turm auf Schloss Elgersburg, »Gefertiget durch Johann",
+        "en": "Tower clock mechanism by Johann Heinrich Kühn (Gräfenroda, 1821) in the tower of Schloss Elgersburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Elgersburg_castle_germany_aerial_august_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Elgersburg_castle_germany_aerial_august_2023.jpg/1280px-Elgersburg_castle_germany_aerial_august_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5179,
+      "height": 3160,
+      "thumbWidth": 1280,
+      "thumbHeight": 781,
+      "commonsTitle": "File:Elgersburg castle germany aerial august 2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elgersburg_castle_germany_aerial_august_2023.jpg",
+      "author": "Thuringius",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Thuringius",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Elgersburg castle in Elgersburg, Germany August 2023",
+      "alt": {
+        "de": "Schloss Elgersburg in Elgersburg, Deutschland, August 2023",
+        "en": "Elgersburg castle in Elgersburg, Germany August 2023"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Schloss_Elgersburg_mit_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Schloss_Elgersburg_mit_Park.jpg/1280px-Schloss_Elgersburg_mit_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4048,
+      "height": 3036,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Elgersburg mit Park.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Elgersburg_mit_Park.jpg",
+      "author": "Prog",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Prog",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Elgersburg Fotografiert aus Richtung Osten.",
+      "alt": {
+        "de": "Schloss Elgersburg Fotografiert aus Richtung Osten",
+        "en": "Schloss Elgersburg photographed from the east"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Elgersburg_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Elgersburg_Castle.jpg/1280px-Elgersburg_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Elgersburg Castle.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elgersburg_Castle.jpg",
+      "author": "Aschroet",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Aschroet",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "licenseStatus": "ok",
+      "attributionRequired": false,
+      "caption": "Schloss Elgersburg in Thüringen",
+      "alt": {
+        "de": "Schloss Elgersburg in Thüringen",
+        "en": "Schloss Elgersburg in Thuringia"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Elgersburg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Elgersburg_02.jpg/1280px-Elgersburg_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Elgersburg 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elgersburg_02.jpg",
+      "author": "ErwinMeier",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:ErwinMeier&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Schloss Elgersburg von Osten und Garten des Ehemaligen Rittergutes",
+      "alt": {
+        "de": "Schloss Elgersburg von Osten und Garten des Ehemaligen Rittergutes",
+        "en": "Schloss Elgersburg from the east and garden of the former manorial estate"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Elgersburg",
+      "en": "Elgersburg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ]
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": null,
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q25473790",
+    "osm": "https://www.openstreetmap.org/way/1088732350",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Elgersburg"
+  },
+  "meta": {
+    "key": "Q25473790",
+    "osmIds": [
+      "way/1088732350"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

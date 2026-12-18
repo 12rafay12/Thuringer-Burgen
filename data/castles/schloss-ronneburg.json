@@ -1,0 +1,228 @@
+{
+  "slug": "schloss-ronneburg",
+  "osmId": "way/1214115445",
+  "wikidataId": "Q61771098",
+  "type": "schloss",
+  "condition": "unknown",
+  "lat": 50.861215,
+  "lng": 12.177603,
+  "translations": {
+    "de": {
+      "name": "Schloss Ronneburg",
+      "description": "Schloss im Landkreis Greiz, Thüringen",
+      "summary": "Das Schloss Ronneburg ist ein heute als Museum genutztes Schloss der Stadt Ronneburg im thüringischen Landkreis Greiz.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Ronneburg",
+        "revision": "259063520",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Schloss Ronneburg",
+      "description": "museum in Germany",
+      "summary": "Schloss Ronneburg is a palace in the town of Ronneburg in the Thuringian district of Greiz, today used as a museum.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Ronneburg",
+        "revision": "259063520",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [
+    {
+      "role": "hero",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Schloss_Ronneburg_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Schloss_Ronneburg_2.jpg/1280px-Schloss_Ronneburg_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:Schloss Ronneburg 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Ronneburg_2.jpg",
+      "author": "Michael Mertens Camera location 50° 51′ 40.2″ N, 12° 10′ 38.4″ E View this and other nearby images on: OpenStreetMap 50.861167; 12.177333",
+      "authorUrl": "https://www.flickr.com/photos/91601939@N00",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Aufgenommen auf einer Wanderung vom Hofwiesenpark in Gera zur neuen Landschaft Ronneburg. Hierbei handelt es sich um die beiden Teile des Bundesgartenschaugeländes, die mehr als 10 km voneinander entfernt liegen. Näheres zur Route findet sich auf der Webseite Wandern vom Hofwiesenpark Gera zur neuen Landschaft Ronneburg .",
+      "alt": {
+        "de": "Ansicht von Schloss Ronneburg",
+        "en": "View of Schloss Ronneburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/RonneburgSchlo%C3%9FMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/RonneburgSchlo%C3%9FMuseum.jpg/1280px-RonneburgSchlo%C3%9FMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:RonneburgSchloßMuseum.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RonneburgSchlo%C3%9FMuseum.jpg",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Ronneburg Castle (Greiz district, Thuringia) with the tower built in 1898-1900 as a home for the local judge and the museum",
+      "alt": {
+        "de": "Schloß Ronneburg mit dem 1898-1900 als Amtsrichterwohnung erbauten Turm und dem Museum",
+        "en": "Ronneburg Castle (Greiz district, Thuringia) with the tower built in 1898-1900 as a home for the local judge and the"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/RonneburgRittersaal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/RonneburgRittersaal.JPG/1280px-RonneburgRittersaal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:RonneburgRittersaal.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RonneburgRittersaal.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "\"Knights' Hall\" of Ronneburg Castle (Greiz district, Thuringia)",
+      "alt": {
+        "de": "\"Rittersaal\" des Ronneburger Schlosses",
+        "en": "\"Knights' Hall\" of Ronneburg Castle (Greiz district, Thuringia)"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/RonneburgSchlo%C3%9Fhof.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/RonneburgSchlo%C3%9Fhof.JPG/1280px-RonneburgSchlo%C3%9Fhof.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "thumbWidth": 1280,
+      "thumbHeight": 960,
+      "commonsTitle": "File:RonneburgSchloßhof.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RonneburgSchlo%C3%9Fhof.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Economy wing of Ronneburg Castle (Greiz district, Thuringia) with former St. George's Chapel on the left",
+      "alt": {
+        "de": "Wirtschaftsflügel des Ronneburger Schlosses mit der ehemaligen St. Georgskapelle (links)",
+        "en": "Economy wing of Ronneburg Castle (Greiz district, Thuringia) with former St. George's Chapel on the left"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/RonneburgSchlo%C3%9F_v_Schlo%C3%9Fstr.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/RonneburgSchlo%C3%9F_v_Schlo%C3%9Fstr.JPG/1280px-RonneburgSchlo%C3%9F_v_Schlo%C3%9Fstr.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3377,
+      "height": 2605,
+      "thumbWidth": 1280,
+      "thumbHeight": 987,
+      "commonsTitle": "File:RonneburgSchloß v Schloßstr.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RonneburgSchlo%C3%9F_v_Schlo%C3%9Fstr.JPG",
+      "author": "Jwaller",
+      "authorUrl": "//commons.wikimedia.org/wiki/User:Jwaller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "View of the new part of Ronneburg Castle (Greiz district, Thuringia) from Schlossstrasse",
+      "alt": {
+        "de": "Der neue Teil des Ronneburger Schlosses, von der Schloßstraße gesehen",
+        "en": "View of the new part of Ronneburg Castle (Greiz district, Thuringia) from Schlossstrasse"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Draufsicht_auf_Schloss_Ronneburg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Draufsicht_auf_Schloss_Ronneburg.png/1280px-Draufsicht_auf_Schloss_Ronneburg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3376,
+      "height": 2250,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Draufsicht auf Schloss Ronneburg.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Draufsicht_auf_Schloss_Ronneburg.png",
+      "author": "RealPixelStreet",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:RealPixelStreet&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Draufsicht auf Schloss Ronneburg",
+      "alt": {
+        "de": "Draufsicht auf Schloss Ronneburg",
+        "en": "Top view of Schloss Ronneburg"
+      }
+    },
+    {
+      "role": "gallery",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Luftaufnahme_Schloss_Ronneburg_Frontansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Luftaufnahme_Schloss_Ronneburg_Frontansicht.jpg/1280px-Luftaufnahme_Schloss_Ronneburg_Frontansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3216,
+      "height": 2144,
+      "thumbWidth": 1280,
+      "thumbHeight": 853,
+      "commonsTitle": "File:Luftaufnahme Schloss Ronneburg Frontansicht.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luftaufnahme_Schloss_Ronneburg_Frontansicht.jpg",
+      "author": "RealPixelStreet",
+      "authorUrl": "//commons.wikimedia.org/w/index.php?title=User:RealPixelStreet&amp;action=edit&amp;redlink=1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseStatus": "ok",
+      "attributionRequired": true,
+      "caption": "Frontansicht vom Schloss Ronneburg",
+      "alt": {
+        "de": "Frontansicht vom Schloss Ronneburg",
+        "en": "Front view of Schloss Ronneburg"
+      }
+    }
+  ],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Ronneburg",
+      "en": "Ronneburg"
+    },
+    "heritage": [
+      {
+        "de": "Kulturdenkmal in Thüringen",
+        "en": "Heritage monument in Thuringia"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "museum",
+        "basis": "text"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://burg-ronneburg.de/",
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Schloss_Ronneburg",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q61771098",
+    "osm": "https://www.openstreetmap.org/way/1214115445",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Schloss_Ronneburg_(Th%C3%BCringen)"
+  },
+  "meta": {
+    "key": "Q61771098",
+    "osmIds": [
+      "way/1214115445"
+    ],
+    "mergeBasis": "qid",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}

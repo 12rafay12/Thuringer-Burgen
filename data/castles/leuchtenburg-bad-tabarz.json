@@ -1,0 +1,60 @@
+{
+  "slug": "leuchtenburg-bad-tabarz",
+  "osmId": null,
+  "wikidataId": "Q1481136",
+  "type": "burg",
+  "condition": "site",
+  "lat": 50.8657,
+  "lng": 10.4925,
+  "translations": {
+    "de": {
+      "name": "Leuchtenburg",
+      "description": "Burg bei Bad Tabarz, Thüringen, Deutschland",
+      "summary": "Die Leuchtenburg ist eine abgegangene hochmittelalterliche Höhenburg am Nordhang des Berges Schönleite südwestlich von Bad Tabarz im Landkreis Gotha am Nordrand des Thüringer Waldes.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Leuchtenburg_(Tabarz)",
+        "revision": "224170534",
+        "retrievedAt": "2026-12-08"
+      }
+    },
+    "en": {
+      "name": "Leuchtenburg",
+      "description": "castle in Thuringia, Germany",
+      "summary": "The Leuchtenburg is a lost High Medieval hilltop castle on the northern slope of the Schönleite mountain southwest of Bad Tabarz in the Gotha district on the northern edge of the Thuringian Forest.",
+      "source": {
+        "label": "Wikipedia (CC BY-SA 4.0), machine-translated from German by Claude, not yet reviewed",
+        "url": "https://de.wikipedia.org/wiki/Leuchtenburg_(Tabarz)",
+        "revision": "224170534",
+        "retrievedAt": "2026-12-08"
+      }
+    }
+  },
+  "media": [],
+  "facts": {
+    "inceptionYear": null,
+    "location": {
+      "de": "Bad Tabarz",
+      "en": "Bad Tabarz"
+    },
+    "heritage": []
+  },
+  "links": {
+    "website": null,
+    "wikipedia": {
+      "de": "https://de.wikipedia.org/wiki/Leuchtenburg_(Tabarz)",
+      "en": null
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q1481136",
+    "osm": null,
+    "commons": null
+  },
+  "meta": {
+    "key": "Q1481136",
+    "osmIds": [],
+    "mergeBasis": "wikidata-only",
+    "lastSynced": "2026-12-08",
+    "wikipediaDisambiguation": false,
+    "possibleDuplicateOf": []
+  }
+}
